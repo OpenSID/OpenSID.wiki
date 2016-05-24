@@ -11,7 +11,7 @@ Langkah install:
 1. Siapkan server
 1. Download sid304-jms
 1. Buat database SID
-1. Siapkan file configurasi database
+1. Siapkan file konfigurasi database
 1. Import data awal
 
 ## 1. Siapkan server
