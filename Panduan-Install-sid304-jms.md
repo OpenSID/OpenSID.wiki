@@ -38,10 +38,10 @@ Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server X
 
 Catat nama database, nama user and password yang anda pergunakan.
 
-## 4. Siapkan file configurasi database
+## 4. Siapkan file konfigurasi database
 Di folder htdocs/donjo-app/config, anda akan temukan file db_donjo.php.contoh. Copy file tersebut ke file db_donjo.php di folder yang sama.
 
-Ubah db_donjo.php dengan memasukkan nama database, name user database dan password yang anda catat di langkah 3 di atas.
+Ubah db_donjo.php dengan memasukkan nama database, nama user database dan password yang anda catat di langkah 3 di atas.
 
 ## 5. Import data awal
 Di folder htdocs ada file sid304.sql. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
