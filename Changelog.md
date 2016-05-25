@@ -1,0 +1,15 @@
+## v0.2
+
+* gabung kode SID 3.04 yang diunduh dari http://sid.web.id 24 Mei 2016
+* lakukan perubahan yang telah dilakukan di v0.1 pada SID 20160521 pada SID 20160524
+
+## v0.1
+
+* install SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ pada tgl 21 Mei 2016
+* masukkan file konfigurasi database (db_donjo.php) ke dalam .gitignore. Ubah database.php untuk memakai konfigurasi database di db_donjo.php, kalau ada
+* masukkan semua file dalam assets/images/logo ke dalam .gitignore, kecuali file logo default yang disediakan di release SID CRI
+* sesuaikan keterangan di about.php
+* buat helper baru untuk menampilkan nomor versi
+* ubah footer.php untuk menampilkan nomor versi
+* hilangkan nomor versi dari nav.php
+* ganti tanggal copyright di copywright.tpl.php
