@@ -1,6 +1,6 @@
 ## Perhatian
 
-Aplikasi ini telah mengubah SID 3.04 (versi 21 Mei 2016) dari CRI. Apabila anda ingin mendapatkan SID 3.04 asli dari CRI, bergabunglah dengan [sid.web.id](http://sid.web.id).
+Aplikasi ini telah mengubah SID 3.04 (versi unduhan sid.web.id 24 Mei 2016) dari CRI. Apabila anda ingin mendapatkan SID 3.04 asli dari CRI, bergabunglah dengan [sid.web.id](http://sid.web.id).
 
 sid304-jms tidak memiliki installer Windows, seperti halnya release SID dari CRI di http://sid.web.id.
 
