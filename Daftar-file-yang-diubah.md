@@ -1,4 +1,4 @@
-## Versi 0.1
+File yang berbeda di sid-jms v0.2 dari SID 3.04 yang diunduh dari http://sid.web.id 24 Mei 2016
 
 ### File baru
 - .gitattributes
