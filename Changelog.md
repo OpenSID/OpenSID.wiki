@@ -1,7 +1,7 @@
 ## v0.2
 
 * gabung kode SID 3.04 yang diunduh dari http://sid.web.id 24 Mei 2016
-* lakukan perubahan yang telah dilakukan di v0.1 pada SID 20160521 pada SID 20160524
+* lakukan perubahan yang telah dilakukan di v0.1 atas kode SID 20160521, pada SID 20160524
 
 ## v0.1
 
