@@ -4,7 +4,9 @@ Aplikasi ini telah mengubah SID 3.04 (versi unduhan sid.web.id 24 Mei 2016) dari
 
 sid304-jms tidak memiliki installer Windows, seperti halnya release SID dari CRI di http://sid.web.id.
 
-Panduan ini memberikan langkah manual, tanpa memakai fasilitas git. Pemakaian git akan ditambahkan pada panduan terpisah.
+Panduan penggunaan SID yang dikeluarkan CRI dapat dilihat di https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view. Panduan itu juga berisi petunjuk cara meng-install aplikasi SID. Panduan kami berikut ini tidak mengulangi informasi yang sudah dijelaskan di panduan CRI tersebut, tetapi hanya menjelaskan hal-hal yang berbeda.
+
+Panduan berikut ini memberikan langkah manual, tanpa memakai fasilitas git. Pemakaian git akan ditambahkan pada panduan terpisah.
 
 Langkah install:
 
@@ -27,9 +29,9 @@ Umumnya, untuk mudahnya, kebanyakan pengembang SID memakai XAMPP untuk menyiapka
 
 ## 2. Download sid304-jms
 
-Untuk download SID inti, di https://github.com/eddieridwan/sid304-jms pilih cabang _master_. Untuk download contoh penerapan SID untuk desa, pilih cabang _desa_.
+Release sid304-jms dapat diunduh dari laman release di https://github.com/eddieridwan/sid304-jms/releases. 
 
-Klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
+Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/sid304-jms. Tinggal pilih branch dan commit yang dibutuhkan, kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
 
 Bongkar file zip yang telah diunduh dan letakkan isinya di folder htdocs di server XAMPP anda.
 ## 3. Buat database SID
