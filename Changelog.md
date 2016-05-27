@@ -1,3 +1,8 @@
+## v0.3 (masih dalam pengembangan -- belum direlease)
+
+* menambahkan folder desa/views/surat, tempat menyimpan surat yang telah disesuaikan oleh desa sesuai kebutuhan
+* menambahkan proses otomatis untuk mencopy surat desa di desa/views/surat ke donjo-app/views/surat, supaya bisa dipakai oleh aplikasi
+
 ## v0.2
 
 * gabung kode SID 3.04 yang diunduh dari http://sid.web.id 24 Mei 2016
