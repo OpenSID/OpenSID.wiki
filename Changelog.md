@@ -1,7 +1,7 @@
-## v0.3 (masih dalam pengembangan -- belum direlease)
+## v0.3
 
 * menambahkan folder desa/views/surat, tempat menyimpan surat yang telah disesuaikan oleh desa sesuai kebutuhan
-* menambahkan proses otomatis untuk mencopy surat desa di desa/views/surat ke donjo-app/views/surat, supaya bisa dipakai oleh aplikasi
+* menambahkan proses yang secara otomatis memakai surat desa di desa/views/surat kalau ada; dan kalau tidak memakai surat asli release SID di donjo-app/views/surat
 
 ## v0.2
 
