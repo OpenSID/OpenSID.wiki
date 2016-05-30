@@ -1,3 +1,8 @@
+## v0.3.1
+
+* membetulkan error sewaktu mengexport surat ke format rtf
+* menghilangkan file sid304.sql yg tdk diperlukan lagi (dari versi SID 3.04 yg lama)
+
 ## v0.3
 
 * menambahkan folder desa/views/surat, tempat menyimpan surat yang telah disesuaikan oleh desa sesuai kebutuhan
