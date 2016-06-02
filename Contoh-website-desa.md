@@ -1,6 +1,8 @@
 ### SID 3.04 unduhan 30 Mei 2016
 
-Website desa yang mempergunakan versi SID 3.04 yang kami peroleh dari https://www.facebook.com/groups/sisteminformasidesa/ pada tanggal 30 Mei 2016 dan digabungkan dengan sid304-jms pada v0.4 :
+sid304-jms v0.4 dikembangkan berlandasan versi SID 3.04 yang kami peroleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tanggal 30 Mei 2016.
+
+Berikut ini beberapa website desa yang mempergunakan versi SID 3.04 tersebut :
 
 * http://purwasaba-banjarnegara.desa.id/
 * http://desaciwalen.web.id/index.php/first
