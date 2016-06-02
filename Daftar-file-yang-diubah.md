@@ -1,14 +1,16 @@
-File yang berbeda di sid-jms v0.3.1 dari SID 3.04 yang diunduh dari http://sid.web.id 24 Mei 2016
+File yang berbeda di sid-jms v0.4 dari SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tgl 30 Mei 2016
 
 ### File baru
 - .gitattributes
 - .gitignore
 - assets/images/logo/logo-100.png
-- donjo-app/helpers/version_helper.php
+- donjo-app/helpers/sidjms_helper.php
 - donjo-app/config/db_donjo.php.contoh
 - README.md
 - desa/views/surat/.keep
 - donjo-app/views/surat/print_surat.php
+- migrasi_*
+- sid304_contoh_*
 
 ### File diubah
 - donjo-app/config/autoload.php
@@ -18,7 +20,6 @@ File yang berbeda di sid-jms v0.3.1 dari SID 3.04 yang diunduh dari http://sid.w
 - donjo-app/views/home/about.php
 - donjo-app/views/home/nav.php
 - donjo-app/views/partials/copywright.tpl.php
-- sid304_fixed.sql
 - donjo-app/controllers/surat.php
 - donjo-app/helpers/donjolib_helper.php
 - donjo-app/models/surat_model.php
