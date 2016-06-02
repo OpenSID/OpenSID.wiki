@@ -46,4 +46,4 @@ Di folder htdocs/donjo-app/config, anda akan temukan file db_donjo.php.contoh. C
 Ubah db_donjo.php dengan memasukkan nama database, nama user database dan password yang anda catat di langkah 3 di atas.
 
 ## 5. Import data awal
-Di folder htdocs ada file sid304_fixed.sql. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
+Di folder htdocs ada file sid304_contoh_<yyyymmdd>.sql. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
