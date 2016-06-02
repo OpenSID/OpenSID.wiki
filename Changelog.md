@@ -1,5 +1,5 @@
 ## v0.4
-* gabung kode SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (Andi Anwar) pada tgl 30 Mei 2016
+* gabung kode SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tgl 30 Mei 2016
 * pembetulan export surat ke format rtf di v0.3.1 diganti dengan cara asli dari CRI
 * menambahkan script sql untuk migrasi database dari v0.3 ke v0.4
 
@@ -20,7 +20,7 @@
 
 ## v0.1
 
-* install SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ pada tgl 21 Mei 2016
+* install SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Ayi Sumarna) pada tgl 21 Mei 2016
 * masukkan file konfigurasi database (db_donjo.php) ke dalam .gitignore. Ubah database.php untuk memakai konfigurasi database di db_donjo.php, kalau ada
 * masukkan semua file dalam assets/images/logo ke dalam .gitignore, kecuali file logo default yang disediakan di release SID CRI
 * sesuaikan keterangan di about.php
