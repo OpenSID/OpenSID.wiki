@@ -6,3 +6,5 @@ Berikut ini beberapa website desa yang mempergunakan versi SID 3.04 tersebut :
 
 * http://purwasaba-banjarnegara.desa.id/
 * http://desaciwalen.web.id/index.php/first
+* http://gembongan-banjarnegara.desa.id/index.php/first
+* http://blambangan-banjarnegara.desa.id/index.php/first
