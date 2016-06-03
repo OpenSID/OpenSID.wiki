@@ -1,7 +1,7 @@
 Selamat datang di wiki sid304-jms!
 
-### sid304-jms
-Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.facebook.com/groups/sisteminformasidesa/ tanggal 30 Mei 2016). sid304-jms tidak mengubah konsep maupun fitur dasar SID CRI, sehingga anda dapat mempelajari SID CRI melalui sid304-jms. Apabila anda ingin mendalami SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
+### SID 3.04-JMS
+Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.facebook.com/groups/sisteminformasidesa/ tanggal 30 Mei 2016). SID 3.04-JMS tidak mengubah konsep maupun fitur dasar SID CRI, sehingga anda dapat mempelajari SID CRI melalui SID 3.04-JMS. Apabila anda ingin mendalami SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
 
 ### Install dan Update
 
@@ -9,7 +9,11 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 * [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
 * [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
 
-
-
 ### Penerapan
 * [Contoh website desa](Contoh-website-desa)
+
+### Demo
+
+Demo aplikasi SID 3.04-JMS dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini. Demo itu menampilkan aplikasi desa yang dikembangkan di cabang desa.
+
+Modul administrasi SID 3.04-JMS dapat diaskses pada http://sid.bangundesa.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
