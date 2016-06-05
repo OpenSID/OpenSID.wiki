@@ -12,6 +12,9 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 ### Penerapan
 * [Contoh website desa](Contoh-website-desa)
 
+### Pengoprekan
+* [Panduan Pengoprekan sid304 jms](Panduan-Pengoprekan-sid304-jms)
+
 ### Demo
 
 Demo aplikasi SID 3.04-JMS dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini. Demo itu menampilkan aplikasi desa yang dikembangkan di cabang desa.
