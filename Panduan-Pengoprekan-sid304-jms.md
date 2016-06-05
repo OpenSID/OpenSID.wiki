@@ -6,6 +6,18 @@ Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa,
 * mudah melakukan backup file khusus desa
 * lebih mudah menyerap release baru SID
 
+## Pengetahuan Yang Diperlukan
+
+Untuk melakukan pengoprekan SID, perlu mempelajari dan mendalami ketrampilan dalam teknologi yang dipergunakan oleh SID:
+* PHP
+* HTML
+* CSS
+* Mysql
+
+Kalau bisa, ada baiknya juga menguasai:
+* Javascript
+* Pengoperasian Apache
+
 ## Mengubah Penampilan Web
 
 Sejak sid304-jms v0.4.1, perubahan css penampilan situs web dapat dilakukan memakai file css yang diletakkan di folder _desa_. Tidak perlu lagi mengubah file css asli yang disediakan oleh release SID. Juga hanya perubahan styles saja yang perlu ditambahkan, tidak keseluruhan file css asli.
