@@ -7,7 +7,7 @@ File yang berbeda di sid-jms v0.4 dari SID 3.04 yang diperoleh dari https://www.
 - donjo-app/helpers/sidjms_helper.php
 - donjo-app/config/db_donjo.php.contoh
 - README.md
-- desa/views/surat/.keep
+- desa-contoh/
 - donjo-app/views/surat/print_surat.php
 - migrasi_*
 - sid304_contoh_*
@@ -17,11 +17,15 @@ File yang berbeda di sid-jms v0.4 dari SID 3.04 yang diperoleh dari https://www.
 - donjo-app/config/database.php
 - donjo-app/config/db_donjo.php
 - donjo-app/views/footer.php
+- donjo-app/views/header.php
 - donjo-app/views/home/about.php
 - donjo-app/views/home/nav.php
+- donjo-app/views/layouts/header.php
 - donjo-app/views/partials/copywright.tpl.php
+- donjo-app/views/partials/menu.tpl.php
 - donjo-app/controllers/surat.php
 - donjo-app/helpers/donjolib_helper.php
 - donjo-app/models/surat_model.php
+- donjo-app/models/import_model.php
 
 
