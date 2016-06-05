@@ -5,7 +5,8 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 
 ### Install dan Update
 
-* [Panduan install sid-3.04-jms](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-sid304-jms)
+* [Panduan install SID 3.04-JMS](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-sid304-jms)
+* [Panduan update SID 3.04-JMS](Panduan-Update-sid304-jms)
 * [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
 * [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
 
@@ -13,7 +14,7 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
-* [Panduan Pengoprekan sid304 jms](Panduan-Pengoprekan-sid304-jms)
+* [Panduan Pengoprekan SID 3.04-JMS](Panduan-Pengoprekan-sid304-jms)
 
 ### Demo
 
