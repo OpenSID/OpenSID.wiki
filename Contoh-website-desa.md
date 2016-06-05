@@ -8,6 +8,7 @@ Berikut ini beberapa website desa yang mempergunakan versi SID 3.04 tersebut :
 * http://desaciwalen.web.id/index.php/first
 * http://gembongan-banjarnegara.desa.id/index.php/first
 * http://blambangan-banjarnegara.desa.id/index.php/first
+* http://www.sokaraja-banjarnegara.desa.id/index.php/first
 
 Demo versi CRI asli ini dapat dilihat di:
 
