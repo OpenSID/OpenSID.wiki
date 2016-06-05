@@ -32,7 +32,7 @@ Letakkan perubahan css yang diinginkan di file css desa sebagai berikut:
 
 Release sid304-jms menyediakan contoh di folder _desa-contoh_. Apabila anda belum membuat folder _desa_, anda dapat men-copy keseluruhan folder _desa-contoh_ ke folder _desa_.
 
-Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css_ yang mengikuti contoh theme.1 yang diperoleh dari http://tambahrejo.web.id/first/artikel/201. Tema ini disusun oleh Augush Harry & Dwi Asih Wahyu Saptoto.
+Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css_ yang mengikuti contoh theme.2 yang diperoleh dari http://tambahrejo.web.id/first/artikel/201. Tema ini disusun oleh Augush Harry & Dwi Asih Wahyu Saptoto.
 
 ### Contoh
 
