@@ -1,4 +1,4 @@
-### Folder _desa_
+## Folder _desa_
 
 Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder _desa_, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
 * tahu secara jelas, file apa saja yang telah diubah
@@ -6,7 +6,7 @@ Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa,
 * mudah melakukan backup file khusus desa
 * lebih mudah menyerap release baru SID
 
-### Mengubah Penampilan Web
+## Mengubah Penampilan Web
 
 Sejak sid304-jms v0.4.1, perubahan css penampilan situs web dapat dilakukan memakai file css yang diletakkan di folder _desa_. Tidak perlu lagi mengubah file css asli yang disediakan oleh release SID. Juga hanya perubahan styles saja yang perlu ditambahkan, tidak keseluruhan file css asli.
 
@@ -36,6 +36,14 @@ Sebagai contoh, di file desa-web.css pada contoh di atas, bisa ditemukan css ber
 
 css ini akan secara otomatis menggantikan setting css yang sama di file first.css. Penampilan situs web akan menampilkan latar belakang memakai gambar img1.jpg (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
 
+## Mengubah Surat Cetak
 
+Modul Administrasi SID menyediakan fasilitas mencetak surat, seperti Surat Keterangan Pengantar. Penampilan surat yang akan dicetak disusun oleh script PHP di folder _donjo-app/views/surat/print_. Sebagai contoh script untuk menampilkan Surat Keterangan Pengantar adalah file <em>print_surat_ket_pengantar.php</em>.
+
+Untuk mengubah penampilan suatu surat (isi dan/atau layout), salin script PHP untuk surat tersebut ke folder _desa/views/surat/print_. Sebagai contoh, apabila ingin mengubah penampilan Surat Keterangan Pengantar, copy file <em>print_surat_ket_pengantar.php</em> ke folder _desa_ tersebut. Kemudian sunting file yang sudah disalin ke folder _desa/views/surat/print_ mempergunakan perangkat PHP editor yang anda sukai.
+
+File asli di folder _donjo-app/views/surat/print_ masih ada and tidak diubah.
+
+Script yang ada di folder _desa/views/surat/print_ akan dikenali oleh SID secara otomatis, dan akan dipergunakan untuk menampilkan surat yang bersangkutan. 
 
 
