@@ -1,12 +1,12 @@
 ### Mengubah Penampilan Web
 
-Sejak sid304-jms v0.4.1, perubahan css penampilan situs web dapat dilakukan memakai file css yang diletakkan di folder _desa_. Tidak perlu lagi mengubah file css asli yang disediakan oleh release SID.
+Sejak sid304-jms v0.4.1, perubahan css penampilan situs web dapat dilakukan memakai file css yang diletakkan di folder _desa_. Tidak perlu lagi mengubah file css asli yang disediakan oleh release SID. Juga hanya perubahan styles saja yang perlu ditambahkan, tidak keseluruhan file css asli.
 
 Ada dua file css utama yang dapat diubah untuk mengubah penampilan situs web:
 * default.css
 * first.css
 
-Letakkan perubahan css yang diinginkan di file css sebagai berikut:
+Letakkan perubahan css yang diinginkan di file css desa sebagai berikut:
 * file desa/css/desa-default.css mengubah styles yang diatur oleh default.css
 * file desa/css/desa-web.css mengubah styles yang diatur oleh first.css
 
