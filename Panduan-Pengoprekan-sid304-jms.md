@@ -26,7 +26,7 @@ Sebagai contoh, di file desa-web.css pada contoh di atas, bisa ditemukan css ber
 `    -o-background-size: cover;`    
 `}`
 
-css ini akan menggantikan setting css yang sama di file first.css. Penampilan situs web akan menampilkan latar belakang memakai gambar img1.jpg (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
+css ini akan secara otomatis menggantikan setting css yang sama di file first.css. Penampilan situs web akan menampilkan latar belakang memakai gambar img1.jpg (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
 
 
 
