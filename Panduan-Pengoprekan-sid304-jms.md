@@ -1,3 +1,10 @@
+### Folder _desa_
+
+Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder _desa_, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
+* tahu secara jelas, file apa saja yang telah diubah
+* mudah melakukan backup file khusus desa
+* lebih mudah menyerap release baru SID
+
 ### Mengubah Penampilan Web
 
 Sejak sid304-jms v0.4.1, perubahan css penampilan situs web dapat dilakukan memakai file css yang diletakkan di folder _desa_. Tidak perlu lagi mengubah file css asli yang disediakan oleh release SID. Juga hanya perubahan styles saja yang perlu ditambahkan, tidak keseluruhan file css asli.
