@@ -8,15 +8,19 @@ Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa,
 
 ## Pengetahuan Yang Diperlukan
 
-Untuk melakukan pengoprekan SID, perlu mempelajari dan mendalami ketrampilan dalam teknologi yang dipergunakan oleh SID:
+Untuk melakukan pengoprekan SID sederhana, seperti perubahan surat atau penampilan web, bisa dilakukan dengan coba-coba. Tetapi sebaiknya mempelajari dan mendalami ketrampilan dalam teknologi yang dipergunakan oleh SID:
 * PHP
 * HTML
 * CSS
-* Mysql
+* Pengoperasian server anda, misalnya XAMPP, termasuk:
+    * phymyadmin
+    * menjalankan Apache
+    * menjalankan Mysql
 
-Kalau bisa, ada baiknya juga menguasai:
+Apabila ingin melakukan pengoprekan yang lebih canggih, ada baiknya juga menguasai:
+* SQL versi Mysql
 * Javascript
-* Pengoperasian Apache
+* debugger PHP, seperti xdebug
 
 ## Mengubah Penampilan Web
 
