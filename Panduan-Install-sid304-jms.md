@@ -27,7 +27,7 @@ Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 
 Umumnya, untuk mudahnya, kebanyakan pengembang SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. Ikutilah petunjuk XAMPP untuk menginstall.
 
-## 2. Download sid304-jms
+## 2. Unduh sid304-jms
 
 Release sid304-jms dapat diunduh dari laman release di https://github.com/eddieridwan/sid304-jms/releases. 
 
