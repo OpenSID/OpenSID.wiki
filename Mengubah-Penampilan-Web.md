@@ -3,8 +3,8 @@
 Sejak v0.4.1, sid304-jms telah menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah penampilan web SID. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
 Pada SID inti (asli unduhan), ada dua file css utama yang menentukan penampilan situs web:
-* default.css
-* first.css
+* _assets/front/css/default.css_
+* _assets/front/css/first.css_
 
 Untuk mengubah css di kedua file tersebut, letakkan perubahan css yang diinginkan di folder _desa/css_ sebagai berikut:
 * file _desa-default.css_ untuk mengubah styles yang diatur oleh _default.css_. Script css di dalam file _desa/css/desa-default.css_ secara otomatis akan menggantikan setting css yang sama di file default.css.
