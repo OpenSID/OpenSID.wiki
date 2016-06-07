@@ -18,7 +18,7 @@ Release sid304-jms menyediakan contoh di folder _desa-contoh_. Apabila anda belu
 
 Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css_ yang mengikuti contoh theme.2 yang diperoleh dari http://tambahrejo.web.id/first/artikel/201. Tema ini disusun oleh Augush Harry & Dwi Asih Wahyu Saptoto.
 
-Sebagai contoh, di file desa-web.css pada contoh di atas, bisa ditemukan css berikut:
+Sebagai contoh, di file _desa-web.css_ pada contoh di atas, bisa ditemukan css berikut:
 
 `body{`    
 `  background: url(images/img1.jpg) no-repeat center center fixed;; /*warna background bodi web*/`    
@@ -28,4 +28,4 @@ Sebagai contoh, di file desa-web.css pada contoh di atas, bisa ditemukan css ber
 `    -o-background-size: cover;`    
 `}`
 
-Script css ini akan secara otomatis menggantikan setting css yang sama di file first.css. Penampilan situs web akan menampilkan latar belakang memakai gambar img1.jpg (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
+Script css ini akan secara otomatis menggantikan setting css yang sama di file _first.css_. Penampilan situs web akan menampilkan latar belakang memakai gambar _img1.jpg_ (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
