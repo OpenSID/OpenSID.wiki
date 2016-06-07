@@ -7,8 +7,8 @@ Pada SID inti (asli unduhan), ada dua file css utama yang menentukan penampilan 
 * _assets/front/css/first.css_
 
 Untuk mengubah css di kedua file tersebut, letakkan perubahan css yang diinginkan di folder _desa/css_ sebagai berikut:
-* file _desa-default.css_ untuk mengubah styles yang diatur oleh _default.css_. Script css di dalam file _desa/css/desa-default.css_ secara otomatis akan menggantikan setting css yang sama di file default.css.
-* file _desa-web.css_ mengubah styles yang diatur oleh _first.css_. Script css di dalam file _desa/css/desa-web.css_ secara otomatis akan menggantikan setting css yang sama di file first.css.
+* file _desa-default.css_ untuk mengubah styles yang diatur oleh _default.css_. Script css di dalam file _desa/css/desa-default.css_ secara otomatis akan menggantikan setting css yang sama di file _default.css_.
+* file _desa-web.css_ mengubah styles yang diatur oleh _first.css_. Script css di dalam file _desa/css/desa-web.css_ secara otomatis akan menggantikan setting css yang sama di file _first.css_.
 
 Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup style yang akan diubah saja. Tidak perlu menyalin keseluruhan style yang ada di file _default.css_ ataupun _first.css_.
 
