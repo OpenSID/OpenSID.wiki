@@ -17,8 +17,16 @@ Untuk mengubah template suatu surat, ikuti langkah-langkah berikut:
 1. Ubah template yang sudah diunduh mempergunakan editor .rtf, seperti _Microsoft Word_. Untuk petunjuk menyunting template, harap lihat di bawah.
 1. Setelah diubah, unggah template tersebut melalui laman _Master Surat_ dengan menekan tombol _Upload_ untuk surat yang bersangkutan. Setelah diunggah, template baru itu akan menggantikan template sebelumnya. Pencetakan selanjutnya untuk surat itu akan mempergunakan template baru itu.
 
-Semua file template surat export disimpan di server di folder _desa/surat/export_. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
+Semua file template surat export yang telah diubah disimpan di server di folder _desa/surat/export_. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
 ### Menyunting template surat export
 
 .. sdh ada yang menulis?...
+
+## Membuat Template Baru
+
+Pada daftar surat di laman _Master Surat_, surat yang tidak menampilkan tombol _Download_ menandakan bahwa surat tersebut belum disediakan template oleh SID. Anda dapat membuat template sendiri untuk surat tersebut, dengan mengikuti langkah-langkah berikut:
+
+1. Unduh contoh template (mana saja), mengikuti langkah yang dijelaskan di atas.
+1. Ubah template yang sudah diunduh itu sesuai dengan kebutuhan surat baru yang belum memiliki template itu. Panduan menyunting template surat export bisa dilihat di atas.
+1. Unggah template baru itu dengan menekan tombol _Upload_ pada surat yang belum memiliki template itu. Setelah diunggah, pencetakan selanjutnya untuk surat itu akan mempergunakan template baru itu. Tombol _Download_ akan tampil sekarang untuk surat itu, dan dapat dipakai untuk mengunduh template itu lagi, apabila diperlukan.
