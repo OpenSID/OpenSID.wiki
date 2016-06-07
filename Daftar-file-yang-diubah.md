@@ -13,12 +13,13 @@ File yang berbeda di sid-jms v0.4 dari SID 3.04 yang diperoleh dari https://www.
 - sid304_contoh_*
 
 ### File diubah
+
+- donjo-app/config/db_donjo.php
 - donjo-app/config/autoload.php
 - donjo-app/config/database.php
-- donjo-app/config/db_donjo.php
 
-- donjo-app/views/footer.php
 - donjo-app/views/header.php
+- donjo-app/views/footer.php
 - donjo-app/views/header-gis.php
 - donjo-app/views/home/about.php
 - donjo-app/views/home/nav.php
