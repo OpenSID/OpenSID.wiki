@@ -33,17 +33,20 @@ Release sid304-jms dapat diunduh dari laman release di https://github.com/eddier
 
 Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/sid304-jms. Tinggal pilih branch dan commit yang dibutuhkan, kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
 
-Bongkar file zip yang telah diunduh dan letakkan isinya di folder htdocs di server XAMPP anda.
-## 3. Buat database SID
+Bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda.
+
+## 3. Buat folder desa
+
+Di direktori root di server anda (_htdocs_ kalau memakai XAMPP), disediakan folder <em>desa-contoh</em>. Buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_. Folder _desa_ ini akan dipakai untuk menyimpan semua file yang diubah sesuai kebutuhan desa.
+
+## 4. Buat database SID
 
 Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
 
 Catat nama database, nama user and password yang anda pergunakan.
 
-## 4. Siapkan file konfigurasi database
-Di folder htdocs/donjo-app/config, anda akan temukan file db_donjo.php.contoh. Copy file tersebut ke file db_donjo.php di folder yang sama.
+## 5. Siapkan file konfigurasi database
+Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah 3 di atas.
 
-Ubah db_donjo.php dengan memasukkan nama database, nama user database dan password yang anda catat di langkah 3 di atas.
-
-## 5. Import data awal
-Di folder htdocs ada file sid304_contoh_[yyyymmdd].sql. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
+## 6. Import data awal
+Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
