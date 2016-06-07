@@ -52,14 +52,9 @@ Sebagai contoh, di file desa-web.css pada contoh di atas, bisa ditemukan css ber
 
 css ini akan secara otomatis menggantikan setting css yang sama di file first.css. Penampilan situs web akan menampilkan latar belakang memakai gambar img1.jpg (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
 
-## Mengubah Surat Cetak
+## Pengoprekan Yang Umum Dilakukan
 
-Modul Administrasi SID menyediakan fasilitas mencetak surat, seperti Surat Keterangan Pengantar. Penampilan surat yang akan dicetak disusun oleh script PHP di folder _donjo-app/views/surat/print_. Sebagai contoh script untuk menampilkan Surat Keterangan Pengantar adalah file <em>print_surat_ket_pengantar.php</em>.
+Untuk petunjuk pengoprekan yang umum dilakukan, ikutilah tautan berikut:
 
-Untuk mengubah penampilan suatu surat (isi dan/atau layout), salin script PHP untuk surat tersebut ke folder _desa/surat/print_. Sebagai contoh, apabila ingin mengubah penampilan Surat Keterangan Pengantar, copy file <em>print_surat_ket_pengantar.php</em> ke folder _desa_ tersebut. Kemudian sunting file yang sudah disalin ke folder _desa/surat/print_ mempergunakan perangkat PHP editor kesukaan anda.
-
-File asli di folder _donjo-app/views/surat/print_ masih ada and tidak diubah.
-
-Script yang ada di folder _desa/surat/print_ akan dikenali oleh SID secara otomatis, dan akan dipergunakan untuk menampilkan surat yang bersangkutan. 
-
-
+* [Mengubah surat cetak](Mengubah-Template-Surat-Cetak)
+* [Mengubah surat export](Mengubah-Template-Surat-Export)
