@@ -1,3 +1,10 @@
+## v0.5
+* kelola logo di folder desa
+* kelola arsip surat di folder desa
+* pindahkan lokasi penglolaan surat cetak ke desa/surat/print
+* kelola surat export di folder desa
+* sediakan keterangan di folder desa-contoh
+
 ## v0.4.1
 * kelola css khusus desa di folder desa (terpisah dari file release SID)
 * menampilkan jenis file pada waktu error mencoba import excel memakai jenis file yang salah
