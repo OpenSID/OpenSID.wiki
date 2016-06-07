@@ -16,16 +16,24 @@ File yang berbeda di sid-jms v0.4 dari SID 3.04 yang diperoleh dari https://www.
 - donjo-app/config/autoload.php
 - donjo-app/config/database.php
 - donjo-app/config/db_donjo.php
+
 - donjo-app/views/footer.php
 - donjo-app/views/header.php
+- donjo-app/views/header-gis.php
 - donjo-app/views/home/about.php
 - donjo-app/views/home/nav.php
+- donjo-app/views/home/ajax_kantor_desa_maps.php
+- donjo-app/views/home/konfigurasi_form.php
 - donjo-app/views/layouts/header.php
 - donjo-app/views/partials/copywright.tpl.php
 - donjo-app/views/partials/menu.tpl.php
+- donjo-app/views/gis/header.php
+- donjo-app/views/surat/print/* (untuk mengubah lokasi logo)
+
 - donjo-app/controllers/surat.php
 - donjo-app/helpers/donjolib_helper.php
+- donjo-app/helpers/pict_helper.php
 - donjo-app/models/surat_model.php
 - donjo-app/models/import_model.php
-
+- donjo-app/models/user_model.php
 
