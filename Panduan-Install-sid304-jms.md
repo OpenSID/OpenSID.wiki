@@ -39,6 +39,8 @@ Bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di se
 
 Di direktori root di server anda (_htdocs_ kalau memakai XAMPP), disediakan folder <em>desa-contoh</em>. Buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_. Folder _desa_ ini akan dipakai untuk menyimpan semua file yang diubah sesuai kebutuhan desa.
 
+Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
+
 ## 4. Buat database SID
 
 Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
