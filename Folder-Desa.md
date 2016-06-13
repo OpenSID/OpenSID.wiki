@@ -11,6 +11,8 @@ Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa,
 
 .. dalam penulisan ..
 
+![Folder Desa](https://github.com/eddieridwan/sid304-jms-wiki-images/blob/master/folder%20desa.jpg)
+
 ## Contoh Folder Desa
 
 .. dalam penulisan ..
