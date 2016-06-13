@@ -13,6 +13,7 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 ### Penerapan
 * [Peran dan manfaat sistem informasi desa](Peran-dan-Manfaat-Sistem-Informasi-Desa)
 * [Proses penerapan sistem informasi desa](Proses-Penerapan-Sistem-Informasi-Desa)
+* [Daftar tugas petugas sistem informasi desa](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
