@@ -21,4 +21,10 @@ Struktur folder _desa_ dapat dilihat pada gamber di bawah:
 
 ## Contoh Folder Desa
 
+File release sid304-jms menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP). Pada proses install sid304-jms, buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_.
+
+Struktur folder <em>desa-contoh</em> dapat dilihat di gambar berikut.
+
+
+
 .. dalam penulisan ..
