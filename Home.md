@@ -7,6 +7,7 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 
 * [Panduan install SID 3.04-JMS](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-sid304-jms)
 * [Panduan update SID 3.04-JMS](Panduan-Update-sid304-jms)
+* [Panduan menginstall SID 3.04-JMS di hosting web](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
 * [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
 
