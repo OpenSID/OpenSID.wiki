@@ -19,7 +19,7 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
-* [Panduan Pengoprekan SID 3.04-JMS](Panduan-Pengoprekan-sid304-jms)
+* [Panduan pengoprekan SID 3.04-JMS](Panduan-Pengoprekan-sid304-jms)
 
 ### Demo
 
