@@ -1,6 +1,6 @@
 
 ... dalam penulisan ...
 
-### Bahan Bacaaan
+### Daftar Bacaan
 
 * tautan buku dan tulisan terkait
