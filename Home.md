@@ -11,6 +11,8 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 * [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
 
 ### Penerapan
+* [Peran dan manfaat sistem informasi desa](Peran-dan-Manfaat-Sistem-Informasi-Desa)
+* [Proses penerapan sistem informasi desa](Proses-Penerapan-Sistem-Informasi-Desa)
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
