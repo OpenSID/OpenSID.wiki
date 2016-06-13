@@ -7,21 +7,23 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 
 * [Panduan install SID 3.04-JMS](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-sid304-jms)
 * [Panduan update SID 3.04-JMS](Panduan-Update-sid304-jms)
-* [Panduan menginstall SID 3.04-JMS di hosting web](Panduan-Menginstall-SID-di-Hosting-Web)
+* [Panduan menginstall SID 3.04-JMS di hosting web **](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
 * [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
 
 ### Penerapan
-* [Peran dan manfaat sistem informasi desa](Peran-dan-Manfaat-Sistem-Informasi-Desa)
-* [Proses penerapan sistem informasi desa](Proses-Penerapan-Sistem-Informasi-Desa)
-* [Daftar tugas petugas sistem informasi desa](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
-* [Panduan penggunaan SID 3.04-JMS](Panduan-Penggunaan-SID-JMS)
+* [Peran dan manfaat sistem informasi desa **](Peran-dan-Manfaat-Sistem-Informasi-Desa)
+* [Proses penerapan sistem informasi desa **](Proses-Penerapan-Sistem-Informasi-Desa)
+* [Daftar tugas petugas sistem informasi desa **](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
+* [Panduan penggunaan SID 3.04-JMS **](Panduan-Penggunaan-SID-JMS)
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
-* [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
+* [Pengelolaan masalah dan permintaan perbaikan SID **](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Panduan pengoprekan SID 3.04-JMS](Panduan-Pengoprekan-sid304-jms)
-* [Pengelolaan source code SID 3.04-JMS](Pengelolaan-Source-Code-SID-3.04-JMS)
+* [Pengelolaan source code SID 3.04-JMS **](Pengelolaan-Source-Code-SID-3.04-JMS)
+
+> ** Dalam penulisan
 
 ### Demo
 
