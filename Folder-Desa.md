@@ -11,7 +11,7 @@ Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa,
 
 Struktur folder _desa_ dapat dilihat pada gamber di bawah:
 * folder _desa/arsip_ : dipakai oleh sistem untuk menyimpan, secara otomatis, semua surat yang telah diunduh mempergunakan fitur _Export Doc_ di modul Administrasi > Cetak Surat
-* folder _desa/config_ : tempat menyimpan file _database.php_ yang berisi konfigurasi akses database yang dipergunakan SID
+* folder _desa/config_ : tempat menyimpan file _database.php_ yang berisi konfigurasi akses database yang dipergunakan SID (lihat bagian _Siapkan file konfigurasi database_ di [Panduan install sid304-jms](Panduan-Install-sid304-jms))
 * folder _desa/css : tempat menyimpan file berisi script untuk mengubah penampilan situs web desa (lihat [Mengubah penampilan web](Mengubah-Penampilan-Web))
 * folder _desa/logo_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file logo desa yang diunggah oleh pengguna mempergunakan fitur _Identitas Desa_ di modul Administrasi > SID Home
 * folder _desa/surat/export_ : tempat menyimpan template surat _Export Doc_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat export doc](Mengubah-Template-Surat-Export))
