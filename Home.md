@@ -19,7 +19,9 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
+* [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Panduan pengoprekan SID 3.04-JMS](Panduan-Pengoprekan-sid304-jms)
+* [Pengelolaan source code SID 3.04-JMS](Pengelolaan-Source-Code-SID-3.04-JMS)
 
 ### Demo
 
