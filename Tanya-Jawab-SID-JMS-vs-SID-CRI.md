@@ -1,6 +1,6 @@
 ### Apa perbedaan SID-JMS dengan SID-CRI?
 
-Secara konsep dan fitur dasar, tidak ada perbedaan. Tujuan utama SID-JMS hanya melakukan perubahan teknis struktural untuk:
+Secara konsep dan fitur dasar, tidak ada perbedaan. Tujuan utama SID-JMS hanya melakukan perubahan teknis struktural aplikasi SID untuk:
 
 1. memudahkan pengguna menyerap rilis SID baru, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
@@ -11,6 +11,13 @@ Namun, karena siapa saja dapat berkontribusi untuk mengembangkan SID-JMS, SID-JM
 1. perubahan sederhana untuk memudahkan pengoperasian SID
 
 ### Apakah SID-JMS mau menduplikasi hasil karya CRI?
+
+SID-JMS dibangun di atas SID-CRI untuk:
+
+1. memudahkan pengguna menyerap rilis SID baru, dan
+1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+
+Jadi SID-JMS tidak menduplikasi SID-CRI, tetapi hanya menambahkan kedua konsep tersebut pada SID-CRI.
 
 ### Kenapa perlu ada SID-JMS?
 
