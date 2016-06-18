@@ -1,6 +1,6 @@
 ### SID 3.04 unduhan 30 Mei 2016
 
-sid304-jms v0.4 dikembangkan berlandasan versi SID 3.04 yang kami peroleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tanggal 30 Mei 2016.
+Sejak v0.4, OpenSID dikembangkan berlandasan versi SID 3.04 yang kami peroleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tanggal 30 Mei 2016.
 
 Berikut ini beberapa website desa yang mempergunakan versi SID 3.04 tersebut :
 
