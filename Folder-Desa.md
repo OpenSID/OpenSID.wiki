@@ -1,6 +1,6 @@
 ## Tujuan Folder Desa
 
-Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder desa, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
+Sejak OpenSID v0.3, secara bertahap, semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder desa, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
 
 * tahu secara jelas, file apa saja yang telah diubah
 * tidak mengubah file asli release SID, sehingga mengurangi kemungkinan merusak script
@@ -11,7 +11,7 @@ Sejak sid304-jms v0.3, secara bertahap, semua file oprekan untuk keperluan desa,
 
 Struktur folder _desa_ dapat dilihat pada gamber di bawah:
 * folder _desa/arsip_ : dipakai oleh sistem untuk menyimpan, secara otomatis, semua surat yang telah diunduh mempergunakan fitur _Export Doc_ di modul Administrasi > Cetak Surat
-* folder _desa/config_ : tempat menyimpan file _database.php_ yang berisi konfigurasi akses database yang dipergunakan SID (lihat bagian _Siapkan file konfigurasi database_ di [Panduan install sid304-jms](Panduan-Install-sid304-jms))
+* folder _desa/config_ : tempat menyimpan file _database.php_ yang berisi konfigurasi akses database yang dipergunakan SID (lihat bagian _Siapkan file konfigurasi database_ di [Panduan install OpenSID](Panduan-Install-OpenSID))
 * folder _desa/css : tempat menyimpan file berisi script untuk mengubah penampilan situs web desa (lihat [Mengubah penampilan web](Mengubah-Penampilan-Web))
 * folder _desa/logo_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file logo desa yang diunggah oleh pengguna mempergunakan fitur _Identitas Desa_ di modul Administrasi > SID Home
 * folder _desa/surat/export_ : tempat menyimpan template surat _Export Doc_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat export doc](Mengubah-Template-Surat-Export))
@@ -21,7 +21,7 @@ Struktur folder _desa_ dapat dilihat pada gamber di bawah:
 
 ## Contoh Folder Desa
 
-File release sid304-jms menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP). Pada proses install sid304-jms, buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_.
+File release sid304-jms menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP). Pada proses install OpenSID, buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_.
 
 Struktur folder <em>desa-contoh</em> dapat dilihat di gambar berikut. Selain folder _desa/config_ dan _desa/css_, folder yang lain hanya berisi keterangan isi folder dalam file <em>baca-ini.txt</em>:
 * folder _desa/config_ : berisi contoh konfigurasi akses database
