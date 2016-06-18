@@ -3,6 +3,8 @@ Selamat datang di wiki OpenSID!
 ### OpenSID
 Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.facebook.com/groups/sisteminformasidesa/ tanggal 30 Mei 2016). OpenSID tidak mengubah konsep maupun fitur dasar SID CRI, sehingga anda dapat mempelajari SID CRI melalui OpenSID. Apabila anda ingin mendalami SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
 
+Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab OpenSID vs SID-CRI](Tanya-Jawab-OpenSID-vs-SID-CRI).
+
 ### Install dan Update
 
 * [Panduan install OpenSID](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-OpenSID)
@@ -27,6 +29,6 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini. Demo itu menampilkan aplikasi desa yang dikembangkan di cabang desa.
+Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini. Demo itu menampilkan aplikasi desa yang dikembangkan di cabang _desa_.
 
 Modul administrasi OpenSID dapat diaskses pada http://sid.bangundesa.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
