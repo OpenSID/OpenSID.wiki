@@ -65,7 +65,7 @@ Jadi OpenSID tidak mengganti SID-CRI, tetapi hanya menambahkan kedua konsep ters
 
 ### Apakah konsep OpenSID sudah disampaikan pada CRI?
 
-Konsep OpenSID sudah disampaikan kepada Tim SID-CRI dan sudah ditawarkan bantuan sukarela untuk menerapkan kedua konsep utama OpenSID:
+Konsep OpenSID sudah disampaikan kepada Tim SID-CRI dan sudah ditawarkan bantuan secara sukarela untuk menerapkan kedua konsep utama OpenSID:
 
 1. memudahkan pengguna menyerap rilis SID baru, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
