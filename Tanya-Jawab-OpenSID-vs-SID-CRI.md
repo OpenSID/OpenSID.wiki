@@ -1,14 +1,45 @@
+### Apa tujuan OpenSIDS?
+
+Misi OpenSID adalah untuk membantu meningkatkan penyebaran SID ke sebanyak mungkin desa dari pendekatan teknis, di mana aplikasi SID dapat dikembangkan dengan gesit untuk memenuhi kebutuhan pengguna dan menyeleraskan dengan perkembangan teknologi.
+
+OpenSID membayangkan skenario di mana aplikasi SID dapat membuat rilis baru secara cepat dan tanggap untuk:
+
+* Memperbaiki masalah yang ditemukan (bug)
+* Mengubah sistem supaya lebih mudah dipakai
+* Menyampaikan contoh template surat atau laporan yang mungkin diperoleh dari kontribusi komunitas SID
+* Menambah fitur berdasarkan permintaan dari komunitas SID
+* Menyelaraskan dengan perkembangan teknologi yang dipergunakan, seperti perkembangan PHP, CodeIgniter dan sebagainya
+
+Dengan demikian, tujuan utama OpenSID adalah untuk:
+
+1. Memudahkan pengguna menyerap rilis baru SID, dan
+1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
+
+### Kenapa perlu ada OpenSID?
+
+Strategi yang terpenting dalam menyebar luaskan SID bukan teknis, melainkan upaya memasyarakatkan SID, senantiasa melakukan penyuluhan, bimbingan dan pendampingan SID, dan mengembangkan komunitas SID yang bersemangat dan setia.
+
+Namun, kemampuan aplikasi SID sendiri, dan kualitas dukungan teknis yang tersedia, juga turut menentukan penyebaran dan kesinambungan instalasi SID. Apabila dukungan teknis SID tidak memadai, atau perkembangan fitur dan kemampuan aplikasi SID tidak mampu mengikuti kebutuhan pengguna, maka penyebaran SID tidak akan setinggi potensi yang ada.
+
+Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembangan dan pelayanan teknis perangkat lunak SID perlu lebih gesit dan tangkas untuk terus mempertahankan momentum yang ada. Dalam mencapai ini, dua strategi utama adalah:
+
+1. Memudahkan pengguna menyerap rilis baru SID, dan
+1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
+
+OpenSID diperlukan karena SID-CRI saat ini belum menerapkan ke dua strategi teknis ini. 
+
 ### Apa perbedaan OpenSID dengan SID-CRI?
 
 Secara konsep dan fitur dasar, tidak ada perbedaan. Tujuan utama OpenSID hanya melakukan perubahan teknis struktural aplikasi SID untuk:
 
-1. memudahkan pengguna menyerap rilis SID baru, dan
+1. memudahkan pengguna menyerap rilis baru SID, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
 Namun, karena siapa saja dapat berkontribusi untuk mengembangkan OpenSID, OpenSID bisa saja berkembang untuk menerapkan sesuatu yang belum dirilis oleh SID-CRI, seperti:
 
 1. perbaikan masalah yang ditemukan 
 1. perubahan sederhana untuk memudahkan pengoperasian SID
+1. penambahan fitur yang belum sempat dirilis oleh SID-CRI
 
 ### Apakah OpenSID mau menduplikasi hasil karya CRI?
 
@@ -19,11 +50,7 @@ OpenSID dibangun di atas SID-CRI untuk:
 
 Jadi OpenSID tidak menduplikasi SID-CRI, tetapi hanya menambahkan kedua konsep tersebut pada SID-CRI.
 
-### Kenapa perlu ada OpenSID?
-
 ### Apakah OpenSID ingin menyempurnakan SID secara aplikasi atau ingin mengembangkan SID dalam pengertian utuh?
-
-### Apa tujuan OpenSIDS?
 
 ### Apakah OpenSID menggantikan SID-CRI?
 
@@ -33,7 +60,11 @@ Jadi OpenSID tidak menduplikasi SID-CRI, tetapi hanya menambahkan kedua konsep t
 
 ### Siapa yang boleh menggunakan OpenSID?
 
+Karena SID CRI adalah aplikasi _FOSS (Free and Open Source Software)_, maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan OpenSID secara bebas tanpa bayaran. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
+
 ### Siapa yang boleh ikut mengembangkan OpenSID?
+
+OpenSID sengaja dikelola di Github untuk memungkinkan siapa saja untuk turut berkontribusi pada pengembangan SID. Jadi, silakan berkontribusi!
 
 
 
