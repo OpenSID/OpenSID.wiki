@@ -1,4 +1,4 @@
-File yang berbeda di sid-jms v0.4 dari SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tgl 30 Mei 2016
+File yang berbeda di OpenSID v0.4 dari SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tgl 30 Mei 2016
 
 ### File baru
 - .gitattributes
