@@ -10,7 +10,7 @@ OpenSID membayangkan skenario di mana aplikasi SID dapat membuat rilis baru seca
 * Menambah fitur berdasarkan permintaan dari komunitas SID
 * Menyelaraskan dengan perkembangan teknologi yang dipergunakan, seperti perkembangan PHP, CodeIgniter dan sebagainya
 
-Dengan demikian, tujuan utama OpenSID adalah untuk:
+Beranjak dari misi ini, tujuan utama OpenSID adalah untuk:
 
 1. Memudahkan pengguna menyerap rilis baru SID, dan
 1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
