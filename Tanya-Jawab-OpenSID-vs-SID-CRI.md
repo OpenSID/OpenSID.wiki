@@ -81,7 +81,7 @@ Apabila SID-CRI nantinya menerapkan kedua konsep tersebut, maka OpenSID tidak pe
 
 ### Siapa yang boleh menggunakan OpenSID?
 
-Karena SID CRI adalah aplikasi _FOSS (Free and Open Source Software)_, maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan OpenSID secara bebas tanpa bayaran. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
+Karena SID CRI adalah aplikasi _FOSS (Free and Open Source Software)_, maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan OpenSID secara bebas tanpa bayaran, asal bukan untuk tujuan komersial. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
 
 ### Siapa yang boleh ikut mengembangkan OpenSID?
 
