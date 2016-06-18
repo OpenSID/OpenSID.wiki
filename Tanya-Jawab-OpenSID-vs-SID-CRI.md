@@ -21,7 +21,7 @@ Strategi yang terpenting dalam menyebar luaskan SID bukan teknis, melainkan upay
 
 Namun, kemampuan aplikasi SID sendiri, dan kualitas dukungan teknis yang tersedia, juga turut menentukan penyebaran dan kesinambungan instalasi SID. Apabila dukungan teknis SID tidak memadai, atau perkembangan fitur dan kemampuan aplikasi SID tidak mampu mengikuti kebutuhan pengguna, maka penyebaran SID tidak akan setinggi potensi yang ada.
 
-Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembangan dan pelayanan teknis perangkat lunak SID perlu lebih gesit dan tangkas untuk terus mempertahankan momentum yang ada. Dalam mencapai ini, dua strategi utama adalah:
+Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembangan dan pelayanan teknis perangkat lunak SID perlu lebih gesit dan tangkas untuk terus mempertahankan momentum yang ada. Untuk mencapai ini, dua strategi utama adalah:
 
 1. Memudahkan pengguna menyerap rilis baru SID, dan
 1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
