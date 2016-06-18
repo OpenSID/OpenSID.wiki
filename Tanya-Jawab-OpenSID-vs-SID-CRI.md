@@ -1,8 +1,8 @@
-### Apa tujuan OpenSIDS?
+### Apa tujuan OpenSID?
 
-Misi OpenSID adalah untuk membantu meningkatkan penyebaran SID ke sebanyak mungkin desa dari pendekatan teknis, di mana aplikasi SID dapat dikembangkan dengan gesit untuk memenuhi kebutuhan pengguna dan menyeleraskan dengan perkembangan teknologi.
+Misi OpenSID adalah untuk membantu meningkatkan penyebaran SID ke sebanyak mungkin desa, melalui pendekatan teknis, di mana aplikasi SID dapat dikembangkan dengan gesit untuk memenuhi kebutuhan pengguna dan menyeleraskan dengan perkembangan teknologi.
 
-OpenSID membayangkan skenario di mana aplikasi SID dapat membuat rilis baru secara cepat dan tanggap untuk:
+OpenSID membayangkan skenario di mana aplikasi SID dapat membuat rilis baru secara cepat dan tanggap (yaitu lebih sering mengeluarkan rilis) untuk:
 
 * Memperbaiki masalah yang ditemukan (bug)
 * Mengubah sistem supaya lebih mudah dipakai
