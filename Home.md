@@ -5,8 +5,8 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 
 ### Install dan Update
 
-* [Panduan install OpenSID](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-sid304-jms)
-* [Panduan update OpenSID](Panduan-Update-sid304-jms)
+* [Panduan install OpenSID](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-OpenSID)
+* [Panduan update OpenSID](Panduan-Update-OpenSID)
 * [Panduan menginstall OpenSID di hosting web **](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
 * [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
@@ -20,8 +20,8 @@ Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.
 
 ### Pengoprekan
 * [Pengelolaan masalah dan permintaan perbaikan SID **](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
-* [Panduan pengoprekan OpenSID](Panduan-Pengoprekan-sid304-jms)
-* [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-SID-3.04-JMS)
+* [Panduan pengoprekan OpenSID](Panduan-Pengoprekan-OpenSID)
+* [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
 
 > ** Dalam penulisan
 
