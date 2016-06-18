@@ -10,7 +10,7 @@
 * menampilkan jenis file pada waktu error mencoba import excel memakai jenis file yang salah
 
 ## v0.4
-* gabung kode SID 3.04 yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tgl 30 Mei 2016
+* gabung kode OpenSID yang diperoleh dari https://www.facebook.com/groups/sisteminformasidesa/ (@Andi Anwar) pada tgl 30 Mei 2016
 * pembetulan export surat ke format rtf di v0.3.1 diganti dengan cara asli dari CRI
 * menambahkan script sql untuk migrasi database dari v0.3 ke v0.4
 
