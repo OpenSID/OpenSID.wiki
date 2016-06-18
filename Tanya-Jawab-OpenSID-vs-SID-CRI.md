@@ -52,11 +52,32 @@ Jadi OpenSID tidak menduplikasi SID-CRI, tetapi hanya menambahkan kedua konsep t
 
 ### Apakah OpenSID ingin menyempurnakan SID secara aplikasi atau ingin mengembangkan SID dalam pengertian utuh?
 
+OpenSID semata-mata inisiatif teknis. OpenSID bukan lembaga, dan tidak terlibat dalam kegiatan non-teknis seperti kegiatan memasyarakatkan SID, atau penyuluhan, bimbingan dan pendampingan SID. 
+
 ### Apakah OpenSID menggantikan SID-CRI?
+
+OpenSID dibangun di atas SID-CRI untuk:
+
+1. memudahkan pengguna menyerap rilis SID baru, dan
+1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+
+Jadi OpenSID tidak mengganti SID-CRI, tetapi hanya menambahkan kedua konsep tersebut pada SID-CRI. Apabila SID-CRI nantinya menerapkan kedua konsep tersebut, maka OpenSID tidak perlu diteruskan dan bisa dihentikan
 
 ### Apakah konsep OpenSID sudah disampaikan pada CRI?
 
+Konsep OpenSID sudah disampaikan kepada Tim SID-CRI dan sudah ditawarkan bantuan sukarela untuk menerapkan kedua konsep utama OpenSID:
+
+1. memudahkan pengguna menyerap rilis SID baru, dan
+1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+
 ### Jangka panjang OpenSID bagaimana?
+
+OpenSID dibangun di atas SID-CRI untuk:
+
+1. memudahkan pengguna menyerap rilis SID baru, dan
+1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+
+Apabila SID-CRI nantinya menerapkan kedua konsep tersebut, maka OpenSID tidak perlu diteruskan dan bisa dihentikan. 
 
 ### Siapa yang boleh menggunakan OpenSID?
 
