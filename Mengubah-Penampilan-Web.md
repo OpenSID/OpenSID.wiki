@@ -1,6 +1,6 @@
 ## Folder _desa/css_
 
-Sejak v0.4.1, sid304-jms telah menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah penampilan web SID. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
+Sejak v0.4.1, OpenSID telah menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah penampilan web SID. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
 Pada SID inti (asli unduhan), ada dua file css utama yang menentukan penampilan situs web:
 * _assets/front/css/default.css_
