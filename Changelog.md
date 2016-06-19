@@ -1,3 +1,12 @@
+## v0.5.1
+Perbaikan beberapa masalah:
+
+1. Masalah #20, ganti foto pada pengaturan pengguna sudah diperbaiki. Kalau ada kesalahan dalam pengisian form pengaturan pengguna, pengguna sekarang akan diberikan pesan kesalahan
+1. Masalah #10 sudah diperbaiki, sekarang RW dengan tanda '-' tidak ditampilkan
+1. Masalah #30 sudah diperbaiki, sekarang setelah memasukkan komentar, pengguna diberikan keterangan komentarnya sudah diterima dan akan dimoderasi
+1. Masalah #29 sudah diperbaiki, daftar master analisis sekarang dapat diurut berdasarkan subyek analisis
+1. Masalah #43 sudah diperbaiki. Button share di artikel sudah bisa dipakai, dan ditambahkan icon
+
 ## v0.5
 * kelola logo di folder desa
 * kelola arsip surat di folder desa
