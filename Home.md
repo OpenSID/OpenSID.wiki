@@ -35,4 +35,4 @@ Modul administrasi OpenSID dapat diaskses pada http://sid.bangundesa.info/index.
 
 ### Forum
 
-Group OpenSID di [Google Groups](https://groups.google.com/forum/?hl=id#!forum/opensid) adalah tempat berdiskusi penggunaan dan pengembangan aplikasi OpenSID. Silakan mempergunakan forum ini untuk bertanya mengenai OpenSID dan untuk memberi usulan. Tentunya pula, kami mengharapkan anda akan juga ikut menjawab pertanyaan dan menanggapi usulan.
+Group OpenSID di [Google Groups](https://groups.google.com/forum/?hl=id#!forum/opensid) adalah tempat berdiskusi penggunaan dan pengembangan aplikasi OpenSID. Silakan mempergunakan forum itu untuk bertanya mengenai OpenSID dan untuk memberi usulan. Tentunya pula, kami mengharapkan anda akan juga ikut menjawab pertanyaan dan menanggapi usulan.
