@@ -1,7 +1,7 @@
-Selamat datang di wiki OpenSID!
+## Selamat datang di wiki OpenSID!
 
 ### OpenSID
-Aplikasi ini telah mengubah SID 3.04 dari CRI (versi berbagi teman2 https://www.facebook.com/groups/sisteminformasidesa/ tanggal 30 Mei 2016). OpenSID tidak mengubah konsep maupun fitur dasar SID CRI, sehingga anda dapat mempelajari SID CRI melalui OpenSID. Apabila anda ingin mendalami SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
+OpenSID adalah Sistem Informasi Desa (SID) CRI 3.04 yang disesuaikan supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID. SID 3.04 CRI terakhir yang telah digabung dengan OpenSID diperoleh dari teman2 https://www.facebook.com/groups/sisteminformasidesa/ pada tanggal 30 Mei 2016. OpenSID tidak mengubah konsep maupun fitur dasar SID-CRI, sehingga anda dapat mempelajari SID-CRI melalui OpenSID. Apabila anda ingin mendalami SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
 
 Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab OpenSID vs SID-CRI](Tanya-Jawab-OpenSID-vs-SID-CRI).
 
@@ -17,7 +17,7 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 * [Peran dan manfaat sistem informasi desa **](Peran-dan-Manfaat-Sistem-Informasi-Desa)
 * [Proses penerapan sistem informasi desa **](Proses-Penerapan-Sistem-Informasi-Desa)
 * [Daftar tugas petugas sistem informasi desa **](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
-* [Panduan penggunaan SID 3.04-JMS **](Panduan-Penggunaan-SID-JMS)
+* [Panduan penggunaan OpenSID **](Panduan-Penggunaan-OpenSID)
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
