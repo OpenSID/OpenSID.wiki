@@ -79,6 +79,14 @@ OpenSID dibangun di atas SID-CRI untuk:
 
 Apabila SID-CRI nantinya menerapkan kedua konsep tersebut, maka OpenSID tidak perlu diteruskan dan bisa dihentikan. 
 
+### Apakah OpenSID hanya untuk belajar SID?
+
+Tidak. Karena OpenSID adalah SID-CRI plus perubahan teknis, OpenSID memiliki fitur yang sama dengan SID-CRI. OpenSID juga akan selalu disesuaikan dengan versi SID-CRI baru.
+
+Tambahan pula, struktur database yang dipergunakan OpenSID persis sama dengan SID-CRI, sehingga data yang sudah diunggah dan di-edit bisa dipakai tanpa diubah dengan berbagai variasi script SID-CRI yang beredar.
+
+Karena itu, aman untuk pengguna terus mempergunakan OpenSID.
+
 ### Siapa yang boleh menggunakan OpenSID?
 
 Karena SID CRI adalah aplikasi _FOSS (Free and Open Source Software)_, maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan OpenSID secara bebas tanpa bayaran, asal bukan untuk tujuan komersial. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
