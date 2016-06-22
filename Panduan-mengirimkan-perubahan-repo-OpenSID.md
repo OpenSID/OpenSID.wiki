@@ -1,10 +1,20 @@
-Panduan membuat pull request: 
+Siapa saja dapat mengirimkan perubahan script ke repository OpenSID di Github.
 
-* https://help.github.com/articles/fork-a-repo/
+Beberapa catatan:
+* anda perlu mendaftar/registrasi di Github
+* anda perlu mengerti dan memakai Git
+* anda perlu membuat fork dari repository OpenSID
+* anda perlu mengirimkan perubahan script melalui pull request di Github
+
+Materi di tautan berikut menjelaskan cara membuat fork and pull request:
+
+* https://help.github.com/articles/fork-a-repo/,
 * https://help.github.com/articles/using-pull-requests/
 
-1. Di Github, buat fork dari https://github.com/eddieridwan/OpenSID
-1. Di komputer anda, install Git
+Berikut ini adalah ringkasan langkah-langkah untuk membuat pull request, yang diambil dari kedua sumber di atas: 
+
+1. Di Github, buat fork dari https://github.com/eddieridwan/OpenSID (lihat contoh di langkah _Fork an example repository_ di https://help.github.com/articles/fork-a-repo/
+1. Di komputer anda, install Git (lihat _Step 1_ di https://help.github.com/articles/fork-a-repo/)
 1. Di komputer anda, buat clone dari fork yang telah anda buat (lihat _Step 2_ di https://help.github.com/articles/fork-a-repo/)
 1. Atur supaya clone anda bisa di-sinkron-kan dengan https://github.com/eddieridwan/OpenSID (lihat _Step 3_ di di https://help.github.com/articles/fork-a-repo/)
 1. Di komputer anda, memakai Git, buat branch dari _master_, khusus untuk perubahan yang akan dilakukan
