@@ -24,6 +24,7 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 * [Pengelolaan masalah dan permintaan perbaikan SID **](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Panduan pengoprekan OpenSID](Panduan-Pengoprekan-OpenSID)
 * [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
+* [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 
 > ** Dalam penulisan
 
