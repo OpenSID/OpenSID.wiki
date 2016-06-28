@@ -16,6 +16,13 @@ Struktur folder _desa_ dapat dilihat pada gamber di bawah:
 * folder _desa/logo_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file logo desa yang diunggah oleh pengguna mempergunakan fitur _Identitas Desa_ di modul Administrasi > SID Home
 * folder _desa/surat/export_ : tempat menyimpan template surat _Export Doc_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat export doc](Mengubah-Template-Surat-Export))
 * folder _desa/surat/print_ : tempat menyimpan template surat _Cetak_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat cetak](Mengubah-Template-Surat-Cetak))
+* folder _desa/upload/artikel_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar artikel yang diunggah oleh pengguna
+* folder _desa/upload/dokumen_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file dokumen lampiran artikel yang diunggah oleh pengguna
+* folder _desa/upload/galeri_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar galeri yang diunggah oleh pengguna
+* folder _desa/upload/gis/area_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar area peta yang diunggah oleh pengguna
+* folder _desa/upload/gis/garis_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar obyek garis peta yang diunggah oleh pengguna
+* folder _desa/upload/gis/lokasi_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar lokasi peta yang diunggah oleh pengguna
+* folder _desa/upload/user_pict_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar pengguna yang diunggah oleh pengguna
 
 ![Folder Desa](https://github.com/eddieridwan/sid304-jms-wiki-images/blob/master/folder%20desa.jpg)
 
