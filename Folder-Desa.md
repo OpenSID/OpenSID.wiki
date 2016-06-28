@@ -25,7 +25,7 @@ File release OpenSID menyediakan contoh folder desa bernama <em>desa-contoh</em>
 
 Struktur folder <em>desa-contoh</em> dapat dilihat di gambar berikut. Selain folder _desa/config_ dan _desa/css_, folder yang lain hanya berisi keterangan isi folder dalam file <em>baca-ini.txt</em>:
 * folder _desa/config_ : berisi contoh konfigurasi akses database
-* folder _desa/css : berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
+* folder _desa/css_ : berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
 
 ![Folder desa-contoh](https://github.com/eddieridwan/sid304-jms-wiki-images/blob/master/folder%20desa-contoh.png)
 
