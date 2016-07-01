@@ -20,5 +20,6 @@ Langkah untuk pindah dari SID CRI ke OpenSID (lakukan di server anda):
 1. Delete semua script/file SID CRI di server, kecuali folder _desa_ yang baru dibuat.
 1. Unduh script OpenSID dari https://github.com/eddieridwan/OpenSID/releases.
 1. Bongkar isi unduhan OpenSID dan letakkan di root directory server.
+1. Instalasi OpenSID anda siap digunakan.
 
 ![Folder Desa](https://github.com/eddieridwan/sid304-jms-wiki-images/blob/master/folder%20desa.jpg)
