@@ -12,7 +12,7 @@ Langkah untuk mengupdate instalasi OpenSID:
 
 1. Backup database aplikasi SID, mempergunakan perangkat phpmyadmin yang ada di server.
 1. Backup folder _desa_, yang berisi semua file khusus desa.
-1. Unduh release OpenSID dari https://github.com/eddieridwan/sid304-jms/releases. Ringkasan perubahan setiap release ada di https://github.com/eddieridwan/sid304-jms/wiki/Changelog.
+1. Unduh release OpenSID dari https://github.com/eddieridwan/sid304-jms/releases.
 1. Bongkar file unduhan .zip atau .tar.gz untuk menggantikan file yang ada di root directory server anda. Jika memakai server XAMPP, root directory yang perlu diganti adalah folder _htdocs_.
 1. Apabila ada file migrasi, dengan nama berpola <em>migrasi_[versi-awal]_ke[versi_akhir].sql</em>, ini menunjukkan ada perubahan struktur database yang perlu dilakukan. Import file sql tersebut mempergunakan perangkat phpmyadmin.
 1. Kadangkala ada tindakan khusus yang perlu dilakukan sebelum memakai suatu release. Kalau ada, release tersebut akan menyediakan petunjuk dalam file <em>catatan_release_[nomor_versi].txt</em>. Ikuti petunjuk dalam file tersebut.
