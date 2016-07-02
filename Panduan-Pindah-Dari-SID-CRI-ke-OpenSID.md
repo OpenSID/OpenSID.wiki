@@ -6,7 +6,7 @@ Langkah untuk pindah dari SID CRI ke OpenSID (lakukan di server anda):
 
 1. Backup semua script di server anda.
 1. Buat folder _desa_ di root directory dengan struktur seperti di gambar di bawah.
-1. Pindahkan setting akses database yang ada di file donjo-app/config/database.php ke file _desa/config/database.php_. Contoh file ini ada di https://github.com/eddieridwan/OpenSID/blob/master/desa-contoh/config/database.php.
+1. Pindahkan setting akses database yang ada di file _donjo-app/config/database.php_ ke file _desa/config/database.php_. Contoh file ini ada di https://github.com/eddieridwan/OpenSID/blob/master/desa-contoh/config/database.php.
 1. Pindahkan file logo di folder _assets/files/logo_ ke folder _desa/logo_.
 1. Pindahkan semua surat export unduhan yang ada di folder _surat/arsip_ ke folder _desa/arsip_.
 1. Pindahkan semua gambar artikel di folder _assets/files/artikel_ ke folder _desa/upload/artikel_. 
