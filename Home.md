@@ -28,7 +28,7 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 
 ### Pindah SID CRI ke/dari OpenSID
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
-* Panduan pindah dari OpenSID ke SID CRI **
+* [Panduan pindah dari OpenSID ke SID CRI](Panduan-Pindah-Dari-OpenSID-ke-SID-CRI)
 
 > ** Dalam penulisan
 
