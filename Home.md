@@ -26,6 +26,10 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 * [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
 * [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 
+### Pindah SID CRI ke/dari OpenSID
+* [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
+* Panduan pindah dari OpenSID ke SID CRI **
+
 > ** Dalam penulisan
 
 ### Demo
