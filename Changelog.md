@@ -1,3 +1,7 @@
+## v0.5.2 dan selanjutnya
+
+Lihat isi setiap rilis langsung di https://github.com/eddieridwan/OpenSID/releases.
+
 ## v0.5.1
 Perbaikan beberapa masalah:
 
