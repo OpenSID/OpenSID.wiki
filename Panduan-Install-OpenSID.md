@@ -1,17 +1,15 @@
 ## Perhatian
 
-Aplikasi ini telah mengubah SID 3.04 (versi berbagi teman2 https://www.facebook.com/groups/sisteminformasidesa/ tanggal 30 Mei 2016) dari CRI. Apabila anda ingin mendapatkan SID 3.04 asli dari CRI, bergabunglah dengan [sid.web.id](http://sid.web.id).
+Aplikasi OpenSID telah mengubah SID 3.04 dari CRI. Apabila anda ingin mendapatkan SID 3.04 asli dari CRI, bergabunglah dengan [sid.web.id](http://sid.web.id).
 
 OpenSID tidak memiliki installer Windows, seperti halnya release SID dari CRI di http://sid.web.id.
 
-Panduan penggunaan SID yang dikeluarkan CRI dapat dilihat di https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view. Panduan itu juga berisi petunjuk cara meng-install aplikasi SID. Panduan kami berikut ini tidak mengulangi informasi yang sudah dijelaskan di panduan CRI tersebut, tetapi hanya menjelaskan hal-hal yang berbeda.
-
-Panduan berikut ini memberikan langkah manual, tanpa memakai fasilitas git. Pemakaian git akan ditambahkan pada panduan terpisah.
+Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
 
 ## Langkah install
 
 1. Siapkan server
-1. Download OpenSID
+1. Unduh script OpenSID
 1. Buat database SID
 1. Siapkan file konfigurasi database
 1. Import data awal
@@ -27,11 +25,11 @@ Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 
 Umumnya, untuk mudahnya, kebanyakan pengembang SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. Ikutilah petunjuk XAMPP untuk menginstall.
 
-### 2. Unduh OpenSID
+### 2. Unduh script OpenSID
 
 Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/sid304-jms/releases. 
 
-Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/sid304-jms. Tinggal pilih branch dan commit yang dibutuhkan, kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
+Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. Tinggal pilih branch dan commit yang dibutuhkan, kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
 
 Bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda.
 
@@ -55,4 +53,5 @@ Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini beri
 
 ## Daftar Bacaan
 
+* [Panduan penggunaan SID yang dikeluarkan CRI](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
 * [Video: Instalasi SID Secara Lokal (Offline) di Linux](https://www.youtube.com/watch?v=rN37HvFT__0) oleh Ari Widodo
