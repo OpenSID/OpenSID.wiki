@@ -46,7 +46,7 @@ Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server X
 Catat nama database, nama user and password yang anda pergunakan.
 
 ### 5. Siapkan file konfigurasi database
-Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah 3 di atas.
+Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah _buat database SID_ di atas.
 
 ### 6. Import data awal
 Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
