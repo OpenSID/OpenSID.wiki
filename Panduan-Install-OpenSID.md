@@ -23,7 +23,15 @@ Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Apache
 * Mysql 5.x
 
-Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. Ikutilah petunjuk XAMPP untuk menginstall.
+Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. seperti gambar Berikut (untuk pengguna windows).
+![Download XAMPP](https://drive.google.com/file/d/0B4wF83BjOgKbZXo1cE5XTVVtYlk/view?usp=sharing)
+
+ Ikutilah petunjuk berikut untuk menginstall XAMPP.
+ 1. Klik dua kali XAMPP, maka akan tampil seperti berikut. lalu pilih Yes.
+ 2. Selanjutnya Pilih Next.
+ 3. Pilih next lagi.
+ 4. selanjutnya pilih lokasi install XAMPP (Disarankan Pilih defaultnya di Drive C saja) dan pilih Next Lagi.
+ 5. Pilih Next lagi dan tunggu sampai proses install selesai.
 
 ### 2. Unduh script OpenSID
 
