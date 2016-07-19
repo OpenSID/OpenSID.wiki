@@ -34,5 +34,5 @@ Struktur folder <em>desa-contoh</em> dapat dilihat di gambar berikut. Selain fol
 * folder _desa/config_ : berisi contoh konfigurasi akses database
 * folder _desa/css_ : berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
 
-![Folder desa-contoh](https://github.com/eddieridwan/sid304-jms-wiki-images/blob/master/folder%20desa-contoh.png)
+![Folder desa-contoh](https://cloud.githubusercontent.com/assets/249563/16940270/3ab78600-4dbb-11e6-8234-23ccd034838f.png)
 
