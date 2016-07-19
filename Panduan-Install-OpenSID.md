@@ -49,6 +49,7 @@ Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan 
 Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/sid304-jms/releases. 
 
 Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. 
+
 1. Tinggal pilih branch dan commit yang dibutuhkan.
 
    ![download opensid](https://cloud.githubusercontent.com/assets/20512335/16964981/962f6118-4e30-11e6-8702-7a9aea2813e9.png)
