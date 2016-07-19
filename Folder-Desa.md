@@ -24,9 +24,7 @@ Struktur folder _desa_ dapat dilihat pada gamber di bawah:
 * folder _desa/upload/gis/lokasi_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar lokasi peta yang diunggah oleh pengguna
 * folder _desa/upload/user_pict_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar pengguna yang diunggah oleh pengguna
 
-[[images/folder-desa.jpg]]
-
-![Folder Desa](https://github.com/eddieridwan/sid304-jms-wiki-images/blob/master/folder%20desa.jpg)
+![Folder Desa](https://cloud.githubusercontent.com/assets/249563/16940193/a6715bf6-4dba-11e6-95cb-73db22a9612e.jpg)
 
 ## Contoh Folder Desa
 
