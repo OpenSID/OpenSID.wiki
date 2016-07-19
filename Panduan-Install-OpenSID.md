@@ -50,8 +50,8 @@ Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridw
 
 Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. 1. 1. Tinggal pilih branch dan commit yang dibutuhkan.
 
-   ![download opensid](https://cloud.githubusercontent.com/assets/20512335/16964981/962f6118-4e30-11e6-8702- 7a9aea2813e9.png)
- 
+   ![download opensid](https://cloud.githubusercontent.com/assets/20512335/16964981/962f6118-4e30-11e6-8702-7a9aea2813e9.png)
+
 2. Kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
 
    ![download opensid2](https://cloud.githubusercontent.com/assets/20512335/16965148/69718bd2-4e31-11e6-93fb-fbe55015ceaf.png)
