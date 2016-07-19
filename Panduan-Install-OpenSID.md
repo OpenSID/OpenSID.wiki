@@ -29,15 +29,20 @@ Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan 
 
  Ikutilah petunjuk berikut untuk menginstall XAMPP.
  1. Klik dua kali XAMPP, maka akan tampil seperti berikut. lalu pilih Yes.
+
      ![xampp](https://cloud.githubusercontent.com/assets/20512335/16940471/c36edef2-4dbc-11e6-9d3c-b434ec05fd21.png)
  2. Selanjutnya Pilih Next.
+
     ![xampp 2](https://cloud.githubusercontent.com/assets/20512335/16940466/c366efc6-4dbc-11e6-81c3-d7c602849b54.png)
  3. Pilih next lagi.
+
     ![xampp 3](https://cloud.githubusercontent.com/assets/20512335/16940467/c3691b84-4dbc-11e6-805d-78ca89979e6e.png)
  4. selanjutnya pilih lokasi install XAMPP (Disarankan Pilih defaultnya di Drive C saja) dan pilih Next Lagi.
+
     ![xampp 4](https://cloud.githubusercontent.com/assets/20512335/16940469/c36ad0d2-4dbc-11e6-8f2f-2427e5e65676.png)
  5. Pilih Next lagi dan tunggu sampai proses install selesai.
-   ![xampp 5](https://cloud.githubusercontent.com/assets/20512335/16940470/c36ce82c-4dbc-11e6-8a5e-35c1b3dfdf65.png)
+
+    ![xampp 5](https://cloud.githubusercontent.com/assets/20512335/16940470/c36ce82c-4dbc-11e6-8a5e-35c1b3dfdf65.png)
 
 ### 2. Unduh script OpenSID
 
