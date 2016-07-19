@@ -58,7 +58,14 @@ Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari 
 
    ![download opensid2](https://cloud.githubusercontent.com/assets/20512335/16965148/69718bd2-4e31-11e6-93fb-fbe55015ceaf.png)
 
-3. Selanjutnya bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda.
+3. Selanjutnya bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda seperti pada gambar berikut
+
+  ![xampp](https://cloud.githubusercontent.com/assets/20512335/16966334/b11a7f34-4e36-11e6-8862-1c89840a2f65.png)
+
+   Selanjutnya
+
+  ![htdoc](https://cloud.githubusercontent.com/assets/20512335/16966353/c7b68846-4e36-11e6-8f49-749b8d01731b.png)
+
 
 ### 3. Buat folder desa
 
