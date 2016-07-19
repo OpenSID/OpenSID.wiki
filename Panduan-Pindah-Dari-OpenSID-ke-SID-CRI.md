@@ -21,4 +21,6 @@ Langkah untuk pindah dari OpenSID ke SID CRI (lakukan di server anda):
 1. Apabila instalasi SID CRI anda mengandung oprekan penampilan web, masukkan semua perubahan yang dilakukan di file _desa/css/desa-default.css_ ke ujung file _assets/front/css/default.css_, dan yang dilakukan di file _desa/css/desa-web.css_ ke ujung file _assets/front/css/first.css_. Contoh kedua file tersebut ada di https://github.com/eddieridwan/OpenSID/tree/master/desa-contoh/css. Untuk keterangan lebih lanjut lihat [Mengubah penampilan web](Mengubah-Penampilan-Web).
 1. Instalasi SID CRI anda siap digunakan.
 
+### Struktur Folder Desa
+
 ![Folder Desa](https://cloud.githubusercontent.com/assets/249563/16940193/a6715bf6-4dba-11e6-95cb-73db22a9612e.jpg)
