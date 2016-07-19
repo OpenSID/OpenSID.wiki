@@ -24,7 +24,8 @@ Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Mysql 5.x
 
 Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. seperti gambar Berikut (untuk pengguna windows).
-![Download XAMPP](https://photos.google.com/photo/AF1QipPpgJtcP0HGCBelcRkiwroRwEnzQrWUf1-H6GDn)
+
+![Download XAMPP](https://drive.google.com/file/d/0B4wF83BjOgKbZXo1cE5XTVVtYlk/view)
 
  Ikutilah petunjuk berikut untuk menginstall XAMPP.
  1. Klik dua kali XAMPP, maka akan tampil seperti berikut. lalu pilih Yes.
