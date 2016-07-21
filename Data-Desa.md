@@ -1,4 +1,4 @@
-# Petunjuk Pengisian Data Desa
+Berikut ini petunjuk pengisian data desa.
 
 ## Administrasi > SID Home > Identitas Desa
 
