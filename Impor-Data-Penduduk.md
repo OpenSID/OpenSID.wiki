@@ -8,7 +8,7 @@ Setelah itu akan muncul tampilan seperti gambar di bawah ini:
 
 ![import](https://cloud.githubusercontent.com/assets/20571259/17016751/0a02906e-4f63-11e6-8e5e-75a4b776d8c0.png)
 
-Selanjutnya, anda baca dan harus mengikuti 5 petunjuk seperti yang tertera pada gambar diatas. Khusus pada item 4 dan 5, untuk mengetahi lebih rinci tentang tentang aturan data dan contoh urutan format yang bisa diimport, anda perhatikan gambar di bawah ini: 
+Selanjutnya, anda baca dan harus mengikuti 5 petunjuk seperti yang tertera pada gambar diatas. Khusus pada item 4 dan 5 pada gambar di atas, untuk mengetahui lebih rinci tentang tentang aturan data dan contoh urutan format yang bisa diimport, anda perhatikan gambar di bawah ini: 
 
 ![gambar 8](https://cloud.githubusercontent.com/assets/20571259/17049521/5e2888c0-5020-11e6-886c-bd78a670297d.png)
 ![gambar 9](https://cloud.githubusercontent.com/assets/20571259/17049596/e2300b0c-5020-11e6-8d54-3164c96295fb.png)
