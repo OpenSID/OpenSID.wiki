@@ -7,12 +7,12 @@ setelah itu akan muncul gambar berikut:
 
 ![import](https://cloud.githubusercontent.com/assets/20571259/17016751/0a02906e-4f63-11e6-8e5e-75a4b776d8c0.png)
 
-Selanjutnya, sebelum anda klik "Choose file" pastikan format data yang diimport sudah sesuai aturan import. Untuk melihat format data yang diimport, anda bisa lihat gambar berikut:
+Selanjutnya, sebelum anda klik "Choose file" pastikan format data yang diimport sudah sesuai aturan import. Untuk melihat format data yang diimport, anda bisa download seperti link yang terlihat pada gambar di bawah ini:
 
 ![gambar 8](https://cloud.githubusercontent.com/assets/20571259/17049521/5e2888c0-5020-11e6-886c-bd78a670297d.png)
 ![gambar 9](https://cloud.githubusercontent.com/assets/20571259/17049596/e2300b0c-5020-11e6-8d54-3164c96295fb.png)
 
-Setelah mengisi data sesuai dengan contoh format yang sudah ada, selanjutnya anda anda klik "choose file"sebagai salah satu tahapan mengimport data. Untuk lebih jelasnya, anda lihat gambar berikut:
+Jika anda sudah mengisi data sesuai dengan contoh format yang sudah ada, selanjutnya anda anda klik "choose file"sebagai tahap selanjutnya untuk mengimport data. Untuk lebih jelasnya, anda lihat gambar berikut ini:
 
 ![materi 3](https://cloud.githubusercontent.com/assets/20571259/17045999/5cdfee5a-5001-11e6-82f3-cf71dbbc27e3.png)
 
