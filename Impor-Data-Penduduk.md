@@ -12,7 +12,7 @@ Selanjutnya, sebelum anda klik "Choose file" pastikan format data yang diimport 
 ![gambar 8](https://cloud.githubusercontent.com/assets/20571259/17049521/5e2888c0-5020-11e6-886c-bd78a670297d.png)
 ![gambar 9](https://cloud.githubusercontent.com/assets/20571259/17049596/e2300b0c-5020-11e6-8d54-3164c96295fb.png)
 
-Setelah itu anda klik "choose file". lihat gambar berikut:
+Setelah mengisi data sesuai dengan contoh format yang sudah ada, selanjutnya anda anda klik "choose file"sebagai salah satu tahapan mengimport data. Untuk lebih jelasnya, anda lihat gambar berikut:
 
 ![materi 3](https://cloud.githubusercontent.com/assets/20571259/17045999/5cdfee5a-5001-11e6-82f3-cf71dbbc27e3.png)
 
