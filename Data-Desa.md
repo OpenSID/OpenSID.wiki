@@ -82,7 +82,7 @@ setelah anda klik akan muncul tampilan seperti di bawah ini;
 ![ccccc](https://cloud.githubusercontent.com/assets/20694977/17207432/2739608e-54e7-11e6-8ce8-8bc26ea496a2.png)
 
 
-Kemudian isi data berdasarkan kolom dengan benar dan klik "save" seperti gambar di bawah ini:
+Kemudian isi data berdasarkan kolom dengan benar dan klik "simpan" seperti gambar di bawah ini:
 
 
 ![mmm](https://cloud.githubusercontent.com/assets/20694977/17207839/ec2da0fc-54e8-11e6-9353-d9ccba83c225.png)
