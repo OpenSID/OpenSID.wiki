@@ -6,7 +6,10 @@ a). Untuk pengimputan Indentitas desa, langkah pertama yang harus di lakukan ada
 
 http://localhost/OpenSID/index.php/hom_desa/about
 
-(http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seper
+(http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
+
+
+![gambar](https://cloud.githubusercontent.com/assets/20592788/17201312/dd0a71d2-54bf-11e6-854f-f93e4e59b861.png) 
 
 
 
