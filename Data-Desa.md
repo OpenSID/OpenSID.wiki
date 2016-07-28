@@ -16,6 +16,9 @@ Dalam tampilan gambar ini menjelaskan tentanng petunjuk dan penggunaan dari Sist
 Setelah mempelajari SID seperti gambar di atas, langkah berikutnya silahkan klik Identitas Desa seperti gambar di bawah ini.
 
 
+![gambar1](https://cloud.githubusercontent.com/assets/20592788/17201697/67193aea-54c3-11e6-8d7d-db8fad78ad9c.png)
+
+
 
 
 b). Kemudian dilanjutkan dengan langkah kedua untuk mengisi identitas desa seperti gambar berikut ini; 
