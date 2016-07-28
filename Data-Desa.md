@@ -4,6 +4,10 @@ Berikut ini petunjuk pengisian data desa.
 
 a). Untuk pengimputan Indentitas desa, langkah pertama yang harus di lakukan adalah membuka link tentang SID berikut ini;
 
+http://localhost/OpenSID/index.php/hom_desa/about
+
+(http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut ini. 
+
 http://localhost/OpenSID/index.php/hom_desa]  
 (http://localhost/OpenSID/index.php/hom_desa), setelah membuka laman link tersebut akan muncul tampilan gambar seperti dibawah ini.   
 
