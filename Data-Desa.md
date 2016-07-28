@@ -63,7 +63,8 @@ setelah itu ini data berdasarkan kolom dan klik save seperti gambar di bawah ini
 ## Administrasi > Penduduk > Wilayah Administrasi
 
 
-a) Langkah ketiga penginputan data Wilayah Administrasi, buka link berikut:
+a) Langkah ketiga penginputan data Wilayah Administrasi, akses link berikut:
 
-http://localhost/OpenSID/index.php/sid_core
+[http://localhost/OpenSID/index.php/sid_core](http://localhost/OpenSID/index.php/sid_core). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
+
 
