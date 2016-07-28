@@ -1,4 +1,4 @@
-![](file:///C:/Users/Acer/Pictures/Untitled.png)Berikut ini petunjuk pengisian data desa.
+Berikut ini petunjuk pengisian data desa.
 
 ## Administrasi > SID Home > Identitas Desa
 
@@ -9,7 +9,7 @@ http://localhost/OpenSID/index.php/hom_desa/about
 (http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
 
 
-![gambar](https://cloud.githubusercontent.com/assets/20592788/17201312/dd0a71d2-54bf-11e6-854f-f93e4e59b861.png) 
+![gambar](# https://cloud.githubusercontent.com/assets/20592788/17201312/dd0a71d2-54bf-11e6-854f-f93e4e59b861.png) 
 
 Dalam tampilan gambar ini menjelaskan tentanng petunjuk dan penggunaan dari Sistem Informasi Desa atau yang biasa disingkat SID. 
 
@@ -66,7 +66,13 @@ setelah itu ini data berdasarkan kolom dan klik save seperti gambar di bawah ini
 a) Langkah ketiga penginputan data Wilayah Administrasi, akses link berikut:
 
 [http://localhost/OpenSID/index.php/sid_core](http://localhost/OpenSID/index.php/sid_core). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
+.......
 
 
+b) Setelah itu anda harus klik "Tambah Dusun" seperti gambar berikut ini;
 
+.......
+setelah anda klik akan muncul tampilan seperti di bawah ini; 
+......
 
+Kemudian isi data berdasarkan kolom dengan benar dan klik "save" seperti gambar di bawah ini:
