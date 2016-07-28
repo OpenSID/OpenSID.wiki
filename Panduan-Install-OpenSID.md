@@ -18,7 +18,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 ### 1. Siapkan server
 
 Perangkat lunak yang diperlukan:
-* PHP 5.x
+* PHP 5.x, minimal 5.3
 
 Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Apache
