@@ -8,7 +8,7 @@ http://localhost/OpenSID/index.php/hom_desa/about
 
 (http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut ini. 
 
-
+![judul home desa](https://cloud.githubusercontent.com/assets/20592788/17050074/8d4ca688-5023-11e6-8bea-54682b64b78b.png)
 
 
 
