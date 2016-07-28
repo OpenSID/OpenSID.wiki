@@ -1,4 +1,4 @@
-Berikut ini petunjuk pengisian data desa.
+![](file:///C:/Users/Acer/Pictures/Untitled.png)Berikut ini petunjuk pengisian data desa.
 
 ## Administrasi > SID Home > Identitas Desa
 
@@ -66,5 +66,7 @@ setelah itu ini data berdasarkan kolom dan klik save seperti gambar di bawah ini
 a) Langkah ketiga penginputan data Wilayah Administrasi, akses link berikut:
 
 [http://localhost/OpenSID/index.php/sid_core](http://localhost/OpenSID/index.php/sid_core). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
+
+
 
 
