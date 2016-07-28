@@ -8,6 +8,14 @@ http://localhost/OpenSID/index.php/hom_desa/about
 
 (http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut ini. 
 
+
+
+
+
+
+
+
+
 http://localhost/OpenSID/index.php/hom_desa]  
 (http://localhost/OpenSID/index.php/hom_desa), setelah membuka laman link tersebut akan muncul tampilan gambar seperti dibawah ini.   
 
