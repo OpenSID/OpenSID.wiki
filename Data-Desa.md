@@ -62,4 +62,8 @@ setelah itu ini data berdasarkan kolom dan klik save seperti gambar di bawah ini
 
 ## Administrasi > Penduduk > Wilayah Administrasi
 
-... dalam penulisan .... Bung Buchary
+
+a) Langkah ketiga penginputan data Wilayah Administrasi, buka link berikut:
+
+http://localhost/OpenSID/index.php/sid_core
+
