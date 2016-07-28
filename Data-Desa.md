@@ -11,6 +11,10 @@ http://localhost/OpenSID/index.php/hom_desa/about
 
 ![gambar](https://cloud.githubusercontent.com/assets/20592788/17201312/dd0a71d2-54bf-11e6-854f-f93e4e59b861.png) 
 
+Dalam tampilan gambar ini menjelaskan tentanng petunjuk dan penggunaan dari Sistem Informasi Desa atau yang biasa disingkat SID. 
+
+Setelah mempelajari SID seperti gambar di atas, langkah berikutnya silahkan klik Identitas Desa seperti gambar di bawah ini.
+
 
 
 
