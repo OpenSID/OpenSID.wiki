@@ -1,9 +1,12 @@
+## DATA SURAT
 
-			//DATA SURAT
-			$buffer=str_replace("[kode_surat]","$surat[kode_surat]",$buffer);
-			$buffer=str_replace("[judul_surat]",strtoupper("surat ".$surat['nama']),$buffer);
-			$buffer=str_replace("[tgl_surat]","$tgl",$buffer);
-			$buffer=str_replace("[tahun]","$thn",$buffer);
+| Kode isian | Keterangan |
+|------------|------------|
+| [kode_surat] | Kode surat seperti tertulis di tabel Master Surat |
+| [judul_surat] | Judul surat seperti tertulis di tabel Master Surat |
+| [tgl_surat] | Tanggal surat, yaitu tanggal surat di-download |
+| [tahun] | Tahun surat di-download |
+
 
 			//DATA DARI FORM INPUT SURAT
 			$buffer=str_replace("[nomor_surat]","$input[nomor]",$buffer);
