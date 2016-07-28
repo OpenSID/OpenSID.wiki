@@ -10,6 +10,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 
 1. Siapkan server
 1. Unduh script OpenSID
+1. Buat folder _desa_
 1. Buat database SID
 1. Siapkan file konfigurasi database
 1. Import data awal
