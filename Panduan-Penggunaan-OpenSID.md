@@ -32,8 +32,8 @@ Panduan mencetak surat dapat dilihat di [Panduan Mencetak Surat](Panduan-Menceta
 
 Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebutuhan desa. Format surat yang disediakan OpenSID dapat diubah. Ikuti panduan berikut untuk mengubah format surat:
 
-* Untuk mengubah _Surat Cetak_, ikuti panduan [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
-* Untuk mengubah _Surat Export Doc_, ikuti panduan [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export) 
+* Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
+* Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export) 
 
 # Daftar Bacaan
 
