@@ -37,7 +37,7 @@ Untuk petunjuk import data penduduk dari file Excel, lihat halaman [[Impor-Data-
 
 # Administrasi Web
 
-Menu Statik
+## Menu Statik
 
 Keterangan singkat.
 Cara mengubah menu statik --- link.
