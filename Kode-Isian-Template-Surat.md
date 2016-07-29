@@ -1,3 +1,5 @@
+Daftar kode isian yang dapat dipergunakan di template surat Export Doc. Pada waktu mencetak surat, kode isian yang ada di template akan digantikan dengan data sesuai dengan kodenya. Misalnya '_[nomor_surat]_' akan diganti dengan nomor surat yang diisi pada form input surat.
+
 ### Data Surat
 
 | Kode isian | Keterangan |
