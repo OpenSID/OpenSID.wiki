@@ -21,7 +21,8 @@ Setelah mempelajari SID seperti gambar di atas, langkah berikutnya silahkan klik
 
 
 
-b). Kemudian dilanjutkan dengan langkah kedua untuk mengisi identitas desa seperti gambar berikut ini; 
+b).Setelah Pengisian data desa, langkah selanjutnya mengisi indentitas desa sesuai petunjuk gambar berikut ini; 
+
 
 
 ![bbb](https://cloud.githubusercontent.com/assets/20592788/17050918/37214a70-5028-11e6-8a4f-158ced2c623e.png)
