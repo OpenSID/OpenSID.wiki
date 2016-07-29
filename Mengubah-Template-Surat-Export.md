@@ -19,7 +19,7 @@ Untuk mengubah template suatu surat, ikuti langkah-langkah berikut:
 
 Semua file template surat export yang telah diubah disimpan di server di folder _desa/surat/export_. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
-### Menyunting template surat export
+## Menyunting template surat export
 
 Di template surat, data SID bisa dimasukkan melalui kode khusus, seperti '[nomor_surat]'. Pada waktu mencetak surat, kode isian yang ada di template akan digantikan dengan data sesuai dengan kodenya. Misalnya '[nomor_surat]' akan diganti dengan nomor surat yang diisi pada form input surat.
 
