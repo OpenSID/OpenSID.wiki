@@ -22,22 +22,24 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 | [kode_pos] | Kode pos desa |
 | [alamat_desa] | Alamat kantor desa beserta kode pos |
 
-			//DATA DARI TABEL PENDUDUK
-			//jika data kurang lengkap bisa di tambahkan dari fungsi "get_data_surat" pada file ini baris 151
-			$buffer=str_replace("[alamat]","RT $individu[rt] / RW $individu[rw] $individu[dusun]",$buffer);
-			$buffer=str_replace("[nama_ayah]","$individu[nama_ibu]",$buffer);
-			$buffer=str_replace("[nama_ibu]","$individu[nama_ibu]",$buffer);
-			$buffer=str_replace("[nama]","$individu[nama]",$buffer);
-			$buffer=str_replace("[sex]","$individu[sex]",$buffer);
-			$buffer=str_replace("[agama]","$individu[agama]",$buffer);
-			$buffer=str_replace("[gol_darah]","$individu[gol_darah]",$buffer);
-			$buffer=str_replace("[pekerjaan]","$individu[pekerjaan]",$buffer);
-			$buffer=str_replace("[warga_negara]","$individu[warganegara]",$buffer);
-			$buffer=str_replace("[no_ktp]","$individu[nik]",$buffer);
-			$buffer=str_replace("*usia","$individu[umur] Tahun",$buffer);
-			$buffer=str_replace("[usia]","$individu[umur] Tahun",$buffer);
-			$buffer=str_replace("[no_kk]","$individu[no_kk]",$buffer);
-			$buffer=str_replace("[ttl]","$individu[tempatlahir]/$tgllhr",$buffer);
+### Data Penduduk
+
+Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [alamat] | Alamat penduduk termasuk RW, RT dan dusunnya |
+| [nama_ayah] | Nama ayah penduduk |
+| [nama_ibu] | Nama ibu penduduk |
+| [nama] | Nama penduduk |
+| [sex] | Jenis kelamin penduduk |
+| [gol_darah] | Golongan darah penduduk |
+| [pekerjaan] | Pekerjaan penduduk |
+| [warga_negara | Kewarganegaraan penduduk |
+| [no_ktp] | Nomor KTP penduduk |
+| [usia] | Usia penduduk sekarang |
+| [no_kk] | Nomor Kartu Keluarga penduduk |
+| [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
 
 			//DATA DARI FORM INPUT SURAT
 			$buffer=str_replace("[nomor_surat]","$input[nomor]",$buffer);
