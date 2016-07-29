@@ -32,7 +32,7 @@ b).Setelah Pengisian data desa, langkah selanjutnya mengisi indentitas desa sesu
 ## Administrasi > SID Home > Pemerintah Desa
 
 
-a). Langkah kedua tentang pengimputan pemerintah desa, anda tinggal membuka link:
+a). Langkah selanjutnya mengisi Pemerintah Desa. dalam pengisian pemerintah desa tidak jauh berbeda dengan petunjuk-petunjuk diatas dan anda tinggal membuka link di bawah ini. 
 
 [http://localhost/OpenSID/index.php/pengurus](http://localhost/OpenSID/index.php/pengurus). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
 
