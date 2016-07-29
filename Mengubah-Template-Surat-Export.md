@@ -21,7 +21,7 @@ Semua file template surat export yang telah diubah disimpan di server di folder 
 
 ## Menyunting template surat export
 
-Di template surat, data SID bisa dimasukkan melalui kode khusus, seperti '[nomor_surat]'. Pada waktu mencetak surat, kode isian yang ada di template akan digantikan dengan data sesuai dengan kodenya. Misalnya '[nomor_surat]' akan diganti dengan nomor surat yang diisi pada form input surat.
+Di template surat, data SID bisa dimasukkan melalui kode khusus, seperti '_[nomor_surat]_'. Pada waktu mencetak surat, kode isian yang ada di template akan digantikan dengan data sesuai dengan kodenya. Misalnya '_[nomor_surat]_' akan diganti dengan nomor surat yang diisi pada form input surat.
 
 Daftar kode isian yang dapat dipergunakan ada di [[Kode-Isian-Template-Surat]].
 
