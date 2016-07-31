@@ -9,7 +9,7 @@ Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
 ![menu statis1](https://cloud.githubusercontent.com/assets/20512335/17277729/c4b661e4-577c-11e6-9a01-8413657be4ea.png)
 
 ###Menambahkan Menu Baru
-Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut.
+Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
 
 ![tambah menu statis](https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png)
   
@@ -18,7 +18,7 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 - Untuk mengubah data, klik tanda pensil pada menu.
 - Untuk hapus data, klik tanda tong sampah pada menu.
 - Untuk menon-aktifkan, klik tanda gembok pada menu.
-Tampak seperti gambar berikut.
+Tampak seperti gambar berikut. 
 
 ![edit menu](https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png)
 
