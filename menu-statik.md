@@ -1,0 +1,4 @@
+## Panduan Mengubah Menu Statik
+Untuk pergi ke halaman _Menu Statik_, di halaman home_desa, klik _Admin Web > Menu_. Akan tampak halaman seperti gambar berikut.
+
+![menu statis](https://cloud.githubusercontent.com/assets/20512335/17277676/4f9c0dec-577b-11e6-979a-7c046c1fae98.png)
