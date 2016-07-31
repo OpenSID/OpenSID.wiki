@@ -23,6 +23,9 @@ Tampak seperti gambar berikut.
 ![edit menu](https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png)
 
 ##Membuat Artikel Statis
+Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
+
+![artikel statis](https://cloud.githubusercontent.com/assets/20512335/17278220/679546f2-578a-11e6-9d7f-e99d1934d210.png)
 
   
 
