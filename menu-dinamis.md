@@ -21,5 +21,9 @@ jika sudah melihat gambar seperti di atas, maka langkah berikutnya silahkan klik
 ![gambar03](https://cloud.githubusercontent.com/assets/20592788/17278260/48989172-578b-11e6-868d-3ba137e7032a.png)
 
 
+Langkah selanjutnya akan muncul tampilan berita, jika ingin menambahkan kolom berita silahkan anda klik tambah seperti gambar berikut ini; 
 
+
+
+![gambar07](https://cloud.githubusercontent.com/assets/20592788/17278361/4b08ab38-578e-11e6-83ac-60ce3454bb6a.png)
 
