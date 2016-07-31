@@ -13,7 +13,7 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 ![tambah menu statis](https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png)
   
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
-- Untuk menambah sub menu, klik tanda + pada menu yang sudah dibuat. 
+- Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
 - Untuk mengubah data, klik tanda pensil pada menu.
 - Untuk hapus data, klik tanda tong sampah pada menu.
 - Untuk menon-aktifkan, klik tanda gembok pada menu.
