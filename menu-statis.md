@@ -22,6 +22,8 @@ Tampak seperti gambar berikut.
 
 ![edit menu](https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png)
 
+##Membuat Artikel Statis
+
   
 
 
