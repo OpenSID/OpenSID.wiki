@@ -27,7 +27,10 @@ Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web >
 
 ![artikel statis](https://cloud.githubusercontent.com/assets/20512335/17278220/679546f2-578a-11e6-9d7f-e99d1934d210.png)
 
-  
+Selanjutnya, untuk membuat artikel statis klik _Halaman Statis > klik Tambahkan Artikel Statis Baru, seperti pada gambar berikut.
+
+![tambah artikel statis](https://cloud.githubusercontent.com/assets/20512335/17278295/66bbdb68-578c-11e6-92dd-d24c41ac951b.png)
+
 
 
 
