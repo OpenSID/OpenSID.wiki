@@ -90,3 +90,22 @@ Kemudian isi data berdasarkan kolom dengan benar dan klik "simpan" seperti gamba
 
 
 
+
+
+
+Pengelolaan Admin Web SID;
+A. Langkah pertama harus membuka link berikut ini; 
+
+https://github.com/eddieridwan/OpenSID/wiki/Data-Desa/_edit 
+
+kemudian link berikut akan muncul seperti gambar dibawah ini.
+
+![gambar01](https://cloud.githubusercontent.com/assets/20592788/17278133/9b69819e-5787-11e6-807d-f93026a10b56.png)
+
+
+Setelah melihat gambar seperti diatas, langkah berikutnya adalah klik (Admin Web), seperti gambar berikut ini;
+
+
+![gambar02](https://cloud.githubusercontent.com/assets/20592788/17278157/4d080b78-5788-11e6-9fc6-12c4534de3bb.png)
+
+
