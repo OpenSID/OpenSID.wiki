@@ -1,4 +1,4 @@
-## pengelolaan menu statis
+## Pengelolaan Menu Statis
 ### Panduan Mengubah Menu Statis
 Untuk pergi ke halaman _Menu Statis_, di halaman home_desa, klik _Admin Web > Menu_. Akan tampak halaman seperti gambar berikut.
 
