@@ -45,7 +45,7 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 ## Menu Statis
 
 Keterangan singkat.
-Cara mengubah [[menu statik]]
+Cara mengubah [[menu statis]]
 
 ## Menu Dinamis
 Keterangan singkat.
