@@ -32,6 +32,10 @@ Selanjutnya, untuk membuat artikel statis klik _Halaman Statis > klik Tambahkan 
 ![tambah artikel statis](https://cloud.githubusercontent.com/assets/20512335/17278295/66bbdb68-578c-11e6-92dd-d24c41ac951b.png)
 
 
+Setelah form artikel statis terbuka, isi judul artikel, isi artikel dan klik simpan. Tampak seperti gambar berikut.
+
+![isi artikel](https://cloud.githubusercontent.com/assets/20512335/17278324/4242598c-578d-11e6-888f-a4f5584dd376.png)
+
 
 
  
