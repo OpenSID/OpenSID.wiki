@@ -18,5 +18,8 @@ Setelah melihat gambar seperti diatas, langkah berikutnya adalah klik (Admin Web
 jika sudah melihat gambar seperti di atas, maka langkah berikutnya silahkan klik Menu kemudian klik kategori/menu dinamis seperti gambar berikut ini. 
 
 
+![gambar03](https://cloud.githubusercontent.com/assets/20592788/17278260/48989172-578b-11e6-868d-3ba137e7032a.png)
+
+
 
 
