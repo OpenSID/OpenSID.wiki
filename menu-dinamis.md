@@ -26,12 +26,16 @@ Langkah selanjutnya akan muncul tampilan berita, jika ingin menambahkan kolom be
 
 ![gambar07](https://cloud.githubusercontent.com/assets/20592788/17278385/0b6e13ea-578f-11e6-9a2a-2bcc2ccea9f1.png)
 
-##Menambahkan Artikel Dinamis
+##Membuat Artikel Dinamis
 
 Untuk pergi ke halaman Artikel Dinamis, di halaman home_desa, klik Admin Web > Artikel. Akan tampak halaman seperti gambar berikut.
 
 ![artikel dinamis](https://cloud.githubusercontent.com/assets/20592788/17303780/be719280-5854-11e6-8d32-43adde976a29.png)
 
+
+Selanjutnya, untuk membuat artikel dinamis harus membuat kategori artikel seperti sebelumnya. Kita ambil contoh membuat artikel untuk kategori Peraturan Nikah. klik Peraturan Nikah > Tambah Peraturan NIkah Baru. Akan tampak seperti gambar berikut.
+
+![membuat artikel](https://cloud.githubusercontent.com/assets/20592788/17304143/b64aa126-5856-11e6-83fc-5c686dfa634b.png)
 
 
 
