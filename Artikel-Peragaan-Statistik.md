@@ -4,10 +4,27 @@ Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan
 
 Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan oleh SID:
 
+1. Pergi ke halaman tempat mengubah menu statis: Administrasi > Admin Web > Menu > Menu Statis
+
+[screen shot halaman tempat mengubah menu statis]
+
+1. Tampilkan rincian menu yang berisi submenu peragaan statistik
+
+[screen shot daftar submenu pilihan peragaan statistik]
+
+1. Klik _Tambah Menu Baru_ untuk menambah submenu baru
+
+Isi _Nama Sub Menu_ dengan tulisan yang akan tampil di submenu.
+
+Isi link dengan _Link_ untuk salah satu peragaan statistik yang ada di tabel di bawah.
+
+Simpan untuk konfirmasi menambahkan submenu itu
+
+[screen shot form memasukkan submenu baru]
 
 ### Peragaan Statistik Yang Tersedia
 
-| Link | Keterangan |
+| Link | Statistik Yang Diperagakan |
 |------|------------|
 | statistik/0 | Pendidikan dalam KK |
 | statistik/1 | Pekerjaan |
