@@ -57,3 +57,5 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 | [keterangan] | Data isian Keterangan |
 | [keperluan] | Data isian Keperluan |
 
+Selain kode isian umum di atas, juga disediakan kode isian khusus untuk setiap jenis surat. Kode isian ini dijelaskan di [[Kode-Isian-Form-Surat]].
+
