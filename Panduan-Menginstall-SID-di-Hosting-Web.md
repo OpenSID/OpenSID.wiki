@@ -1,6 +1,8 @@
-Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Idealnya mempergunakan domain (alamat web) namadesa.desa.id. Untuk mendapatkan tempat di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli).
+Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. 
 
-Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [[Mendaftar-Untuk-Domain-desa.id]].
+Idealnya mempergunakan domain (alamat web) namadesa.desa.id. Untuk mendapatkan tempat di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [[Mendaftar-Untuk-Domain-desa.id]].
+
+Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli).
 
 ... dalam penulisan....
 
