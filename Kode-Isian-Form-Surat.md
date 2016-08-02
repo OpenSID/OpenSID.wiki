@@ -1,4 +1,4 @@
-Setiap form isian surat memiliki data isian khusus untuk jenis surat tersebut. Kode isian untuk mengakses data tersebut pada template surat _Export Doc_ dapat dilihat di tabel _Master Surat_. Perhatikan gambar tabel _Master Surat_ di bawah. 
+Setiap form isian surat memiliki data isian khusus untuk jenis surat yang bersangkutan. Kode isian untuk mengakses data tersebut pada template surat _Export Doc_ dapat dilihat di tabel _Master Surat_. Perhatikan gambar tabel _Master Surat_ di bawah. 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17328548/dfc4a9f8-58f0-11e6-83bd-b7aa77e4a002.jpg", width="80%">
 
