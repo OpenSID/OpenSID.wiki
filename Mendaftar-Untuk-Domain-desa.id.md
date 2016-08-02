@@ -1,10 +1,18 @@
-Domain desa.id kelola oleh Kominfo.
+Domain desa.id kelola oleh Kominfo, yang diatur oleh Permen Kominfo 5/2015.
 
-Informasi cara mendaftar ada di http://desa.web.id/. 
+Informasi cara mendaftar ada di [http://desa.web.id/](http://desa.web.id/). 
 
-Pendaftaran dilakukan di https://domain.go.id/. Lengkapi syarat-syarat dulu sebelum mendaftar.
+Pendaftaran dilakukan di [https://domain.go.id/](https://domain.go.id/). Lengkapi syarat-syarat dulu sebelum mendaftar.
 
-Informasi tambahan dari teman2 yang sudah melakukan:
-dari https://www.facebook.com/groups/sisteminformasidesa/
+Pendaftaran domain .desa.id harus dari kalangan perangkat desa, pihak layanan hosting tidak boleh mendaftarkan domain .desa.id.
 
-Mohon maaf teman2, sesuai permen kominfo 5/2015, pendaftaran domain .desa.id harus dari kalangan perangkat desa, pihak layanan hosting sdh tidak boleh mendaftarkan domain .desa.id, adapun email yg digunakan harus PNSMail tdk bs yg lain. Tapi untuk membuat PNSmail tdk harus PNS, cukup melampirkan SK Pengangkatan Perangkat Desa, nanti dibuatkan PNSMail. Pnsmail ini nantinya digunakan utk membuat akun di domain.go.id sebelum daftar domain desa.id, Ini pengalaman saya mendampingi 266 desa di Kabupaten Banjarnegara dlm proses pendaftaran domain .desa.id, adapun syarat daftar domain desa.id ada 4; SK Kades, SK Pengangkatan Perangkat Desa, Surat Kuasa dan Surat Permohonan. kalau ada yg mau penjelasan lengkap bisa kontak saya. 
+Alamat email yg digunakan untuk proses pendaftaran harus PNSMail, tidak bisa yang lain. Tetapi untuk membuat PNSmail tidak harus PNS, cukup melampirkan SK Pengangkatan Perangkat Desa, nanti dibuatkan PNSMail. PNSmail ini nantinya digunakan untuk membuat akun di domain.go.id sebelum mendaftar untuk domain desa.id.
+
+Syarat untuk mendaftar domain desa.id ada 4, yaitu:
+
+* SK Pengangkatan Kades,
+* SK Kades tentang Pengangkatan Perangkat Desa, 
+* Surat Kuasa kepada Perangkat Desa, dan 
+* Surat Permohonan dari Kades/Sekdes
+
+Keterangan lebih lanjut and contoh beberapa surat tersebut ada di [http://desa.web.id/](http://desa.web.id/)
