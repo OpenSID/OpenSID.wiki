@@ -1,10 +1,10 @@
 Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. SID menyediakan beberapa peragaan statistik data penduduk yang dijelaskan di bawah.
 
-[screen shot menu berisi pilihan peragaan statistik]
+<img src="https://cloud.githubusercontent.com/assets/249563/17355873/56972dcc-5986-11e6-93ad-ca0edb2dec88.jpg", width="80%">
 
 Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan oleh SID:
 
-1. Pergi ke halaman tempat mengubah menu statis: Administrasi > Admin Web > Menu > Menu Statis <br><br> [screen shot halaman tempat mengubah menu statis]
+1. Pergi ke halaman tempat mengubah menu statis: Administrasi > Admin Web > Menu > Menu Statis <br><br> <img src="https://cloud.githubusercontent.com/assets/249563/17355872/5693effe-5986-11e6-887b-3711787e8177.jpg", width="80%">
 
 1. Tampilkan rincian menu yang berisi submenu peragaan statistik <br><br> [screen shot daftar submenu pilihan peragaan statistik]
 
@@ -14,24 +14,24 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 
 | Link | Statistik Yang Diperagakan |
 |------|------------|
-| statistik/0 | Pendidikan dalam KK |
-| statistik/1 | Pekerjaan |
-| statistik/2 | Status Perkawinan |
-| statistik/3 | Agama |
-| statistik/4 | Jenis Kelamin |
-| statistik/5 | Warga Negara |
-| statistik/6 | Status |
-| statistik/7 | Golongan Darah |
-| statistik/9 | Cacat |
-| statistik/10 | Sakit Menahun |
-| statistik/11 | Jamkesmas |
-| statistik/13 | Umur (Detail) |
-| statistik/14 | Pendidikan Sedang Ditempuh |
-| statistik/15 | Umur |
-| statistik/21 | Klasifikasi Sosial |
-| statistik/22 | Penerima Raskin |
-| statistik/23 | Penerima BLT |
-| statistik/24 | Penerima BOS |
-| statistik/25 | Penerima PKH |
-| statistik/26 | Penerima Jampersal |
-| statistik/27 | Penerima Bedah Rumah |
+| statistik/0 | Data Pendidikan dalam KK |
+| statistik/1 | Data Pekerjaan |
+| statistik/2 | Data Status Perkawinan |
+| statistik/3 | Data Agama |
+| statistik/4 | Data Jenis Kelamin |
+| statistik/5 | Data Warga Negara |
+| statistik/6 | Data Status |
+| statistik/7 | Data Golongan Darah |
+| statistik/9 | Data Cacat |
+| statistik/10 | Data Sakit Menahun |
+| statistik/11 | Data Jamkesmas |
+| statistik/13 | Data Umur (Detail) |
+| statistik/14 | Data Pendidikan Sedang Ditempuh |
+| statistik/15 | Data Umur |
+| statistik/21 | Data Klasifikasi Sosial |
+| statistik/22 | Data Penerima Raskin |
+| statistik/23 | Data Penerima BLT |
+| statistik/24 | Data Penerima BOS |
+| statistik/25 | Data Penerima PKH |
+| statistik/26 | Data Penerima Jampersal |
+| statistik/27 | Data Penerima Bedah Rumah |
