@@ -25,6 +25,8 @@ Di template surat, data SID bisa dimasukkan melalui kode khusus, seperti '_[nomo
 
 Daftar kode isian yang dapat dipergunakan ada di [[Kode-Isian-Template-Surat]].
 
+[screen shot contoh menyunting template RTF]
+
 ## Membuat Template Baru
 
 Pada daftar surat di laman _Master Surat_, surat yang tidak menampilkan tombol _Download_ menandakan bahwa surat tersebut belum disediakan template oleh SID. Anda dapat membuat template sendiri untuk surat tersebut, dengan mengikuti langkah-langkah berikut:
