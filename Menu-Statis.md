@@ -6,7 +6,7 @@ Untuk pergi ke halaman _Menu Statis_, di halaman home_desa, klik _Admin Web > Me
 
 Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277729/c4b661e4-577c-11e6-9a01-8413657be4ea.png",width="80%">
+<img src="https://cloud.githubusercontent.com/assets/20512335/17277729/c4b661e4-577c-11e6-9a01-8413657be4ea.png", width="80%">
 
 ###Menambahkan Menu Baru
 Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
