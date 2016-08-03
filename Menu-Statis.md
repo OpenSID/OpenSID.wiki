@@ -20,7 +20,10 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 - Untuk menon-aktifkan, klik tanda gembok pada menu.
 Tampak seperti gambar berikut. 
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png", widht="80%">
+<img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png", width="80%">
+
+###Mengelola Menu Peragaan Statistik
+Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Artikel peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Artikel-Peragaan-Statistik]].
 
 ##Membuat Artikel Statis
 Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
