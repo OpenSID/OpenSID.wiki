@@ -2,11 +2,11 @@
 
 Pada laman _Cetak Surat_ di modul Administrasi, disediakan tombol untuk mengunduh suatu surat, misalnya Surat Keterangan.
 
-[screen shot Cetak Surat]
+<img src="https://cloud.githubusercontent.com/assets/249563/17357501/77658784-598f-11e6-9e20-d64b8fd8cb61.jpg", width="80%">
 
 Isi dan penampilan surat itu ditentukan oleh template yang disediakan oleh SID untuk surat tersebut. Semua template surat Export dikelola di laman _Master Surat_. Di laman ini, anda dapat mengunduh template suatu surat agar bisa diubah, dan dapat mengunggah suatu template untuk menggantikan template sebelumnya.
 
-[screen shot Master Surat]
+<img src="https://cloud.githubusercontent.com/assets/249563/17357502/776783e0-598f-11e6-8904-d436f4db3567.jpg", width="80%">
 
 ## Mengubah template
 
@@ -25,7 +25,7 @@ Di template surat, data SID bisa dimasukkan melalui kode khusus, seperti '_[nomo
 
 Daftar kode isian yang dapat dipergunakan ada di [[Kode-Isian-Template-Surat]].
 
-[screen shot contoh menyunting template RTF]
+<img src="https://cloud.githubusercontent.com/assets/249563/17357500/7762f19a-598f-11e6-8193-9a44c6459f32.jpg", width="80%">
 
 ## Membuat Template Baru
 
