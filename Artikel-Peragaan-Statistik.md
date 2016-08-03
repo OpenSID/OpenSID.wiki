@@ -6,9 +6,9 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 
 1. Pergi ke halaman tempat mengubah menu statis: Administrasi > Admin Web > Menu > Menu Statis <br><br> <img src="https://cloud.githubusercontent.com/assets/249563/17355872/5693effe-5986-11e6-887b-3711787e8177.jpg", width="80%">
 
-1. Tampilkan rincian menu yang berisi submenu peragaan statistik <br><br> [screen shot daftar submenu pilihan peragaan statistik]
+1. Tampilkan rincian menu yang berisi submenu peragaan statistik <br><br> <img src="https://cloud.githubusercontent.com/assets/249563/17355874/56985c6a-5986-11e6-86d5-2f2c694bfb47.jpg", width="80%">
 
-1. Klik _Tambah Menu Baru_ untuk menambah submenu baru <br><br> Isi _Nama Sub Menu_ dengan tulisan yang akan tampil di submenu. <br><br> Isi Link dengan _Link_ untuk salah satu peragaan statistik yang ada di tabel di bawah. <br><br> Simpan untuk konfirmasi menambahkan submenu itu. <br><br>[screen shot form memasukkan submenu baru]
+1. Klik _Tambah Menu Baru_ untuk menambah submenu baru <br><br> Isi _Nama Sub Menu_ dengan tulisan yang akan tampil di submenu. <br><br> Isi Link dengan _Link_ untuk salah satu peragaan statistik yang ada di tabel di bawah. <br><br> _Simpan_ untuk konfirmasi menambahkan submenu itu. <br><br><img src="https://cloud.githubusercontent.com/assets/249563/17355875/569eef4e-5986-11e6-8c71-ba966e823e02.jpg", width="80%">
 
 ### Peragaan Statistik Yang Tersedia
 
