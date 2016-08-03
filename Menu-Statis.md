@@ -11,7 +11,7 @@ Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
 ###Menambahkan Menu Baru
 Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png", widht="80%"
+<img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png", width="80%">
   
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
@@ -20,21 +20,21 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 - Untuk menon-aktifkan, klik tanda gembok pada menu.
 Tampak seperti gambar berikut. 
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png", widht="80%"
+<img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png", widht="80%">
 
 ##Membuat Artikel Statis
 Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
 
-![artikel statis](https://cloud.githubusercontent.com/assets/20512335/17278220/679546f2-578a-11e6-9d7f-e99d1934d210.png)
+<img src="https://cloud.githubusercontent.com/assets/20512335/17278220/679546f2-578a-11e6-9d7f-e99d1934d210.png", width="80%">
 
 Selanjutnya, untuk membuat artikel statis klik _Halaman Statis > klik Tambahkan Artikel Statis Baru, seperti pada gambar berikut.
 
-![tambah artikel statis](https://cloud.githubusercontent.com/assets/20512335/17278295/66bbdb68-578c-11e6-92dd-d24c41ac951b.png)
+<img src="https://cloud.githubusercontent.com/assets/20512335/17278295/66bbdb68-578c-11e6-92dd-d24c41ac951b.png", width="80%">
 
 
 Setelah form artikel statis terbuka, isi judul artikel, isi artikel dan klik simpan. Tampak seperti gambar berikut.
 
-![isi artikel](https://cloud.githubusercontent.com/assets/20512335/17278324/4242598c-578d-11e6-888f-a4f5584dd376.png)
+<img src="https://cloud.githubusercontent.com/assets/20512335/17278324/4242598c-578d-11e6-888f-a4f5584dd376.png", width="80%">
 
 
 
