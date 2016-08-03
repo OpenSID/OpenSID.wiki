@@ -11,7 +11,7 @@ Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
 ###Menambahkan Menu Baru
 Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
 
-![tambah menu statis](https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png)
+<img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png", widht="80%"
   
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
@@ -20,7 +20,7 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 - Untuk menon-aktifkan, klik tanda gembok pada menu.
 Tampak seperti gambar berikut. 
 
-![edit menu](https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png)
+<img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png", widht="80%"
 
 ##Membuat Artikel Statis
 Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
