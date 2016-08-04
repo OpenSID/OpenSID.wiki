@@ -1,6 +1,6 @@
 Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. SID menyediakan beberapa peragaan statistik data penduduk yang dijelaskan di bawah.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17388775/f0cdcb58-5a30-11e6-8994-c582370126c2.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17388845/6eb6b28c-5a31-11e6-846b-b0f2e4f5e479.jpg", width="80%">
 
 Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan oleh SID:
 
