@@ -26,24 +26,24 @@ Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 
 Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. Seperti gambar berikut (Untuk pengguna Windows).
 
-![download xampp](https://cloud.githubusercontent.com/assets/20512335/16940465/c361ec2e-4dbc-11e6-88eb-dc107f06c3fb.png)
+<img src="https://cloud.githubusercontent.com/assets/20512335/16940465/c361ec2e-4dbc-11e6-88eb-dc107f06c3fb.png", width="80%">
 
  Ikutilah petunjuk berikut untuk menginstall XAMPP.
  1. Klik dua kali XAMPP yang sudah didownload (xampp-win32-5.5.37-0-VC11-installer.exe), maka akan tampil seperti berikut. lalu pilih Yes.
 
-     ![xampp](https://cloud.githubusercontent.com/assets/20512335/16940471/c36edef2-4dbc-11e6-9d3c-b434ec05fd21.png)
+     <img src="https://cloud.githubusercontent.com/assets/20512335/16940471/c36edef2-4dbc-11e6-9d3c-b434ec05fd21.png", width="80%">
  2. Selanjutnya Pilih Next.
 
-    ![xampp 2](https://cloud.githubusercontent.com/assets/20512335/16940466/c366efc6-4dbc-11e6-81c3-d7c602849b54.png)
+    <img src="https://cloud.githubusercontent.com/assets/20512335/16940466/c366efc6-4dbc-11e6-81c3-d7c602849b54.png", width="80%">
  3. Pilih next lagi.
 
-    ![xampp 3](https://cloud.githubusercontent.com/assets/20512335/16940467/c3691b84-4dbc-11e6-805d-78ca89979e6e.png)
+    <img src="https://cloud.githubusercontent.com/assets/20512335/16940467/c3691b84-4dbc-11e6-805d-78ca89979e6e.png", width="80%">
  4. selanjutnya pilih lokasi install XAMPP (Disarankan Pilih defaultnya di Drive C saja) dan pilih Next Lagi.
 
-    ![xampp 4](https://cloud.githubusercontent.com/assets/20512335/16940469/c36ad0d2-4dbc-11e6-8f2f-2427e5e65676.png)
+   <img src="https://cloud.githubusercontent.com/assets/20512335/16940469/c36ad0d2-4dbc-11e6-8f2f-2427e5e65676.png", width="80%">
  5. Pilih Next lagi dan tunggu sampai proses install selesai.
 
-    ![xampp 5](https://cloud.githubusercontent.com/assets/20512335/16940470/c36ce82c-4dbc-11e6-8a5e-35c1b3dfdf65.png)
+    <img src="https://cloud.githubusercontent.com/assets/20512335/16940470/c36ce82c-4dbc-11e6-8a5e-35c1b3dfdf65.png", width="80%">
 
 ### 2. Unduh script OpenSID
 
@@ -51,15 +51,12 @@ Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridw
 
 Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. 
 
-1. Tinggal pilih branch dan commit yang dibutuhkan.
+1. Tinggal pilih release terbaru dan download file zip-nya.
 
-   ![download opensid](https://cloud.githubusercontent.com/assets/20512335/16964981/962f6118-4e30-11e6-8702-7a9aea2813e9.png)
+   ![download release terbaru](https://cloud.githubusercontent.com/assets/20512335/17388411/8da7a41a-5a2e-11e6-8930-52d6b2f8df30.png)
 
-2. Kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
 
-   ![download opensid2](https://cloud.githubusercontent.com/assets/20512335/16965148/69718bd2-4e31-11e6-93fb-fbe55015ceaf.png)
-
-3. Selanjutnya bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda seperti pada gambar berikut
+2. Selanjutnya bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda seperti pada gambar berikut
 
   ![xampp](https://cloud.githubusercontent.com/assets/20512335/16966334/b11a7f34-4e36-11e6-8862-1c89840a2f65.png)
 
