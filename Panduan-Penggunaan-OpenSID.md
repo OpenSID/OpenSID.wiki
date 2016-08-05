@@ -10,10 +10,11 @@ Semua pengisian data dilakukan pada modul Administrasi. Di instalasi standar, mo
 
 ## Data Desa
 
-Lihat halaman [[Data-Desa]] untuk petunjuk pengisian:
-* Data _SID Home > Identitas Desa_
-* Data _SID Home > Pemerintah Desa_
-* Data _Penduduk > Wilayah Administrasi_
+Lihat halaman berikut untuk petunjuk:
+* Pengisian data [Identitas Desa](Identitas-Desa)
+* Mengganti [lokasi kantor desa](Lokasi-Kantor-Desa) di peta
+* Pengisian data [Pemerintah Desa](Pemerintah-Desa)
+* Pengisian data [Wilayah Administrasi](Wilayah-Administrasi)
 
 ## Data Penduduk
 
