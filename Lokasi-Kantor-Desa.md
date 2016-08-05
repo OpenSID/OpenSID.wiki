@@ -4,7 +4,7 @@ Pada web desa, lokasi kantor desa ditampilkan di peta pada widget di sidebar.
 
 Lokasi kantor desa di peta itu dapat diubah melalui fungsi di laman _Identitas Desa_. Untuk menampilkan laman _Identitas Desa_, klik _SID Home > Identitas Desa_. 
 
-Klik tombol _Kantor Desa_ seperti terlihat di gambar di bawah.
+Di laman _Identitas Desa_ klik tombol _Kantor Desa_ seperti terlihat di gambar di bawah.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17394178/4ac790f2-5a5a-11e6-9e06-d2442e195b01.jpg", width="80%">
 
