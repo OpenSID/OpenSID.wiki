@@ -1,4 +1,4 @@
-Berikut ini dijelaskan error yang umum ditemukan pada waktu _Import Excel_ dan penanganannya.
+Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Excel_ dan penanganannya.
 
 ## File terlalu besar
 
