@@ -42,7 +42,9 @@ Setelah anada klik "import" anda tunggu beberapa menit untuk memastikan proses i
 Berikut tampilan gambar proses import data setelah anda klik "import":
 ![gambar 7](https://cloud.githubusercontent.com/assets/20571259/17046538/17915400-5007-11e6-9e6e-e6e08a84a495.png)
 
+## Perhatian
 
+Apabila anda mengalami masalah pada waktu _Import Excel_, coba lihat lihat laman [Error Import Excel](Error-Import-Excel). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
 
 
 
