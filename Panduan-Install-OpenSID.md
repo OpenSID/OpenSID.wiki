@@ -14,6 +14,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 1. Buat database SID
 1. Siapkan file konfigurasi database
 1. Import data awal
+1. Dapatkan Google API key and masukkan ke SID
 
 ### 1. Siapkan server
 
@@ -65,6 +66,14 @@ Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini de
 
 ### 6. Import data awal
 Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
+
+### 7. Dapatkan Google API Key and masukkan ke SID
+
+SID menyediakan berbagai fitur yang memakai fasilitas peta dari Google Maps. Untuk mempergunakan fasilitas Google tersebut, Google mengharuskan pemakai memiliki Google API Key.
+
+Sebagai contoh, widget _Lokasi Kantor Desa_ di sidebar modul web tidak akan menampilkan peta apabila Google API Key belum terpasang.
+
+Ikuti [Panduan Memasang Google API Key](Memasang-Google-API-Key) untuk mendapatkan Google API Key dan memasangnya di OpenSID.
 
 ## Daftar Bacaan
 
