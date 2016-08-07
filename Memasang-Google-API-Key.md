@@ -8,8 +8,6 @@ Untuk mendapatkan Google API Key, pergilah ke laman https://developers.google.co
 
 Di folder _desa/config_, cari file _config.php_. 
 
-[screen shot folder desa/config/]
+Edit file tersebut dan memasukkan Google API Key anda ke tempat yang tersedia (lihat gambar di bawah).
 
-Edit file tersebut dan memasukkan Google API Key anda ke tempat yang tersedia.
-
-[screen shot desa/config/config.php]
+<img src="https://cloud.githubusercontent.com/assets/249563/17461155/6af11eb4-5cb4-11e6-953f-9d73cde4d6f2.jpg", width="80%">
