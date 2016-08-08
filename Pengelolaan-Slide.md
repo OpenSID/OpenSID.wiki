@@ -14,18 +14,18 @@ Penambahan gambar artikel pada slide dilakukan pada laman pengelolaan artikel. P
 
 Pada tabel artikel, cari artikel yang akan ditambahkan pada _slide_. Pada baris artikel itu klik tombol seperti ditunjukkan pada gambar di bawah.
 
-[screen shot tombol menambahkan artikel pada slide]
+<img src="https://cloud.githubusercontent.com/assets/249563/17468295/2694241e-5d59-11e6-9bd0-02290ada1059.jpg", width="80%">
 
 Setelah diklik, tombol tersebut akan berubah seperti ditunjukkan pada gambar di bawah. Ini menunjukkan artikel tersebut sudh ditambahkan pada _slide_ dan gambar di dalam artikel tersebut akan tampil dalam _slide_.
 
-[screen shot tombol setelah artikel masuk ke slide]
+<img src="https://cloud.githubusercontent.com/assets/249563/17468293/268ce730-5d59-11e6-9982-ba09532deacc.jpg", width="80%">
 
 ## Mengeluarkan Artikel Dari Slide
 
 Artikel yang ada dalam _slide_ akan menunjukkan tombol seperti terlihat di gambar di bawah. Untuk mengeluarkan artikel tersebut dari _slide_, klik tombol tersebut.
 
-[screen shot artikel dalam slide]
+<img src="https://cloud.githubusercontent.com/assets/249563/17468294/269228f8-5d59-11e6-896b-27abe6dcc91a.jpg", width="80%">
 
 Setelah diklik, tombol tersebut berubah seperti ditunjukkan pada gambar di bawah. Ini menunjukkan gambar artikel tersebut tidak lagi berada dalam _slide_.
 
-[screen shot tombol setelah artikel dikeluarkan]
+<img src="https://cloud.githubusercontent.com/assets/249563/17468296/2694e6f6-5d59-11e6-873f-49d80413ff9c.jpg", width="80%">
