@@ -38,7 +38,9 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 # Administrasi Web
 
-[screen shot yang menunjukkan bagian-bagian penampilan web]
+## Unsur Tampilan Web
+
+<img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
 
 ## Menu Statis
 
