@@ -8,7 +8,7 @@ Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dala
 
 ## Menambahkan Artikel Pada Slide
 
-Penambahan gambar artikel pada slide dilakukan pada laman pengelolaan artikel. Pada modul Administrasi klik tombol _Artikel_ dan pilih kategori artikel yang akan ditambahkan. Sebagai contoh gambar di bawah menunjukkan laman pengelolaan artikel _Berita Desa_.
+Penambahan gambar artikel pada slide dilakukan pada laman pengelolaan artikel. Pada modul Administrasi klik tombol _Admin Web > Artikel_ dan pilih kategori artikel yang akan ditambahkan. Sebagai contoh gambar di bawah menunjukkan laman pengelolaan artikel _Berita Desa_.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17467759/42a4d252-5d54-11e6-9ad2-aa632ac7cb1e.jpg", width="80%">
 
