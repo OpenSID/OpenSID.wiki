@@ -1,16 +1,16 @@
 ## Tampilan Slide
 
-[screen shot slide pada header]
-
 _Slide_ merupakan bagian _header_ yang berisi kumpulan gambar bergerak.
 
 Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dalam _slide_.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/17467760/42a673fa-5d54-11e6-8a9d-e20209c8d170.jpg", width="80%">
 
 ## Menambahkan Artikel Pada Slide
 
 Penambahan gambar artikel pada slide dilakukan pada laman pengelolaan artikel. Pada modul Administrasi klik tombol _Artikel_ dan pilih kategori artikel yang akan ditambahkan. Sebagai contoh gambar di bawah menunjukkan laman pengelolaan artikel _Berita Desa_.
 
-[screen shot artikel berita desa]
+<img src="https://cloud.githubusercontent.com/assets/249563/17467759/42a4d252-5d54-11e6-9ad2-aa632ac7cb1e.jpg", width="80%">
 
 Pada tabel artikel, cari artikel yang akan ditambahkan pada _slide_. Pada baris artikel itu klik tombol seperti ditunjukkan pada gambar di bawah.
 
