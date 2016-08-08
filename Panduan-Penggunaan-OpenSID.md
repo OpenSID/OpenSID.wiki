@@ -36,12 +36,9 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 * Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
 * Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export) 
 
-# Daftar Bacaan
-
-* [PANDUAN PENGGUNAAN APLIKASI SISTEM INFORMASI DESA (SID) 3.04](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
-* tautan ke berbagai buku dan tulisan terkait
-
 # Administrasi Web
+
+[screen shot yang menunjukkan bagian-bagian penampilan web]
 
 ## Menu Statis
 
@@ -51,3 +48,16 @@ Cara mengubah [[Menu Statis]]
 ## Menu Dinamis
 Keterangan singkat.
 Cara mengubah [[Menu Dinamis]]
+
+## Slide
+
+Seperti tampak pada gambar di atas, _slide_ adalah bagian _header_ yang menampilkan kumpulan gambar bergerak.
+
+Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide).
+
+
+# Daftar Bacaan
+
+* [PANDUAN PENGGUNAAN APLIKASI SISTEM INFORMASI DESA (SID) 3.04](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
+* tautan ke berbagai buku dan tulisan terkait
+
