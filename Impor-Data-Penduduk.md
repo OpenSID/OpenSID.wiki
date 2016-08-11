@@ -4,9 +4,7 @@ Data penduduk dapat diimpor secara massal melalui fitur _Import Excel_. Data pen
 
 Untuk menampilkan laman _Import Excel_ di modul Administrasi, klik _Database > Import Excel_, seperti gambar di bawah ini.
 
-[screen shot laman Import Excel]
-
-<img src="https://cloud.githubusercontent.com/assets/20571259/17016751/0a02906e-4f63-11e6-8e5e-75a4b776d8c0.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17589493/bcd1a662-6007-11e6-9b5f-32730e811cd7.jpg", width="80%">
 
 Laman itu menampilkan petunjuk pengisian data penduduk pada file Excel yang akan diimpor. Penjelesan itu juga memberikan tautan file Excel yang berisi urutan kolom pengisian data dan daftar kode yang perlu digunakan. Tautan itu ditunjukkan pada gambar di atas. 
 
@@ -21,13 +19,11 @@ Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada,
 
 Setelah memilih file Excel yang akan diimport, maka akan muncul tampilan gambar seperti di bawah ini:
 
-[screen shot setelah file untuk diimport telah dipilih]
-<img src="https://cloud.githubusercontent.com/assets/20571259/17054923/4d413630-503c-11e6-9531-2c625dcf7d84.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17589492/bcd02cb0-6007-11e6-95fe-aa50366d051a.jpg", width="80%">
 
 Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimport yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimport akan ditambahkan pada data penduduk yang sudah ada.
 
-[screen shot gambar checkbox hapus data yang ada]
-<img src="https://cloud.githubusercontent.com/assets/20571259/17046525/f6c6e6a4-5006-11e6-9dc8-471f0f96a449.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17589494/bcd5fa46-6007-11e6-8a3f-03d0f8e00603.jpg", width="80%">
 
 Klik tombol "Import" untuk mengimport file pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting). 
 
