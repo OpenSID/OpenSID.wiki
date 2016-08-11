@@ -36,6 +36,11 @@ Berikut tampilan gambar proses import data setelah anda klik "Import":
 
 ## Perhatian
 
+Bila data yang diimport akan ditambahkan (yaitu data yang ada tidak dihapus dulu), maka ketentuan berikut berlaku:
+
+* Apabila di database sudah ada penduduk dengan NIK sama, maka data penduduk tersebut akan di-update dengan data yang diimport
+* Pada waktu mengupdate data penduduk yang sudah ada, kolom data (misalnya Nama Ayah) tidak akan diupdate apabila kolom data tersebut kosong di baris file Excel yang sedang diimport. Yaitu, hanya kolom data yang berisi yang akan diupdate.
+
 Apabila anda mengalami masalah pada waktu _Import Excel_, coba lihat lihat laman [Error Import Excel](Error-Import-Excel). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
 
 
