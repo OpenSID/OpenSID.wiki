@@ -22,7 +22,7 @@ Setelah memilih file Excel yang akan diimport, maka akan muncul tampilan gambar 
 
 Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimport yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimport akan ditambahkan pada data penduduk yang sudah ada.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17589494/bcd5fa46-6007-11e6-8a3f-03d0f8e00603.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17589805/4da63d00-6009-11e6-8c7f-037fc65c5cd2.jpg", width="80%">
 
 Klik tombol "Import" untuk mengimport file pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting). 
 
