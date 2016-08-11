@@ -10,7 +10,7 @@ Laman itu menampilkan petunjuk pengisian data penduduk pada file Excel yang akan
 
 File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan diimport. File Excel tersebut berisi fitur untuk menampilkan daftar kode pada waktu mengisi data penduduk, seperti terlihat di gambar berikut.
 
-[screen shot menunjukkan penampilan kode di file Excel]
+<img src="https://cloud.githubusercontent.com/assets/249563/17590076/c84796de-600a-11e6-9247-18c43d7bcec8.jpg", width="80%">
 
 Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Choose File" untuk memilih file Excel yang telah anda siapkan untuk diimport. 
 
