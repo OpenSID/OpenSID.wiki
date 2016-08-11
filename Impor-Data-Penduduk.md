@@ -16,7 +16,7 @@ File pada tautan di atas dapat dipergunakan untuk mengisi data penduduk yang aka
 
 [screen shot menunjukkan penampilan kode di file Excel]
 
-Jika anda sudah mengisi data sesuai dengan contoh format yang sudah ada, selanjutnya anda anda klik tombol "choose file" untuk memulai proses mengimport file Excel yang telah anda siapkan. 
+Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Choose File" untuk memulai proses mengimport file Excel yang telah anda siapkan. 
 
 [screen shot tombol untuk memilih file yang akan diimport]
 <img src="https://cloud.githubusercontent.com/assets/20571259/17045999/5cdfee5a-5001-11e6-82f3-cf71dbbc27e3.png", width="80%">
@@ -26,9 +26,10 @@ Setelah memilih file Excel yang akan diimport, maka akan muncul tampilan gambar 
 [screen shot setelah file untuk diimport telah dipilih]
 <img src="https://cloud.githubusercontent.com/assets/20571259/17054923/4d413630-503c-11e6-9531-2c625dcf7d84.png", width="80%">
 
-Setelah itu anda klik "import" seperti pada gambar dibawah ini:
+Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimport yang baru, centang checkbox yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimport akan ditambahkan pada data penduduk yang sudah ada.
 
-![gambar 6](https://cloud.githubusercontent.com/assets/20571259/17046525/f6c6e6a4-5006-11e6-9dc8-471f0f96a449.png)
+[screen shot gambar checkbox hapus data yang ada]
+<img src="https://cloud.githubusercontent.com/assets/20571259/17046525/f6c6e6a4-5006-11e6-9dc8-471f0f96a449.png", width="80%">
 
 Setelah anada klik "import" anda tunggu beberapa menit untuk memastikan proses import data sukses di lakukan. 
 
