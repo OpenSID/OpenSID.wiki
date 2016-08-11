@@ -12,7 +12,7 @@ File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan di
 
 [screen shot menunjukkan penampilan kode di file Excel]
 
-Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Choose File" untuk memulai proses mengimport file Excel yang telah anda siapkan. 
+Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Choose File" untuk memilih file Excel yang telah anda siapkan untuk diimport. 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17589495/bcd7fc9c-6007-11e6-848a-52841a6d79f5.jpg", width="80%">
 
