@@ -1,6 +1,6 @@
 ## Fitur Import Excel
 
-Data penduduk dapat diimpor secara massal melalui fitur _Import Excel_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan ke dalam file Excel dan kemudian diimport. Fitur _Import Excel_ ini umumnya dipakai untuk memasukkan data pendudukan awal pada saat mulai menerapkan SID di desa.
+Data penduduk dapat diimpor secara massal melalui fitur _Import Excel_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur _Import Excel_ ini umumnya dipakai untuk memasukkan data penduduk awal pada saat mulai menerapkan SID di desa.
 
 Untuk menampilkan laman _Import Excel_ di modul Administrasi, klik _Database > Import Excel_, seperti gambar di bawah ini.
 
