@@ -41,6 +41,17 @@ Namun, karena siapa saja dapat berkontribusi untuk mengembangkan OpenSID, OpenSI
 1. perubahan sederhana untuk memudahkan pengoperasian SID
 1. penambahan fitur yang belum sempat dirilis oleh SID-CRI
 
+Sampai dengan rilis v0.8, OpenSID telah menambahkan, antara lain, fitur berikut yang belum ada di rilis resmi SID-CRI:
+
+* Menambahkan pilihan pada import excel untuk menghapus atau tidak data penduduk yang sudah ada, sehingga data yang diimport dapat ditambahkan ke data yang sudah ada
+* Menyediakan kode isian untuk setiap template surat Export Doc, untuk digantikan oleh data dari form isian surat.
+* Menyediakan validasi NIK pada waktu menambah atau mengubah data keluarga dan data penduduk
+* Menambahkan file untuk import excel yang menyediakan daftar drop-down untuk memudahkan pengisian kode kolom data
+* Menambahkan captcha pada form komentar untuk menghindari serangan pengisian form oleh robot
+* Menyediakan cara mudah bagi pengguna untuk menambahkan Google API Key untuk menampilkan peta
+* Tombol share ke Google Plus di tampilan artikel
+* Validasi data pada form pengaturan pengguna
+
 ### Apakah OpenSID mau menduplikasi hasil karya CRI?
 
 OpenSID dibangun di atas SID-CRI untuk:
