@@ -10,8 +10,7 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 * [Panduan install OpenSID](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-OpenSID)
 * [Panduan update OpenSID](Panduan-Update-OpenSID)
 * [Panduan menginstall OpenSID di hosting web **](Panduan-Menginstall-SID-di-Hosting-Web)
-* [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
-* [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
+* [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
 ### Penerapan
 * [Peran dan manfaat sistem informasi desa **](Peran-dan-Manfaat-Sistem-Informasi-Desa)
