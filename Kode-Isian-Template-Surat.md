@@ -34,6 +34,7 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [nama_ayah] | Nama ayah penduduk |
 | [nama_ibu] | Nama ibu penduduk |
 | [nama] | Nama penduduk |
+| [agama] | Agama penduduk |
 | [sex] | Jenis kelamin penduduk |
 | [gol_darah] | Golongan darah penduduk |
 | [pekerjaan] | Pekerjaan penduduk |
