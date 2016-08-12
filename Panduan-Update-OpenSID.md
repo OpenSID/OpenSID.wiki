@@ -16,5 +16,5 @@ CRI sewaktu-waktu akan mengeluarkan SID versi baru. OpenSID akan menyerap dan me
 
 Pemakai OpenSID sebaiknya menunggu versi yang telah menyerap release SID CRI yang baru tersebut, karena OpenSID melakukan perubahan script SID yang agak banyak dan memerlukan pengetahuan PHP lumayan canggih untuk mengubahnya. 
 
-Idealnya, perubahan yang telah dilakukan di OpenSID, juga dilakukan oleh Tim CRI di source code SID CRI. Atau SID CRI menyediakan fasilitas serupa yang ditambahkan di OpenSID. Kalau ini sampai terjadi, OpenSID tidak perlu diteruskan dan bisa dihentikan. Sementara itu, pemakai OpenSID sebaiknya selalu memakai release dari https://github.com/eddieridwan/sid304-jms/releases.
+Idealnya, perubahan yang telah dilakukan di OpenSID, juga dilakukan oleh Tim CRI di source code SID CRI. Atau SID CRI menyediakan fasilitas serupa yang ditambahkan di OpenSID. Kalau ini sampai terjadi, OpenSID tidak perlu diteruskan dan bisa dihentikan. Sementara itu, pemakai OpenSID sebaiknya selalu memakai release dari https://github.com/eddieridwan/OpenSID/releases.
 
