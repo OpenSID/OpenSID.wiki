@@ -2,16 +2,25 @@ Berikut ini petunjuk pengisian data desa.
 
 ## Administrasi > SID Home > Identitas Desa
 
-a). Untuk penginputan Indentitas desa, langkah pertama yang harus di lakukan adalah membuka link tentang SID berikut ini;
+I.I. Identitas Desa;
+     
+A). Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan adalah membuka link tentang SID agar dalam pengisian identitas desa bisa diisi sesuai dengan laman kolom.  
+    
+
 
 http://localhost/OpenSID/index.php/hom_desa/about
 
-(http://localhost/OpenSID/index.php/hom_desa/about), setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
+(http://localhost/OpenSID/index.php/hom_desa/about), 
+
+
+Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
 
 
 ![gambar](https://cloud.githubusercontent.com/assets/20592788/17201312/dd0a71d2-54bf-11e6-854f-f93e4e59b861.png) 
 
-Dalam tampilan gambar ini menjelaskan tentanng petunjuk dan penggunaan dari Sistem Informasi Desa atau yang biasa disingkat SID. 
+
+Didalam tampilan gambar ini, menjelaskan tentang tata cara pengisian kolom Identitas Desa.
+ 
 
 Setelah mempelajari SID seperti gambar di atas, langkah berikutnya silahkan klik Identitas Desa seperti gambar di bawah ini.
 
@@ -21,7 +30,8 @@ Setelah mempelajari SID seperti gambar di atas, langkah berikutnya silahkan klik
 
 
 
-b).Setelah Pengisian data desa, langkah selanjutnya mengisi indentitas desa sesuai petunjuk gambar berikut ini; 
+B). Berikutnya mengisi data Identitas desa sesuai kolom gambar, dalam pengisian identitas desa harus diisi dengan lengkap berdasarkan petunjuk kolom.  
+
 
 
 
