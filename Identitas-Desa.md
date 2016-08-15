@@ -38,4 +38,10 @@ B). Berikutnya mengisi data Identitas desa sesuai kolom gambar, dalam pengisian 
 ![bbb](https://cloud.githubusercontent.com/assets/20592788/17050918/37214a70-5028-11e6-8a4f-158ced2c623e.png)
 
 
+Setelah kolom laman semua terisi, langkah berikutnya memeriksa kembali penulisan kolom, agar tidak terjadi kesalahan penulisan..
+
+
+selanjutnya, langkah terakhir adalah klik SAVE. Agar data yang diisi tersimpan dengan baik.  
+
+
 
