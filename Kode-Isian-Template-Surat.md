@@ -37,6 +37,8 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [agama] | Agama penduduk |
 | [sex] | Jenis kelamin penduduk |
 | [gol_darah] | Golongan darah penduduk |
+| [status] | Status kawin penduduk |
+| [pendidikan | Pendidikan penduduk dalam KK |
 | [pekerjaan] | Pekerjaan penduduk |
 | [warga_negara] | Kewarganegaraan penduduk |
 | [no_ktp] | Nomor KTP penduduk |
