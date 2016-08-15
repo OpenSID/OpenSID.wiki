@@ -8,9 +8,7 @@ A). Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan adala
     
 
 
-http://localhost/OpenSID/index.php/hom_desa/about
-
-(http://localhost/OpenSID/index.php/hom_desa/about), 
+[http://localhost/OpenSID/index.php/hom_desa/about](http://localhost/OpenSID/index.php/hom_desa/about), 
 
 
 Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
