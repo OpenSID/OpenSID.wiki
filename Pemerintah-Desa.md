@@ -3,11 +3,9 @@
 A. Selanjutnya pengisian pemerintah desa, didalam pengisian pemerintah desa ini, adalah merupakan langkah kedua didalam pengisian administrasi, dan untuk memulai pengisian pemerintah desa, langkah pertama yang harus dilakukan adalah membuka link seperti yang tertera sebagai berikut; 
 
  
-
 [http://localhost/OpenSID/index.php/pengurus](http://localhost/OpenSID/index.php/pengurus). 
 
 
-![tampilan2](https://cloud.githubusercontent.com/assets/20592788/17051504/ab860902-502b-11e6-9b88-b1dee0b6da4b.png)
 
 
 b). Setelah itu anda harus klik "tambah staf pemerintahan desa" seperti gambar berikut ini:
