@@ -1,9 +1,10 @@
 ## Administrasi > SID Home > Pemerintah Desa
 
+A. Selanjutnya pengisian pemerintah desa, didalam pengisian pemerintah desa ini, adalah merupakan langkah kedua didalam pengisian administrasi, dan untuk memulai pengisian pemerintah desa, langkah pertama yang harus dilakukan adalah membuka link seperti yang tertera sebagai berikut; 
 
-a). Langkah selanjutnya mengisi Pemerintah Desa. dalam pengisian pemerintah desa tidak jauh berbeda dengan petunjuk-petunjuk diatas dan anda tinggal membuka link di bawah ini. 
+ 
 
-[http://localhost/OpenSID/index.php/pengurus](http://localhost/OpenSID/index.php/pengurus). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
+[http://localhost/OpenSID/index.php/pengurus](http://localhost/OpenSID/index.php/pengurus). 
 
 
 ![tampilan2](https://cloud.githubusercontent.com/assets/20592788/17051504/ab860902-502b-11e6-9b88-b1dee0b6da4b.png)
