@@ -14,7 +14,8 @@ Setelah masuk link pemerintah desa, kemudian langkah kedua klik pemerintah desa 
 
 
 
-b). Setelah itu anda harus klik "tambah staf pemerintahan desa" seperti gambar berikut ini:
+B. Setelah anda mengklik "Tambah Staf Desa" maka langkah selanjutnya pengisian kolom pemerintah desa.
+
 
 
 ![gambar4](https://cloud.githubusercontent.com/assets/20592788/17051913/abb5660a-502d-11e6-83c7-b2118c83d313.png)
