@@ -4,7 +4,8 @@
 ## Administrasi > Penduduk > Wilayah Administrasi
 
 
-a) Langkah ketiga penginputan data Wilayah Administrasi, akses link berikut:
+A. Langkah ketiga melakukan penginputan data Wilayah Administrasi, untuk melakukan penginputan harus mengakses link berikut;
+
 
 [http://localhost/OpenSID/index.php/sid_core](http://localhost/OpenSID/index.php/sid_core). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
 
