@@ -23,7 +23,21 @@ Laman ini menguraikan proses penerapan SID (dalam konteks aplikasi OpenSID).
 1. Menyiapkan Peluncuran Layanan SID
 1. Menyiapkan Peluncuran Web Desa
 
-### Daftar Bacaan
+Setiap langkah dijelaskan lebih lanjut di bawah ini.
+
+### Sosialisasi
+### Menyiapkan Perangkat Pendukung
+### Menginstal SID
+### Menyiapkan Aturan Pendukung
+### Menyiapkan SDM Kantor Desa
+### Menyiapkan Data Desa dan Data Penduduk
+### Memasukkan Data Desa dan Data Penduduk
+### Menyiapkan Bahan Web
+### Memasukkan Bahan Web
+### Menyiapkan Peluncuran Layanan SID
+### Menyiapkan Peluncuran Web Desa
+
+## Daftar Bacaan
 
 * [Presentasi SID CRI 22 April 2016](https://drive.google.com/file/d/0B7LNzEl-w45qYzdmQzIyUnFYbkU/view)
 * [Apa dan mengapa SID](https://drive.google.com/…/0BydIHLwFyifSZlBtSFlwaGh5YWc/view), buku oleh Combine Resource Institution, Februari 2012
