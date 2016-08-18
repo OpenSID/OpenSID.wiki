@@ -6,20 +6,25 @@ Dalam konteks OpenSID, yang dimaksud dengan Sistem Informasi Desa adalah proses 
 * Mengelola informasi kantor desa
 * Mendukung fungsi dan tugas kantor desa, termasuk administrasi kependudukan, perencanaan, pelaporan, pengelolaan asset, pengelolaan anggaran, layanan publik, dsbnya
 
-Dengan pengertian ini, jenis aplikasi yang tercakup dalam "Sistem Informasi Desa" suatu desa bisa saja lebih dari satu: misalnya OpenSID untuk pengelolaan data kependudukan, SISKEUDES untuk mengelola keuangan desa, dsbnya.
+Dengan pengertian ini, jenis aplikasi yang tercakup dalam "_Sistem Informasi Desa_" suatu desa bisa saja lebih dari satu: misalnya OpenSID untuk pengelolaan data kependudukan, SISKEUDES untuk mengelola keuangan desa, dsbnya.
 
 ## Peran dan Manfaat SID
 
 Berikut ini dijelaskan secara singkat beberapa manfaat SID.
 
-### Kantor desa lebih efisien
+1. **Kantor desa lebih efisien**<br> Misalnya, dengan memakai OpenSID, kantor desa dapat menyediakan layanan surat keterangan pada warga jauh lebih cepat dibandingkan cara manual. Dengan OpenSID, data penduduk sudah tersimpan dan dapat diisikan secara otomatis pada surat yang bisa dicetak langsung.
 
-### Kantor desa lebih efektif
-### Pemerintah desa lebih transparan
-### Pemerintah desa lebih akuntabel
-### Layanan publik lebih baik
-### Warga mendapat akses lebih baik pada  informasi desa
-### Warga dapat berpartisipasi lebih aktif dalam pengembangan desa
+1. **Kantor desa lebih efektif**<br> Sebagai contoh, karena SID menyimpan data penduduk beserta atribut-atributnya, kantor desa dapat dengan mudah memilah data penduduk secara akurat berdasarkan kriteria yang diinginkan, sehingga bisa mentargetkan suatu program pemerintah secara tepat sasaran. Ini berbeda dengan proses serupa tanpa SID, di mana sering dilakukan penentuan sasaran program secara kira-kira.
+
+1. **Pemerintah desa lebih transparan**<br>
+
+1. **Pemerintah desa lebih akuntabel**<br>
+
+1. **Layanan publik lebih baik**<br>
+
+1. **Warga mendapat akses lebih baik pada informasi desa**<br>
+
+1. **Warga dapat berpartisipasi lebih aktif dalam pengembangan desa**<br>
 
 ### Daftar Bacaan
 
