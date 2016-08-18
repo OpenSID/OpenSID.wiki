@@ -20,7 +20,7 @@ Berikut ini dijelaskan secara singkat beberapa manfaat SID menurut pengertian di
 
 1. **Pemerintah desa lebih akuntabel**<br>Dengan adanya informasi perencanaan, kegiatan pembangunan, penggunaan dana desa dsbnya di dalam SID yang mudah diakses warga, pemerintah desa akan dituntut untuk lebih akuntabel. Kantor desa akan mempunyai kesempatan untuk secara lebih mudah membuat laporan pertanggung-jawaban kegiatan, penggunaan dana desa dsbnya.
 
-1. **Layanan publik lebih baik**<br>
+1. **Layanan publik lebih baik**<br>Seperti disebut di atas, dengan SID kantor desa akan lebih efisien dan lebih efektif dalam melakukan fungsi dan tugas mereka. Karena salah satu tugas utama kantor desa adalah memberi layanan publik, fungsi ini pun akan lebih baik. Contoh sederhana yang diberikan di atas, warga akan bisa memperoleh surat keterangan yang mereka butuhkan lebih cepat dan dengan data yang lebih akurat.
 
 1. **Warga mendapat akses lebih baik pada informasi desa**<br>
 
