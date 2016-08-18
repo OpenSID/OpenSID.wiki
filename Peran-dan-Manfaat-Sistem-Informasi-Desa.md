@@ -14,7 +14,7 @@ Berikut ini dijelaskan secara singkat beberapa manfaat SID menurut pengertian di
 
 1. **Kantor desa lebih efisien**<br> Misalnya, dengan memakai OpenSID, kantor desa dapat menyediakan layanan surat keterangan pada warga jauh lebih cepat dibandingkan cara manual. Dengan OpenSID, data penduduk sudah tersimpan dan dapat diisikan secara otomatis pada surat yang bisa dicetak langsung.
 
-1. **Kantor desa lebih efektif**<br> Sebagai contoh, karena SID menyimpan data penduduk beserta atribut-atributnya, kantor desa dapat dengan mudah memilah data penduduk secara akurat berdasarkan kriteria yang diinginkan, sehingga bisa mentargetkan suatu program pemerintah secara tepat sasaran. Ini berbeda dengan proses serupa tanpa SID, di mana sering dilakukan penentuan sasaran program secara kira-kira.
+1. **Kantor desa lebih efektif**<br> Sebagai contoh, karena SID menyimpan data penduduk beserta atribut-atributnya, kantor desa dapat dengan mudah memilah data penduduk secara akurat berdasarkan kriteria yang diinginkan, sehingga bisa mentargetkan suatu program pemerintah secara tepat sasaran. Ini berbeda dengan proses serupa tanpa SID, di mana sering dilakukan penentuan sasaran program secara kira-kira dan tidak berbasis data.
 
 1. **Pemerintah desa lebih transparan**<br>Dengan SID, pemerintah desa dapat mengelola informasi kegiatan desa dalam bentuk yang mudah disajikan kepada warga dan lebih mudah diakses warga. Misalnya, kantor desa dapat memakai SID untuk mengelola informasi perencanaan pengembangan desa dan menampilkan informasi tersebut pada berbagai media, seperti di web desa, papan pengumuman dsbnya.
 
