@@ -1,14 +1,30 @@
+Laman ini menguraikan proses penerapan SID (dalam konteks aplikasi OpenSID).
+
 ## Persiapan Penerapan SID
 
 1. Bentuk Tim Pengembangan SID, yang beranggotakan petugas kantor desa beserta wakil masyarakat
-2. Siapkan anggaran untuk:
+1. Siapkan anggaran untuk:
     * Perangkat pendukung (PC, laptop, perangkat jaringan, akses internet)
     * Sewa domain dan hosting
     * Pelatihan dan bimbingan staf kantor desa dan petugas operasional SID
     * Pendampingan penerapan SID
 
+## Langkah Penerapan SID
+
+1. Sosialisasi
+1. Menyiapkan Perangkat Pendukung
+1. Menginstal SID
+1. Menyiapkan Aturan Pendukung
+1. Menyiapkan SDM Kantor Desa
+1. Menyiapkan Data Desa dan Data Penduduk
+1. Memasukkan Data Desa dan Data Penduduk
+1. Menyiapkan Bahan Web
+1. Memasukkan Bahan Web
+1. Menyiapkan Peluncuran Layanan SID
+1. Menyiapkan Peluncuran Web Desa
 
 ### Daftar Bacaan
 
 * [Presentasi SID CRI 22 April 2016](https://drive.google.com/file/d/0B7LNzEl-w45qYzdmQzIyUnFYbkU/view)
-* tautan buku dan tulisan terkait
+* [Apa dan mengapa SID](https://drive.google.com/…/0BydIHLwFyifSZlBtSFlwaGh5YWc/view), buku oleh Combine Resource Institution, Februari 2012
+* [Buku Pintar Sistem Administrasi & Informasi Desa](https://drive.google.com/…/0B-zCZdE8wuz0UDJqb29mWDI5UHM/view), buku oleh Australian Community Development and Civil Society Strengthening Scheme (ACCESS) Tahap II, Januari 2014.
