@@ -10,6 +10,17 @@ Dengan pengertian ini, jenis aplikasi yang tercakup dalam "Sistem Informasi Desa
 
 ## Peran dan Manfaat SID
 
+Berikut ini dijelaskan secara singkat beberapa manfaat SID.
+
+### Kantor desa lebih efisien
+
+### Kantor desa lebih efektif
+### Pemerintah desa lebih transparan
+### Pemerintah desa lebih akuntabel
+### Layanan publik lebih baik
+### Warga mendapat akses lebih baik pada  informasi desa
+### Warga dapat berpartisipasi lebih aktif dalam pengembangan desa
+
 ### Daftar Bacaan
 
 * [Presentasi SID CRI 22 April 2016](https://drive.google.com/file/d/0B7LNzEl-w45qYzdmQzIyUnFYbkU/view)
