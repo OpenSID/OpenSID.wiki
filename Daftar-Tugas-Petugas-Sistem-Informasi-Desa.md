@@ -1,6 +1,6 @@
 ## Peran dan Tugas Pengelola SID
 
-Secara umum, peran yang diperlukan untuk pengoperasian SID adalah sebagai berikut. Seorang petugas kantor desa bisa saja merangkap beberapa peran SID, dan sebaliknya suatu peran bisa saja diberikan kepada beberapa petugas, sesuai dengan skala kantor desa dan tugas-tugas mereka.
+Secara umum, peran yang diperlukan untuk pengoperasian SID (dalam konteks aplikasi OpenSID) adalah sebagai berikut. Seorang petugas kantor desa bisa saja merangkap beberapa peran SID, dan sebaliknya suatu peran bisa saja diberikan kepada beberapa petugas, sesuai dengan skala kantor desa dan tugas-tugas mereka.
 
 1. Penanggung-jawab SID
 1. Petugas Teknis SID
@@ -19,8 +19,10 @@ Tugas penanggung-jawab SID antara lain untuk:
 
 ## Petugas Teknis SID
 
+Tugas petugas teknis SID antara lain untuk:
+
 * Melakukan perbaikan jika terjadi error atau kerusakan pada SID.
-* Menginstall rilis terbaru Open SID (jika ada).
+* Menginstall rilis terbaru OpenSID (jika ada).
 * Mengikuti perkembangan SID melalui online dan offline.
 * Meng-onlinekan website desa.
 * Melakukan backup database desa dan folder desa secara rutin.
@@ -28,8 +30,25 @@ Tugas penanggung-jawab SID antara lain untuk:
 
 ## Operator SID
 
+Tugas operator SID antara lain untuk:
+
+* Memberikan pelayanan kepada masyarakat menggunakan SID
+* Mengubah dan menambah artikel terbaru
+* Mengelola komentar.
+* Mencetak laporan data kependudukan.
+* Memasukan bahan artikel.
+* Memasukan bahan untuk menu (menu statis dan dinamis).
+* Mengelola data penduduk dan profil desa.
+* Melakukan backup database desa dan folder desa secara rutin.
+
 ## Petugas Data Entri
 
+Tugas petugas data entri antara lain untuk:
+
+* Melakukan verifikasi data sebelum dientri.
+* Mengentri data penduduk dan desa.
+* Mengedit data yang sudah dientri (jika terjadi kesalahan data)
+* Membantu menyelesaikan data yang sama (double).
 
 ## Daftar Bacaan
 
