@@ -20,11 +20,11 @@ Berikut ini dijelaskan secara singkat beberapa manfaat SID menurut pengertian di
 
 1. **Pemerintah desa lebih akuntabel**<br>Dengan adanya informasi perencanaan, kegiatan pembangunan, penggunaan dana desa dsbnya di dalam SID yang mudah diakses warga, pemerintah desa akan dituntut untuk lebih akuntabel. Kantor desa akan mempunyai kesempatan untuk secara lebih mudah membuat laporan pertanggung-jawaban kegiatan, penggunaan dana desa dsbnya.
 
-1. **Layanan publik lebih baik**<br>Seperti disebut di atas, dengan SID kantor desa akan lebih efisien dan lebih efektif dalam melakukan fungsi dan tugas mereka. Karena salah satu tugas utama kantor desa adalah memberi layanan publik, fungsi ini pun akan lebih baik. Contoh sederhana yang diberikan di atas, warga akan bisa memperoleh surat keterangan yang mereka butuhkan lebih cepat dan dengan data yang lebih akurat.
+1. **Layanan publik lebih baik**<br>Seperti disebut di atas, dengan SID kantor desa akan lebih efisien dan lebih efektif dalam melakukan fungsi dan tugas mereka. Karena salah satu tugas utama kantor desa adalah memberi layanan publik, fungsi ini pun akan lebih baik. Contoh sederhana yang diberikan di atas, warga akan bisa memperoleh surat keterangan yang mereka butuhkan secara lebih cepat dan dengan data yang lebih akurat.
 
 1. **Warga mendapat akses lebih baik pada informasi desa**<br>Dengan SID, informasi kependudukan, perencanaan, asset, anggaran dsbnya akan terrekam secara elektronik. Semua informasi tersebut mempunyai potensi untuk lebih mudah diakses oleh warga. Kantor desa mempunyai kesempatan untuk menyediakan fasilitas bagi warga untuk mengakses informasi desa dengan mudah, misalnya dengan menerbitkan informasi desa di web desa. Karena tahu data itu ada, warga juga mempunyai kesempatan untuk menuntut kantor desa untuk menyediakan akses pada informasi yang mereka butuhkan.
 
-1. **Warga dapat berpartisipasi lebih aktif dalam pengembangan desa**<br>
+1. **Warga dapat berpartisipasi lebih aktif dalam pembangunan desa**<br>Ketersediaan data dan informasi desa yang mudah diakses akan meningkatkan potensi warga untuk berpartisipasi dalam pembangunan desa. Warga akan tahu kegiatan apa yang sedang berjalan dan apa yang direncanakan, sehingga dapat ikut mengawal kegiatan tersebut ataupun memberi usul, saran dan masukan lain terkait pembangunan desa. Lebih dari itu, SID juga mempunyai potensi untuk menyediakan media elektronik untuk menggalang partisipasi warga, seperti forum diskusi atau formulir komentar/usulan elektronik.
 
 ### Daftar Bacaan
 
