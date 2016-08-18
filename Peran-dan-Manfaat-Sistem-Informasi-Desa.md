@@ -6,11 +6,11 @@ Dalam konteks OpenSID, yang dimaksud dengan Sistem Informasi Desa adalah proses 
 * Mengelola informasi kantor desa
 * Mendukung fungsi dan tugas kantor desa, termasuk administrasi kependudukan, perencanaan, pelaporan, pengelolaan asset, pengelolaan anggaran, layanan publik, dsbnya
 
-Dengan pengertian ini, jenis aplikasi yang tercakup dalam "_Sistem Informasi Desa_" suatu desa bisa saja lebih dari satu: misalnya OpenSID untuk pengelolaan data kependudukan, SISKEUDES untuk mengelola keuangan desa, dsbnya.
+Dengan pengertian ini, jenis aplikasi yang tercakup dalam "_Sistem Informasi Desa_" suatu desa bisa saja lebih dari satu: misalnya OpenSID untuk pengelolaan data kependudukan, SISKEUDES untuk mengelola keuangan desa, aplikasi lain untuk mengelola BUMDes, dsbnya.
 
 ## Peran dan Manfaat SID
 
-Berikut ini dijelaskan secara singkat beberapa manfaat SID.
+Berikut ini dijelaskan secara singkat beberapa manfaat SID menurut pengertian di atas (tidak terbatas pada fitur yang ada di OpenSID saja).
 
 1. **Kantor desa lebih efisien**<br> Misalnya, dengan memakai OpenSID, kantor desa dapat menyediakan layanan surat keterangan pada warga jauh lebih cepat dibandingkan cara manual. Dengan OpenSID, data penduduk sudah tersimpan dan dapat diisikan secara otomatis pada surat yang bisa dicetak langsung.
 
