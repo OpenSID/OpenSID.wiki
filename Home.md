@@ -13,7 +13,7 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
 ### Penerapan
-* [Peran dan manfaat sistem informasi desa **](Peran-dan-Manfaat-Sistem-Informasi-Desa)
+* [Peran dan manfaat sistem informasi desa](Peran-dan-Manfaat-Sistem-Informasi-Desa)
 * [Proses penerapan sistem informasi desa **](Proses-Penerapan-Sistem-Informasi-Desa)
 * [Daftar tugas petugas sistem informasi desa **](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
 * [Panduan penggunaan OpenSID](Panduan-Penggunaan-OpenSID)
