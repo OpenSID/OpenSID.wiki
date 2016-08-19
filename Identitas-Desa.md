@@ -14,7 +14,9 @@ Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik SID 
 Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
 
 
-![gambar](https://cloud.githubusercontent.com/assets/20592788/17201312/dd0a71d2-54bf-11e6-854f-f93e4e59b861.png) 
+![go](https://cloud.githubusercontent.com/assets/20592788/17803452/17528486-6629-11e6-8a32-edff816069c0.png)
+
+
 
 
 Didalam tampilan gambar ini, menjelaskan tentang tata cara pengisian kolom Identitas Desa.
