@@ -26,8 +26,28 @@ Laman ini menguraikan proses penerapan SID (dalam konteks aplikasi OpenSID).
 Setiap langkah dijelaskan lebih lanjut di bawah ini.
 
 ### Sosialisasi
+
+1. Peragaan dan loka karya bersama semua staf kantor desa, mencakup:
+    * Keharusan adanya SID
+    * Peran dan manfaat SID
+    * Proses penerapan SID
+    * Pengembangan SDM SID
+1. Pertemuan dan peragaan dengan masyarakat, mencakup:
+    * Apa SID
+    * Mengapa SID perlu
+    * Mengajak masyarakat untuk berpartisipasi
+    * Menjelaskan bagaimana masyarakat dapat berpartisipasi
+
 ### Menyiapkan Perangkat Pendukung
+
 ### Menginstal SID
+
+1. Pengadaan PC, laptop, perangkat jaringan, akses internet
+1. Memasang PC, laptop, perangkat jaringan, akses internet
+1. Mendaftar untuk domain desa.id
+1. Melatih staf kantor desa dalam penggunaan PC, laptop, perangkat jaringan, akses internet
+1. Mendaftar hosting SID online
+
 ### Menyiapkan Aturan Pendukung
 ### Menyiapkan SDM Kantor Desa
 ### Menyiapkan Data Desa dan Data Penduduk
