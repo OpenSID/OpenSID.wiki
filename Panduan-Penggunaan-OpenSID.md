@@ -1,6 +1,6 @@
 # Modul Administrasi
 
-Panduan bagian ini berurusan dengan fitur yang ada di Modul Administrasi. Di instalasi standar, modul Administrasi dapat diakses di [http://localhost/OpenSID/index.php/siteman](http://localhost/OpenSID/index.php/siteman). Atau bisa juga, klik di tautan pada footer Modul Web (http://localhost) seperti tampak di gambar di bawah.
+Panduan bagian ini berurusan dengan fitur yang ada di Modul Administrasi. Di instalasi standar, modul Administrasi dapat diakses di [http://localhost/OpenSID/index.php/siteman](http://localhost/OpenSID/index.php/siteman). Atau bisa juga, klik di tautan pada footer Modul Web ([[http://localhost/OpenSID]]) seperti tampak di gambar di bawah.
 
 [screen shot tautan ke modul administrasi]
 
