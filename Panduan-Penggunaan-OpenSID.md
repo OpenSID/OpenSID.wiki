@@ -18,12 +18,11 @@ Lihat halaman berikut untuk petunjuk:
 
 ## Data Penduduk
 
-Untuk petunjuk pengisian data penduduk secara manual, lihat halaman [[Data-Penduduk]].
+Untuk petunjuk pengisian data penduduk satu-per-satu secara manual, lihat halaman [Administrasi Data Penduduk](Data-Penduduk).
 
-Untuk petunjuk import data penduduk dari file Excel, lihat halaman [[Impor-Data-Penduduk]].
+Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur Import Excel ini umumnya dipakai untuk memasukkan data penduduk awal pada saat mulai menerapkan SID di desa.
 
-
-... dalam penulisan....
+Untuk petunjuk import data penduduk dari file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
 
 # Cetak Surat
 
@@ -61,5 +60,4 @@ Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide)
 # Daftar Bacaan
 
 * [PANDUAN PENGGUNAAN APLIKASI SISTEM INFORMASI DESA (SID) 3.04](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
-* tautan ke berbagai buku dan tulisan terkait
 
