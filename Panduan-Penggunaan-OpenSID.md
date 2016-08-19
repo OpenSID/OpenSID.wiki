@@ -4,6 +4,15 @@ Panduan bagian ini berurusan dengan fitur yang ada di Modul Administrasi. Di ins
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17801803/ce5ffe7a-661e-11e6-9970-e949b9aef287.jpg", width="80%">
 
+Pada tampilan login, isikan username dan password administrator SID. Pada instalasi awal, login administrator adalah sebagai berikut:
+
+* Username: admin
+* Password: sid304
+
+Sebaiknya demi keamanan data SID, password ini segera diganti.
+
+[screen shot login modul administrasi]
+
 # Pengisian Data
 
 Pada waktu menginstall OpenSID, biasanya pengguna mengimpor data awal. Proses mengimpor ini sekaligus membuat tabel-tabel yang diperlukan di database SID.
