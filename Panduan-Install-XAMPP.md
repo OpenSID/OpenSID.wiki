@@ -25,4 +25,7 @@ Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan 
 
 ## Setting XAMPP
 
-... penjelasan bagaimana membuat Apache dan Mysql jalan secara otomatis pada waktu menjalankan XAMPP
+Untuk mempermudah supaya Apache dan Mysql jalan secara otomatis pada waktu menjalankan XAMPP pengaturannya, klik config > centang Apache dan Mysql > Save. Tampak seperti gambar berikut:
+
+ <img src="https://cloud.githubusercontent.com/assets/20512335/17800841/f9ec3bea-6618-11e6-988e-7c4c67d04916.png", width="80%"> 
+
