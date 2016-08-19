@@ -1,3 +1,9 @@
+# Modul Administrasi
+
+Panduan bagian ini berurusan dengan fitur yang ada di Modul Administrasi. Di instalasi standar, modul Administrasi dapat diakses di [http://localhost/OpenSID/index.php/siteman](http://localhost/OpenSID/index.php/siteman). Atau bisa juga, klik di tautan pada footer Modul Web (http://localhost) seperti tampak di gambar di bawah.
+
+[screen shot tautan ke modul administrasi]
+
 # Pengisian Data
 
 Pada waktu menginstall OpenSID, biasanya pengguna mengimpor data awal. Proses mengimpor ini sekaligus membuat tabel-tabel yang diperlukan di database SID.
@@ -6,9 +12,12 @@ Data yang telah diimpor itu perlu diganti dan ditambah dengan data desa sebenarn
 
 Ikuti petunjuk berikut untuk mengisi data ke aplikasi OpenSID.
 
-Semua pengisian data dilakukan pada modul Administrasi. Di instalasi standar, modul Administrasi dapat diakses di [http://localhost/OpenSID/index.php/siteman](http://localhost/OpenSID/index.php/siteman).
+## Memasukkan Data Desa
 
-## Data Desa
+Data desa yang perlu dimasukkan adalah sebagai berikut:
+* Data identitas desa, termasuk nama desa, lokasi, alamat, logo dsbnya
+* Data pemerintah desa, mencakup semua staf kantor desa
+* Data wilayah administrasi desa, termasuk data dusun, RW dan RT.
 
 Lihat halaman berikut untuk petunjuk:
 * Pengisian data [Identitas Desa](Identitas-Desa)
@@ -16,7 +25,7 @@ Lihat halaman berikut untuk petunjuk:
 * Pengisian data [Pemerintah Desa](Pemerintah-Desa)
 * Pengisian data [Wilayah Administrasi](Wilayah-Administrasi)
 
-## Data Penduduk
+## Memasukkan Data Penduduk
 
 Untuk petunjuk pengisian data penduduk satu-per-satu secara manual, lihat halaman [Administrasi Data Penduduk](Data-Penduduk).
 
