@@ -6,7 +6,7 @@ Identitas Desa
 Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik SID Home, kemudian langkah kedua adalah klik Identitas Desa; 
     
 
-![identitas desa](https://cloud.githubusercontent.com/assets/20592788/17802341/5325e9aa-6622-11e6-8c73-45049d3ce581.png)
+
 
 
 Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
