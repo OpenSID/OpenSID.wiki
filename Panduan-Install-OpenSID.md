@@ -43,12 +43,12 @@ Di direktori root di server anda (_htdocs_ kalau memakai XAMPP), disediakan fold
 
 Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
-### 4. Buat database SID
+### 4. Buat Database SID
 
 Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
 
 Catat nama database, nama user and password yang anda pergunakan.
-Untuk membuat database Mysql lihat langkah [Membuat database SID](Membuat database)
+Untuk membuat database Mysql lihat langkah [Membuat Database SID](Membuat database)
 
 ### 5. Siapkan file konfigurasi database
 Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah _buat database SID_ di atas.
