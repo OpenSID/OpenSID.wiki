@@ -19,6 +19,12 @@ Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
 
 
 
+
+
+
+
+
+
 Didalam tampilan gambar ini, menjelaskan tentang tata cara pengisian kolom Identitas Desa.
  
 
