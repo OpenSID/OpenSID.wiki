@@ -11,7 +11,7 @@ Pada tampilan login, isikan username dan password administrator SID. Pada instal
 
 Sebaiknya demi keamanan data SID, password ini segera diganti.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17802150/26c203fe-6621-11e6-803e-ef48729c537b.jpg)", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17802150/26c203fe-6621-11e6-803e-ef48729c537b.jpg", width="80%">
 
 # Pengisian Data
 
