@@ -30,6 +30,18 @@ Berikut tampilan gambar proses import data setelah anda klik "Import":
 
 <img src="https://cloud.githubusercontent.com/assets/20571259/17046538/17915400-5007-11e6-9e6e-e6e08a84a495.png", width="80%">
 
+## Ketentuan Data
+
+File Excel yang dipergunakan untuk mengimpor data penduduk perlu mengikuti ketentuan berikut:
+
+* Boleh menggunakan tanda ' (petik satu) dalam penggunaan nama, 
+* Kolom Nama, Dusun, RW, RT dan NIK harus diisi. Tanda '-' bisa dipakai di mana RW atau RT tidak diketahui atau tidak ada, 
+* NIK dan Nomor KK harus didahului dengan tanda ' (petik satu) agar menjadi text pada cell Excel bukan bilangan (yang dibulatkan), 
+* NIK harus bilangan dengan 16 angka atau 0 untuk menunjukkan belum ada NIK, 
+* Data (Jenis Kelamin, Agama, Pendidikan, Pekerjaan, Status Perkawinan, Status Hubungan dalam Keluarga, Kewarganegaraan, Golongan darah, Jamkesmas, raskin, klasifikasi sosial ekonomi) terwakili dengan Kode Nomor. Misal : laki-laki terwakili dengan nomor 1 dan perempuan dengan nomor 2.
+
+Rilis OpenSID menyediakan contoh file Excel yang dapat dipergunakan untuk memasukkan data penduduk yang akan diimpor. File ini, di folder _assets/import/FormatImportExcel.xls_, menyediakan fitur yang memudahkan pemasukkan data.
+
 ## Perhatian
 
 Bila data yang diimport akan ditambahkan (yaitu data yang ada tidak dihapus dulu), maka ketentuan berikut berlaku:
