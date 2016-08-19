@@ -1,6 +1,6 @@
 Berikut ini petunjuk pengisian data penduduk secara manual.
 
-## Administrasi > Penduduk > Keluarga
+## Pengisian Data Keluarga
 
 Petunjuk penngisian data keluarga. Langkah-langkahnya sebagai berikut:
 
