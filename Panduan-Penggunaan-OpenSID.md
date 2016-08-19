@@ -40,7 +40,7 @@ Untuk petunjuk pengisian data penduduk satu-per-satu secara manual, lihat halama
 
 Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur Import Excel ini umumnya dipakai untuk memasukkan data penduduk awal pada saat mulai menerapkan SID di desa.
 
-Untuk petunjuk import data penduduk dari file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
+Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
 
 # Cetak Surat
 
