@@ -1,10 +1,9 @@
 Berikut ini petunjuk pengisian data desa.
 
-## Administrasi > SID Home > Identitas Desa
+Identitas Desa
 
-I.I. Identitas Desa;
      
-A). Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan adalah membuka link tentang SID agar dalam pengisian identitas desa bisa diisi sesuai dengan laman kolom.  
+Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan adalah membuka link tentang SID agar dalam pengisian identitas desa bisa diisi sesuai dengan laman kolom.  
     
 
 
