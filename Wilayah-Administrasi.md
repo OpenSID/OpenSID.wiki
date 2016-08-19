@@ -28,7 +28,7 @@ setelah anda klik akan muncul tampilan seperti di bawah ini;
 Kemudian isi data berdasarkan kolom dengan benar dan klik "simpan" seperti gambar di bawah ini:
 
 
-![mmm](https://cloud.githubusercontent.com/assets/20694977/17207839/ec2da0fc-54e8-11e6-9353-d9ccba83c225.png
+![mmm](https://cloud.githubusercontent.com/assets/20694977/17207839/ec2da0fc-54e8-11e6-9353-d9ccba83c225.png)
 
 ## Mengisi Data RW
 
