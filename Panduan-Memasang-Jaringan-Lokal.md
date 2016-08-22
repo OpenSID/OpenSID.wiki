@@ -1,4 +1,4 @@
-Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID melalui jaringan lokal. Berikut ini langkah-langkah untuk memasang jaringan lokal untuk mengakses server SID:
+Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID melalui jaringan lokal. Berikut ini langkah-langkah untuk mengakses server SID melalui jaringan lokal:
 
 1. Siapkan server SID
 1. Siapkan router
@@ -9,7 +9,7 @@ Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan
 
 Masing-masing langkah dijelaskan di bawah.
 
-## Siapkan server SID
+## 1. Siapkan server SID
 
 Server SID adalah komputer yang menyimpan master database untuk aplikasi SID. OpenSID terinstal di komputer ini, dan komputer ini juga menyimpan master folder _desa_ yang berisi semua file ubahan desa.
 
@@ -19,7 +19,7 @@ Spesifikasi yang memadai untuk server SID yang akan diakses oleh sekitar lima pe
 
 [spesifikasi komputer yang akan dipergunakan sebagai server SID]
 
-## Siapkan router
+## 2. Siapkan router
 
 Cara yang relatif mudah untuk memasang jaringan lokal adalah dengan mempergunakan router wifi. Router wifi dapat dipergunakan untuk membuat jaringan lokal walaupun tidak ada sambungan ke internet.
 
@@ -31,7 +31,7 @@ Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server dan kom
 
 Untuk koneksi yang tercepat, sebaiknya server SID disambung ke router mempergunakan kabel, dan bukan wifi.
 
-## Beri server SID IP address statis
+## 3. Beri server SID IP address statis
 
 Setiap komputer yang tersambung pada router diberi IP address oleh router. Biasanya komputer yang login ke router akan diberi IP address dinamis, yang berubah setiap kali login. Supaya tidak berubah-ubah, server SID perlu diberi IP address yang statis, yaitu sama terus.
 
@@ -39,9 +39,9 @@ Ikuti petunjuk router untuk memberi server SID IP address yang statis, misalnya:
 
 `192.168.1.5`
 
-## Buat nama server SID di XAMPP
+## 4. Buat nama server SID di XAMPP
 
-## Buat akses dari browser di server SID
+## 5. Buat akses dari browser di server SID
 
 Di server SID, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
@@ -62,7 +62,7 @@ Setelah file _hosts_ di-save, server SID dapat di akses melalui server, dengan m
 
 `http://opensid.server`
 
-## Buat koneksi dari komputer lain
+## 6. Buat koneksi dari komputer lain
 
 Sambungkan komputer yang akan koneksi ke server SID ke jaringan yang sama dengan server SID (misalnya ke router wifi yang sama).
 
