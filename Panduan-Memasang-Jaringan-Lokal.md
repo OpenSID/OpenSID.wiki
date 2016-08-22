@@ -1,4 +1,10 @@
-Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID di jaringan lokal.
+Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID di jaringan lokal. Berikut ini langkah-langkah untuk memasang jaringan lokal untuk mengakses server SID:
+
+* Siapkan server SID
+* Siapkan router
+* Buat nama server di XAMPP
+* Buat akses dari browser di server SID
+* Buat koneksi dari komputer lain
 
 ## Siapkan server SID
 
@@ -22,9 +28,9 @@ Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server dan kom
 
 ## Buat nama server SID di XAMPP
 
-## Akses dari browser di server SID
+## Buat akses dari browser di server SID
 
-Tambahkan alamat server SID di file _hosts_. File ini ada di:
+Di server SID, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
 * Windows 10: C:\Windows\System32\Drivers\etc
 
@@ -43,7 +49,7 @@ Setelah file _hosts_ di-save, server SID dapat di akses melalui server, dengan m
 
 `http://opensid.server`
 
-## Koneksi dari komputer lain
+## Buat koneksi dari komputer lain
 
 Sambungkan komputer yang akan koneksi ke server SID ke jaringan yang sama dengan server SID (misalnya ke router wifi yang sama).
 
