@@ -39,6 +39,12 @@ Ikuti petunjuk router untuk memberi server SID IP address yang statis, misalnya:
 
 `192.168.1.5`
 
+Untuk meyakinkan IP address yang diberikan pada server SID, jalankan _Command Prompt_ di server SID, dan ketikkan:
+
+`ipconfig`.
+
+IP address tampak di baris _IPv4 Address_.
+
 ## 4. Buat nama server SID di XAMPP
 
 Untuk bisa mengakses aplikasi SID dengan nama yang mudah di-ingat, perlu mengubah setting _apache_ untuk memberi nama pada aplikasi SID di XAMPP. 
