@@ -91,7 +91,7 @@ Yakinkan bisa koneksi ke server SID, dengan:
 * di Windows, membuka _Command Prompt_
 * di Linux, membuka _Terminal_
 
-dan coba mengakses IP server SID, dengan command berikut, memakai IP address untuk server SID (lihat langkah 3 di atas):
+dan coba mengakses server SID, dengan command berikut, memakai IP address untuk server SID (lihat langkah 3 di atas):
 
 `ping 192.168.1.5`
 
