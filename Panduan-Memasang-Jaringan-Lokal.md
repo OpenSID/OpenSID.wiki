@@ -27,7 +27,7 @@ Spesifikasi perangkat router wifi yang memadai untuk jaringan lokal di kantor ke
 
 [spesifikasi router wifi dari telkom]
 
-Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server dan komputer lain ke router tersebut. 
+Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server SID dan komputer lain ke router tersebut. 
 
 Untuk koneksi yang tercepat, sebaiknya server SID disambung ke router mempergunakan kabel, dan bukan wifi.
 
