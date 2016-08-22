@@ -41,6 +41,18 @@ Ikuti petunjuk router untuk memberi server SID IP address yang statis, misalnya:
 
 ## 4. Buat nama server SID di XAMPP
 
+Untuk bisa mengakses aplikasi SID dengan nama yang mudah di-ingat, perlu mengubah setting _apache_ untuk memberi nama pada aplikasi SID di XAMPP. 
+
+Edit file `httpd-vhosts.conf`, yang biasanya ada di `C:\xampp\apache\conf\extra\httpd-vhosts.conf`. Tambahkan baris-baris seperti di bawah ini pada bagian akhir file tersebut. Ganti _DocumentRoot_ sesuai dengan lokasi instalasi OpenSID anda, dan ganti _ServerName_ sesuai dengan nama yang diinginkan.
+
+```
+<VirtualHost *:80>
+    DocumentRoot "C:/xampp/htdocs/OpenSID"
+    ServerName opensid.server
+</VirtualHost>
+```
+Setelah file `httpd-vhosts.conf` diubah, restart _apache_ melalui control panel XAMPP.
+
 ## 5. Buat akses dari browser di server SID
 
 Di server SID, tambahkan alamat server SID di file _hosts_. File ini ada di:
