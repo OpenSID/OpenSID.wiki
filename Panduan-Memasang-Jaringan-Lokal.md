@@ -8,11 +8,11 @@ Yakinkan bisa koneksi ke server SID, dengan:
 * di Windows, membuka _Command Prompt_
 * di Linux, membuka _Terminal_
 
-dan coba menyambung ke IP server SID, dengan command:
+dan coba mengakses IP server SID, dengan command:
 
 `ping 192.168.1.5`
 
-Apabila tidak bisa menyambung ke server SID, hambatan koneksi perlu diselesaikan dulu.
+Apabila tidak bisa menyambung ke server SID, hambatan koneksi perlu diselesaikan dulu. Misalnya, lihat setting firewall dan setting router untuk mengizinkan akses ke komputer lain dalam jaringan.
 
 Kalau yakin ada koneksi, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
