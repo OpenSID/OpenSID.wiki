@@ -1,4 +1,6 @@
-Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID melalui jaringan lokal. Berikut ini langkah-langkah untuk mengakses server SID melalui jaringan lokal:
+Dengan memasang jaringan lokal di kantor desa, komputer yang berfungsi sebagai server SID dapat diakses oleh beberapa PC/laptop lainnya, sehingga pelayanan administrasi kantor desa mempergunakan SID bisa lebih efisien. Akses ke server SID melalui jaringan lokal tidak membutuhkan sambungan ke internet.
+
+Berikut ini langkah-langkah untuk mengakses server SID melalui jaringan lokal:
 
 1. Siapkan server SID
 1. Siapkan router
