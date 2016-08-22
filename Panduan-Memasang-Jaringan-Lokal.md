@@ -57,9 +57,9 @@ Setelah file `httpd-vhosts.conf` diubah, restart _apache_ melalui control panel 
 
 Di server SID, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
-* Windows 10: C:\Windows\System32\Drivers\etc
+* Windows 7, 10: <br> `C:\Windows\System32\Drivers\etc`
 
-Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut:
+Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut. Pakai IP address untuk server SID sebagai yang telah ditentukan di langkah 3 di atas:
 
 ```
 ##
@@ -83,7 +83,7 @@ Yakinkan bisa koneksi ke server SID, dengan:
 * di Windows, membuka _Command Prompt_
 * di Linux, membuka _Terminal_
 
-dan coba mengakses IP server SID, dengan command:
+dan coba mengakses IP server SID, dengan command berikut, memakai IP address untuk server SID (lihat langkah 3 di atas):
 
 `ping 192.168.1.5`
 
@@ -91,9 +91,9 @@ Apabila tidak bisa menyambung ke server SID, hambatan koneksi perlu diselesaikan
 
 Kalau yakin ada koneksi, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
-* Windows 10: C:\Windows\System32\Drivers\etc
+* Windows 7, 10: <br>`C:\Windows\System32\Drivers\etc`
 
-Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut:
+Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut. Pakai IP address untuk server SID sebagai yang telah ditentukan di langkah 3 di atas:
 
 ```
 ##
