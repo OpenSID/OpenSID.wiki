@@ -2,7 +2,7 @@ Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan
 
 1. Siapkan server SID
 1. Siapkan router
-1. Beri server SID IP address statis
+1. Beri IP address statis untuk server SID 
 1. Buat nama server di XAMPP
 1. Buat akses dari browser di server SID
 1. Buat koneksi dari komputer lain
@@ -31,11 +31,11 @@ Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server SID dan
 
 Untuk koneksi yang tercepat, sebaiknya server SID disambung ke router mempergunakan kabel, dan bukan wifi.
 
-## 3. Beri server SID IP address statis
+## 3. Beri IP address statis untuk server SID 
 
 Setiap komputer yang tersambung pada router diberi IP address oleh router. Biasanya komputer yang login ke router akan diberi IP address dinamis, yang berubah setiap kali login. Supaya tidak berubah-ubah, server SID perlu diberi IP address yang statis, yaitu sama terus.
 
-Ikuti petunjuk router untuk memberi server SID IP address yang statis, misalnya:
+Ikuti petunjuk router untuk memberi IP address statis pada server SID , misalnya:
 
 `192.168.1.5`
 
