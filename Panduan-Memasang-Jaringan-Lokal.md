@@ -21,7 +21,7 @@ Spesifikasi yang memadai untuk server SID yang akan diakses oleh sekitar lima pe
 
 ## 2. Siapkan router
 
-Cara yang relatif mudah untuk memasang jaringan lokal adalah dengan mempergunakan router/modem wifi. Router wifi dapat dipergunakan untuk membuat jaringan lokal walaupun tidak ada sambungan ke internet.
+Cara yang relatif mudah untuk memasang jaringan lokal adalah dengan mempergunakan router/modem wifi. Router wifi dapat dipergunakan untuk membuat jaringan lokal nir-kabel walaupun tidak ada sambungan ke internet.
 
 Spesifikasi perangkat router wifi yang memadai untuk jaringan lokal di kantor kecil (jarak komputer terjauh yang akan mengakses server SID kurang dari 100m) adalah sebagai berikut:
 
