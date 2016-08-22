@@ -24,7 +24,17 @@ Spesifikasi perangkat router wifi yang memadai untuk jaringan lokal di kantor ke
 
 [spesifikasi router wifi dari telkom]
 
-Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server dan komputer lain ke router tersebut. Untuk koneksi yang tercepat, sebaiknya server SID disambung ke router mempergunakan kabel, dan bukan wifi.
+Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server dan komputer lain ke router tersebut. 
+
+Untuk koneksi yang tercepat, sebaiknya server SID disambung ke router mempergunakan kabel, dan bukan wifi.
+
+## Beri server SID, IP address statis
+
+Setiap komputer yang tersambung pada router diberi IP address oleh router. Biasanya komputer yang login ke router akan diberi IP address dinamis, yang berubah setiap kali login. Supaya tidak berubah-ubah, server SID perlu diberi IP address yang statis, yaitu sama terus.
+
+Ikuti petunjuk router untuk memberi server SID IP address yang statis, misalnya:
+
+`192.168.1.5`
 
 ## Buat nama server SID di XAMPP
 
