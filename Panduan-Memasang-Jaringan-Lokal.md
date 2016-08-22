@@ -78,7 +78,7 @@ Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP address server 
 192.168.1.5         opensid.server
 ```
 
-Setelah file _hosts_ di-save, server SID dapat di akses dengan nama baru tersebut, dengan memasukkan alamat server SID di browser sebagai berikut:
+Setelah file _hosts_ di-save, server SID dapat di akses dengan nama baru tersebut, dengan memasukkan alamat server SID di web browser (misalnya Chrome, Firefox, dsbnya) sebagai berikut:
 
 `http://opensid.server`
 
@@ -114,6 +114,6 @@ Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID deng
 192.168.1.5         opensid.server
 ```
 
-Setelah file _hosts_ di-save, server SID dapat di akses melalui jaringan lokal, dengan memasukkan alamat server SID di browser sebagai berikut:
+Setelah file _hosts_ di-save, server SID dapat di akses melalui jaringan lokal, dengan memasukkan alamat server SID di web browser (misalnya Chrome, Firefox, dsbnya) sebagai berikut:
 
 `http://opensid.server`
