@@ -53,7 +53,7 @@ Edit file `httpd-vhosts.conf`, yang biasanya ada di `C:\xampp\apache\conf\extra\
 
 ```
 <VirtualHost *:80>
-    DocumentRoot "C:/xampp/htdocs/OpenSID"
+    DocumentRoot "C:\xampp\htdocs\OpenSID"
     ServerName opensid.server
 </VirtualHost>
 ```
