@@ -1,3 +1,47 @@
+Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID di jaringan lokal.
+
+## Siapkan server SID
+
+Server SID adalah komputer yang menyimpan master database untuk aplikasi SID. OpenSID terinstal di komputer ini, dan komputer ini juga menyimpan master folder _desa_ yang berisi semua file ubahan desa.
+
+Komputer lain yang akan mengakses server SID adalah komputer biasa yang tidak perlu menginstal OpenSID. Akses ke server SID akan memakai browser biasa di komputer tersebut.
+
+Spesifikasi yang memadai untuk server SID yang akan diakses oleh sekitar lima pengguna adalah sebagai berikut:
+
+[spesifikasi komputer yang akan dipergunakan sebagai server SID]
+
+## Siapkan router
+
+Cara yang relatif mudah untuk memasang jaringan lokal adalah dengan mempergunakan router wifi. Router wifi dapat dipergunakan untuk membuat jaringan lokal walaupun tidak ada sambungan ke internet.
+
+Spesifikasi perangkat router wifi yang memadai untuk jaringan lokal di kantor kecil (jarak komputer terjauh yang akan mengakses server SID kurang dari 100m) adalah sebagai berikut:
+
+[spesifikasi router wifi dari telkom]
+
+Ikuti petunjuk router untuk menginstalnya dan untuk menghubungkan server dan komputer lain ke router tersebut. Untuk koneksi yang tercepat, sebaiknya server SID disambung ke router mempergunakan kabel, dan bukan wifi.
+
+## Buat nama server SID di XAMPP
+
+## Akses dari browser di server SID
+
+Tambahkan alamat server SID di file _hosts_. File ini ada di:
+
+* Windows 10: C:\Windows\System32\Drivers\etc
+
+Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut:
+
+```
+##
+# Host Database
+# localhost is used to configure the loopback interface
+##
+#...
+192.168.1.5         opensid.server
+```
+
+Setelah file _hosts_ di-save, server SID dapat di akses melalui server, dengan memasukkan alamat server SID di browser sebagai berikut:
+
+`http://opensid.server`
 
 ## Koneksi dari komputer lain
 
