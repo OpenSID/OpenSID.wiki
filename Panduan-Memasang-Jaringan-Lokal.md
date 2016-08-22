@@ -59,6 +59,8 @@ Di server SID, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
 * Windows 7, 10: <br> `C:\Windows\System32\Drivers\etc`
 
+**Perhatian**: di Windows, file _hosts_ tidak bisa diubah langsung di folder `C:\Windows\System32\Drivers\etc`. Copy file _hosts_ dan salin dulu ke folder lain yang bisa di-edit pengguna, misalnya folder _Downloads_. Edit file _hosts_ di situ dan sesudah di ubah, copy/paste kembali ke folder `C:\Windows\System32\Drivers\etc`.
+
 Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut. Pakai IP address untuk server SID sebagai yang telah ditentukan di langkah 3 di atas:
 
 ```
@@ -92,6 +94,8 @@ Apabila tidak bisa menyambung ke server SID, hambatan koneksi perlu diselesaikan
 Kalau yakin ada koneksi, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
 * Windows 7, 10: <br>`C:\Windows\System32\Drivers\etc`
+
+**Perhatian**: di Windows, file _hosts_ tidak bisa diubah langsung di folder `C:\Windows\System32\Drivers\etc`. Copy file _hosts_ dan salin dulu ke folder lain yang bisa di-edit pengguna, misalnya folder _Downloads_. Edit file _hosts_ di situ dan sesudah di ubah, copy/paste kembali ke folder `C:\Windows\System32\Drivers\etc`.
 
 Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID dengan nama server, mengikuti contoh sebagai berikut. Pakai IP address untuk server SID sebagai yang telah ditentukan di langkah 3 di atas:
 
