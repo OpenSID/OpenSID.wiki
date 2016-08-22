@@ -1,4 +1,4 @@
-Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID di jaringan lokal. Berikut ini langkah-langkah untuk memasang jaringan lokal untuk mengakses server SID:
+Panduan ini untuk mengakses aplikasi SID yang di-install pada komputer yang akan dipergunakan sebagai server SID melalui jaringan lokal. Berikut ini langkah-langkah untuk memasang jaringan lokal untuk mengakses server SID:
 
 1. Siapkan server SID
 1. Siapkan router
