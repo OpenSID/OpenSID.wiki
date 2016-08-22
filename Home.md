@@ -9,6 +9,7 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 
 * [Panduan install OpenSID](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-OpenSID)
 * [Panduan update OpenSID](Panduan-Update-OpenSID)
+* [Panduan memasang jaringan lokal](Panduan-Memasang-Jaringan-Lokal)
 * [Panduan menginstall OpenSID di hosting web **](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
