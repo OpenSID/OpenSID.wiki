@@ -58,6 +58,11 @@ Edit file `httpd-vhosts.conf`, yang biasanya ada di `C:\xampp\apache\conf\extra\
     DocumentRoot "C:\xampp\htdocs\OpenSID"
     ServerName opensid.server
 </VirtualHost>
+```
+
+Apabila server SID juga dipakai untuk aplikasi web lain, tambahkan pula baris berikut, untuk memungkinkan akses ke aplikasi lain memakai alamat web lokal biasa, yaitu `http://localhost`.
+
+```
 <VirtualHost *:80>
     DocumentRoot "C:\xampp\htdocs"
     ServerName localhost
