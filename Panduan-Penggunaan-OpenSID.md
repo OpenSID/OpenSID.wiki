@@ -53,6 +53,8 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 * Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
 * Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export) 
 
+Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
+
 # Administrasi Web
 
 ## Unsur Tampilan Web
