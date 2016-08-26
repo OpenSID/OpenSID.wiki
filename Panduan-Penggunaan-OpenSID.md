@@ -13,6 +13,10 @@ Sebaiknya demi keamanan data SID, password ini segera diganti.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17802150/26c203fe-6621-11e6-803e-ef48729c537b.jpg", width="80%">
 
+# Pengaturan Pengguna
+
+Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengaturan pengguna](Tanya-Jawab-Pengaturan-Pengguna).
+
 # Pengisian Data
 
 Pada waktu menginstall OpenSID, biasanya pengguna mengimpor data awal. Proses mengimpor ini sekaligus membuat tabel-tabel yang diperlukan di database SID.
