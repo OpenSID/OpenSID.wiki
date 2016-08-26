@@ -17,3 +17,7 @@ Ada dua cara mencetak surat:
 
 * melalui tombol _Cetak_
 * melalui tombol _Export Doc_
+
+## Tanya Jawab Cetak Surat
+
+Tanya jawab cetak surat ada di laman [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
