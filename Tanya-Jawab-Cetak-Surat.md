@@ -7,3 +7,9 @@ Misalnya, ukuran kertas surat keterangan desa umumnya F4 (216mm x 330mm). Di Win
 Untuk membuat ukuran Folio itu sebagai default, pada Windows 10 lakukan di Control Panel. Pilih _Devices and Printers_ dan klik printer yang akan dipakai. Pada klik-kanan, pilih _Printing preferences_ dan klik tombol _Advanced_. Di isian _Paper size_ ganti pilihan menjadi Folio dan klik OK. Sesudah itu, ukuran kertas default untuk printer itu akan tampil sebagai Folio.
 
 [screen shot Windows 10 advanced printer settings]
+
+### T: Pada waktu mencetak surat, bagaimana menghilangkan tulisan nama file di footer dan header?
+
+**J:** Ini terjadi saat mencetak memakai fitur Cetak Surat. Tulisan di footer dan header itu adalah setting default pada print dialog untuk sistem operasi (Windows, Linux, dsbnya) dan printer yang anda pakai. Untuk menghilangkan tulisan di footer dan header itu, di print dialog di bagian _Options_, pilihan _Headers and footers_ jangan dicentang. 
+
+[screen shot Windows 10 print dialog]
