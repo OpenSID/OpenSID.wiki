@@ -10,6 +10,6 @@ Untuk membuat ukuran Folio itu sebagai default, pada Windows 10 lakukan di Contr
 
 ### T: Pada waktu mencetak surat, bagaimana menghilangkan tulisan nama file di footer dan header?
 
-**J:** Ini terjadi saat mencetak memakai fitur Cetak Surat. Tulisan di footer dan header itu adalah setting default pada print dialog untuk sistem operasi (Windows, Linux, dsbnya) dan printer yang anda pakai. Untuk menghilangkan tulisan di footer dan header itu, di print dialog di bagian _Options_, pilihan _Headers and footers_ jangan dicentang. 
+**J:** Ini terjadi saat mencetak memakai fitur Cetak Surat. Tulisan di footer dan header itu adalah setting default pada print dialog untuk sistem operasi (Windows, Linux, dsbnya) dan printer yang anda pakai untuk mencetak halaman web. Untuk menghilangkan tulisan di footer dan header itu, di print dialog di bagian _Options_, pilihan _Headers and footers_ jangan dicentang. 
 
 [screen shot Windows 10 print dialog]
