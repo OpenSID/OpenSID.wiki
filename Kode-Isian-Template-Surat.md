@@ -30,21 +30,25 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 
 | Kode isian | Keterangan |
 |------------|------------|
+| [agama] | Agama penduduk |
 | [alamat] | Alamat penduduk termasuk RW, RT dan dusunnya |
+| [gol_darah] | Golongan darah penduduk |
+| [hubungan] | Status hubungan penduduk dalam keluarga |
+| [kepala_kk] | Nama kepala keluarga penduduk |
+| [nama] | Nama penduduk |
 | [nama_ayah] | Nama ayah penduduk |
 | [nama_ibu] | Nama ibu penduduk |
-| [nama] | Nama penduduk |
-| [agama] | Agama penduduk |
-| [sex] | Jenis kelamin penduduk |
-| [gol_darah] | Golongan darah penduduk |
-| [status] | Status kawin penduduk |
+| [no_kk] | Nomor Kartu Keluarga penduduk |
+| [no_ktp] | Nomor KTP penduduk |
 | [pendidikan | Pendidikan penduduk dalam KK |
 | [pekerjaan] | Pekerjaan penduduk |
-| [warga_negara] | Kewarganegaraan penduduk |
-| [no_ktp] | Nomor KTP penduduk |
-| [usia] | Usia penduduk sekarang |
-| [no_kk] | Nomor Kartu Keluarga penduduk |
+| [sex] | Jenis kelamin penduduk |
+| [status] | Status kawin penduduk |
 | [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
+| [tempatlahir] | Tempat lahir penduduk |
+| [tanggallahir] | Tanggal lahir penduduk |
+| [usia] | Usia penduduk sekarang |
+| [warga_negara] | Kewarganegaraan penduduk |
 
 ### Data Input Surat
 
