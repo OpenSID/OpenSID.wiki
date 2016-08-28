@@ -42,7 +42,7 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [nama_ibu] | Nama ibu penduduk |
 | [no_kk] | Nomor Kartu Keluarga penduduk |
 | [no_ktp] | Nomor KTP penduduk |
-| [pendidikan | Pendidikan penduduk dalam KK |
+| [pendidikan] | Pendidikan penduduk dalam KK |
 | [pekerjaan] | Pekerjaan penduduk |
 | [sex] | Jenis kelamin penduduk |
 | [status] | Status kawin penduduk |
