@@ -32,8 +32,10 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 |------------|------------|
 | [agama] | Agama penduduk |
 | [alamat] | Alamat penduduk termasuk RW, RT dan dusunnya |
+| [ayah_nik] | NIK ayah penduduk |
 | [gol_darah] | Golongan darah penduduk |
 | [hubungan] | Status hubungan penduduk dalam keluarga |
+| [ibu_nik] | NIK ibu penduduk |
 | [kepala_kk] | Nama kepala keluarga penduduk |
 | [nama] | Nama penduduk |
 | [nama_ayah] | Nama ayah penduduk |
