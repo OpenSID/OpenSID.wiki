@@ -4,10 +4,10 @@ Berikut ini terdaftar semua kode isian yang dapat dipergunakan di template surat
 
 | Kode isian | Keterangan |
 |------------|------------|
-| [kode_surat] | Kode surat seperti tertulis di tabel _Master Surat_ |
 | [judul_surat] | Judul surat seperti tertulis di tabel _Master Surat_ |
-| [tgl_surat] | Tanggal surat, yaitu tanggal surat di-download |
+| [kode_surat] | Kode surat seperti tertulis di tabel _Master Surat_ |
 | [tahun] | Tahun surat di-download |
+| [tgl_surat] | Tanggal surat, yaitu tanggal surat di-download |
 
 ### Data Konfigurasi Desa
 
@@ -15,14 +15,14 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 
 | Kode isian | Keterangan |
 |------------|------------|
+| [alamat_desa] | Alamat kantor desa beserta kode pos |
 | [kode_desa] | Kode desa |
+| [kode_pos] | Kode pos desa |
+| [nama_desa] | Nama desa |
 | [nama_kabupaten] | Nama kabupaten |
 | [nama_kecamatan] | Nama kecamatan |
 | [nama_kepala_camat] | Nama Kepala Kecamatan |
 | [nip_kepala_camat] | NIP Kepala Kecamatan |
-| [nama_desa] | Nama desa |
-| [kode_pos] | Kode pos desa |
-| [alamat_desa] | Alamat kantor desa beserta kode pos |
 
 ### Data Penduduk
 
@@ -58,13 +58,13 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 
 | Kode isian | Keterangan |
 |------------|------------|
-| [nomor_surat] | Nomor surat |
-| [mulai_berlaku] | Tanggal surat mulai berlaku |
-| [tgl_akhir] | Tanggal keberlakuan surat berakhir |
 | [jabatan] | Jabatan staf desa yang menandatangani surat |
-| [nama_pamong] | Nama staf desa yang menandatangani surat |
-| [keterangan] | Data isian Keterangan |
 | [keperluan] | Data isian Keperluan |
+| [keterangan] | Data isian Keterangan |
+| [mulai_berlaku] | Tanggal surat mulai berlaku |
+| [nama_pamong] | Nama staf desa yang menandatangani surat |
+| [nomor_surat] | Nomor surat |
+| [tgl_akhir] | Tanggal keberlakuan surat berakhir |
 
 Selain kode isian umum di atas, juga disediakan kode isian khusus untuk setiap jenis surat. Kode isian ini dijelaskan di [[Kode-Isian-Form-Surat]].
 
