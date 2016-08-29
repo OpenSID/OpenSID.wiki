@@ -5,7 +5,7 @@ OpenSID adalah Sistem Informasi Desa (SID) CRI 3.04 yang disesuaikan supaya terb
 
 Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab OpenSID vs SID-CRI](Tanya-Jawab-OpenSID-vs-SID-CRI).
 
-Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID](Petunjuk-Memakai-Panduan_OpenSID).
+Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID](Petunjuk-Memakai-Panduan-OpenSID).
 
 ### Install dan Update
 
