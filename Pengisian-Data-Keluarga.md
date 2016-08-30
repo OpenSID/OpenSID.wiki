@@ -14,7 +14,7 @@ Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarg
 
 Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan data kepala keluarga itu.
 
-[screen shot pengisian data kepala keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18087758/4d7bef52-6ee9-11e6-9261-02824d5eb157.jpg", width="80%">
 
 ### Tambah Keluarga Dari Penduduk Lepas
 
@@ -22,7 +22,7 @@ Keluarga baru dapat juga ditambah dengan membuat seorang penduduk lepas menjadi 
 
 Klik tombol _Tambah Data_. Di dialog yang muncul, pilih penduduk lepas yang akan dijadikan kepala keluarga baru. Kemudian isi Nomor KK dan klik _Simpan_.
 
-[screen shot tambah keluarga dari penduduk lepas]
+<img src="https://cloud.githubusercontent.com/assets/249563/18087760/4d80eb24-6ee9-11e6-9074-aea539bb67ff.jpg", width="80%">
 
 ### Tambah Anggota Keluarga
 
@@ -33,7 +33,7 @@ Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut.
 * Agama
 * Golongan Darah
 
-[screen shot tombol tambah anggota keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18087759/4d7f49cc-6ee9-11e6-8c91-2e825bb0590c.jpg", width="80%">
 
 ### Pindah Keluarga Ke Wilayah Lain Dalam Desa
 
