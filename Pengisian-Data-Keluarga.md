@@ -28,6 +28,14 @@ Klik tombol _Tambah Data_. Di dialog yang muncul, pilih penduduk lepas yang akan
 
 ### Tambah Anggota Keluarga
 
+Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut. Isi biodata anggota keluarga baru itu. Data yang harus diisi adalah:
+
+* Nama
+* NIK
+* Agama
+* Golongan Darah
+
+[screen shot tombol tambah anggota keluarga]
 
 ### Pindah Keluarga Ke Wilayah Lain Dalam Desa
 
