@@ -49,6 +49,10 @@ Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat keluarga baru 
 
 ### Hapus Keluarga
 
+Untuk menghapus keluarga, klik tombol seperti terlihat di gambar berikut. Akan tampil dialog untuk meminta konfirmasi. Klik _Ya_ untuk menghapus keluarga itu. Biodata kepala keluarga maupun anggota keluarga tidak dihapus. Bekas kepala keluarga dan anggota keluarga akan menjadi penduduk lepas.
+
+[screen shot hapus keluarga]
+
 ### Tampilkan Daftar Anggota Keluarga
 
 
