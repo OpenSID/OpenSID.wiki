@@ -47,6 +47,17 @@ Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat keluarga baru 
 
 ### Mengubah Status Keikutsertaan Keluarga Dalam Program
 
+SID merekam status keikutsertaan keluarga dalam program berikut:
+
+* Raskin
+* BLSM
+* PKH
+* Bedah Rumah
+
+Untuk mengubah status keikutsertaan keluarga dalam program-program di atas, klik tombol seperti terlihat di gambar berikut. Setelah datanya diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
+
+[screen shot perubahan status program]
+
 ### Hapus Keluarga
 
 Untuk menghapus keluarga, klik tombol seperti terlihat di gambar berikut. Akan tampil dialog untuk meminta konfirmasi. Klik _Ya_ untuk menghapus keluarga itu. Biodata kepala keluarga maupun anggota keluarga tidak dihapus. Bekas kepala keluarga dan anggota keluarga akan menjadi penduduk lepas.
