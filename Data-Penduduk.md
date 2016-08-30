@@ -27,8 +27,15 @@ Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarg
 
 Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan kepala keluarga itu.
 
+[screen shot pengisian data kepala keluarga]
+
 ### Tambah Keluarga Dari Penduduk Lepas
 
+Keluarga baru dapat juga ditambah dengan membuat seorang penduduk lepas menjadi kepala keluarga baru.
+
+Klik tombol _Tambah Data_. Di dialog yang muncul, pilih penduduk lepas yang akan dijadikan kepala keluarga baru. Kemudian isi Nomor KK dan klik _Simpan_.
+
+[screen shot tambah keluarga dari penduduk lepas]
 
 ### Tambah Anggota Keluarga
 
