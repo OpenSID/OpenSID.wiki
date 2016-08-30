@@ -80,7 +80,7 @@ Klik tautan _Nomor KK_ untuk menampilkan salinan kartu keluarga untuk nomor KK i
 
 Kartu Keluarga yang ditampilkan itu dapat di Cetak atau di Export ke surat keterangan dalam format RTF.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18089207/5ba4da14-6ef1-11e6-9ffc-7e1760e4ddb0.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18089759/1c64fb74-6ef4-11e6-83f4-ad38f130e1aa.jpg", width="80%">
 
 ### Mencari Data Keluarga
 
