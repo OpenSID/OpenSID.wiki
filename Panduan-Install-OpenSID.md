@@ -58,7 +58,7 @@ Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini de
 ### 6. Import data awal
 Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda. 
 
-Ikuti [Panduan Import Data](Import Data) untuk melakukan _Import data_ awal ke dalam database SID. 
+Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID. 
 
 ### 7. Dapatkan Google API Key and masukkan ke SID
 
