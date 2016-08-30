@@ -92,7 +92,15 @@ Data keluarga bisa dicari mempergunakan bagian dari nama kepala keluarga. Masukk
 
 ### Memilah Data Keluarga
 
+Data keluarga bisa difilter (dipilah) menurut tempat tinggal keluarga dan jenis kelamin kepala keluarga. Pilih Dusun, RW, RT dan jenis kelamin dan data keluarga akan langsung dipilah untuk menampilkan keluarga sesuai dengan pilihannya.
+
+[screen shot filter keluarga dan hasil filter]
+
 ### Mencetak Data Keluarga
+
+Untuk mencetak daftar semua keluarga, klik tombol _Cetak_ seperti terlihat di gambar berikut.
+
+[screen shot mencetak data keluarga]
 
 ### Mengekspor Data Keluarga ke Excel
 
