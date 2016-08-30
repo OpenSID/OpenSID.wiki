@@ -12,4 +12,4 @@ Panduan mengupgrade OpenSID ada di [[Panduan-Update-OpenSID]].
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18076850/d4f9d6be-6eb3-11e6-8073-27ba40e81eb4.png", width="80%">
 
-**J**: Kemungkinan besar ini disebabkan server SID memakai versi PHP yang tidak di-support OpenSID. Cek versi PHP dengan menampilkan http://localhost/sid/info.php. Lebih aman memakai XAMPP 5.5 seperti yang ditunjukkan di [Panduan Install XAMPP](Panduan-Install-XAMPP).
+**J**: Kemungkinan besar ini disebabkan server SID memakai versi PHP yang tidak di-support OpenSID. Cek versi PHP dengan menampilkan http://localhost/OpenSID/info.php. Lebih aman memakai XAMPP 5.5 seperti yang ditunjukkan di [Panduan Install XAMPP](Panduan-Install-XAMPP).
