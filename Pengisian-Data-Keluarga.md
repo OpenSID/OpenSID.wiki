@@ -100,11 +100,12 @@ Data keluarga bisa difilter (dipilah) menurut tempat tinggal keluarga dan jenis 
 
 Untuk mencetak daftar semua keluarga, klik tombol _Cetak_ seperti terlihat di gambar berikut.
 
-[screen shot mencetak data keluarga]
+[screen shot mencetak dan ekspor ke excel data keluarga]
+[screen shot hasil cetak]
 
 ### Mengekspor Data Keluarga ke Excel
 
-
+Untuk mengekspor data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di atas.
 
 
 
