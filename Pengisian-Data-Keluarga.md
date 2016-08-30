@@ -86,6 +86,10 @@ Kartu Keluarga yang ditampilkan itu dapat di Cetak atau di Export ke surat keter
 
 ### Mencari Data Keluarga
 
+Data keluarga bisa dicari mempergunakan bagian dari nama kepala keluarga. Masukkan nama yang dicari di kotak isian _Cari_ seperti terlihat di gambar berikut. Klik tombol _Cari_ untuk menampilkan keluarga yang mempunyai kepala keluarga yang namanya berisi nama yang dicari.
+
+[screen shot mencari keluarga berdasarkan nama kepala keluarga]
+
 ### Memilah Data Keluarga
 
 ### Mencetak Data Keluarga
