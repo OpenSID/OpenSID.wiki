@@ -1,12 +1,10 @@
-## Pengisian Data Keluarga
-
 Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga, klik tombol Penduduk > Keluarga.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17048685/6816d7a2-501a-11e6-9540-8a90430597bb.png", width="80%">
 
 ### Tambah Keluarga Baru
 
-Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarga (dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data yang harus diisi adalah:
+Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarga (Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data yang harus diisi adalah:
 
 * Nomor KK
 * Nama
@@ -14,7 +12,7 @@ Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarg
 * Agama
 * Golongan Darah
 
-Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan kepala keluarga itu.
+Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan data kepala keluarga itu.
 
 [screen shot pengisian data kepala keluarga]
 
@@ -38,6 +36,14 @@ Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut.
 [screen shot tombol tambah anggota keluarga]
 
 ### Pindah Keluarga Ke Wilayah Lain Dalam Desa
+
+Untuk mengganti alamat keluarga yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
+
+[screen shot tombol keluarga pindah di desa]
+
+Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat keluarga baru itu.
+
+[screen shot dialog keluarga pindah di desa]
 
 ### Mengubah Status Keikutsertaan Keluarga Dalam Program
 
