@@ -4,5 +4,37 @@ Lakukan pengisian penduduk lepas di laman Penduduk. Untuk pergi ke laman Pendudu
 
 Halaman ini juga mendaftarkan semua penduduk di desa. 
 
+## Tambahkan Penduduk
+
+## Pindah Penduduk Ke Wilayah Lain Dalam Desa
+
+## Ubah Biodata Penduduk
+
+## Ubah Status Dasar Penduduk
+
+Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata bekas penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
+
+## Hapus Penduduk
+
+Menghapus satu penduduk.
+Menghapus beberapa penduduk sekaligus.
+
+## Tampilkan Biodata Penduduk
+
+## Mencari Data Penduduk
+
+## Memilah Data Penduduk
+
+## Pencarian Data Penduduk Spesifik
+
+Memasukkan kriteria.
+Membersihkan kriteria.
+
+## Mencetak Data Penduduk
+
+## Mengekspor Data Penduduk ke Excel
+
+
+
 
 
