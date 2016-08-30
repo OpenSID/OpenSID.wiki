@@ -39,11 +39,9 @@ Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut.
 
 Untuk mengganti alamat keluarga yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
 
-[screen shot tombol keluarga pindah di desa]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089211/5baad8e2-6ef1-11e6-8880-45c689aac6f6.jpg", width="80%">
 
 Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat keluarga baru itu.
-
-[screen shot dialog keluarga pindah di desa]
 
 ### Mengubah Status Keikutsertaan Keluarga Dalam Program
 
@@ -56,23 +54,23 @@ SID merekam status keikutsertaan keluarga dalam program berikut:
 
 Untuk mengubah status keikutsertaan keluarga dalam program-program di atas, klik tombol seperti terlihat di gambar berikut. Setelah datanya diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-[screen shot perubahan status program]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089209/5ba87a84-6ef1-11e6-830a-c2a820fb4e23.jpg", width="80%">
 
 ### Hapus Keluarga
 
 Untuk menghapus keluarga, klik tombol seperti terlihat di gambar berikut. Akan tampil dialog untuk meminta konfirmasi. Klik _Ya_ untuk menghapus keluarga itu. Biodata kepala keluarga maupun anggota keluarga tidak dihapus. Bekas kepala keluarga dan anggota keluarga akan menjadi penduduk lepas.
 
-[screen shot hapus keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089200/5b6f435e-6ef1-11e6-8f61-94d04c2fc5d4.jpg", width="80%">
 
 ### Tampilkan Daftar Anggota Keluarga
 
 Untuk menampilkan daftar anggota keluarga, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot rincian keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089213/5bd8691a-6ef1-11e6-881a-2a6cf4cbb7b9.jpg", width="80%">
 
 Anggota keluarga akan ditampilkan dalam bentuk tabel.
 
-[screen shot daftar anggota keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089202/5b71b36e-6ef1-11e6-982e-2b7d69172a22.jpg", width="80%">
 
 ### Tampilkan Kartu Keluarga
 
