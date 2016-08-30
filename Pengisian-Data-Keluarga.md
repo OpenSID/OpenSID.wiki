@@ -66,8 +66,23 @@ Untuk menghapus keluarga, klik tombol seperti terlihat di gambar berikut. Akan t
 
 ### Tampilkan Daftar Anggota Keluarga
 
+Untuk menampilkan daftar anggota keluarga, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot rincian keluarga]
+
+Anggota keluarga akan ditampilkan dalam bentuk tabel.
+
+[screen shot daftar anggota keluarga]
 
 ### Tampilkan Kartu Keluarga
+
+Klik tautan _Nomor KK_ untuk menampilkan salinan kartu keluarga untuk nomor KK itu. 
+
+[screen shot menampilkan kartu keluarga]
+
+Kartu Keluarga yang ditampilkan itu dapat di Cetak atau di Export ke surat keterangan dalam format RTF.
+
+[screen shot tampilan kartu keluarga] 
 
 ### Mencari Data Keluarga
 
