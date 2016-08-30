@@ -17,6 +17,15 @@ Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga
 
 ### Tambah Keluarga Baru
 
+Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarga (dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data yang harus diisi adalah:
+
+* Nomor KK
+* Nama
+* NIK
+* Agama
+* Golongan Darah
+
+Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan kepala keluarga itu.
 
 ### Tambah Keluarga Dari Penduduk Lepas
 
@@ -26,12 +35,23 @@ Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga
 
 ### Pindah Keluarga Ke Wilayah Lain Dalam Desa
 
+### Mengubah Status Keikutsertaan Keluarga Dalam Program
+
 ### Hapus Keluarga
 
 ### Tampilkan Daftar Anggota Keluarga
 
 
 ### Tampilkan Kartu Keluarga
+
+### Mencari Data Keluarga
+
+### Memilah Data Keluarga
+
+### Mencetak Data Keluarga
+
+### Mengekspor Data Keluarga ke Excel
+
 
 
 
