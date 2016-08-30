@@ -4,7 +4,11 @@ Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga
 
 ### Tambah Keluarga Baru
 
-Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. Isi alamat keluarga (Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data yang harus diisi adalah:
+Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_. 
+
+<img src="https://cloud.githubusercontent.com/assets/249563/18090057/8f3277ac-6ef5-11e6-8b5d-67c37679f605.jpg", width="80%">
+
+Isi alamat keluarga (Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data yang harus diisi adalah:
 
 * Nomor KK
 * Nama
