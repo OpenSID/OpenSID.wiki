@@ -18,6 +18,10 @@ Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga
 Petunjuk pengisian data keluarga ada di [Pengisian Data Keluarga](Pengisian-Data-Keluarga).
 
 
-## Administrasi > Penduduk > Penduduk
+## Pengisian Penduduk Lepas
 
-... dalam penulisan ... Bung Buchary
+Lakukan pengisian penduduk lepas di laman Penduduk. Untuk pergi ke laman Penduduk, klik tombol Penduduk > Penduduk.
+
+[screen shot laman Penduduk]
+
+Petunjuk pengisian data penduduk ada di [Pengisian Data Penduduk](Pengisian-Data-Penduduk).
