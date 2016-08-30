@@ -76,30 +76,33 @@ Anggota keluarga akan ditampilkan dalam bentuk tabel.
 
 Klik tautan _Nomor KK_ untuk menampilkan salinan kartu keluarga untuk nomor KK itu. 
 
-[screen shot menampilkan kartu keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089212/5bd54956-6ef1-11e6-8e90-27502ae27baa.jpg", width="80%">
 
 Kartu Keluarga yang ditampilkan itu dapat di Cetak atau di Export ke surat keterangan dalam format RTF.
 
-[screen shot tampilan kartu keluarga] 
+<img src="https://cloud.githubusercontent.com/assets/249563/18089207/5ba4da14-6ef1-11e6-9ffc-7e1760e4ddb0.jpg", width="80%">
 
 ### Mencari Data Keluarga
 
 Data keluarga bisa dicari mempergunakan bagian dari nama kepala keluarga. Masukkan nama yang dicari di kotak isian _Cari_ seperti terlihat di gambar berikut. Klik tombol _Cari_ untuk menampilkan keluarga yang mempunyai kepala keluarga yang namanya berisi nama yang dicari.
 
-[screen shot mencari keluarga berdasarkan nama kepala keluarga]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089201/5b712034-6ef1-11e6-8878-026d26f29d59.jpg", width="80%">
 
 ### Memilah Data Keluarga
 
 Data keluarga bisa difilter (dipilah) menurut tempat tinggal keluarga dan jenis kelamin kepala keluarga. Pilih Dusun, RW, RT dan jenis kelamin dan data keluarga akan langsung dipilah untuk menampilkan keluarga sesuai dengan pilihannya.
 
-[screen shot filter keluarga dan hasil filter]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089206/5ba402ec-6ef1-11e6-8c05-3bbc95f2d23c.jpg", width="80%">
 
 ### Mencetak Data Keluarga
 
 Untuk mencetak daftar semua keluarga, klik tombol _Cetak_ seperti terlihat di gambar berikut.
 
-[screen shot mencetak dan ekspor ke excel data keluarga]
-[screen shot hasil cetak]
+<img src="https://cloud.githubusercontent.com/assets/249563/18089204/5b72e950-6ef1-11e6-8aae-6003e6f9cd35.jpg", width="80%">
+
+Gambar berikut menunjukkan contoh hasil cetak.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/18089203/5b725080-6ef1-11e6-93cb-fb6cf9f5dafc.jpg", width="80%">
 
 ### Mengekspor Data Keluarga ke Excel
 
