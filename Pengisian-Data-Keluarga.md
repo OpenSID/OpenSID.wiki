@@ -1,6 +1,6 @@
 Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga, klik tombol Penduduk > Keluarga.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17048685/6816d7a2-501a-11e6-9540-8a90430597bb.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18089967/093c4844-6ef5-11e6-8664-1e2141eb7c67.jpg", width="80%">
 
 ### Tambah Keluarga Baru
 
