@@ -1,12 +1,40 @@
-Berikut ini petunjuk pengisian data penduduk secara manual.
+Berikut ini petunjuk pengisian data penduduk secara manual. Untuk petunjuk mengimpor data penduduk secara massal, lihat [Impor Data Penduduk Mempergunakan Excel](Impor-Data-Penduduk).
+
+Pengisian data penduduk biasanya dilakukan dengan urutan sebagai berikut:
+
+1. Masukkan data per keluarga:
+    * masukkan dulu data kepala keluarga, diikuti dengan 
+    * memasukkan data anggota keluarga sesuai dengan kartu keluarga
+1. Masukkan data penduduk lain yang bukan anggota keluarga di desa bersangkutan, yaitu pendatang atau penduduk lepas.
+
+Pengisian data keluarga dan data penduduk lepas dijelaskan berikut ini.
 
 ## Pengisian Data Keluarga
 
-Petunjuk penngisian data keluarga. Langkah-langkahnya sebagai berikut:
+Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga, klik tombol Penduduk > Keluarga.
 
-1. Buka dulu alamat ini [http://localhost/OpenSID/index.php/keluarga](http://localhost/OpenSID/index.php/keluarga) dan akan tampil seperti berikut.
+<img src="https://cloud.githubusercontent.com/assets/20512335/17048685/6816d7a2-501a-11e6-9540-8a90430597bb.png", width="80%">
 
-   ![halaman keluarga](https://cloud.githubusercontent.com/assets/20512335/17048685/6816d7a2-501a-11e6-9540-8a90430597bb.png)
+### Tambah Keluarga Baru
+
+
+### Tambah Keluarga Dari Penduduk Lepas
+
+
+### Tambah Anggota Keluarga
+
+
+### Pindah Keluarga Ke Wilayah Lain Dalam Desa
+
+### Hapus Keluarga
+
+### Tampilkan Daftar Anggota Keluarga
+
+
+### Tampilkan Kartu Keluarga
+
+
+
 
 ## Administrasi > Penduduk > Penduduk
 
