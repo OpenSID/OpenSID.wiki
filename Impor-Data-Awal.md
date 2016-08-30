@@ -1,4 +1,4 @@
-Untuk melakukan _Import Data_ ikuti langkah berikut:
+Untuk melakukan _Impor Data Awal_ ikuti langkah berikut:
 
 Buka laman ini terlebih dahulu [http://localhost/phpmyadmin/](http://localhost/phpmyadmin/).
 
