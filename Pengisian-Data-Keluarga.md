@@ -1,7 +1,5 @@
 ## Pengisian Data Keluarga
 
-Petunjuk pengisian data keluarga ada di [Pengisian Data Keluarga](Pengisian-Data-Keluarga).
-
 Lakukan pengisian data keluarga di laman Keluarga. Untuk pergi ke laman Keluarga, klik tombol Penduduk > Keluarga.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17048685/6816d7a2-501a-11e6-9540-8a90430597bb.png", width="80%">
