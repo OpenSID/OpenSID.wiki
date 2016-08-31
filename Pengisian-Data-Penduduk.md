@@ -47,9 +47,9 @@ Untuk mengubah status dasar seorang penduduk, klik tombol seperti terlihat di ga
 
 [screen shot mengubah status dasar]
 
-Status _Hidup_ menunjukkan penduduk tersebut masih warga desa. Setelah status dasarnya diubah dan mengisi _Catatan Peristiwa_, klik tombol _Simpan_ untuk menyimpan perubahan itu.
+Setelah status dasarnya diubah dan mengisi _Catatan Peristiwa_, klik tombol _Simpan_ untuk menyimpan perubahan itu.
 
-Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata mantan penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
+Status _Hidup_ menunjukkan penduduk tersebut masih warga desa. Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata mantan penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
 
 ## Hapus Penduduk
 
