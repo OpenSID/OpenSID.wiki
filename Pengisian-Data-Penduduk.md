@@ -29,13 +29,19 @@ Untuk mengganti alamat penduduk yang pindah ke tempat lain di desa, tekan tombol
 
 [screen shot pindah penduduk di desa]
 
-Isi Dusun, RW dan RT. Klik tombol Pindah untuk menyimpan alamat baru penduduk itu.
+Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat baru penduduk itu.
 
 ## Ubah Biodata Penduduk
 
+Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot ubah biodata penduduk]
+
+Setelah biodata diubah, klik tombol _Simpan_ untuk menyimpan perubahan itu.
+
 ## Ubah Status Dasar Penduduk
 
-Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata bekas penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
+Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata mantan penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
 
 ## Hapus Penduduk
 
