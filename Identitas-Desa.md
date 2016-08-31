@@ -51,3 +51,9 @@ File logo harus dalam format .jpg atau .png, dengan dimensi 100 x 100 pixel.
 Setelah dipilih, klik tombol _Simpan_ untuk menyimpan perubahan.
 
 [screen shot ganti logo]
+
+## Lokasi Kantor Desa
+
+Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
+
+[screen shot tombol kantor desa]
