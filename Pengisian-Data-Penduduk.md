@@ -39,7 +39,7 @@ Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar 
 
 Setelah biodata diubah, klik tombol _Simpan_ untuk menyimpan perubahan itu.
 
-[screen shot ubah biodata penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115856/6c1711b2-6f75-11e6-905e-1ce38d2deb97.jpg", width="80%">
 
 ## Ubah Status Dasar Penduduk
 
@@ -47,7 +47,7 @@ _Status dasar_ penduduk menunjukkan apakah seorang masih warga desa, atau sudah 
 
 Untuk mengubah status dasar seorang penduduk, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot mengubah status dasar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115855/6bfcf5a2-6f75-11e6-86a0-f1efa9561ebc.jpg", width="80%">
 
 Setelah status dasarnya diubah dan mengisi _Catatan Peristiwa_, klik tombol _Simpan_ untuk menyimpan perubahan itu.
 
@@ -57,7 +57,7 @@ Status _Hidup_ menunjukkan penduduk tersebut masih warga desa. Penduduk yang sta
 
 Untuk menghapus seorang penduduk, klik tombol pada baris penduduk tersebut seperti terlihat di gambar berikut. Klik _Ya_ untuk konfirmasi penduduk itu akan dihapus.
 
-[screen shot hapus penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115853/6bf773ac-6f75-11e6-90f8-f1e28a207ea9.jpg", width="80%">
 
 Apabila ada beberapa penduduk yang akan dihapus, bisa dilakukan sekaligus, mengikuti langkah berikut:
 
@@ -67,7 +67,7 @@ Apabila ada beberapa penduduk yang akan dihapus, bisa dilakukan sekaligus, mengi
 
 Untuk jelasnya, lihat gambar berikut.
 
-[screen shot hapus beberapa penduduk sekaligus]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115854/6bfad0b0-6f75-11e6-9b5c-6b76f23b8739.jpg">
 
 ## Tampilkan Biodata Penduduk
 
