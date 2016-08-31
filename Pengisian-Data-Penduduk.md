@@ -8,7 +8,7 @@ Halaman ini juga mendaftarkan semua penduduk di desa.
 
 Untuk menambah penduduk baru, klik tombol _Penduduk Pendatang_. 
 
-[screen shot tambah penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115402/be859a26-6f71-11e6-8705-140f0168f432.jpg", width="80%">
 
 Isi alamat penduduk (Dusun/RW/RT) dan kemudian isi biodata penduduk. Data yang harus diisi adalah:
 
@@ -21,13 +21,13 @@ Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).
 
 Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data penduduk itu.
 
-[screen shot isi data penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115400/be7c6c12-6f71-11e6-8b47-151210b40a79.jpg", width="80%">
 
 ## Pindah Penduduk Ke Wilayah Lain Dalam Desa
 
 Untuk mengganti alamat penduduk yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
 
-[screen shot pindah penduduk di desa]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115401/be84c40c-6f71-11e6-84bb-169ab7e62cab.jpg", width="80%">
 
 Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat baru penduduk itu.
 
@@ -35,9 +35,11 @@ Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat baru penduduk 
 
 Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot ubah biodata penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115404/be8b02c2-6f71-11e6-9753-efb6224ccd83.jpg", width="80%">
 
 Setelah biodata diubah, klik tombol _Simpan_ untuk menyimpan perubahan itu.
+
+[screen shot ubah biodata penduduk]
 
 ## Ubah Status Dasar Penduduk
 
@@ -71,7 +73,7 @@ Untuk jelasnya, lihat gambar berikut.
 
 Klik tombol seperti terlihat di gambar berikut untuk menampilkan biodata seorang penduduk.
 
-[screen shot tampilkan biodata penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18115403/be87e63c-6f71-11e6-8a56-cbfc5d1da667.jpg", width="80%">
 
 Biodata penduduk yang ditampilkan itu dapat di Edit atau di Cetak.
 
