@@ -16,6 +16,8 @@ Isi alamat keluarga (Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data
 * Agama
 * Golongan Darah
 
+Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).
+
 Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan data kepala keluarga itu.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18087758/4d7bef52-6ee9-11e6-9261-02824d5eb157.jpg", width="80%">
