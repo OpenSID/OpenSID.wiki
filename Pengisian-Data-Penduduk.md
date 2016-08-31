@@ -97,7 +97,7 @@ Adakalanya diperlukan pencarian penduduk berdasarkan kriteria berbagai kombinasi
 
 Untuk melakukan pencarian spesifik, klik tombol _Pencarian Spesifik_. Isi kriteria yang dicari dan klik _Search_. Penduduk yang memenuhi kriteria tersebut akan ditampilkan.
 
-[screen shot dialog pencarian spesifik]
+<img src="https://cloud.githubusercontent.com/assets/249563/18120231/26bbeea0-6f91-11e6-8288-55cb1b35d9e5.jpg", width="80%">
 
 Untuk membersihkan kriteria yang telah diisi, klik tombol _Bersihkan_. Setelah dibersihkan, semua penduduk akan ditampilkan kembali.
 
