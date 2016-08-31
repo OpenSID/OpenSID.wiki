@@ -69,6 +69,14 @@ Untuk jelasnya, lihat gambar berikut.
 
 ## Tampilkan Biodata Penduduk
 
+Klik tombol seperti terlihat di gambar berikut untuk menampilkan biodata seorang penduduk.
+
+[screen shot tampilkan biodata penduduk]
+
+Biodata penduduk yang ditampilkan itu dapat di Edit atau di Cetak.
+
+[screen shot tampilan biodata penduduk]
+
 ## Mencari Data Penduduk
 
 ## Memilah Data Penduduk
