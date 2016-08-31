@@ -25,6 +25,12 @@ Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data penduduk itu.
 
 ## Pindah Penduduk Ke Wilayah Lain Dalam Desa
 
+Untuk mengganti alamat penduduk yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
+
+[screen shot pindah penduduk di desa]
+
+Isi Dusun, RW dan RT. Klik tombol Pindah untuk menyimpan alamat baru penduduk itu.
+
 ## Ubah Biodata Penduduk
 
 ## Ubah Status Dasar Penduduk
