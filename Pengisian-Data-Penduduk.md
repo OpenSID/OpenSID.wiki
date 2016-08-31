@@ -77,19 +77,19 @@ Klik tombol seperti terlihat di gambar berikut untuk menampilkan biodata seorang
 
 Biodata penduduk yang ditampilkan itu dapat di Edit atau di Cetak.
 
-[screen shot tampilan biodata penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18119051/336010b0-6f8b-11e6-865d-83cbf3c075e2.jpg", width="80%">
 
 ## Mencari Data Penduduk
 
 Data penduduk bisa dicari mempergunakan bagian dari nama penduduk. Masukkan nama yang dicari di kotak isian Cari seperti terlihat di gambar berikut. Klik tombol Cari untuk menampilkan penduduk yang namanya berisi nama yang dicari.
 
-[screen shot cari penduduk memakai nama]
+<img src="https://cloud.githubusercontent.com/assets/249563/18119052/33609cba-6f8b-11e6-81c6-c1320d5db972.jpg", width="80%">
 
 ## Memilah Data Penduduk
 
 Data penduduk bisa difilter (dipilah) menurut status, tempat tinggal dan jenis kelamin penduduk. Pilih status, Dusun, RW, RT dan jenis kelamin dan data penduduk akan langsung dipilah untuk menampilkan penduduk sesuai dengan pilihannya.
 
-[screen shot memilah data penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18119048/33578d82-6f8b-11e6-90a9-76ba6bba53aa.jpg", width="80%">
 
 ## Pencarian Data Penduduk Spesifik
 
@@ -100,11 +100,11 @@ Membersihkan kriteria.
 
 Untuk mencetak daftar semua penduduk, klik tombol _Cetak_ seperti terlihat di gambar berikut.
 
-[screen shot cetak penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18119050/3357d8d2-6f8b-11e6-8ca8-e6c6d59cecfd.jpg", width="80%">
 
 Gambar berikut menunjukkan contoh hasil cetak.
 
-[screen shot hasil cetak penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/18119049/3357ac2c-6f8b-11e6-9460-3e6c3c315382.jpg", width="80%">
 
 ## Mengekspor Data Penduduk ke Excel
 
