@@ -93,8 +93,13 @@ Data penduduk bisa difilter (dipilah) menurut status, tempat tinggal dan jenis k
 
 ## Pencarian Data Penduduk Spesifik
 
-Memasukkan kriteria.
-Membersihkan kriteria.
+Adakalanya diperlukan pencarian penduduk berdasarkan kriteria berbagai kombinasi biodata penduduk, misalnya umur, jenis kelamin, pekerjaan, status perkawinan, dsbnya. Pencarian spesifik seperti ini dibutuhkan, misalnya, untuk mencari penduduk yang akan dijadikan sasaran suatu program pemerintah.
+
+Untuk melakukan pencarian spesifik, klik tombol _Pencarian Spesifik_. Isi kriteria yang dicari dan klik _Search_. Penduduk yang memenuhi kriteria tersebut akan ditampilkan.
+
+[screen shot dialog pencarian spesifik]
+
+Untuk membersihkan kriteria yang telah diisi, klik tombol _Bersihkan_. Setelah dibersihkan, semua penduduk akan ditampilkan kembali.
 
 ## Mencetak Data Penduduk
 
