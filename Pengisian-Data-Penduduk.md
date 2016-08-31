@@ -79,7 +79,15 @@ Biodata penduduk yang ditampilkan itu dapat di Edit atau di Cetak.
 
 ## Mencari Data Penduduk
 
+Data penduduk bisa dicari mempergunakan bagian dari nama penduduk. Masukkan nama yang dicari di kotak isian Cari seperti terlihat di gambar berikut. Klik tombol Cari untuk menampilkan penduduk yang namanya berisi nama yang dicari.
+
+[screen shot cari penduduk memakai nama]
+
 ## Memilah Data Penduduk
+
+Data penduduk bisa difilter (dipilah) menurut status, tempat tinggal dan jenis kelamin penduduk. Pilih status, Dusun, RW, RT dan jenis kelamin dan data penduduk akan langsung dipilah untuk menampilkan penduduk sesuai dengan pilihannya.
+
+[screen shot memilah data penduduk]
 
 ## Pencarian Data Penduduk Spesifik
 
@@ -88,8 +96,17 @@ Membersihkan kriteria.
 
 ## Mencetak Data Penduduk
 
+Untuk mencetak daftar semua penduduk, klik tombol _Cetak_ seperti terlihat di gambar berikut.
+
+[screen shot cetak penduduk]
+
+Gambar berikut menunjukkan contoh hasil cetak.
+
+[screen shot hasil cetak penduduk]
+
 ## Mengekspor Data Penduduk ke Excel
 
+Untuk mengekspor data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di atas.
 
 
 
