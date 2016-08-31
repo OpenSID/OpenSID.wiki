@@ -39,7 +39,7 @@ Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar 
 
 Setelah biodata diubah, klik tombol _Simpan_ untuk menyimpan perubahan itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18115856/6c1711b2-6f75-11e6-905e-1ce38d2deb97.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18116056/2ca73834-6f77-11e6-8556-9115e69a2a35.jpg", width="80%">
 
 ## Ubah Status Dasar Penduduk
 
