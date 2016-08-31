@@ -47,14 +47,24 @@ Untuk mengubah status dasar seorang penduduk, klik tombol seperti terlihat di ga
 
 [screen shot mengubah status dasar]
 
-Status _Hidup_ menunjukkan penduduk tersebut masih warga desa. Setelah diubah dan mengisi _Catatan Peristiwa_, klik tombol _Simpan_ untuk menyimpan perubahan itu.
+Status _Hidup_ menunjukkan penduduk tersebut masih warga desa. Setelah status dasarnya diubah dan mengisi _Catatan Peristiwa_, klik tombol _Simpan_ untuk menyimpan perubahan itu.
 
 Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata mantan penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
 
 ## Hapus Penduduk
 
-Menghapus satu penduduk.
-Menghapus beberapa penduduk sekaligus.
+Untuk menghapus seorang penduduk, klik tombol pada baris penduduk tersebut seperti terlihat di gambar berikut. Klik _Ya_ untuk konfirmasi penduduk itu akan dihapus.
+
+[screen shot hapus penduduk]
+
+Apabila ada beberapa penduduk yang akan dihapus, bisa dilakukan sekaligus, mengikuti langkah berikut:
+1. pilih penduduk yang akan dihapus dengan mencentang checkbox penduduk tersebut
+1. klik tombol _Hapus_
+1. klik _Ya_ untuk konfirmasi semua penduduk yang dipilih akan dihapus
+
+Untuk jelasnya, lihat gambar berikut.
+
+[screen shot hapus beberapa penduduk sekaligus]
 
 ## Tampilkan Biodata Penduduk
 
