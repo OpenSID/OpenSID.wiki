@@ -6,6 +6,23 @@ Halaman ini juga mendaftarkan semua penduduk di desa.
 
 ## Tambahkan Penduduk
 
+Untuk menambah penduduk baru, klik tombol _Penduduk Pendatang_. 
+
+[screen shot tambah penduduk]
+
+Isi alamat penduduk (Dusun/RW/RT) dan kemudian isi biodata penduduk. Data yang harus diisi adalah:
+
+* Nama
+* NIK
+* Agama
+* Golongan Darah
+
+Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).
+
+Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data penduduk itu.
+
+[screen shot isi data penduduk]
+
 ## Pindah Penduduk Ke Wilayah Lain Dalam Desa
 
 ## Ubah Biodata Penduduk
