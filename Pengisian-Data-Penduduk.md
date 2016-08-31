@@ -58,6 +58,7 @@ Untuk menghapus seorang penduduk, klik tombol pada baris penduduk tersebut seper
 [screen shot hapus penduduk]
 
 Apabila ada beberapa penduduk yang akan dihapus, bisa dilakukan sekaligus, mengikuti langkah berikut:
+
 1. pilih penduduk yang akan dihapus dengan mencentang checkbox penduduk tersebut
 1. klik tombol _Hapus_
 1. klik _Ya_ untuk konfirmasi semua penduduk yang dipilih akan dihapus
