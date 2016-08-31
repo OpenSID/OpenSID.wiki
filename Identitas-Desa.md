@@ -17,14 +17,6 @@ Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
 ![go](https://cloud.githubusercontent.com/assets/20592788/17803452/17528486-6629-11e6-8a32-edff816069c0.png)
 
 
-
-
-
-
-
-
-
-
 Didalam tampilan gambar ini, menjelaskan tentang tata cara pengisian kolom Identitas Desa.
  
 
@@ -50,4 +42,12 @@ Setelah kolom laman semua terisi, langkah berikutnya memeriksa kembali penulisan
 selanjutnya, langkah terakhir adalah klik SAVE. Agar data yang diisi tersimpan dengan baik.  
 
 
+## Ganti Logo Desa
 
+Untuk mengganti logo desa, pilih file logo yang akan dipakai dengan menekan tombol _Choose File_ (atau _Browse_).
+
+File logo harus dalam format .jpg atau .png, dengan dimensi 100 x 100 pixel.
+
+Setelah dipilih, klik tombol _Simpan_ untuk menyimpan perubahan.
+
+[screen shot ganti logo]
