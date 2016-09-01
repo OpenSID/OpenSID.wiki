@@ -22,6 +22,7 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 | [nama_kabupaten] | Nama kabupaten |
 | [nama_kecamatan] | Nama kecamatan |
 | [nama_kepala_camat] | Nama Kepala Kecamatan |
+| [nama_provinsi] | Nama provinsi |
 | [nip_kepala_camat] | NIP Kepala Kecamatan |
 
 ### Data Penduduk
