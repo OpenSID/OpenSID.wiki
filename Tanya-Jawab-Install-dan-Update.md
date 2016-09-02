@@ -1,6 +1,6 @@
 ## T: Saya memakai SID CRI asli dan mengikuti rilis OpenSID untuk mengambil perubahan yang saya perlukan. Untuk bug fix kenapa OpenSID tidak buat _patch_ saja daripada rilis penuh?
 
-**J**: _Patch_ umumnya dipergunakan untuk perbaikan darurat di antara rilis penuh. Misalnya _patch_ digunakan pada operating system untuk memperbaiki kerawanan _security_ karena memang waktu di antara rilis operating system tidak cepat. Setiap _patch_ kemudian akan masuk ke dalam rilis berikutnya.
+**J**: _Patch_ umumnya dipergunakan untuk perbaikan darurat di antara rilis penuh. Misalnya _patch_ digunakan pada operating system untuk memperbaiki kerawanan _security_ karena memang waktu di antara rilis operating system tidak cepat. Walaupun demikian, setiap _patch_ tetap kemudian akan masuk ke dalam rilis berikutnya.
 
 Tetapi, di konteks SID, sangat jarang dibutuhkan penambalan darurat, karena cukup mudah untuk membuat rilis penuh. Pemakaian _patch_ juga memerlukan penguasaan teknis yang lebih tinggi, karena pengguna harus mengetahui file-file apa saja yang perlu diganti.
 
