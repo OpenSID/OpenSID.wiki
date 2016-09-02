@@ -1,9 +1,15 @@
-Database yang dipergunakan OpenSID dan SID CRI 3.04 persis sama. Yang berbeda hanya scriptnya dan lokasi file di server.
+Pada dasarnya database yang dipergunakan OpenSID dan SID CRI 3.04 sama. Yang berbeda hanya scriptnya dan lokasi file di server.
 
 Dengan demikian instalasi SID CRI bisa dipindahkan mempergunakan OpenSID tanpa mempengaruhi data yang sudah terkumpul.
 
+Langkah berikut berasumsi SID CRI yang anda pakai mempunyai database yang sama dengan versi SID CRI yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Versi ini dapat dilihat di https://github.com/eddieridwan/OpenSID/tree/v0.4.
+
 Langkah untuk pindah dari SID CRI ke OpenSID (lakukan di server anda):
 
+1. Backup database di server anda.
+1. Database OpenSID menambahkan kolom dibeberapa tabel. Tambahkan kolom yang diperlukan pada database anda dengan mengimport script berikut mempergunakan perangkat phpmyadmin di server anda: 
+    * https://github.com/eddieridwan/OpenSID/blob/v0.8.1/migrasi_0.8_ke_0.8.1.sql
+    * https://github.com/eddieridwan/OpenSID/blob/v9.0/migrasi_0.8.2_ke_0.9.sql
 1. Backup semua script di server anda.
 1. Buat folder _desa_ di root directory dengan struktur seperti di gambar di bawah.
 1. Pindahkan setting akses database yang ada di file _donjo-app/config/database.php_ ke file _desa/config/database.php_. Contoh file ini ada di https://github.com/eddieridwan/OpenSID/blob/master/desa-contoh/config/database.php.
@@ -21,6 +27,11 @@ Langkah untuk pindah dari SID CRI ke OpenSID (lakukan di server anda):
 1. Unduh script OpenSID dari https://github.com/eddieridwan/OpenSID/releases.
 1. Bongkar isi unduhan OpenSID dan letakkan di root directory server.
 1. Instalasi OpenSID anda siap digunakan.
+
+### Migrasi Database
+
+migrasi_0.8_ke_0.8.1.sql
+migrasi_0.8.2_ke_0.9.sql
 
 ### Struktur Folder Desa
 
