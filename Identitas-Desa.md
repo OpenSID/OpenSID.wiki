@@ -39,6 +39,27 @@ Berikut contoh gambarnya:
 
 ![gambar3](https://cloud.githubusercontent.com/assets/20592788/18204140/afa19388-714d-11e6-8064-e49c7e9f06d9.png)
 
+
+##Pemerintah Desa
+
+Pengisian pemerintah desa harus di isi berdasakan nama lengkap dan jabatan dalam pemerintahan desa, dalam pengisiannya hal pertama yang harus disiapkan adalah, menyiapkan nama-nama pemerintah desa, baik itu meliputi kepala desa hingga staf desa itu sendiri berdasarkan jabatan masing. 
+
+Kemudian klik pemerintah desa, klik tambah staf pemerintah desa dan terakhir pengisian. 
+berikut contoh gambar pengisian pemerintahan desa:
+
+Gambar 1.
+![pemerintah desa](https://cloud.githubusercontent.com/assets/20592788/18205086/c423033c-7152-11e6-9ba3-a5155c98ab44.png)
+
+Gambar 2. 
+
+![pengisian](https://cloud.githubusercontent.com/assets/20592788/18205128/f2a272a6-7152-11e6-957d-9f32a963815d.png)
+
+
+
+
+
+
+
 Untuk mengganti logo desa, pilih file logo yang akan dipakai dengan menekan tombol _Choose File_ (atau _Browse_).
 
 File logo harus dalam format .jpg atau .png, dengan dimensi 100 x 100 pixel.
