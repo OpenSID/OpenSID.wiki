@@ -82,7 +82,7 @@ Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide)
 
 ## Galeri
 
-Galeri adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan Galeri ada di _sidebar_ Web.
+_Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
 
 [screen shot widget galeri dan penampilan arsip galeri]
 
