@@ -80,6 +80,11 @@ Seperti tampak pada gambar di atas, _slide_ adalah bagian _header_ yang menampil
 
 Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide).
 
+## Galeri
+
+Galeri adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan Galeri ada di _sidebar_ Web.
+
+[screen shot widget galeri dan penampilan arsip galeri]
 
 # Daftar Bacaan
 
