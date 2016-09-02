@@ -84,11 +84,11 @@ Di form yang ditampilkan, isi Judul Gambar dan unggah gambar yang diinginkan. Kl
 
 Untuk mengubah data suatu gambar, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot tombol ubah album]
+[screen shot tombol ubah gambar]
 
-Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dipergunakan sebagai _cover_ untuk album tersebut. Klik _Simpan_ untuk menyimpan perubahan itu.
+Di form yang ditampilkan, ganti Judul Gambar atau unggah gambar baru yang akan dipergunakan. Klik _Simpan_ untuk menyimpan perubahan itu.
 
-[screen shot form ubah album]
+[screen shot form ubah gambar]
 
 ## Aktifkan/Non-aktifkan Gambar
 
