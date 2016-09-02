@@ -68,33 +68,33 @@ Suatu album bisa diisi beberapa gambar. Untuk menampilkan gambar di dalam suatu 
 
 Tabel gambar di dalam album tersebut akan ditampilkan.
 
-[screen shot tabel gambar di dalam album]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196513/63ba14e6-7124-11e6-92ef-9d6e505b4eaf.jpg", width="80%">
 
 ## Tambahkan Gambar ke Album
 
 Untuk menambah gambar ke album, klik tombol _Tambah Gambar Baru_.
 
-[screen shot tombol tambah gambar baru]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196510/63b5a2da-7124-11e6-9e3c-bba19163ef2c.jpg", width="80%">
 
 Di form yang ditampilkan, isi Judul Gambar dan unggah gambar yang diinginkan. Klik _Simpan_ untuk menyimpan data gambar baru itu. Semua gambar di dalam suatu album akan ditampilkan pada waktu menampilkan album itu di Arsip Galeri di Modul Web.
 
-[screen shot form tambah gambar baru]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196512/63b6ef46-7124-11e6-8161-da3b6c6b3da3.jpg", width="80%">
 
 ## Ubah Gambar
 
 Untuk mengubah data suatu gambar, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot tombol ubah gambar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196511/63b6da92-7124-11e6-8e87-14b361dd1d65.jpg", width="80%">
 
 Di form yang ditampilkan, ganti Judul Gambar atau unggah gambar baru yang akan dipergunakan. Klik _Simpan_ untuk menyimpan perubahan itu.
 
-[screen shot form ubah gambar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196506/6382303a-7124-11e6-9a93-e9ce56b99707.jpg", width="80%">
 
 ## Aktifkan/Non-aktifkan Gambar
 
 Untuk mengaktifkan atau non-aktifkan gambar, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot aktifkan/non-aktifkan gambar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196508/6386eaf8-7124-11e6-8a4c-91a905ccbe14.jpg", width="80%">
 
 Gambar aktif akan tampil di Arsip Galeri di Modul Web, sedangkan gambar non-aktif tidak akan tampil.
 
@@ -102,19 +102,21 @@ Gambar aktif akan tampil di Arsip Galeri di Modul Web, sedangkan gambar non-akti
 
 Untuk menghapus suatu gambar, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
 
-[screen shot hapus satu gambar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196509/638ae19e-7124-11e6-9b4d-7a7bc3059cfd.jpg", width="80%">
 
 Beberapa gambar dapat dihapus sekaligus, dengan mencentang gambar yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
 
-[screen shot hapus beberapa gambar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196507/63843eca-7124-11e6-9920-a3a85b6c7144.jpg", width="80%">
 
 ## Cari Gambar
 
 Untuk mencari gambar berdasarkan judulnya, masukkan judul yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Album yang judulnya berisi tulisan yang dicari akan ditampilkan.
 
+<img src="https://cloud.githubusercontent.com/assets/249563/18196505/6381bdda-7124-11e6-8313-67ebadc858b3.jpg", width="80%">
+
 ## Memilah Gambar
 
 Daftar gambar bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar gambar, pilih status yang diinginkan seperti terlihat di gambar berikut. Gambar dengan status yang dipilih akan ditampilkan.
 
-[screen shot pilah gambar berdasarkan status]
+<img src="https://cloud.githubusercontent.com/assets/249563/18196504/637f3132-7124-11e6-9621-38844866a7b1.jpg", width="80%">
 
