@@ -85,7 +85,7 @@ Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide)
 
 _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
 
-[screen shot widget galeri dan penampilan arsip galeri]
+<img src="https://cloud.githubusercontent.com/assets/249563/18194839/06652780-711b-11e6-8b6a-b002e7e9e45a.jpg", width="80%">
 
 Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
 
