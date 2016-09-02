@@ -23,6 +23,8 @@ Hapus beberapa album sekaligus.
 
 ## Cari Album
 
+## Memilah Album
+
 ## Tampilkan Tabel Gambar di dalam Album
 
 ## Tambahkan Gambar ke Album
@@ -37,5 +39,7 @@ Hapus satu gambar.
 Hapus beberapa gambar sekaligus.
 
 ## Cari Gambar
+
+## Memilah Gambar
 
 
