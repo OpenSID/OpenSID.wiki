@@ -26,14 +26,18 @@ Berikutnya cara pengisian Logo Desa:
 
 Pengisian logo desa penting untuk di isi, karena dalam tampilan laman Web, akan muncul tampilan logo tersebut, selain itu fungsi dari logo desa ini adalah untuk menunjukkan identitas dari sebuah desa itu sendiri. 
 
-Langkah pertama yang harus dilakukan, menyiapkan logo desa, kemudian klik laman  http://resizepic.com/. fungsi dari laman tersebut adalah untuk mengubah ukuran photo/logo agar sesuai dengankolom.
+Langkah pertama yang harus dilakukan, menyiapkan logo desa, kemudian klik laman  http://resizepic.com/. fungsi dari laman tersebut adalah untuk mengubah ukuran photo/logo agar sesuai dengan kolom, untuk ukuran pasnya harus berukuran 100 x 100
 
 Berikut gambar cara pengisian: 
 
 
 ![gambar 2](https://cloud.githubusercontent.com/assets/20592788/18192389/6d50e214-7106-11e6-9889-4fcf2f4e5874.png)
 
+Setalah proses pertama dalam penentuan ukuran photo, kemudian dilanjutkan dengan memasukan photo kedalam kolom yang sudah disedian dalam pengisian logo desa, silahkan klik chose file, dan pilih photo yang sudah di edit dalam resizepic, kemudian dilanjutkan klik simpan. 
 
+Berikut contoh gambarnya: 
+
+![gambar3](https://cloud.githubusercontent.com/assets/20592788/18204140/afa19388-714d-11e6-8064-e49c7e9f06d9.png)
 
 Untuk mengganti logo desa, pilih file logo yang akan dipakai dengan menekan tombol _Choose File_ (atau _Browse_).
 
@@ -43,7 +47,7 @@ Setelah dipilih, klik tombol _Simpan_ untuk menyimpan perubahan.
 
 [screen shot ganti logo]
 
-## Lokasi Kantor Desa
+#Lokasi Kantor Desa
 
 Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
 
