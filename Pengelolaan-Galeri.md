@@ -16,7 +16,7 @@ Untuk menambah album baru, klik tombol _Tambah Album Baru_.
 
 [screen shot tombol tambah album baru]
 
-Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
+Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di Modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
 
 [screen shot form tambah album baru]
 
@@ -36,12 +36,17 @@ Untuk mengaktifkan atau non-aktifkan album, klik tombol seperti terlihat di gamb
 
 [screen shot aktifkan/non-aktifkan album]
 
-Album aktif akan tampil di Arsip Galeri di modul Web, sedangkan album non-aktif tidak akan tampil.
+Album aktif akan tampil di Arsip Galeri di Modul Web, sedangkan album non-aktif tidak akan tampil.
 
 ## Hapus Album
 
-Hapus satu album.
-Hapus beberapa album sekaligus.
+Untuk menghapus suatu album, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+
+[screen shot hapus satu album]
+
+Beberapa album dapat dihapus sekaligus, dengan mencentang album yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+
+[screen shot hapus beberapa album]
 
 ## Cari Album
 
