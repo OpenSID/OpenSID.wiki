@@ -21,5 +21,21 @@ Pengelolaan _galeri_ dilakukan di laman Galeri. Untuk pergi ke laman Galeri, kli
 Hapus satu album.
 Hapus beberapa album sekaligus.
 
+## Cari Album
+
+## Tampilkan Tabel Gambar di dalam Album
+
+## Tambahkan Gambar ke Album
+
+## Ubah Gambar
+
+## Aktifkan/Non-aktifkan Gambar
+
+## Hapus Gambar
+
+Hapus satu gambar.
+Hapus beberapa gambar sekaligus.
+
+## Cari Gambar
 
 
