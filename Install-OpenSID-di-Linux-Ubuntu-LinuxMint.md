@@ -45,7 +45,7 @@ sudo gedit /etc/apache2/sites-available/opensid.com.conf
 (apabila gagal dan aplikasi gedit tidak muncul silahkan install terlebih dahulu aplikasi gedit dengan cara menjalankan perintah sudo apt-get install gedit).
 edit isi file virtual host OpenSID tersebut hingga menjadi seperti dibawah ini
 
-<VirtualHost *:80>
+`<VirtualHost *:80>
     ServerAdmin admin@opensid.com
     ServerName opensid.com
     ServerAlias www.opensid.com
@@ -54,7 +54,7 @@ edit isi file virtual host OpenSID tersebut hingga menjadi seperti dibawah ini
     CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost> 
 
-# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+# vim: syntax=apache ts=4 sw=4 sts=4 sr noet`
 
 simpan dan tutup file virtual host OpenSID tersebut lalu jalankan perintah dibawah ini
 sudo a2ensite opensid.com.conf
