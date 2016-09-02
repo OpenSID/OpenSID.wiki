@@ -16,7 +16,7 @@ Untuk menambah album baru, klik tombol _Tambah Album Baru_.
 
 [screen shot tombol tambah album baru]
 
-Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di Modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
+Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_ untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di Modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18194841/0669c3da-711b-11e6-94bb-3df2bae08693.jpg", width="80%">
 
