@@ -12,7 +12,23 @@ Pengelolaan _galeri_ dilakukan di laman Galeri. Untuk pergi ke laman Galeri, kli
 
 ## Tambahkan Album Baru
 
+Untuk menambah album baru, klik tombol _Tambah Album Baru_. 
+
+[screen shot tombol tambah album baru]
+
+Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
+
+[screen shot form tambah album baru]
+
 ## Ubah Data Album
+
+Untuk mengubah data suatu album, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot tombol ubah album]
+
+Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dipergunakan sebagai _cover_ untuk album tersebut. Klik _Simpan_ untuk menyimpan perubahan itu.
+
+[screen shot form ubah album]
 
 ## Aktifkan/Non-aktifkan Album
 
