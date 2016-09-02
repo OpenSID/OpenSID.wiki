@@ -4,11 +4,13 @@ Pengelolaan _galeri_ dijelaskan berikut ini.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18194839/06652780-711b-11e6-8b6a-b002e7e9e45a.jpg", width="80%">
 
-## Tabel Galeri
+# Tabel Galeri
 
 Pengelolaan _galeri_ dilakukan di laman Galeri. Untuk pergi ke laman Galeri, klik Admin Web > Galeri.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18194840/0668f41e-711b-11e6-8e95-dcc4859121f7.jpg", width="80%">
+
+# Album
 
 ## Tambahkan Album Baru
 
@@ -59,6 +61,8 @@ Untuk mencari album berdasarkan namanya, masukkan nama yang dicari ke dalam kota
 Daftar album bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar album, pilih status yang diinginkan seperti terlihat di gambar berikut. Album dengan status yang dipilih akan ditampilkan.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18194830/062d62c8-711b-11e6-834e-e227022fb0fe.jpg", width="80%">
+
+# Gambar Dalam Album
 
 ## Tampilkan Tabel Gambar di dalam Album
 
