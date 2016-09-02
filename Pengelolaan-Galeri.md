@@ -14,11 +14,11 @@ Pengelolaan _galeri_ dilakukan di laman Galeri. Untuk pergi ke laman Galeri, kli
 
 Untuk menambah album baru, klik tombol _Tambah Album Baru_. 
 
-[screen shot tombol tambah album baru]
+<img src="https://cloud.githubusercontent.com/assets/249563/18194841/0669c3da-711b-11e6-94bb-3df2bae08693.jpg", width="80%">
 
 Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_ untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di Modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194841/0669c3da-711b-11e6-94bb-3df2bae08693.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18194838/0662d5e8-711b-11e6-841f-b503587e7908.jpg", width="80%">
 
 ## Ubah Data Album
 
