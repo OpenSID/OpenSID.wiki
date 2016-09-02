@@ -92,13 +92,29 @@ Di form yang ditampilkan, ganti Judul Gambar atau unggah gambar baru yang akan d
 
 ## Aktifkan/Non-aktifkan Gambar
 
+Untuk mengaktifkan atau non-aktifkan gambar, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot aktifkan/non-aktifkan gambar]
+
+Gambar aktif akan tampil di Arsip Galeri di Modul Web, sedangkan gambar non-aktif tidak akan tampil.
+
 ## Hapus Gambar
 
-Hapus satu gambar.
-Hapus beberapa gambar sekaligus.
+Untuk menghapus suatu gambar, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+
+[screen shot hapus satu gambar]
+
+Beberapa gambar dapat dihapus sekaligus, dengan mencentang gambar yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+
+[screen shot hapus beberapa gambar]
 
 ## Cari Gambar
 
+Untuk mencari gambar berdasarkan judulnya, masukkan judul yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Album yang judulnya berisi tulisan yang dicari akan ditampilkan.
+
 ## Memilah Gambar
 
+Daftar gambar bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar gambar, pilih status yang diinginkan seperti terlihat di gambar berikut. Gambar dengan status yang dipilih akan ditampilkan.
+
+[screen shot pilah gambar berdasarkan status]
 
