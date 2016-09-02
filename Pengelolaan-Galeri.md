@@ -50,9 +50,25 @@ Beberapa album dapat dihapus sekaligus, dengan mencentang album yang akan dihapu
 
 ## Cari Album
 
+Untuk mencari album berdasarkan namanya, masukkan nama yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Album yang namanya berisi nama yang dicari akan ditampilkan.
+
+[screen shot cari album berdasarkan nama]
+
 ## Memilah Album
 
+Daftar album bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar album, pilih status yang diinginkan seperti terlihat di gambar berikut. Album dengan status yang dipilih akan ditampilkan.
+
+[screen shot pilah album berdasarkan status]
+
 ## Tampilkan Tabel Gambar di dalam Album
+
+Suatu album bisa diisi beberapa gambar. Untuk menampilkan gambar di dalam suatu album, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot tombol rincian album]
+
+Tabel gambar di dalam album tersebut akan ditampilkan.
+
+[screen shot tabel gambar di dalam album]
 
 ## Tambahkan Gambar ke Album
 
