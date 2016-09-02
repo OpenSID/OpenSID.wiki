@@ -72,7 +72,23 @@ Tabel gambar di dalam album tersebut akan ditampilkan.
 
 ## Tambahkan Gambar ke Album
 
+Untuk menambah gambar ke album, klik tombol _Tambah Gambar Baru_.
+
+[screen shot tombol tambah gambar baru]
+
+Di form yang ditampilkan, isi Judul Gambar dan unggah gambar yang diinginkan. Klik _Simpan_ untuk menyimpan data gambar baru itu. Semua gambar di dalam suatu album akan ditampilkan pada waktu menampilkan album itu di Arsip Galeri di Modul Web.
+
+[screen shot form tambah gambar baru]
+
 ## Ubah Gambar
+
+Untuk mengubah data suatu gambar, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot tombol ubah album]
+
+Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dipergunakan sebagai _cover_ untuk album tersebut. Klik _Simpan_ untuk menyimpan perubahan itu.
+
+[screen shot form ubah album]
 
 ## Aktifkan/Non-aktifkan Gambar
 
