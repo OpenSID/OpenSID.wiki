@@ -67,7 +67,8 @@ Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat
 
 ## Menu Statis
 
-Menu Statis adalah menu yang tidak akan berubah, kalaupun berubah pasti dalam waktu yang lama misalnya dalam satu periode kepemimpinan di desa.
+_Menu Statis_ adalah menu yang tidak akan berubah, kalaupun berubah pasti dalam waktu yang lama misalnya dalam satu periode kepemimpinan di desa.
+
 Cara mengubah [[Menu Statis]]
 
 ## Menu Dinamis
