@@ -1,6 +1,8 @@
-Berikut ini petunjuk pengisian data desa.
+Home SID:
 
-Identitas Desa
+**Identitas Desa **
+
+
 
      
 Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik SID Home, kemudian langkah kedua adalah klik Identitas Desa; 
