@@ -64,7 +64,7 @@ Daftar album bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah
 
 Suatu album bisa diisi beberapa gambar. Untuk menampilkan gambar di dalam suatu album, klik tombol seperti terlihat di gambar berikut.
 
-[screen shot tombol rincian album]
+<img src="https://cloud.githubusercontent.com/assets/249563/18194834/06366850-711b-11e6-826e-ca2e1f8ff12a.jpg", width="80%">
 
 Tabel gambar di dalam album tersebut akan ditampilkan.
 
