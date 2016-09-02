@@ -89,6 +89,8 @@ _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dala
 
 Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
 
+## Backup dan Restore
+
 # Daftar Bacaan
 
 * [PANDUAN PENGGUNAAN APLIKASI SISTEM INFORMASI DESA (SID) 3.04](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
