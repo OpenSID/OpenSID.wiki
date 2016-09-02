@@ -32,6 +32,12 @@ Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dip
 
 ## Aktifkan/Non-aktifkan Album
 
+Untuk mengaktifkan atau non-aktifkan album, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot aktifkan/non-aktifkan album]
+
+Album aktif akan tampil di Arsip Galeri di modul Web, sedangkan album non-aktif tidak akan tampil.
+
 ## Hapus Album
 
 Hapus satu album.
