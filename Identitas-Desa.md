@@ -30,7 +30,8 @@ Langkah pertama yang harus dilakukan, menyiapkan logo desa, kemudian klik laman 
 
 Berikut gambar cara pengisian: 
 
- 
+
+![gambar 2](https://cloud.githubusercontent.com/assets/20592788/18192389/6d50e214-7106-11e6-9889-4fcf2f4e5874.png)
 
 
 
