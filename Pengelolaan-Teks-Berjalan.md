@@ -14,9 +14,9 @@ Kalau belum ada, buat kategori dengan menekan tombol _Tambah kategori baru_. Di 
 
 [screen shot tambahkan kategori teks_berjalan]
 
-## Buat Artikel Dengan Kategori teks_berjalan
+## Buat Artikel Dengan Kategori _Teks Berjalan_
 
-Pergi ke laman _Artikel_ dengan menekan _Admin Web > Artikel_. Di laman itu klik kategori <em>teks_berjalan</em> untuk membuat artikel dengan kategori tersebut.
+Pergi ke laman _Artikel_ dengan menekan _Admin Web > Artikel_. Di laman itu klik kategori <em>Teks Berjalan</em> untuk membuat artikel dengan kategori tersebut.
 
 [screen shot tambahkan artikel teks_berjalan]
 
