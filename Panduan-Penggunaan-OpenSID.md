@@ -90,6 +90,7 @@ _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dala
 Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
 
 ## Backup dan Restore
+ _Backup_ adalah fitur untuk membuat salinan data utama agar suatu waktu dibutuhkan bisa digunakan kembali, sedangkan _restore_ adalah mengembalikan data backup ke dalam bentuk dan format aslinya.
 
 # Daftar Bacaan
 
