@@ -22,5 +22,5 @@ Pergi ke laman _Artikel_ dengan menekan _Admin Web > Artikel_. Di laman itu klik
 
 Klik tombol <em>Tambah Berita teks_berjalan</em> untuk membuat artikel teks_berjalan. Di form yang ditampilkan, masukkan tulisan yang akan ditampilkan di fitur <em>teks_berjalan</em> dan klik _Simpan_ untuk menyimpan artikel itu. Bisa dibuat beberapa artikel <em>teks_berjalan</em>, yang semua tulisannya akan ditampilkan dalam fitur <em>teks_berjalan</em>.
 
-Kembali ke laman Web anda dan setelah di-_refresh_ teks berjalan akan menampilkan tulisan di artikel anda tersebut.
+Kembali ke laman Web anda dan setelah di-_refresh_ fitur _teks berjalan_ akan menampilkan tulisan di artikel anda tersebut.
 
