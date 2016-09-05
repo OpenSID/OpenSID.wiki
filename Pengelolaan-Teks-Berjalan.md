@@ -20,7 +20,7 @@ Pergi ke laman _Artikel_ dengan menekan _Admin Web > Artikel_. Di laman itu klik
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18245571/8f00a220-7398-11e6-880a-fc0cf1f2b3a4.jpg", width="80%">
 
-Klik tombol <em>Tambah Berita teks_berjalan</em> untuk membuat artikel teks_berjalan. Di form yang ditampilkan, masukkan tulisan yang akan ditampilkan di fitur <em>teks_berjalan</em> dan klik _Simpan_ untuk menyimpan artikel itu. Bisa dibuat beberapa artikel <em>teks_berjalan</em>, yang semua tulisannya akan ditampilkan dalam fitur <em>teks_berjalan</em>.
+Klik tombol <em>Tambah teks_berjalan baru</em> untuk membuat artikel teks_berjalan. Di form yang ditampilkan, masukkan tulisan yang akan ditampilkan di fitur <em>teks_berjalan</em> dan klik _Simpan_ untuk menyimpan artikel itu. Bisa dibuat beberapa artikel <em>teks_berjalan</em>, yang semua tulisannya akan ditampilkan dalam fitur <em>teks_berjalan</em>.
 
 Kembali ke laman Web anda dan setelah di-_refresh_ fitur _teks berjalan_ akan menampilkan tulisan di artikel anda tersebut.
 
