@@ -81,6 +81,12 @@ Seperti tampak pada gambar di atas, _slide_ adalah bagian _header_ yang menampil
 
 Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide).
 
+## Teks Berjalan
+
+Seperti tampak pada gambar di atas, _teks berjalan_ adalah bagian _header_ yang menampilkan teks berjalan.
+
+Pengelolaan _teks berjalan_ dijelaskan di [Panduan Pengelolaan Teks Berjalan](Pengelolaan-Teks-Berjalan).
+
 ## Galeri
 
 _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
