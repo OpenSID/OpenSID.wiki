@@ -24,7 +24,7 @@ Panduan mengupgrade OpenSID ada di [[Panduan-Update-OpenSID]].
 
 **J**: Kemungkinan besar ini disebabkan server SID memakai versi PHP yang tidak di-support OpenSID. Cek versi PHP dengan menampilkan http://localhost/OpenSID/info.php. Lebih aman memakai XAMPP 5.5 seperti yang ditunjukkan di [Panduan Install XAMPP](Panduan-Install-XAMPP).
 
-Apabila masalah ini timbul di hosting cPanel, pilihan anda:
+Apabila masalah ini dialami di hosting cPanel, pilihan anda:
 
 1. minta bantuan admin hosting untuk mengubah versi PHP di server anda, atau
 1. pindah ke hosting yang mendukung versi PHP yang dibutuhkan.
