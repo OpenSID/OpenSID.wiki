@@ -4,6 +4,11 @@ Salah satu strategi OpenSID adalah untuk menghindari pengguna OpenSID mengubah f
 
 Apabila diperlukan, pengguna dapat menyesuaikan OpenSID dengan kebutuhan desa mempergunakan _folder desa_, sebagaimana dijelaskan di panduan ini.
 
+Jika perubahan yang diinginkan tidak didukung oleh cantelan pengoprekan yang dijelaskan di panduan ini, langkah yang dapat anda lakukan adalah:
+
+1. Kalau perubahan yang diperlukan bermanfaat bagi desa lain, menambahkan usulan atau permintaan fitur di https://github.com/eddieridwan/OpenSID/issues, untuk dimasukkan pada rilis yang akan datang
+1. Kalau perubahan yang diperlukan khusus bagi desa anda saja, menambahkan usulan atau permintaan di https://github.com/eddieridwan/OpenSID/issues untuk disediakannya cantelan pengoprekan yang memungkinkan pengguna melakukan perubahan tersebut tanpa mengubah file inti. 
+
 ## Folder _desa_
 
 Pada OpenSID semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file rilis SID inti. Folder yang dipakai, folder _desa_, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap rilis baru SID. Dengan demikian, pegiat SID desa akan:
