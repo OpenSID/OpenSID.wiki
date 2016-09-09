@@ -1,8 +1,8 @@
 ## Folder _desa/css_
 
-Sejak v0.4.1, OpenSID telah menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah penampilan web SID. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
+OpenSID menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah penampilan web SID. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
-Pada SID inti (asli unduhan), ada dua file css utama yang menentukan penampilan situs web:
+Pada SID inti (asli rilis unduhan), ada dua file css utama yang menentukan penampilan situs web:
 * _assets/front/css/default.css_
 * _assets/front/css/first.css_
 
@@ -14,7 +14,7 @@ Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup sty
 
 ## Contoh CSS
 
-Release sid304-jms menyediakan contoh di folder _desa-contoh_. Apabila anda belum membuat folder _desa_, anda dapat men-copy keseluruhan folder _desa-contoh_ ke folder _desa_.
+Rilis OpenSID menyediakan contoh di folder _desa-contoh_. Apabila anda belum membuat folder _desa_, anda dapat men-copy keseluruhan folder _desa-contoh_ ke folder _desa_.
 
 Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css_ yang mengikuti contoh theme.2 yang diperoleh dari http://tambahrejo.web.id/first/artikel/201. Tema ini disusun oleh Augush Harry & Dwi Asih Wahyu Saptoto.
 
