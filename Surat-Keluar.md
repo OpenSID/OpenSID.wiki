@@ -1,6 +1,6 @@
 ## Arsip Surat Keluar
 
-Setiap kali surat _Export Doc_ diunduh (lihat [Panduan Mencetak Surat](Panduan-Mencetak-Surat) ), surat yang dihasilkan akan direkam dalam arsip _Surat Keluar_. Untuk melihat surat yang telah di-arsipkan, pergi ke laman _Surat Keluar_ dengan menekan _Cetak Surat > Surat Keluar_.
+Setiap kali surat _Export Doc_ diunduh (lihat [Panduan Mencetak Surat](Panduan-Mencetak-Surat) ), surat yang dihasilkan akan direkam dalam _Arsip Surat Keluar_. Untuk melihat surat yang telah di-arsipkan, pergi ke laman _Surat Keluar_ dengan menekan _Cetak Surat > Surat Keluar_.
 
 Untuk menampilkan daftar surat yang telah diunduh, klik _Surat Keluar_ di menu di sebelah kiri.
 
@@ -14,7 +14,17 @@ Salinan surat yang telah dicetak dapat diunduh dengan menekan tombol seperti ter
 
 [screen shot mengunduh surat keluar]
 
-Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan fitur _Cetak ke PDF_ ini. Dengan memakai fitur ini, Arsip Surat Keluar di SID bisa menggantikan arsip surat hardcopy desa.
+Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan fitur _Cetak ke PDF_ ini. Dengan memakai fitur ini, _Arsip Surat Keluar_ di SID bisa menggantikan arsip surat hardcopy desa.
+
+## Grafik Surat Keluar
+
+Laman _Surat Keluar_ menyediakan fitur untuk menampilkan statistik surat yang telah diunduh dalam bentuk grafik. 
+
+Untuk menampilkan grafik surat keluar, klik tombol _Grafik Surat Keluar_ di menu di sebelah kiri, seperti terlihat di gambar berikut. Pergunakan grafik itu, misalnya, untuk menunjukkan surat mana saja yang paling sering dicetak.
+
+[screen shot grafik surat keluar]
+
+
 
 
 
