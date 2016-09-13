@@ -2,7 +2,7 @@
 
 Pada laman Cetak Surat di modul Administrasi, disediakan tombol untuk mencetak suatu surat, misalnya Surat Keterangan.
 
-[screen shot Cetak Surat]
+<img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg", width="80%>
 
 Isi dan penampilan surat itu ditentukan oleh template yang disediakan oleh SID untuk surat tersebut. Template yang disediakan SID untuk surat cetak berupa script PHP yang tersimpan di folder _donjo-app/views/surat/print_. Sebagai contoh, script untuk menampilkan Surat Keterangan adalah file <em>print_surat_ket_pengantar.php</em>.
 
