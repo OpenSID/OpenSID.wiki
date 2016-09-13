@@ -4,7 +4,7 @@ Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Per
 
 Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan menekan tombol _Tambah Surat Baru_.
 
-[screen shot tombol Tambah Surat Baru]
+<img src="https://cloud.githubusercontent.com/assets/249563/18462938/fb9f1b7a-79b8-11e6-9306-70dd062f83d1.jpg", width="80%">
 
 ## Form Surat Baru
 
@@ -16,17 +16,17 @@ Isi _Nama Layanan_ dengan nama surat yang juga harus unik, yang belum dipergunak
 
 Klik _Simpan_ untuk menyimpan surat baru itu.
 
-[screen shot form surat baru]
+<img src="https://cloud.githubusercontent.com/assets/249563/18462937/fb728538-79b8-11e6-84c4-a8c75806297e.jpg", width="80%">
 
 ## Menyesuaikan Surat Baru
 
-Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_.
+Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk di-klik.
 
-[screen shot surat baru di laman cetak surat]
+<img src="https://cloud.githubusercontent.com/assets/249563/18462936/fb333964-79b8-11e6-86b1-cdd0375918b0.jpg", width="80%">
 
 Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, mencakup:
 
-1. Form untuk surat baru itu, misalnya <em>donjo-app/views/surat/form/surat_baru.php</em>
+1. Form isian untuk surat baru itu, misalnya <em>donjo-app/views/surat/form/surat_baru.php</em>
 1. Template _Cetak_ untuk surat baru itu di folder <em>donjo-app/views/surat/print</em>, misalnya <em>donjo-app/views/print/print_surat_baru.php</em>
 1. Template _Export Doc_ untuk surat baru itu di folder <em>surat</em>, misalnya <em>surat/surat_baru/surat_baru.rtf</em>
 
