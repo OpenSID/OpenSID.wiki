@@ -1,6 +1,6 @@
 ## Modul Cetak Surat
 
-Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut.
+Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277695/b6126d46-577b-11e6-995f-8ed2f66d72e9.png", width="80%">
 
