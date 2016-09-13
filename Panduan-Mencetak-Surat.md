@@ -17,6 +17,8 @@ Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 * melalui tombol _Cetak_
 * melalui tombol _Export Doc_
 
+Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Export Doc_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
+
 ### Tombol: Cetak
 
 Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh SID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
@@ -26,6 +28,8 @@ Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan
 Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh SID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
 
 Suratnya diunduh dalam format RTF, atau dalam format PDF apabila fitur _Cetak ke PDF_ diaktifkan sebagai dijelaskan berikut.
+
+Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang dapat dilihat di laman [Surat Keluar](Surat-Keluar).
 
 ## Mengaktifkan Fitur Cetak ke PDF
 
@@ -61,4 +65,8 @@ Untuk mengaktifkan fitur cetak PDF ini, ikuti langkah berikut:
 
 ## Tanya Jawab Cetak Surat
 
-Tanya jawab cetak surat ada di laman [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
+Untuk mengubah isi dan penampilan _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak).
+
+Untuk mengubah isi dan penampilan _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export Doc](Mengubah-Template-Surat-Export).
+
+Tanya jawab cetak surat lainnya ada di laman [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
