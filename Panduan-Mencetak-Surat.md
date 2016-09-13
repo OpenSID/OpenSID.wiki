@@ -8,15 +8,24 @@ Untuk pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat >
 
 Klik surat yang akan dicetak, misalnya _Surat Keterangan Pengantar_. Setelah diklik, akan ditampilkan form input untuk _Surat Keterangan Pengantar_, seperti gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277704/f93baad8-577b-11e6-8632-27d52ed1accb.png", width="80%">
-
+<img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg", width="80%">
 
 Isi semua isian di form input itu. Setelah selesai diisi, suratnya dapat dicetak.
 
-Ada dua cara mencetak surat:
+Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 
 * melalui tombol _Cetak_
 * melalui tombol _Export Doc_
+
+### Tombol: Cetak
+
+Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh SID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
+
+### Tombol: Export Doc
+
+Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh SID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
+
+Suratnya diunduh dalam format RTF, atau dalam format PDF apabila fitur _Cetak ke PDF_ diaktifkan sebagai dijelaskan berikut.
 
 ## Mengaktifkan Fitur Cetak ke PDF
 
