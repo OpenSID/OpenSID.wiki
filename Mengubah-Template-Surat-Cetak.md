@@ -1,6 +1,6 @@
 ## Surat Cetak
 
-Pada laman Cetak Surat di modul Administrasi, disediakan tombol untuk mencetak suatu surat, misalnya Surat Keterangan.
+Pada laman Cetak Surat di modul Administrasi, disediakan tombol _Cetak_ untuk menampilkan suatu surat, misalnya Surat Keterangan, siap untuk dicetak.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg", width="80%">
 
