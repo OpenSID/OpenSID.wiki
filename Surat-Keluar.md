@@ -4,7 +4,7 @@ Setiap kali surat _Export Doc_ diunduh (lihat [Panduan Mencetak Surat](Panduan-M
 
 Untuk menampilkan daftar surat yang telah diunduh, klik _Surat Keluar_ di menu di sebelah kiri.
 
-[screen shot laman Surat Keluar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18461564/9adb4166-79ad-11e6-8db8-5fa818681b00.jpg", width="80%">
 
 ## Mengunduh Surat Keluar
 
@@ -12,7 +12,7 @@ Tabel Surat Keluar terurut berdasarkan tanggal cetak surat, dengan yang terbaru 
 
 Salinan surat yang telah dicetak dapat diunduh dengan menekan tombol seperti terlihat di gambar berikut. Apabila fitur _Cetak ke PDF_ telah diaktifkan (lihat [Panduan Mencetak Surat](Panduan-Mencetak-Surat) ), surat tidak bisa diubah, dan  surat yang ada di Arsip akan selalu sama dengan surat yang dicetak.
 
-[screen shot mengunduh surat keluar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18461563/9ad96c4c-79ad-11e6-8ab4-31d6fb7d02f4.jpg", width="80%">
 
 Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan fitur _Cetak ke PDF_ ini. Dengan memakai fitur ini, _Arsip Surat Keluar_ di SID bisa menggantikan arsip surat hardcopy desa.
 
@@ -22,7 +22,7 @@ Laman _Surat Keluar_ menyediakan fitur untuk menampilkan statistik surat yang te
 
 Untuk menampilkan grafik surat keluar, klik tombol _Grafik Surat Keluar_ di menu di sebelah kiri, seperti terlihat di gambar berikut. Pergunakan grafik itu, misalnya, untuk menunjukkan surat mana saja yang paling sering dicetak.
 
-[screen shot grafik surat keluar]
+<img src="https://cloud.githubusercontent.com/assets/249563/18461565/9bbd1b54-79ad-11e6-993d-3c40ab199635.jpg", width="80%">
 
 
 
