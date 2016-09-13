@@ -36,7 +36,9 @@ Untuk menyesuaikan template _Cetak_, ikuti [Panduan Mengubah Template Surat Ceta
 
 Untuk menyesuaikan template _Export Doc_, ikuti [Panduan Mengubah Template Surat Export Doc](Mengubah-Template-Surat-Export). Template yang disesuaikan akan tersimpan di folder _desa/surat/export_.
 
+Pada saat ini (versi OpenSID v0.10), belum disediakan fitur untuk menyimpan penyesuaian form isian surat, misalnya <em>donjo-app/views/surat/form/surat_baru.php</em>, di folder _desa_. Dengan demikian, sementara ini, penyesuaian form isian surat ini tetap perlu disimpan di folder <em>donjo-app/views/surat/form</em>. Pada saat mengupgrade OpenSID ke versi baru, form isian baru ini perlu di-backup supaya tidak tertimpa oleh file inti OpenSID yang baru.
 
+Tugas untuk menyimpan penyesuaian form isian surat telah terdaftar di https://github.com/eddieridwan/OpenSID/issues/128 untuk dikerjakan oleh pegiat SID. 
 
 
 
