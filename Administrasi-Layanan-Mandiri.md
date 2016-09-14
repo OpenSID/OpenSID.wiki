@@ -38,8 +38,15 @@ Untuk menandakan suatu laporan telah ditindak-lanjuti atau belum, klik tombol se
 
 ## Menghapus Laporan Layanan Mandiri
 
-Hapus satu laporan.
-Hapus beberapa laporan sekaligus.
+Laporan yang telah ditindak-lanjuti bisa simpan terus sebagai arsip, dan tidak dihapus. Umumnya, laporan yang dihapus hanya laporan yang tidak valid atau berisi komentar yang tidak relevan.
+
+Untuk menghapus suatu laporan, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot menghapus satu laporan]
+
+Untuk menghapus beberapa laporan sekaligus, centang laporan yang akan dihapus dan kemudian klik tombol _Hapus Data_ untuk menghapus laporan yang dicentang.
+
+[screen shot menghapus beberapa laporan]
 
 ## Mencari Laporan Layanan Mandiri
 
