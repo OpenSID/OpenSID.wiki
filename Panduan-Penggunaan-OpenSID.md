@@ -59,6 +59,12 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
 
+# Layanan Mandiri
+
+Layanan Mendiri memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
+
+Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Petunjuknya ada di [Panduan Administrasi Layanan Mandiri](Administrasi-Layanan-Mandiri).
+
 # Administrasi Web
 
 ## Unsur Tampilan Web
