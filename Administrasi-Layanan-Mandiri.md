@@ -19,3 +19,18 @@ Untuk menghapus seorang pengguna _Layanan Mandiri_, klik tombol seperti terlihat
 [screen shot hapus pengguna layanan mandiri]
 
 Data laporan yang telah dimasukkan oleh pengguna itu tidak akan dihapus. Hanya, setelah dihapus, penduduk tersebut tidak bisa login lagi di widget _Layanan Mandiri_ di modul web.
+
+## Laporan Layanan Mandiri
+
+## Menindak-Lanjuti Laporan Layanan Mandiri
+
+## Menghapus Laporan Layanan Mandiri
+
+Hapus satu laporan.
+Hapus beberapa laporan sekaligus.
+
+## Mencari Laporan Layanan Mandiri
+
+Berdasarkan isi pesan.
+
+## Memilah Laporan Layanan Mandiri
