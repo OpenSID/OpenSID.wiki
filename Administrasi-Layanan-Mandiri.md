@@ -50,6 +50,12 @@ Untuk menghapus beberapa laporan sekaligus, centang laporan yang akan dihapus da
 
 ## Mencari Laporan Layanan Mandiri
 
-Berdasarkan isi pesan.
+Untuk mencari suatu laporan, isi kata di kotak isian seperti terlihat di gambar berikut, dan klik tombol _Cari_. Laporan yang isi pesannya mengandung kata tersebut akan ditampilkan.
+
+[screen shot cari laporan layanan mandiri]
 
 ## Memilah Laporan Layanan Mandiri
+
+Daftar laporan layanan mandiri dapat dipilah berdasarkan status laporan -- apakah sudah ditindak-lanjuti atau belum. Untuk memilah daftar laporan, pilih status yang diinginkan. Setelah di-klik, laporan yang mempunyai status sesuai dengan yang dipilih akan ditampilkan.
+
+[screen shot memilah laporan layanan mandiri]
