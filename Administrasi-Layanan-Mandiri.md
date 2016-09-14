@@ -1,4 +1,4 @@
-Layanan Mendiri memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
+_Layanan Mandiri_ memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
 
 Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Petunjuknya ada di [Panduan Administrasi Layanan Mandiri](Administrasi-Layanan-Mandiri).
 
@@ -22,7 +22,19 @@ Data laporan yang telah dimasukkan oleh pengguna itu tidak akan dihapus. Hanya, 
 
 ## Laporan Layanan Mandiri
 
+Pengguna _Layanan Mandiri_ dapat mengirim laporan kepada kantor desa. Laporan ini bisa digunakan oleh pengguna untuk menyampaikan laporan apa saja yang diinginkan, termasuk permintaan perubahan data mereka. 
+
+Laporan yang dikirimkan oleh pengguna akan ditampilkan di laman _Laporan Masuk_. Untuk pergi ke laman ini, klik _Laporan > Laporan Masuk_.
+
+[screen shot laman Laporan Masuk]
+
 ## Menindak-Lanjuti Laporan Layanan Mandiri
+
+Staf kantor desa perlu memroses semua laporan yang masuk. Biasanya ada staf yang secara khusus ditugaskan untuk memeriksa laporan setiap hari dan menkoordinasikan tindak lanjut laporan yang ada.
+
+Untuk menandakan suatu laporan telah ditindak-lanjuti atau belum, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot menindak-lanjuti laporan masuk]
 
 ## Menghapus Laporan Layanan Mandiri
 
