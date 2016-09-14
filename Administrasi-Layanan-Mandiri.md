@@ -39,7 +39,7 @@ Untuk menandakan suatu laporan telah ditindak-lanjuti atau belum, klik tombol se
 
 ## Menghapus Laporan Layanan Mandiri
 
-Laporan yang telah ditindak-lanjuti bisa simpan terus sebagai arsip, dan tidak dihapus. Umumnya, laporan yang dihapus hanya laporan yang tidak valid atau berisi komentar yang tidak relevan.
+Laporan yang telah ditindak-lanjuti bisa disimpan terus sebagai arsip, dan tidak dihapus. Umumnya, laporan yang dihapus hanya laporan yang tidak valid atau berisi komentar yang tidak relevan.
 
 Untuk menghapus suatu laporan, klik tombol seperti terlihat di gambar berikut.
 
