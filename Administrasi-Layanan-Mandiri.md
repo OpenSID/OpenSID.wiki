@@ -1,6 +1,6 @@
 _Layanan Mandiri_ memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
 
-Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Petunjuknya ada di [Panduan Administrasi Layanan Mandiri](Administrasi-Layanan-Mandiri).
+Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Laman berikut ini memberi petunjuk pemakaian fitur ini.
 
 ## Menambah Pengguna Layanan Mandiri
 
