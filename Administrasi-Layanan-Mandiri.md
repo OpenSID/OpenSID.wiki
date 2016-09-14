@@ -10,7 +10,6 @@ Untuk menambahkan penduduk menjadi pengguna _Layanan Mandiri_, klik tombol _Hasi
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18511800/6e5d560e-7ab8-11e6-8a5b-77c395fbed31.jpg", width="80%">
 
-
 Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN awal. Klik _Simpan_ untuk menyimpan data pengguna baru itu. PIN yang diisi adalah PIN awal. Pada waktu pengguna login pertama kali ke widget _Layanan Mandiri_ di modul web, pengguna akan diminta untuk membuat PIN baru.
 
 ## Menghapus Pengguna Layanan Mandiri
