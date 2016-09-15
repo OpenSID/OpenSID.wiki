@@ -56,7 +56,7 @@ Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini de
 <img src="https://cloud.githubusercontent.com/assets/20512335/17801703/311bb172-661e-11e6-95de-ac4cf2d2f1c0.png", width="80%">
 
 ### 6. Import data awal
-Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda. 
+Di folder _htdocs_ ada file <em>contoh_data_awal_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda. 
 
 Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID. 
 
