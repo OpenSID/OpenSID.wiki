@@ -10,7 +10,7 @@ Pengelolaan komentar artikel dilakukan di laman _Komentar_. Pergi ke laman terse
 
 [screen shot laman komentar]
 
-Seorang staf kantor desa perlu ditugaskan untuk memeriksa laman _Komentar_ setiap hari untuk memroses komentar yang dikirimkan oleh pengunjung website desa. Petugas tersebut perlu menentukan apakah komentar yang masuk akan:
+Seorang staf kantor desa perlu ditugaskan untuk memeriksa laman _Komentar_ setiap hari untuk memroses komentar yang dikirim oleh pengunjung website desa. Petugas tersebut perlu menentukan apakah komentar yang masuk akan:
 
 * disetujui untuk di-aktifkan, atau
 * dihapus, karena tidak relevan
