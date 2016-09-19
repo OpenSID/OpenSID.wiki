@@ -27,9 +27,20 @@ Komentar yang aktif akan ditampilkan di artikel yang bersangkutan, di website de
 
 ## Mengubah Komentar
 
+Untuk mengubah isi suatu komentar, klik tombol seperti terlihat di gambar berikut.
+
+[screen shot tombol mengubah komentar]
+
+Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
+
+[screen shot form mengubah komentar]
+
 ## Menghapus Komentar
 
-Menghapus satu komentar
+Untuk menghapus suatu komentar, klik tombol seperti terlihat di gambar berikut. Di form yang ditampilkan, klik _Ya_ untuk konfirmasi komentar akan dihapus.
+
+[screen shot hapus satu komentar]
+
 Menghapus beberapa komentar sekaligus
 
 ## Mencari Komentar
