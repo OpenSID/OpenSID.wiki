@@ -15,7 +15,7 @@ Seorang staf kantor desa perlu ditugaskan untuk memeriksa laman _Komentar_ setia
 * disetujui untuk di-aktifkan, atau
 * dihapus, karena tidak relevan
 
-Petugas itu juga berperan untuk menanggapi suatu komentar, misalnya dengan memberi komentar tanggapan di tampilan artikel yang bersangkutan di website desa.
+Apabila dianggap perlu, petugas itu dapat mengubah isi suatu komentar sebelum komentar itu disetujui. Petugas itu juga berperan untuk menanggapi suatu komentar, misalnya dengan memberi komentar tanggapan di tampilan artikel yang bersangkutan di website desa.
 
 ## Aktifkan/Non-aktifkan Komentar
 
