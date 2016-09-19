@@ -1,1 +1,0 @@
-##pengelolaan menu statik
