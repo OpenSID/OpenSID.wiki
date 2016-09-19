@@ -1,4 +1,4 @@
-##Pengelolaan menu dinamis
+##Pengelolaan Menu Dinamis
 
 A. Langkah pertama harus membuka link berikut ini; 
 
