@@ -37,14 +37,22 @@ Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ un
 
 ## Menghapus Komentar
 
-Untuk menghapus suatu komentar, klik tombol seperti terlihat di gambar berikut. Di form yang ditampilkan, klik _Ya_ untuk konfirmasi komentar akan dihapus.
+Untuk menghapus suatu komentar, klik tombol seperti terlihat di gambar berikut. Di dialog yang ditampilkan, klik _Ya_ untuk konfirmasi komentar akan dihapus.
 
 [screen shot hapus satu komentar]
 
-Menghapus beberapa komentar sekaligus
+Beberapa komentar dapat dihapus sekaligus, dengan mencentang komentar yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+
+[Screen shot Menghapus beberapa komentar sekaligus]
 
 ## Mencari Komentar
 
+Untuk mencari komentar berdasarkan isinya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik Cari. Komentar yang isinya berisi kata yang dicari akan ditampilkan.
+
+[screen shot cari komentar]
+
 ## Memilah Komentar
 
+Daftar komentar bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar komentar, pilih status yang diinginkan seperti terlihat di gambar berikut. Komentar dengan status yang dipilih akan ditampilkan.
 
+[screen shot memilah komentar]
