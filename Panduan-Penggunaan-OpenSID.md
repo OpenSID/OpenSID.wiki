@@ -101,6 +101,16 @@ _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dala
 
 Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
 
+## Komentar
+
+Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website desa dapat mengirimkan komentar mempergunakan form tersebut, seperti terlihat di gambar berikut.
+
+[screen shot form komentar artikel]
+
+Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
+
+# Administrasi Database
+
 ## Backup dan Restore
  _Backup_ adalah fitur untuk membuat salinan data utama agar suatu waktu dibutuhkan bisa digunakan kembali, sedangkan _restore_ adalah mengembalikan data backup ke dalam bentuk dan format aslinya.
 
