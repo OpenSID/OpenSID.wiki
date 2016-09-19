@@ -107,7 +107,7 @@ Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website
 
 [screen shot form komentar artikel]
 
-Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
+Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan di artikel yang bersangkutan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
 
 # Administrasi Database
 
