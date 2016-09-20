@@ -97,6 +97,20 @@ File backup yang dihasilkan, misalnya _backup-on-2016-09-20-04-34-15.sql_, perlu
 
 ### Unggah script OpenSID
 
+Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan untuk server _offline_ anda. Apabila file unduhan script OpenSID anda tidak disimpan, bisa diunduh lagi dari https://github.com/eddieridwan/OpenSID/releases.
+
+Unggah script OpenSID, dalam format .zip, ke server hosting mempergunakan fitur _File Manager_ di cPanel. Unggah script OpenSID ke folder <em>public_html</em>.
+
+[tampilan layar mengunggah script OpenSID mempergunakan File Manager]
+
+Setelah diunggah, _extract_ atau kembangkan file .zip script OpenSID, mempergunakan fitur di _File Manager_ di cPanel.
+
+[tampilan layar extract file script OpenSID]
+
+Apabila file script OpenSID dikembangkan ke dalam sub-folder, pindahkan semua file itu ke folder <em>public_html</em>.
+
+[tampilan layar pindahkan file OpenSID ke folder root]
+
 ### Unggah folder _desa_
 
 ### Ubah konfigurasi akses database SID
