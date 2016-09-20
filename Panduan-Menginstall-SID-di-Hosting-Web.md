@@ -13,11 +13,11 @@ Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain 
 
 Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
 
-Sementara menunggu mendapatkan domain desa.id, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memakai nama domain yang dibeli sendiri: http://desasindangheula.org/ (tidak mempergunakan SID).
+Sementara menunggu mendapatkan domain _desa.id_, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memakai nama domain yang dibeli sendiri: http://desasindangheula.org/ (tidak mempergunakan SID).
 
 Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa yang menumpang di domain kabupaten: http://sid.sidoarjokab.go.id/.
 
-Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (.web.id). Contoh desa yang mempergunakan nama (dan hosting) pada LSM: http://karangbajo-lombokutara.sid.web.id/
+Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (_.web.id_). Contoh desa yang mempergunakan nama (dan hosting) pada LSM: http://karangbajo-lombokutara.sid.web.id/
 
 ## Dapatkan layanan hosting
 
@@ -28,16 +28,20 @@ Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Beber
 * indoreg.com
 * dll
 
-Kriteria memilih hosting:
+Kriteria memilih hosting, antara lain:
 
-* _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
-* Kecepatan akses, mengunduh, mengunggah
-* Dukungan teknis
-* Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
-* Harga
-* dstnya
+1. _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
+1. Kecepatan akses, mengunduh, mengunggah
+1. Dukungan teknis, apakah ada layanan _chat online_, apakah ada sistem _tiket_ untuk memberi nomor layanan teknis
+1. Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
+1. Harga untuk paket layanan yang diperlukan
 
-... dalam penulisan....
+Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara langsung:
+
+* menelpon nomor dukungan teknis mereka
+* memakai sarana _chat online_ mereka
+
+Apabila mereka lamban mengangkat telepon, layanan _chat_ mereka jarang ada operatornya atau pengetahuan teknis petugas mereka kurang, sebaiknya penyedia hosting tersebut dihindari saja.
 
 ## Arahkan domain name ke server hosting
 
