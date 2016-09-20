@@ -3,7 +3,6 @@ Langkah-langkah untuk mengonlinekan SID (yaitu menginstall SID di hosting web) a
 1. Siapkan anggaran untuk mendapatkan nama domain dan untuk menyewa layanan hosting
 1. Dapatkan nama domain, yaitu dapatkan alamat web yang akan dipakai untuk website SID
 1. Dapatkan layanan hosting, yaitu dapatkan tempat di mana server SID online akan dipasang
-1. Tambahkan nama domain desa ke daftar _add-on domain_ di server hosting
 1. Arahkan nama domain ke server hosting
 1. Onlinekan SID, yaitu mengunggah script dan database SID ke server hosting
 
@@ -52,7 +51,16 @@ Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara la
 
 Apabila mereka lamban mengangkat telepon, lambat membalas email, layanan _chat_ mereka jarang ada operatornya atau pengetahuan teknis petugas mereka kurang, sebaiknya penyedia hosting tersebut dihindari saja.
 
-## Tambahkan nama domain ke daftar _add-on domain_ di server hosting
+## Arahkan nama domain ke server hosting
+
+Setelah mendapatkan nama domain dan layanan hosting web, nama domain perlu dikenali oleh server hosting melalui langkah-langkah sebagai berikut:
+
+* Tambahkan nama domain ke daftar _add-on domain_ di server hosting
+* Ganti setting _name server_ di tempat pengelolaan nama domain desa
+
+Langkah-langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berbeda-beda tergantung dari fitur yang disediakan oleh cPanel yang disediakan oleh masing-masing layanan hosting dan juga tempat di mana nama domain desa dikelola. Cara dan tampilan layar yang diberikan di bawah mempergunakan contoh dari layanan _dapurhosting.com_ dan pengelolaan nama domain _desa.id_ di Kominfo.
+
+### Tambahkan nama domain ke daftar _add-on domain_ di server hosting
 
 Apabila nama domain desa tidak dikelola oleh penyedia hosting, nama domain tersebut perlu didaftarkan sebagai _add-on domain_ pada cPanel hosting. Sebagai contoh, nama domain _desa.id_ tidak dikelola oleh penyedia hosting dan perlu ditambahkan.
 
@@ -62,9 +70,9 @@ Pendaftaran ini dilakukan menggunakan fitur _Add-on Domain_ yang disediakan oleh
 
 [tampilan layar mendaftarkan nama domain sebagai add-on domain]
 
-## Arahkan nama domain ke server hosting
+## Ganti _name server_ di tempat pengelolaan nama domain
 
-Ganti _name server_ di tempat pengelolaan domain name supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda.
+Ganti _name server_ di tempat pengelolaan nama domain supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda.
 
 ... dalam penulisan....
 
