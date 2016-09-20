@@ -3,6 +3,8 @@ Langkah-langkah untuk mengonlinekan SID (yaitu menginstall SID di hosting web) a
 1. Siapkan anggaran untuk mendapatkan nama domain dan untuk menyewa layanan hosting
 1. Dapatkan nama domain, yaitu dapatkan alamat web yang akan dipakai untuk website SID
 1. Dapatkan layanan hosting, yaitu dapatkan tempat di mana server SID online akan dipasang
+1. Tambahkan nama domain desa ke daftar _add-on domain_ di server hosting
+1. Arahkan nama domain ke server hosting
 1. Onlinekan SID, yaitu mengunggah script dan database SID ke server hosting
 
 Langkah-langkah di atas dijelaskan berikut ini.
@@ -50,7 +52,17 @@ Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara la
 
 Apabila mereka lamban mengangkat telepon, lambat membalas email, layanan _chat_ mereka jarang ada operatornya atau pengetahuan teknis petugas mereka kurang, sebaiknya penyedia hosting tersebut dihindari saja.
 
-## Arahkan domain name ke server hosting
+## Tambahkan nama domain ke daftar _add-on domain_ di server hosting
+
+Apabila nama domain desa tidak dikelola oleh penyedia hosting, nama domain tersebut perlu didaftarkan sebagai _add-on domain_ pada cPanel hosting. Sebagai contoh, nama domain _desa.id_ tidak dikelola oleh penyedia hosting dan perlu ditambahkan.
+
+Pendaftaran ini dilakukan menggunakan fitur _Add-on Domain_ yang disediakan oleh cPanel. Pada waktu membuat _add-on domain_ pilih setting untuk memakai folder _root_ (<em>public_html</em>), bukan sub-folder.
+
+[tampilan layar fitur add-on domain]
+
+[tampilan layar mendaftarkan nama domain sebagai add-on domain]
+
+## Arahkan nama domain ke server hosting
 
 Ganti _name server_ di tempat pengelolaan domain name supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda.
 
