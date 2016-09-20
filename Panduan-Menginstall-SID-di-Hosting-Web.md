@@ -13,7 +13,9 @@ Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain 
 
 Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
 
-Sementara menunggu mendapatkan domain _desa.id_, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memakai nama domain yang dibeli sendiri: http://desasindangheula.org/ (tidak mempergunakan SID).
+Sementara menunggu mendapatkan domain _desa.id_, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. 
+
+Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memakai nama domain yang dibeli sendiri: http://desasindangheula.org/ (tidak mempergunakan SID).
 
 Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa yang menumpang di domain kabupaten: http://sid.sidoarjokab.go.id/.
 
@@ -51,11 +53,25 @@ Ganti _name server_ di tempat pengelolaan domain name supaya menunjuk ke _name s
 
 ## Onlinekan SID
 
+Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlinekan mengikut langkah-langkah sebagai berikut:
+
 1. Buat database, mempergunakan cPanel
-1. Upload script OpenSID
-1. Upload folder _desa_
-1. Ubah konfigurasi akses database
-1. Ubah password pengguna supaya lebih ketat
+1. Upload script OpenSID, mempergunakan cPanel
+1. Upload folder _desa_, mempergunakan cPanel
+1. Ubah konfigurasi akses database, mempergunakan cPanel
+1. Ubah password pengguna supaya lebih ketat, mempergunakan SID
+
+Langkah-langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berbeda-beda tergantung dari fitur yang disediakan oleh cPanel yang disediakan oleh masing-masing layanan hosting. Cara dan tampilan layar yang diberikan di bawah mempergunakan contoh dari layanan _dapurhosting.com_.
+
+### Buat database SID
+
+### Unggah script OpenSID
+
+### Unggah folder _desa_
+
+### Ubah konfigurasi akses database SID
+
+### Ubah password pengguna SID
 
 ## Daftar Bacaan
 
