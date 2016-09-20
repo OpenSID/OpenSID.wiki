@@ -108,17 +108,25 @@ Langkah-langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berb
 
 ### Buat database SID
 
-Di cPanel _dapurhosting.com_, database baru dibuat mempergunakan fitur Mysql. Pergunakan fitur itu untuk membuat database baru, misalnya _sid_. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya jangan pakai nama ini. Pakai nama yang tidak mudah ditebak orang lain).
+Di cPanel _dapurhosting.com_, database baru dibuat mempergunakan fitur MySQL. 
+
+[tampilan layar fitur mysql di cPanel]
+
+Pergunakan fitur itu untuk membuat database baru, misalnya _sid_. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya jangan pakai nama ini. Pakai nama yang tidak mudah ditebak orang lain).
 
 [tampilan layar membuat database di cPanel]
 
-Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, di bagian _Database_, disediakan fitur untuk mengelola pengguna database. Pergunakan fitur ini untuk membuat _user_ baru, misalnya <em>sid_user</em> dan buat _password_ (kode sandi) untuk pengguna tersebut. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya memakai nama _user_ dan kode sandi yang tidak mudah ditebak orang lain).
+Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, fitur untuk mengelola pengguna database ada di fitur MySQL juga. Pergunakan fitur ini untuk membuat _user_ baru, misalnya <em>sid_user</em> dan buat _password_ (kode sandi) untuk pengguna tersebut. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya memakai nama _user_ dan kode sandi yang tidak mudah ditebak orang lain).
 
 [tampilan layar membuat user baru di cPanel]
 
-Berikan _user_ baru ini akses ke database SID yang telah dibuat sebelumnya. Biasanya _user_ ini diberi hak akses penuh ke database SID, seperti terlihat di gambar berikut.
+Berikan _user_ baru ini akses ke database yang telah dibuat sebelumnya. 
 
 [tampilan layar memberi user akses ke database SID]
+
+Biasanya _user_ ini diberi hak akses penuh ke database SID, seperti terlihat di gambar berikut.
+
+[tampilan memberi semua hak akses ke user]
 
 Catat nama database, nama _user_ dan kode sandi yang dipergunakan. Informasi ini nanti diperlukan pada waktu mengubah konfigurasi akses aplikasi SID ke database yang baru dibuat.
 
