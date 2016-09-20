@@ -1,5 +1,5 @@
 
-** Dapatkan nama domain
+## Dapatkan nama domain
 
 Idealnya mempergunakan domain (alamat web) namadesa.desa.id. Untuk mendapatkan tempat di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [[Mendaftar-Untuk-Domain-desa.id]].
 
@@ -7,19 +7,19 @@ Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli)
 
 ... dalam penulisan....
 
-** Dapatkan hosting
+## Dapatkan hosting
 
 Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Beberapa penyedia hosting yang dipergunakan oleh desa:
 
 ... dalam penulisan....
 
-** Arahkan domain name ke server hosting
+## Arahkan domain name ke server hosting
 
 Ganti _name server_ di tempat pengelolaan domain name supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda.
 
 ... dalam penulisan....
 
-** Onlinekan SID
+## Onlinekan SID
 
 1. Buat database, mempergunakan cPanel
 1. Upload script OpenSID
