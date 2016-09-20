@@ -87,6 +87,14 @@ Catat nama database, nama _user_ dan kode sandi yang dipergunakan. Informasi ini
 
 ### Impor database desa
 
+Sebelum memulai proses mengonlinekan SID, anda harus membuat backup database SID offline anda, mempergunakan fitur _Backup/Restore_ yang disediakan oleh aplikasi SID.
+
+File backup yang dihasilkan, misalnya _backup-on-2016-09-20-04-34-15.sql_, perlu di-impor ke database baru yang dibuat di cPanel hosting. Impor backup tersebut mempergunakan _phpmyadmin_ di cPanel.
+
+[tampilan layar menjalankan phpmyadimin di cPanel]
+
+[tampilan layar mengimpor file backup mempergunakan phpmyadmin]
+
 ### Unggah script OpenSID
 
 ### Unggah folder _desa_
