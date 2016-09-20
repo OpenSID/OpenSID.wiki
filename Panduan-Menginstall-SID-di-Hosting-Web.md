@@ -11,6 +11,15 @@ Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli)
 
 Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Beberapa penyedia hosting yang dipergunakan oleh desa:
 
+Kriteria memilih hosting:
+
+* _Reliability_, sejauh mana bisa dipercaya hosting itu bisa diakses
+* Kecepatan akses, mengunduh, mengunggah
+* Dukungan teknis
+* Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
+* Harga
+* dstnya
+
 ... dalam penulisan....
 
 ## Arahkan domain name ke server hosting
