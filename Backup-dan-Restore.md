@@ -9,4 +9,9 @@ Untuk melakukan _Restore_, klik tombol _Choose File_ setelah itu cari data yang 
 
  
 <img src="https://cloud.githubusercontent.com/assets/20512335/18683687/d52dfbc8-7fa3-11e6-9d1e-0cf055724621.png", width="80%">
- 
+
+
+Apabila data _Backup_ sudah masuk ke sistem, selanjutnya klik tombol _Restore_.
+
+<img src="https://cloud.githubusercontent.com/assets/20512335/18684813/2a5b0b3c-7fa8-11e6-9cc2-2bda92cfc560.png", width="80%">
+
