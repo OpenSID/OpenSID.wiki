@@ -23,7 +23,7 @@ Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (_
 
 ## Dapatkan layanan hosting
 
-Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang menumpang pada domain LSM, juga umumnya cukup membuat perjanjian dengan LSM tersebut mengenai hosting yang mereka sediakan.
+Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang menumpang pada domain LSM, pada umumnya cukup membuat perjanjian dengan LSM tersebut mengenai hosting yang mereka sediakan.
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
