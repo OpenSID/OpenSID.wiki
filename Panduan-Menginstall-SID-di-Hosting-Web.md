@@ -58,9 +58,10 @@ Ganti _name server_ di tempat pengelolaan domain name supaya menunjuk ke _name s
 
 ## Onlinekan SID
 
-Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlinekan mengikut langkah-langkah sebagai berikut:
+Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlinekan mengikuti langkah-langkah sebagai berikut:
 
 1. Buat database, mempergunakan cPanel
+1. Impor database desa, mempergunakan phpmyadmin di cPanel
 1. Upload script OpenSID, mempergunakan cPanel
 1. Upload folder _desa_, mempergunakan cPanel
 1. Ubah konfigurasi akses database, mempergunakan cPanel
@@ -69,6 +70,22 @@ Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlin
 Langkah-langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berbeda-beda tergantung dari fitur yang disediakan oleh cPanel yang disediakan oleh masing-masing layanan hosting. Cara dan tampilan layar yang diberikan di bawah mempergunakan contoh dari layanan _dapurhosting.com_.
 
 ### Buat database SID
+
+Di cPanel _dapurhosting.com_, database baru dibuat mempergunakan fitur Mysql. Pergunakan fitur itu untuk membuat database baru, misalnya _sid_. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya jangan pakai nama ini. Pakai nama yang tidak mudah ditebak orang lain).
+
+[tampilan layar membuat database di cPanel]
+
+Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, di bagian _Database_, disediakan fitur untuk mengelola pengguna database. Pergunakan fitur ini untuk membuat _user_ baru, misalnya <em>sid_user</em> dan buat _password_ (kode sandi) untuk pengguna tersebut. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya memakai nama _user_ dan kode sandi yang tidak mudah ditebak orang lain).
+
+[tampilan layar membuat user baru di cPanel]
+
+Berikan _user_ baru ini akses ke database SID yang telah dibuat sebelumnya. Biasanya _user_ ini diberi hak akses penuh ke database SID, seperti terlihat di gambar berikut.
+
+[tampilan layar memberi user akses ke database SID]
+
+Catat nama database, nama _user_ dan kode sandi yang dipergunakan. Informasi ini nanti diperlukan pada waktu mengubah konfigurasi akses aplikasi SID ke database yang baru dibuat.
+
+### Impor database desa
 
 ### Unggah script OpenSID
 
