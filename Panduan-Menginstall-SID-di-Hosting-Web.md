@@ -3,7 +3,7 @@
 
 Idealnya mempergunakan domain (alamat web) namadesa.desa.id. Untuk mendapatkan tempat di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [[Mendaftar-Untuk-Domain-desa.id]].
 
-Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli). Ada juga yang menumpang pada domain kabupaten atau kecamatan. Ada pula yang di hosting yang disediakan oleh LSM, seperti Combine (.web.id)
+Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli). Ada juga yang menumpang pada domain kabupaten atau kecamatan. Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (.web.id)
 
 ... dalam penulisan....
 
