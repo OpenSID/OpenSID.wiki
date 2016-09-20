@@ -1,13 +1,23 @@
+Langkah-langkah untuk mengonlinekan SID (yaitu menginstall SID di hosting web) adalah:
+
+1. Siapkan anggaran untuk mendapatkan nama domain dan untuk menyewa layanan hosting
+1. Dapatkan nama domain, yaitu dapatkan alamat web yang akan dipakai untuk website SID
+1. Dapatkan layanan hosting, yaitu dapatkan tempat di mana server SID online akan dipasang
+1. Onlinekan SID, yaitu mengunggah script dan database SID ke server hosting
+
+Langkah-langkah di atas dijelaskan berikut ini.
 
 ## Dapatkan nama domain
 
-Idealnya mempergunakan domain (alamat web) namadesa.desa.id. Untuk mendapatkan tempat di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [[Mendaftar-Untuk-Domain-desa.id]].
+Idealnya desa mempergunakan nama domain (alamat web) namadesa.desa.id. Domain desa.id dikelola Kominfo. Untuk mendapatkan nama di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [Panduan Mendaftar Untuk Domain desa.id](Mendaftar-Untuk-Domain-desa.id).
 
-Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli). Ada juga yang menumpang pada domain kabupaten atau kecamatan. Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (.web.id)
+Contoh desa yang mempergunakan domain desa.id: http://purwasaba-banjarnegara.desa.id/.
 
-... dalam penulisan....
+Sementara menunggu mendapatkan domain desa.id, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. Nama domain bisa dibeli di berbagai penyedia nama domain. Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. 
 
-## Dapatkan hosting
+Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (.web.id). Contoh desa yang mempergunakan nama (dan hosting) pada LSM: http://karangbajo-lombokutara.sid.web.id/
+
+## Dapatkan layanan hosting
 
 Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Beberapa penyedia hosting yang dipergunakan oleh desa:
 
