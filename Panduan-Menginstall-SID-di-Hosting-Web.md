@@ -13,7 +13,7 @@ Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Beber
 
 Kriteria memilih hosting:
 
-* _Reliability_, sejauh mana bisa dipercaya hosting itu bisa diakses
+* _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
 * Kecepatan akses, mengunduh, mengunggah
 * Dukungan teknis
 * Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
