@@ -137,25 +137,27 @@ Sebelum memulai proses mengonlinekan SID, anda harus membuat backup database SID
 
 File backup yang dihasilkan, misalnya _backup-on-2016-09-20-04-34-15.sql_, perlu di-impor ke database baru yang dibuat di cPanel hosting. Impor backup tersebut mempergunakan _phpmyadmin_ di cPanel.
 
-[tampilan layar menjalankan phpmyadmin di cPanel]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671672/8bb87a6c-7f77-11e6-98ae-1b0be8750301.jpg", width="80%">
 
-[tampilan layar mengimpor file backup mempergunakan phpmyadmin]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671671/8bb34cc2-7f77-11e6-9c3b-fbf0f58f9e70.jpg", width="80%">
 
 ### Unggah script OpenSID
 
 Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan di server _offline_ anda. Apabila file unduhan script OpenSID anda tidak tersimpan, bisa diunduh lagi dari https://github.com/eddieridwan/OpenSID/releases.
 
-Unggah script OpenSID, dalam format .zip, ke server hosting mempergunakan fitur _File Manager_ di cPanel. Unggah script OpenSID ke folder <em>public_html</em>.
+Unggah script OpenSID, dalam format .zip, ke server hosting mempergunakan fitur _File Manager_ di cPanel. 
 
-[tampilan layar mengunggah script OpenSID mempergunakan File Manager]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671669/8b8f4cf0-7f77-11e6-9bba-334c7ea5e2ce.jpg", width="80%">
+
+Unggah script OpenSID ke folder <em>public_html</em>.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/18671667/8b863fb6-7f77-11e6-8d21-f8eec06c5113.jpg", width="80%">
 
 Setelah diunggah, _extract_ atau kembangkan file .zip script OpenSID, mempergunakan fitur di _File Manager_ cPanel.
 
-[tampilan layar extract file script OpenSID]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671666/8b85c892-7f77-11e6-870f-c91e04da79c3.jpg", width="80%">
 
 Apabila file script OpenSID dikembangkan ke dalam sub-folder, pindahkan semua file itu ke folder <em>public_html</em>.
-
-[tampilan layar pindahkan file OpenSID ke folder root]
 
 ### Unggah folder _desa_
 
@@ -163,15 +165,19 @@ Buat file format .zip untuk folder _desa_ di server SID _offline_ anda. Folder _
 
 Setelah diunggah, _extract_ atau kembangkan file .zip tersebut. Prosesnya sama dengan pengunggahan script OpenSID yang dijelaskan di atas.
 
-[tampilan layar menunjukkan folder desa di File Manager sesudah diunggah dan diextract]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671665/8b8553d0-7f77-11e6-91da-be1e6c84e4ef.jpg", width="80%">
 
 ### Ubah konfigurasi akses database SID
 
 Mempergunakan _File Manager_ di cPanel, cari file _desa/config/database.php_. File ini berisi setting untuk mengakses database SID dan perlu diubah sesuai dengan setting untuk mengakses database SID yang telah dibuat sebelumnya di cPanel.
 
-Pergunakan fitur _Code Editor_ di _File Manager_ untuk menyunting file _desa/config/database.php_. Ganti setting akses database (nama database, _user_ database, password) sesuai dengan database dan _user_ yang telah dibuat di langkah _Buat database SID_ di atas. Klik _Save_ untuk menyimpan perubahan yang telah dibuat.
+Pergunakan fitur _Code Editor_ di _File Manager_ untuk menyunting file _desa/config/database.php_. 
 
-[tampilan layar mengubah setting akses database di desa/config/database.php]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671664/8b815406-7f77-11e6-9f1f-97657753b9cc.jpg", width="80%">
+
+Ganti setting akses database (nama database, _user_ database, password) sesuai dengan database dan _user_ yang telah dibuat di langkah _Buat database SID_ di atas. Klik _Save_ untuk menyimpan perubahan yang telah dibuat.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/18671668/8b874992-7f77-11e6-94e7-d280334736df.jpg", width="80%">
 
 ### Ubah password pengguna SID
 
