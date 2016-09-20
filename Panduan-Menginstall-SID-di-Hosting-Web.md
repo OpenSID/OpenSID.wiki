@@ -57,6 +57,7 @@ Apabila mereka lamban mengangkat telepon, lambat membalas email, layanan _chat_ 
 Setelah mendapatkan nama domain dan layanan hosting web, nama domain perlu dikenali oleh server hosting melalui langkah berikut:
 
 * Ganti setting _name server_ di tempat pengelolaan nama domain desa
+* Tambahkan nama domain sebagai domain alias di layanan hosting
 
 Langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berbeda-beda tergantung dari fitur yang disediakan oleh cPanel yang disediakan oleh masing-masing layanan hosting dan juga tempat di mana nama domain desa dikelola. Cara dan tampilan layar yang diberikan di bawah mempergunakan contoh dari layanan _dapurhosting.com_ dan pengelolaan nama domain _desa.id_ di Kominfo.
 
@@ -78,6 +79,17 @@ Ganti setting _name server_ pada nama domain desa supaya mempergunakan _name ser
 Sebagai contoh, untuk domain _desa.id_, setting _name server_ ada di ??????, sebagai terlihat di gambar berikut.
 
 [tampilan layar mengubah setting name server di desa.id]
+
+### Tambahkan nama domain sebagai domain alias di layanan hosting
+
+Nama domain yang diperoleh perlu dikenali oleh server hosting. Dalam contoh ini di _dapurhosting.com_, untuk mengarahkan nama domain ke situs utama (yaitu ke folder <em>public_html</em>, bukan sub-domain), kita perlu menambahkan nama domain sebagai domain _alias_.
+
+Di cPanel, klik fitur _Alias_, seperti terlihat di gambar berikut.
+
+[tampilan layar menunjukkan fitur Alias di cPanel]
+
+Di form yang tampil, isi nama domain dan klik _Add Domain_. Nama domain yang kita masukkan sekarang akan mengarah ke folder 
+<em>public_html</em>.
 
 ## Onlinekan SID
 
