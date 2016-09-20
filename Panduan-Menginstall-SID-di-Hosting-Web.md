@@ -137,7 +137,7 @@ Unggah script OpenSID, dalam format .zip, ke server hosting mempergunakan fitur 
 
 [tampilan layar mengunggah script OpenSID mempergunakan File Manager]
 
-Setelah diunggah, _extract_ atau kembangkan file .zip script OpenSID, mempergunakan fitur di _File Manager_ di cPanel.
+Setelah diunggah, _extract_ atau kembangkan file .zip script OpenSID, mempergunakan fitur di _File Manager_ cPanel.
 
 [tampilan layar extract file script OpenSID]
 
@@ -155,7 +155,7 @@ Setelah diunggah, _extract_ atau kembangkan file .zip tersebut. Prosesnya sama d
 
 ### Ubah konfigurasi akses database SID
 
-Mempergunakan _File Manager_ di cPanel, cari file _desa/config/database.php_. File ini berisi setting untuk mengakses database SID dan perlu diubah sesuai dengan setting untuk mengakses database SID yang telah dibuat sebelumnya.
+Mempergunakan _File Manager_ di cPanel, cari file _desa/config/database.php_. File ini berisi setting untuk mengakses database SID dan perlu diubah sesuai dengan setting untuk mengakses database SID yang telah dibuat sebelumnya di cPanel.
 
 Pergunakan fitur _Code Editor_ di _File Manager_ untuk menyunting file _desa/config/database.php_. Ganti setting akses database (nama database, _user_ database, password) sesuai dengan database dan _user_ yang telah dibuat di langkah _Buat database SID_ di atas. Klik _Save_ untuk menyimpan perubahan yang telah dibuat.
 
