@@ -122,12 +122,11 @@ Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, fitur untuk
 
 Berikan _user_ baru ini akses ke database yang telah dibuat sebelumnya. 
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18671674/8bbb7762-7f77-11e6-9739-ca1fb4c3ddfc.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18672838/3ed048a6-7f7c-11e6-8b21-255d76bb40aa.jpg", width="80%">
 
 Biasanya _user_ ini diberi hak akses penuh ke database SID, seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18671673/8bbb2bd6-7f77-11e6-8bfe-be18fc29249c.jpg", width="80%">
-
+<img src="https://cloud.githubusercontent.com/assets/249563/18672836/3ec7516a-7f7c-11e6-854d-0a802638d936.jpg", width="80%">
 
 Catat nama database, nama _user_ dan kode sandi yang dipergunakan. Informasi ini nanti diperlukan pada waktu mengubah konfigurasi akses aplikasi SID ke database yang baru dibuat.
 
@@ -139,9 +138,7 @@ File backup yang dihasilkan, misalnya _backup-on-2016-09-20-04-34-15.sql_, perlu
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18671672/8bb87a6c-7f77-11e6-98ae-1b0be8750301.jpg", width="80%">
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18671671/8bb34cc2-7f77-11e6-9c3b-fbf0f58f9e70.jpg", width="80%">
-
-### Unggah script OpenSID
+<img src="https://cloud.githubusercontent.com/assets/249563/18672837/3ec7723a-7f7c-11e6-9bcb-d44911f87247.jpg", width="80%">
 
 Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan di server _offline_ anda. Apabila file unduhan script OpenSID anda tidak tersimpan, bisa diunduh lagi dari https://github.com/eddieridwan/OpenSID/releases.
 
