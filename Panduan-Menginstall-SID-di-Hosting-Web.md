@@ -84,7 +84,7 @@ Sebagai contoh, untuk domain _desa.id_, setting _name server_ ada di ??????, seb
 
 Nama domain yang diperoleh perlu dikenali oleh server hosting. Dalam contoh ini di _dapurhosting.com_, untuk mengarahkan nama domain ke situs utama (yaitu ke folder <em>public_html</em>, bukan sub-domain), kita perlu menambahkan nama domain sebagai domain _alias_.
 
-Di cPanel, klik fitur _Alias_, seperti terlihat di gambar berikut.
+Di cPanel, klik fitur _Aliases_, seperti terlihat di gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18671677/8bea1f5e-7f77-11e6-9780-4987c20cb19b.jpg", width="80%">
 
@@ -116,7 +116,7 @@ Pergunakan fitur itu untuk membuat database baru, misalnya _sid_. (_Catatan:_ un
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18671675/8bc5a2d2-7f77-11e6-9234-92036e62d237.jpg", width="80%">
 
-Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, fitur untuk mengelola pengguna database ada di fitur MySQL juga. Pergunakan fitur ini untuk membuat _user_ baru, misalnya <em>sid_user</em> dan buat _password_ (kode sandi) untuk pengguna tersebut. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya memakai nama _user_ dan kode sandi yang tidak mudah ditebak orang lain).
+Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, fitur untuk mengelola pengguna database ada di fitur MySQL juga. Pergunakan fitur ini untuk membuat _user_ baru, misalnya <em>sid</em> dan buat _password_ (kode sandi) untuk pengguna tersebut. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya memakai nama _user_ dan kode sandi yang tidak mudah ditebak orang lain).
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18671676/8bc5e058-7f77-11e6-8efa-7e0336561f86.jpg", width="80%">
 
