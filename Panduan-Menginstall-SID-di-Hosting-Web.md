@@ -70,11 +70,24 @@ Pendaftaran ini dilakukan menggunakan fitur _Add-on Domain_ yang disediakan oleh
 
 [tampilan layar mendaftarkan nama domain sebagai add-on domain]
 
-## Ganti _name server_ di tempat pengelolaan nama domain
+### Ganti _name server_ di tempat pengelolaan nama domain
 
-Ganti _name server_ di tempat pengelolaan nama domain supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda.
+Ganti _name server_ di tempat pengelolaan nama domain supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda. _Name server_ penyedia hosting dapat ditemukan pada dokumentasi online yang disediakan oleh hosting, atau bisa ditanyakan langsung kepada teknisi penyedia hosting.
 
-... dalam penulisan....
+Sebagai contoh, _name server_ untuk _dapurhosting.com_ terdaftar di http://dapurhosting.com/pindah-hosting:
+
+* dns1.dapurhosting.net
+* dns2.dapurhosting.net
+* dns3.dapurhosting.net
+* dns4.dapurhosting.net
+
+Di tempat pendaftaran nama domain, cari tempat untuk mengganti _name server_ untuk nama domain desa. Apabila tidak ditemukan, tanyakan pada teknisi pengelola nama domain desa.
+
+Ganti setting _name server_ pada nama domain desa supaya mempergunakan _name server_ yang ditentukan oleh penyedia layanan hosting desa.
+
+Sebagai contoh, untuk domain _desa.id_, setting _name server_ ada di ??????, sebagai terlihat di gambar berikut.
+
+[tampilan layar mengubah setting name server di desa.id]
 
 ## Onlinekan SID
 
