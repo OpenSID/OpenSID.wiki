@@ -72,7 +72,7 @@ Pendaftaran ini dilakukan menggunakan fitur _Add-on Domain_ yang disediakan oleh
 
 ### Ganti _name server_ di tempat pengelolaan nama domain
 
-Ganti _name server_ di tempat pengelolaan nama domain supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda. _Name server_ penyedia hosting dapat ditemukan pada dokumentasi online yang disediakan oleh hosting, atau bisa ditanyakan langsung kepada teknisi penyedia hosting.
+Ganti _name server_ di tempat pengelolaan nama domain supaya menunjuk ke _name server_ yang ditentukan oleh penyedia hosting anda. _Name server_ penyedia hosting dapat ditemukan pada dokumentasi online yang disediakan oleh penyedia hosting, atau bisa ditanyakan langsung kepada teknisi penyedia hosting.
 
 Sebagai contoh, _name server_ untuk _dapurhosting.com_ terdaftar di http://dapurhosting.com/pindah-hosting:
 
@@ -161,6 +161,10 @@ Pergunakan fitur _Code Editor_ di _File Manager_ untuk menyunting file _desa/con
 [tampilan layar mengubah setting akses database di desa/config/database.php]
 
 ### Ubah password pengguna SID
+
+Dengan meng-onlinekan SID, anda meletakkan data penduduk desa pada media yang bisa diakses oleh siapa saja yang memakai internet. Anda, sebagai penjaga keamanan data warga desa, perlu menjaga agar data penduduk hanya bisa diakses oleh pengguna yang berhak.
+
+Dalam hal ini, pengguna yang bisa mengakses modul Administrasi perlu ditinjau ulang. Pengguna yang tidak perlu mengakses SID online sebaiknya dihapus saja. Untuk pengguna lainnya, yang dianggap perlu mengakses modul Administrasi SID online, ubah kode sandi mereka supaya mempergunakan pola yang lebih ketat, yang lebih sulit ditebak secara manual ataupun secara otomatis.
 
 ## Daftar Bacaan
 
