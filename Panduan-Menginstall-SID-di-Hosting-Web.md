@@ -91,13 +91,13 @@ Sebelum memulai proses mengonlinekan SID, anda harus membuat backup database SID
 
 File backup yang dihasilkan, misalnya _backup-on-2016-09-20-04-34-15.sql_, perlu di-impor ke database baru yang dibuat di cPanel hosting. Impor backup tersebut mempergunakan _phpmyadmin_ di cPanel.
 
-[tampilan layar menjalankan phpmyadimin di cPanel]
+[tampilan layar menjalankan phpmyadmin di cPanel]
 
 [tampilan layar mengimpor file backup mempergunakan phpmyadmin]
 
 ### Unggah script OpenSID
 
-Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan untuk server _offline_ anda. Apabila file unduhan script OpenSID anda tidak disimpan, bisa diunduh lagi dari https://github.com/eddieridwan/OpenSID/releases.
+Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan di server _offline_ anda. Apabila file unduhan script OpenSID anda tidak tersimpan, bisa diunduh lagi dari https://github.com/eddieridwan/OpenSID/releases.
 
 Unggah script OpenSID, dalam format .zip, ke server hosting mempergunakan fitur _File Manager_ di cPanel. Unggah script OpenSID ke folder <em>public_html</em>.
 
@@ -113,7 +113,19 @@ Apabila file script OpenSID dikembangkan ke dalam sub-folder, pindahkan semua fi
 
 ### Unggah folder _desa_
 
+Buat file format .zip untuk folder _desa_ di server SID _offline_ anda. Folder _desa_ berisi semua file ubahan desa dan perlu diunggah ke server hosting. Unggah file folder _desa_ yang sudah di-zip mempergunakan _File Manager_ di cPanel, ke folder <em>public_html</em>.
+
+Setelah diunggah, _extract_ atau kembangkan file .zip tersebut. Prosesnya sama dengan pengunggahan script OpenSID yang dijelaskan di atas.
+
+[tampilan layar menunjukkan folder desa di File Manager sesudah diunggah dan diextract]
+
 ### Ubah konfigurasi akses database SID
+
+Mempergunakan _File Manager_ di cPanel, cari file _desa/config/database.php_. File ini berisi setting untuk mengakses database SID dan perlu diubah sesuai dengan setting untuk mengakses database SID yang telah dibuat sebelumnya.
+
+Pergunakan fitur _Code Editor_ di _File Manager_ untuk menyunting file _desa/config/database.php_. Ganti setting akses database (nama database, _user_ database, password) sesuai dengan database dan _user_ yang telah dibuat di langkah _Buat database SID_ di atas. Klik _Save_ untuk menyimpan perubahan yang telah dibuat.
+
+[tampilan layar mengubah setting akses database di desa/config/database.php]
 
 ### Ubah password pengguna SID
 
