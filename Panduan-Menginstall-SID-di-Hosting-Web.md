@@ -13,7 +13,7 @@ Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain 
 
 Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
 
-Sementara menunggu mendapatkan domain desa.id, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memakai nama domain yang dibeli sendiri: xxx
+Sementara menunggu mendapatkan domain desa.id, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu. Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memakai nama domain yang dibeli sendiri: http://desasindangheula.org/ (tidak mempergunakan SID).
 
 Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa yang menumpang di domain kabupaten: http://sid.sidoarjokab.go.id/.
 
