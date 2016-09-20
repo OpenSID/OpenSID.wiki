@@ -11,6 +11,11 @@ Sementara menunggu, banyak pula desa yang memakai domain lain dulu (bisa dibeli)
 
 Nanti sewaktu mau dipasang online, hosting website desa bisa di mana saja. Beberapa penyedia hosting yang dipergunakan oleh desa:
 
+* dapurhosting.com
+* idhostinger.com
+* indoreg.com
+* dll
+
 Kriteria memilih hosting:
 
 * _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
