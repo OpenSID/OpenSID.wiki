@@ -91,6 +91,8 @@ Di cPanel, klik fitur _Alias_, seperti terlihat di gambar berikut.
 Di form yang tampil, isi nama domain dan klik _Add Domain_. Nama domain yang kita masukkan sekarang akan mengarah ke folder 
 <em>public_html</em>.
 
+[tampilan layar menambah nama domain sebagai domain alias]
+
 ## Onlinekan SID
 
 Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlinekan mengikuti langkah-langkah sebagai berikut:
