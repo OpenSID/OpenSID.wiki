@@ -54,12 +54,11 @@ Apabila mereka lamban mengangkat telepon, lambat membalas email, layanan _chat_ 
 
 ## Arahkan nama domain ke server hosting
 
-Setelah mendapatkan nama domain dan layanan hosting web, nama domain perlu dikenali oleh server hosting melalui langkah-langkah sebagai berikut:
+Setelah mendapatkan nama domain dan layanan hosting web, nama domain perlu dikenali oleh server hosting melalui langkah berikut:
 
 * Ganti setting _name server_ di tempat pengelolaan nama domain desa
-* Tambahkan nama domain ke daftar _add-on domain_ di server hosting
 
-Langkah-langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berbeda-beda tergantung dari fitur yang disediakan oleh cPanel yang disediakan oleh masing-masing layanan hosting dan juga tempat di mana nama domain desa dikelola. Cara dan tampilan layar yang diberikan di bawah mempergunakan contoh dari layanan _dapurhosting.com_ dan pengelolaan nama domain _desa.id_ di Kominfo.
+Langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berbeda-beda tergantung dari fitur yang disediakan oleh cPanel yang disediakan oleh masing-masing layanan hosting dan juga tempat di mana nama domain desa dikelola. Cara dan tampilan layar yang diberikan di bawah mempergunakan contoh dari layanan _dapurhosting.com_ dan pengelolaan nama domain _desa.id_ di Kominfo.
 
 ### Ganti _name server_ di tempat pengelolaan nama domain
 
@@ -74,21 +73,11 @@ Sebagai contoh, _name server_ untuk _dapurhosting.com_ terdaftar di http://dapur
 
 Di tempat pendaftaran nama domain, cari tempat untuk mengganti _name server_ untuk nama domain desa. Apabila tidak ditemukan, tanyakan pada teknisi pengelola nama domain desa.
 
-Ganti setting _name server_ pada nama domain desa supaya mempergunakan _name server_ yang ditentukan oleh penyedia layanan hosting desa.
+Ganti setting _name server_ pada nama domain desa supaya mempergunakan _name server_ yang ditentukan oleh penyedia layanan hosting desa. Sesudah diganti, tunggu 1 sampai 2 hari untuk perubahan tersebut tersebar ke DNS di internet.
 
 Sebagai contoh, untuk domain _desa.id_, setting _name server_ ada di ??????, sebagai terlihat di gambar berikut.
 
 [tampilan layar mengubah setting name server di desa.id]
-
-### Tambahkan nama domain ke daftar _add-on domain_ di server hosting
-
-Apabila nama domain desa tidak dikelola oleh penyedia hosting, nama domain tersebut perlu didaftarkan sebagai _add-on domain_ pada cPanel hosting. Sebagai contoh, nama domain _desa.id_ tidak dikelola oleh penyedia hosting dan perlu ditambahkan.
-
-Pendaftaran ini dilakukan menggunakan fitur _Add-on Domain_ yang disediakan oleh cPanel. Pada waktu membuat _add-on domain_ pilih setting untuk memakai folder _root_ (<em>public_html</em>), bukan sub-folder.
-
-[tampilan layar fitur add-on domain]
-
-[tampilan layar mendaftarkan nama domain sebagai add-on domain]
 
 ## Onlinekan SID
 
