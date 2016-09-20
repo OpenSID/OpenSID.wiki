@@ -46,8 +46,9 @@ Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara la
 
 * menelpon nomor dukungan teknis mereka
 * memakai sarana _chat online_ mereka
+* mengirim email ke alamat dukungan teknis mereka
 
-Apabila mereka lamban mengangkat telepon, layanan _chat_ mereka jarang ada operatornya atau pengetahuan teknis petugas mereka kurang, sebaiknya penyedia hosting tersebut dihindari saja.
+Apabila mereka lamban mengangkat telepon, lambat membalas email, layanan _chat_ mereka jarang ada operatornya atau pengetahuan teknis petugas mereka kurang, sebaiknya penyedia hosting tersebut dihindari saja.
 
 ## Arahkan domain name ke server hosting
 
