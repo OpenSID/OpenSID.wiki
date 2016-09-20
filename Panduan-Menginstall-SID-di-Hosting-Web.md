@@ -86,12 +86,12 @@ Nama domain yang diperoleh perlu dikenali oleh server hosting. Dalam contoh ini 
 
 Di cPanel, klik fitur _Alias_, seperti terlihat di gambar berikut.
 
-[tampilan layar menunjukkan fitur Alias di cPanel]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671677/8bea1f5e-7f77-11e6-9780-4987c20cb19b.jpg", width="80%">
 
 Di form yang tampil, isi nama domain dan klik _Add Domain_. Nama domain yang kita masukkan sekarang akan mengarah ke folder 
 <em>public_html</em>.
 
-[tampilan layar menambah nama domain sebagai domain alias]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671679/8befe736-7f77-11e6-8976-716e4b072f1d.jpg", width="80%">
 
 ## Onlinekan SID
 
@@ -110,23 +110,24 @@ Langkah-langkah ini dijelaskan di bawah. Namun, harap diperhatikan, caranya berb
 
 Di cPanel _dapurhosting.com_, database baru dibuat mempergunakan fitur MySQL. 
 
-[tampilan layar fitur mysql di cPanel]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671678/8bea3732-7f77-11e6-87d6-61cc7d916a41.jpg", width="80%">
 
 Pergunakan fitur itu untuk membuat database baru, misalnya _sid_. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya jangan pakai nama ini. Pakai nama yang tidak mudah ditebak orang lain).
 
-[tampilan layar membuat database di cPanel]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671675/8bc5a2d2-7f77-11e6-9234-92036e62d237.jpg", width="80%">
 
 Setelah itu, buat _user_ database SID. Di cPanel _dapurhosting.com_, fitur untuk mengelola pengguna database ada di fitur MySQL juga. Pergunakan fitur ini untuk membuat _user_ baru, misalnya <em>sid_user</em> dan buat _password_ (kode sandi) untuk pengguna tersebut. (_Catatan:_ untuk meningkatkan keamanan database anda, sebaiknya memakai nama _user_ dan kode sandi yang tidak mudah ditebak orang lain).
 
-[tampilan layar membuat user baru di cPanel]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671676/8bc5e058-7f77-11e6-8efa-7e0336561f86.jpg", width="80%">
 
 Berikan _user_ baru ini akses ke database yang telah dibuat sebelumnya. 
 
-[tampilan layar memberi user akses ke database SID]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671674/8bbb7762-7f77-11e6-9739-ca1fb4c3ddfc.jpg", width="80%">
 
 Biasanya _user_ ini diberi hak akses penuh ke database SID, seperti terlihat di gambar berikut.
 
-[tampilan memberi semua hak akses ke user]
+<img src="https://cloud.githubusercontent.com/assets/249563/18671673/8bbb2bd6-7f77-11e6-8bfe-be18fc29249c.jpg", width="80%">
+
 
 Catat nama database, nama _user_ dan kode sandi yang dipergunakan. Informasi ini nanti diperlukan pada waktu mengubah konfigurasi akses aplikasi SID ke database yang baru dibuat.
 
