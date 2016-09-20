@@ -9,7 +9,7 @@ Langkah-langkah di atas dijelaskan berikut ini.
 
 ## Dapatkan nama domain
 
-Idealnya desa mempergunakan nama domain (alamat web) namadesa.desa.id. Domain desa.id dikelola Kominfo. Untuk mendapatkan nama di desa.id perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain desa.id untuk desa anda, lihatlah [Panduan Mendaftar Untuk Domain desa.id](Mendaftar-Untuk-Domain-desa.id).
+Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain _desa.id_ dikelola Kominfo. Untuk mendapatkan nama di _desa.id_ perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain _desa.id_ untuk desa anda, lihatlah [Panduan Mendaftar Untuk Domain desa.id](Mendaftar-Untuk-Domain-desa.id).
 
 Contoh desa yang mempergunakan domain desa.id: http://purwasaba-banjarnegara.desa.id/.
 
