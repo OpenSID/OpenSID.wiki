@@ -15,3 +15,7 @@ Apabila data _Backup_ sudah masuk ke sistem, selanjutnya klik tombol _Restore_.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/18684813/2a5b0b3c-7fa8-11e6-9cc2-2bda92cfc560.png", width="80%">
 
+
+_Catatan_: 
+* _Backup_ Data sebaiknya dilakukan 1 kali seminggu.
+* Data yang di _Restore_ berformat _sql_. 
