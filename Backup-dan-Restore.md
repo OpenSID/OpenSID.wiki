@@ -4,8 +4,8 @@ Proses _backup_ adalah proses membuat salinan data untuk menjaga kejadian kerusa
 
 _Backup_ yang perlu dilakukan secara rutin adalah:
 
-1. Membuat salinan seluruh database SID
-1. Membuat salinan folder _desa_
+1. Membuat salinan seluruh database SID, yang berisi data penduduk, daftar surat keluar, komentar web, analisis dsbnya
+1. Membuat salinan folder _desa_, yang berisi semua file ubahan desa, termasuk template surat, gambar galeri, arsip surat, dsbnya
 
 Berikut ini dijelaskan cara untuk membuat salinan seluruh database SID.
 
@@ -15,9 +15,11 @@ Untuk melakukan _Backup_ masuk ke laman tersebut dengan menekan _Database_ > _Ba
 
 ##Restore
 
-_Restore_ ini berfungsi untuk mengembalikan data _backup_ ke dalam bentuk dan format aslinya.
-Untuk melakukan _Restore_, klik tombol _Choose File_ setelah itu cari data yang sudah di _backup_ sebelumnya, lalu pilih data tersebut dan klik _Open_. Tampak seperti gambar berikut:
+Lakukan _restore_ database SID apabila terjadi kerusakan pada database SID yang ada, sehingga perlu dikembalikan ke status pada saat dilakukan _backup_ terakhir.
 
+_Restore_ ini berfungsi untuk mengembalikan data _backup_ database SID ke dalam bentuk dan format aslinya. _Restore_ menggantikan seluruh isi database, sehingga data yang ada sebelumnya akan terhapus.
+
+Untuk melakukan _Restore_, klik tombol _Choose File_ setelah itu cari data yang sudah di _backup_ sebelumnya, lalu pilih data tersebut dan klik _Open_. Tampak seperti gambar berikut:
  
 <img src="https://cloud.githubusercontent.com/assets/20512335/18683687/d52dfbc8-7fa3-11e6-9d1e-0cf055724621.png", width="80%">
 
