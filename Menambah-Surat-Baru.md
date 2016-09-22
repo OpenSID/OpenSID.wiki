@@ -24,21 +24,19 @@ Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18462936/fb333964-79b8-11e6-86b1-cdd0375918b0.jpg", width="80%">
 
-Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, mencakup:
+Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya disimpan di folder _desa_, mencakup:
 
-1. Form isian untuk surat baru itu, misalnya <em>donjo-app/views/surat/form/surat_baru.php</em>
-1. Template _Cetak_ untuk surat baru itu di folder <em>donjo-app/views/surat/print</em>, misalnya <em>donjo-app/views/print/print_surat_baru.php</em>
-1. Template _Export Doc_ untuk surat baru itu di folder <em>surat</em>, misalnya <em>surat/surat_baru/surat_baru.rtf</em>
+1. Form isian untuk surat baru itu, misalnya <em>desa/surat/form/surat_baru.php</em>
+1. Template _Cetak_ untuk surat baru itu di folder <em>desa/surat/print</em>, misalnya <em>desa/surat/print/print_surat_baru.php</em>
+1. Template _Export Doc_ untuk surat baru itu di folder <em>surat</em>, misalnya <em>desa/surat/surat_baru.rtf</em>
 
 Setiap unsur surat tersebut di atas berisi contoh saja, dan perlu disesuaikan dengan isi dan penampilan yang diinginkan.
 
-Untuk menyesuaikan template _Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak). Template yang disesuaikan akan tersimpan di folder _desa/surat/print_.
+Untuk menyesuaikan template _Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak). Template yang diubah ada di folder _desa/surat/print_. Untuk melakukan perubahan ini, dibutuhkan pengetahuan PHP, HTML dan CSS.
 
-Untuk menyesuaikan template _Export Doc_, ikuti [Panduan Mengubah Template Surat Export Doc](Mengubah-Template-Surat-Export). Template yang disesuaikan akan tersimpan di folder _desa/surat/export_.
+Untuk menyesuaikan template _Export Doc_, ikuti [Panduan Mengubah Template Surat Export Doc](Mengubah-Template-Surat-Export). Template yang diubah ada di folder _desa/surat/export_.
 
-Pada saat ini (versi OpenSID v0.10), belum disediakan fitur untuk menyimpan penyesuaian form isian surat, misalnya <em>donjo-app/views/surat/form/surat_baru.php</em>, di folder _desa_. Dengan demikian, sementara ini, penyesuaian form isian surat ini tetap perlu disimpan di folder <em>donjo-app/views/surat/form</em>. Pada saat mengupgrade OpenSID ke versi baru, form isian baru ini perlu di-backup dulu supaya tidak tertimpa oleh file inti OpenSID yang baru.
-
-Tugas untuk menyimpan penyesuaian form isian surat di folder _desa_ telah terdaftar di https://github.com/eddieridwan/OpenSID/issues/128 untuk dikerjakan oleh pegiat SID. 
+Untuk menyesuaikan form isian surat, ubah file form isian yang ada di folder <em>desa/surat/form</em>. Untuk melakukan perubahan ini, dibutuhkan pengetahuan PHP, HTML dan CSS.
 
 
 
