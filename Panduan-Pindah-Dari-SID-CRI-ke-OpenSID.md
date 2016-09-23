@@ -41,7 +41,7 @@ Langkah untuk memindahkan database dari SID CRI ke OpenSID:
 
 ## Pindahkan file
 
-OpenSID menyediakan folder _desa_ sebagai tempat khusus untuk menyimpan file yang telah diubah atau diunggah khusus untuk desa. Struktur folder _desa_ dijelaskan di [Folder Desa](Folder-Desa). 
+OpenSID menyediakan folder _desa_ sebagai tempat khusus untuk menyimpan file yang telah diubah atau diunggah untuk kebutuhan desa. Struktur folder _desa_ dijelaskan di [Folder Desa](Folder-Desa). 
 
 Pindahkan file di instalasi SID CRI yang telah diunggah/diubah ke lokasi di folder _desa_ di _opensid_ sebagai berikut:
 
