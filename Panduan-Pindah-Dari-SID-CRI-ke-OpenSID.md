@@ -33,7 +33,7 @@ Langkah untuk memindahkan database dari SID CRI ke OpenSID:
 
 ## Siapkan server OpenSID
 
-1. Di XAMPP, buat sub-folder baru, katakan _opensid_.
+1. Di XAMPP, buat sub-folder baru di _htdocs_, katakan _opensid_.
 1. Unduh versi terakhir OpenSID dari https://github.com/eddieridwan/OpenSID/releases, dan install di sub-folder _opensid_.
 1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
 1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses untuk database _opensid_ yang baru dibuat. 
@@ -57,4 +57,11 @@ Pindahkan file di instalasi SID CRI yang telah diunggah/diubah ke lokasi di fold
 ## Ulangi perubahan penampilan web
 
 Apabila instalasi SID CRI anda mengandung oprekan penampilan web, masukkan semua perubahan yang dilakukan ke dalam file _desa-default.css_ dan _desa-web.css_ di folder _desa/css_. Contoh kedua file tersebut ada di https://github.com/eddieridwan/OpenSID/tree/master/desa-contoh/css. Untuk keterangan lebih lanjut lihat [Mengubah penampilan web](Mengubah-Penampilan-Web).
+
+## Tampilkan OpenSID
+
+Setelah mengikuti langkah-langkah di atas, aplikasi OpenSID dapat diakses mempergunakan url:
+
+`http://localhost/opensid`
+
 
