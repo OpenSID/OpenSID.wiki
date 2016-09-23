@@ -23,22 +23,26 @@ Langkah berikut berasumsi SID CRI yang anda pakai mempunyai database yang sama d
 
 Langkah untuk memindahkan database dari SID CRI ke OpenSID:
 
-1. Backup database SID CRI.
+1. Buat backup database SID CRI.
 1. Buat database baru, katakan _opensid_.
 1. Impor hasil backup SID CRI ke database _opensid_.
 1. Ubah database _opensid_ ke struktur yang dibutuhkan OpenSID dengan mengimport semua script migrasi mempergunakan perangkat phpmyadmin, secara berurutan sampai migrasi terakhir yang diperlukan versi OpenSID yang dipergunakan. Urutan berikut ini adalah migrasi yang perlu diimport untuk OpenSID v1.0:
     1. https://github.com/eddieridwan/OpenSID/blob/v0.8.1/migrasi_0.8_ke_0.8.1.sql
     1. https://github.com/eddieridwan/OpenSID/blob/v9.0/migrasi_0.8.2_ke_0.9.sql
+    1. dstnya.... masih dalam penulisan
 
 ## Siapkan server OpenSID
 
-1. Backup semua script di server anda.
-1. Buat folder _desa_ di root directory dengan struktur seperti di gambar di bawah.
-1. Pindahkan setting akses database yang ada di file _donjo-app/config/database.php_ ke file _desa/config/database.php_. Contoh file ini ada di https://github.com/eddieridwan/OpenSID/blob/master/desa-contoh/config/database.php.
+1. Di XAMPP, buat sub-folder baru, katakan _opensid_.
+1. Unduh versi terakhir OpenSID dari https://github.com/eddieridwan/OpenSID/releases, dan install di sub-folder _opensid_.
+1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
+1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses untuk database _opensid_ yang baru dibuat. 
 
 ## Pindahkan file
 
-1. Pindahkan file logo di folder _assets/files/logo_ ke folder _desa/logo_.
+Pindahkan file di instalasi SID CRI yang telah disesuaikan/diubah ke lokasi di folder _desa_ di _opensid_ sebagai berikut:
+
+1. Pindahkan file logo dari folder _assets/files/logo_ ke folder _desa/logo_.
 1. Pindahkan semua surat export unduhan yang ada di folder _surat/arsip_ ke folder _desa/arsip_.
 1. Pindahkan semua gambar artikel di folder _assets/files/artikel_ ke folder _desa/upload/artikel_. 
 1. Pindahkan semua file dokumen di folder _assets/files/dokumen_ ke folder _desa/upload/dokumen_. 
@@ -50,13 +54,5 @@ Langkah untuk memindahkan database dari SID CRI ke OpenSID:
 
 ## Ulangi perubahan penampilan web
 
-1. Apabila instalasi SID CRI anda mengandung oprekan penampilan web, masukkan semua perubahan yang dilakukan ke dalam file _desa-default.css_ dan _desa-web.css_ di folder _desa/css_. Contoh kedua file tersebut ada di https://github.com/eddieridwan/OpenSID/tree/master/desa-contoh/css. Untuk keterangan lebih lanjut lihat [Mengubah penampilan web](Mengubah-Penampilan-Web).
-1. Delete semua script/file SID CRI di server, kecuali folder _desa_ yang baru dibuat.
-1. Unduh script OpenSID dari https://github.com/eddieridwan/OpenSID/releases.
-1. Bongkar isi unduhan OpenSID dan letakkan di root directory server.
-1. Instalasi OpenSID anda siap digunakan.
+Apabila instalasi SID CRI anda mengandung oprekan penampilan web, masukkan semua perubahan yang dilakukan ke dalam file _desa-default.css_ dan _desa-web.css_ di folder _desa/css_. Contoh kedua file tersebut ada di https://github.com/eddieridwan/OpenSID/tree/master/desa-contoh/css. Untuk keterangan lebih lanjut lihat [Mengubah penampilan web](Mengubah-Penampilan-Web).
 
-
-### Struktur Folder Desa
-
-![Folder Desa](https://cloud.githubusercontent.com/assets/249563/16940193/a6715bf6-4dba-11e6-95cb-73db22a9612e.jpg)
