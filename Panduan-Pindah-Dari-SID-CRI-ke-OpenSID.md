@@ -19,9 +19,7 @@ Proses yang dijelaskan di bawah adalah khusus untuk kasus di mana struktur datab
 
 Apabila database anda berbeda, maka proses berikut tidak bisa diikuti persis. Anda perlu meneliti perbedaan antara struktur database anda dengan database OpenSID dan melakukan proses pemindahan data yang disesuaikan.
 
-Langkah berikut berasumsi SID CRI yang anda pakai mempunyai database yang sama dengan versi SID CRI yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Versi ini dapat dilihat di https://github.com/eddieridwan/OpenSID/tree/v0.4.
-
-Langkah untuk memindahkan database dari SID CRI ke OpenSID adalah sebagai berikut. Lakukan mempergunakan phpmyadmin di server anda.
+Langkah untuk memindahkan database dari SID CRI ke OpenSID adalah sebagai berikut. Lakukan mempergunakan phpmyadmin di server (komputer desa) anda.
 
 1. Buat backup database SID CRI.
 1. Buat database baru, katakan _opensid_.
@@ -34,7 +32,7 @@ Langkah untuk memindahkan database dari SID CRI ke OpenSID adalah sebagai beriku
 
 ## Siapkan server OpenSID
 
-1. Di XAMPP, buat sub-folder baru di _htdocs_, katakan _opensid_.
+1. Di XAMPP di komputer desa, buat sub-folder baru di _htdocs_, katakan _opensid_.
 1. Unduh versi terakhir OpenSID dari https://github.com/eddieridwan/OpenSID/releases, dan install di sub-folder _opensid_.
 1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
 1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses untuk database _opensid_ yang baru dibuat. 
