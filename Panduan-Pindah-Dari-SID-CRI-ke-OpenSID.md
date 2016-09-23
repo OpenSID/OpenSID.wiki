@@ -37,6 +37,7 @@ Langkah untuk memindahkan database dari SID CRI ke OpenSID:
 1. Unduh versi terakhir OpenSID dari https://github.com/eddieridwan/OpenSID/releases, dan install di sub-folder _opensid_.
 1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
 1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses untuk database _opensid_ yang baru dibuat. 
+1. Kalau anda sudah memperoleh Google API Key, masukkan ke file _desa/config/config.php_.
 
 ## Pindahkan file
 
