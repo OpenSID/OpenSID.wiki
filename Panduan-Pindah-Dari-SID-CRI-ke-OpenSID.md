@@ -29,7 +29,8 @@ Langkah untuk memindahkan database dari SID CRI ke OpenSID:
 1. Ubah database _opensid_ ke struktur yang dibutuhkan OpenSID dengan mengimport semua script migrasi mempergunakan perangkat phpmyadmin, secara berurutan sampai migrasi terakhir yang diperlukan versi OpenSID yang dipergunakan. Urutan berikut ini adalah migrasi yang perlu diimport untuk OpenSID v1.0:
     1. https://github.com/eddieridwan/OpenSID/blob/v0.8.1/migrasi_0.8_ke_0.8.1.sql
     1. https://github.com/eddieridwan/OpenSID/blob/v9.0/migrasi_0.8.2_ke_0.9.sql
-    1. dstnya.... masih dalam penulisan
+    1. https://github.com/eddieridwan/OpenSID/blob/v0.10/migrasi_0.9.2_ke_0.10.sql
+    1. https://github.com/eddieridwan/OpenSID/blob/v1.0/migrasi_0.10_ke_1.0.sql
 
 ## Siapkan server OpenSID
 
