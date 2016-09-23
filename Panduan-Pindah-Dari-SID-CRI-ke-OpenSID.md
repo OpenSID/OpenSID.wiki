@@ -21,7 +21,7 @@ Apabila database anda berbeda, maka proses berikut tidak bisa diikuti persis. An
 
 Langkah berikut berasumsi SID CRI yang anda pakai mempunyai database yang sama dengan versi SID CRI yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Versi ini dapat dilihat di https://github.com/eddieridwan/OpenSID/tree/v0.4.
 
-Langkah untuk memindahkan database dari SID CRI ke OpenSID:
+Langkah untuk memindahkan database dari SID CRI ke OpenSID adalah sebagai berikut. Lakukan mempergunakan phpmyadmin di server anda.
 
 1. Buat backup database SID CRI.
 1. Buat database baru, katakan _opensid_.
