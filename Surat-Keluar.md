@@ -16,6 +16,14 @@ Salinan surat yang telah dicetak dapat diunduh dengan menekan tombol seperti ter
 
 Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan fitur _Cetak ke PDF_ ini. Dengan memakai fitur ini, _Arsip Surat Keluar_ di SID bisa menggantikan arsip surat hardcopy desa.
 
+## Menghapus Surat Keluar
+
+Ada kalanya surat yang terrekam di tabel Surat Keluar perlu dihapus, karena mungkin dicetak sebagai contoh, percobaan atau keliru. Sebaiknya, surat hanya dihapus apabila betul-betul yakin bukan bagian dari arsip kantor desa.
+
+Untuk menghapus suatu surat, klik tombol seperti terlihat di gambar berikut.
+
+[tampilan layar tombol menghapus arsip surat]
+
 ## Grafik Surat Keluar
 
 Laman _Surat Keluar_ menyediakan fitur untuk menampilkan statistik surat yang telah diunduh dalam bentuk grafik. 
