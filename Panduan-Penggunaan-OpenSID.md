@@ -52,7 +52,7 @@ Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data pendu
 
 Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
 
-# Statistik
+# <img src="https://cloud.githubusercontent.com/assets/249563/18900332/f8403912-8572-11e6-92a8-26612f4e8c5a.jpg", width="50px"> Statistik
 
 Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
 
