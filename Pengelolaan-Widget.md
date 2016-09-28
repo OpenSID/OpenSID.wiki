@@ -26,9 +26,15 @@ Untuk menambahkan widget _dinamis_, pilih jenis widget _dinamis_ dan isi form ya
 
 [tampilan layar form tambah widget dinamis]
 
-Di _contoh_data_awal_[tgl].sql_ yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
+Di <em>contoh_data_awal_[tgl].sql</em> yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
 
 ### Widget Statis
+
+Sebelum menambahkan widget statis di laman Widget, file script PHP yang menampilkan widget itu perlu dibuat dulu. File script file itu perlu disimpan di folder _desa/widget_.
+
+Setelah file script PHP untuk widget tersebut selesai disusun, masukkan nama file script tersebut ke form isian seperti terlihat di gambar berikut.
+
+[tampilan layar form tambah widget statis]
 
 ## Aktifkan/Non-aktifkan Widget
 
