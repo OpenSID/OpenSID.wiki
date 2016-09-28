@@ -6,7 +6,7 @@ Seperti terlihat di gambar di atas, _widget_ adalah tampilan persegi empat di _s
 
 Pengelolaan _widget_ dilakukan di laman Widget. Untuk ke laman Widget, klik <em>Admin Web > Widget</em>, seperti terlihat di gambar berikut.
 
-[tampilan layar laman Widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18904528/fd5e31ba-8590-11e6-8a42-987c844fce60.jpg", width="80%>
 
 Ada tiga jenis widget:
 
@@ -18,7 +18,7 @@ Ada tiga jenis widget:
 
 Untuk menambah widget, klik tombol _Tambah Widget Baru_, seperti terlihat di gambar berikut.
 
-[tampilan layar tombol menambah widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18904526/fd58589e-8590-11e6-8695-7f8531f54f17.jpg", width="80%">
 
 ### Widget Dinamis
 
@@ -42,7 +42,7 @@ Contoh script PHP widget sistem (bentunknya serupa dengan widget statis) dapat d
 
 Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat di gambar berikut.
 
-[tampilan layar tombol aktif/non-aktifkan widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18904525/fd561dea-8590-11e6-9bbd-20254c0512be.jpg", width="80">
 
 Widget yang aktif akan ditampilkan di _sidebar_ website desa.
 
@@ -50,13 +50,13 @@ Widget yang aktif akan ditampilkan di _sidebar_ website desa.
 
 Widget yang aktif akan ditampilkan di _sidebar_ web dengan urutan seperti tampak di laman Widget. Masing-masing widget bisa dinaikkan atau diturunkan dalam urutan ini dengan menekan tombol seperti terlihat di gambar berikut.
 
-[tampilan layar tombol naik/turun urutan widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18904524/fd5379dc-8590-11e6-9560-50ee9a190bd8.jpg", width="80%">
 
 ## Mengubah Widget
 
 Untuk mengubah isi suatu widget, klik tombol seperti terlihat di gambar berikut.
 
-[tampilan layar tombol ubah widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18904523/fd51be12-8590-11e6-8606-37f23bcf8298.jpg", width="80%">
 
 ### Widget Dinamis
 
@@ -74,7 +74,7 @@ Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yan
 
 Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di dialog yang ditampilkan, klik _Ya_ untuk konfirmasi widget akan dihapus. Widget sistem tidak bisa dihapus.
 
-[tampilan layar tombol untuk hapus widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18904527/fd5862d0-8590-11e6-983a-3f993bc23f95.jpg", width="80%">
 
 Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi. Widget sistem tidak akan terhapus.
 
