@@ -24,7 +24,7 @@ Untuk menambah widget, klik tombol _Tambah Widget Baru_, seperti terlihat di gam
 
 Untuk menambahkan widget _dinamis_, pilih jenis widget _dinamis_ dan isi form yang ditampilkan dengan script HTML yang diperlukan. Klik _Simpan_ untuk menyimpan script yang telah diisi itu. 
 
-[tampilan layar form tambah widget dinamis]
+<img src="https://cloud.githubusercontent.com/assets/249563/18909962/69d7dfd2-85a8-11e6-85c4-3a1c2fcca05c.jpg", width="80%">
 
 Di <em>contoh_data_awal_[tgl].sql</em> yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
 
@@ -34,7 +34,8 @@ Sebelum menambahkan widget statis di laman Widget, file script PHP yang menampil
 
 Setelah file script PHP untuk widget tersebut selesai disusun, masukkan nama file script tersebut ke form isian seperti terlihat di gambar berikut.
 
-[tampilan layar form tambah widget statis]
+<img src="https://cloud.githubusercontent.com/assets/249563/18909961/69d5cf9e-85a8-11e6-80c5-3b9c78c516fd.jpg", width="80%">
+
 
 Contoh script PHP widget sistem (bentunknya serupa dengan widget statis) dapat dilihat di folder <em>donjo-app/views/widgets</em>.
 
@@ -62,13 +63,13 @@ Untuk mengubah isi suatu widget, klik tombol seperti terlihat di gambar berikut.
 
 Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-[tampilan layar form mengubah widget dinamis]
+<img src="https://cloud.githubusercontent.com/assets/249563/18909959/69d0a44c-85a8-11e6-91ef-4dd79349adfa.jpg", width="80%">
 
 ### Widget Statis
 
 Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yang bersangkutan. Widgetnya disimpan di folder _desa/widget_. Apabila nama file scriptnya berubah, perubahan itu perlu dilakukan juga di form berikut. Klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-[tampilan layar form mengubah nama file widget statis]
+<img src="https://cloud.githubusercontent.com/assets/249563/18909960/69d18d8a-85a8-11e6-8a8c-3d2d4a3b9367.jpg", width="80%">
 
 ## Menghapus Widget
 
