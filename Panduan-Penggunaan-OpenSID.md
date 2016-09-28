@@ -13,6 +13,12 @@ Sebaiknya demi keamanan data SID, password ini segera diganti.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17802150/26c203fe-6621-11e6-803e-ef48729c537b.jpg", width="80%">
 
+Setelah login, modul Administrasi akan ditampilkan, seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/18900041/6adf1dec-8570-11e6-978b-3e0633dd75da.jpg", width="80%">
+
+Berikut ini dijelaskan masing-masing menu di modul Administrasi.
+
 # Pengaturan Pengguna
 
 Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengaturan pengguna](Tanya-Jawab-Pengaturan-Pengguna).
@@ -45,6 +51,10 @@ Untuk petunjuk pengisian data penduduk satu-per-satu secara manual, lihat halama
 Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur Import Excel ini umumnya dipakai untuk memasukkan data penduduk awal pada saat mulai menerapkan SID di desa.
 
 Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
+
+# Statistik
+
+Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
 
 # Cetak Surat
 
