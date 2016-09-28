@@ -4,7 +4,7 @@
 
 ## Laporan Kependudukan Bulanan
 
-Jumlah _Keluarga_ yang ditampilkan akan tergantung kapan fitur penampilan jumlah keluarga di-unduh (kapan upgrade ke v1.1). Karena jumlah _Keluarga Baru_ dan _Keluarga Pindah_ tercatat pada saat keluarga ditambah atau dihapus, maka apabila penambahan/penghapusan keluarga telah dilakukan sebelum fitur ini di-unduh, perubahan keluarga tersebut tidak akan terhitung.
+Jumlah _Keluarga_ yang ditampilkan akan tergantung kapan fitur penampilan jumlah keluarga di-unduh (yaitu upgrade ke v1.1). Karena jumlah _Keluarga Baru_ dan _Keluarga Pindah_ tercatat pada saat keluarga ditambah atau dihapus, maka apabila penambahan/penghapusan keluarga telah dilakukan sebelum upgrade ke v1.1, perubahan keluarga tersebut tidak akan terhitung.
 
 Sedangkan jumlah _awal bulan_ dan _akhir bulan_ dicatat setiap kali menjalankan laporan bulanan berdasarkan data di tabel penduduk. 
 
