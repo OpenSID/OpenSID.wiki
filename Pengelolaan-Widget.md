@@ -6,7 +6,7 @@ Seperti terlihat di gambar di atas, _widget_ adalah tampilan persegi empat di _s
 
 Pengelolaan _widget_ dilakukan di laman Widget. Untuk ke laman Widget, klik <em>Admin Web > Widget</em>, seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904528/fd5e31ba-8590-11e6-8a42-987c844fce60.jpg", width="80%>
+<img src="https://cloud.githubusercontent.com/assets/249563/18904528/fd5e31ba-8590-11e6-8a42-987c844fce60.jpg", width="80%">
 
 Ada tiga jenis widget:
 
