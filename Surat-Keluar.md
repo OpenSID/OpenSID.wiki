@@ -12,7 +12,7 @@ Tabel Surat Keluar terurut berdasarkan tanggal cetak surat, dengan yang terbaru 
 
 Salinan surat yang telah dicetak dapat diunduh dengan menekan tombol seperti terlihat di gambar berikut. Apabila fitur _Cetak ke PDF_ telah diaktifkan (lihat [Panduan Mencetak Surat](Panduan-Mencetak-Surat) ), surat tidak bisa diubah, dan  surat yang ada di Arsip akan selalu sama dengan surat yang dicetak.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18461563/9ad96c4c-79ad-11e6-8ab4-31d6fb7d02f4.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18911445/b9c3513c-85af-11e6-960f-ce2b5c0c25e4.jpg", width="80%">
 
 Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan fitur _Cetak ke PDF_ ini. Dengan memakai fitur ini, _Arsip Surat Keluar_ di SID bisa menggantikan arsip surat hardcopy desa.
 
@@ -22,7 +22,7 @@ Ada kalanya surat yang terrekam di tabel Surat Keluar perlu dihapus, karena mung
 
 Untuk menghapus suatu surat, klik tombol seperti terlihat di gambar berikut.
 
-[tampilan layar tombol menghapus arsip surat]
+<img src="https://cloud.githubusercontent.com/assets/249563/18911444/b9c1f4f4-85af-11e6-8c0f-68e36d2f6756.jpg", width="80%">
 
 ## Grafik Surat Keluar
 
