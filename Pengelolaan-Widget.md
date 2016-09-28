@@ -42,7 +42,7 @@ Contoh script PHP widget sistem (bentunknya serupa dengan widget statis) dapat d
 
 Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904525/fd561dea-8590-11e6-9bbd-20254c0512be.jpg", width="80">
+<img src="https://cloud.githubusercontent.com/assets/249563/18904525/fd561dea-8590-11e6-9bbd-20254c0512be.jpg", width="80%">
 
 Widget yang aktif akan ditampilkan di _sidebar_ website desa.
 
