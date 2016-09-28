@@ -8,6 +8,18 @@ Pengelolaan _widget_ dilakukan di laman Widget. Untuk ke laman Widget, klik <em>
 
 [tampilan layar laman Widget]
 
+Ada tiga jenis widget:
+
+1. **Sistem**, widget yang disediakan sistem. Widget sistem tidak bisa diubah atau dihapus.
+1. **Statis**, widget yang dibuat pengguna, yang penerapannya mempergunakan script PHP, seperti halnya widget sistem.
+1. **Dinamis**, widget yang dibuat pengguna, yang penerapannya sebagai script HTML.
+
+## Menambah Widget
+
+### Widget Dinamis
+
+### Widget Statis
+
 ## Aktifkan/Non-aktifkan Widget
 
 Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat di gambar berikut.
@@ -15,6 +27,8 @@ Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat
 [tampilan layar tombol aktif/non-aktifkan widget]
 
 Widget yang aktif akan ditampilkan di sidebar website desa.
+
+## Mengubah Urutan Penampilan Widget
 
 ## Mengubah Widget
 
