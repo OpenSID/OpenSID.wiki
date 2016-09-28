@@ -36,6 +36,8 @@ Setelah file script PHP untuk widget tersebut selesai disusun, masukkan nama fil
 
 [tampilan layar form tambah widget statis]
 
+Contoh script PHP widget sistem (bentunknya serupa dengan widget statis) dapat dilihat di folder <em>donjo-app/views/widgets</em>.
+
 ## Aktifkan/Non-aktifkan Widget
 
 Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat di gambar berikut.
