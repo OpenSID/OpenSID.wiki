@@ -83,7 +83,7 @@ Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan diha
 
 ## Mencari Widget
 
-Untuk mencari widget berdasarkan judul dan isinya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik Cari. Widget yang judul atau isinya berisi kata yang dicari akan ditampilkan.
+Untuk mencari widget berdasarkan judul dan isinya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Widget yang judul atau isinya berisi kata yang dicari akan ditampilkan.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18905187/8d981734-8594-11e6-9f86-076f0d5b45e5.jpg", width="80%">
 
