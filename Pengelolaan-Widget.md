@@ -78,18 +78,19 @@ Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di
 
 Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi. Widget sistem tidak akan terhapus.
 
-[tampilan layar menghapus beberapa widget sekaligus]
+<img src="https://cloud.githubusercontent.com/assets/249563/18905186/8d972c84-8594-11e6-8acc-201bcdb47e0d.jpg", width="80%">
 
 ## Mencari Widget
 
 Untuk mencari widget berdasarkan judul dan isinya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik Cari. Widget yang judul atau isinya berisi kata yang dicari akan ditampilkan.
 
-[tampilan layar mencari widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18905187/8d981734-8594-11e6-9f86-076f0d5b45e5.jpg", width="80%">
+
 
 ## Memilah Widget
 
 Daftar widget bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar widget, pilih status yang diinginkan seperti terlihat di gambar berikut. Widget dengan status yang dipilih akan ditampilkan.
 
-[tampilan layar memilah widget]
+<img src="https://cloud.githubusercontent.com/assets/249563/18905185/8d948fc4-8594-11e6-8a1b-11c71cddb38b.jpg", width="80%">
 
 
