@@ -18,7 +18,7 @@ Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan f
 
 ## Menghapus Surat Keluar
 
-Ada kalanya surat yang terrekam di tabel Surat Keluar perlu dihapus, karena mungkin dicetak sebagai contoh, percobaan atau keliru. Sebaiknya, surat hanya dihapus apabila betul-betul yakin bukan bagian dari arsip kantor desa.
+Ada kalanya surat yang terrekam di tabel Surat Keluar perlu dihapus, karena mungkin dicetak sebagai contoh, percobaan atau keliru. Sebaiknya, surat dihapus hanya apabila betul-betul yakin bukan bagian dari arsip kantor desa.
 
 Untuk menghapus suatu surat, klik tombol seperti terlihat di gambar berikut.
 
