@@ -1,3 +1,6 @@
+## Statistik Kependudukan
+
+...dalam penulisan
 
 ## Laporan Kependudukan Bulanan
 
@@ -18,4 +21,8 @@ Dalam hal ini, pada bulan berikutnya, September, jumlah _awal bulan_ untuk Agust
 Sayangnya ini adalah karena keterbatasan teknik yang diterapkan, yaitu pencatatan jumlah penduduk dilakukan pada waktu pengguna menampilkan laporan bulanan. Untuk mengubah ini, agar dihitung secara otomatis oleh sistem pada tanggal tertentu (misalnya akhir bulan), memerlukan perangkat teknis tambahan.
 
 Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan pada hari terakhir setiap bulan.
+
+## Laporan Kelompok Rentan
+
+... dalam penulisan
 
