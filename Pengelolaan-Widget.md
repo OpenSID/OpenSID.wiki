@@ -30,25 +30,35 @@ Widget yang aktif akan ditampilkan di sidebar website desa.
 
 ## Mengubah Urutan Penampilan Widget
 
+Widget yang aktif akan ditampilkan di _sidebar_ web dengan urutan seperti tampak di laman Widget. Masing-masing widget bisa dinaikkan atau diturunkan dalam urutan ini dengan menekan tombol seperti terlihat di gambar berikut.
+
+[tampilan layer tombol naik/turun urutan widget]
+
 ## Mengubah Widget
 
 Untuk mengubah isi suatu widget, klik tombol seperti terlihat di gambar berikut.
 
 [tampilan layar tombol ubah widget]
 
-Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
+### Widget Dinamis
 
-[tampilan layar form mengubah widget statis]
+Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
 
 [tampilan layar form mengubah widget dinamis]
 
+### Widget Statis
+
+Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yang bersangkutan. Widgetnya disimpan di folder _desa/widget_. Apabila nama file scriptnya berubah, perubahan itu perlu dilakukan juga di form berikut. Klik _Simpan_ untuk menyimpan perubahan tersebut.
+
+[tampilan layar form mengubah nama file widget statis]
+
 ## Menghapus Widget
 
-Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di dialog yang ditampilkan, klik _Ya_ untuk konfirmasi widget akan dihapus.
+Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di dialog yang ditampilkan, klik _Ya_ untuk konfirmasi widget akan dihapus. Widget sistem tidak bisa dihapus.
 
 [tampilan layar tombol untuk hapus widget]
 
-Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi. Widget sistem tidak akan terhapus.
 
 [tampilan layar menghapus beberapa widget sekaligus]
 
