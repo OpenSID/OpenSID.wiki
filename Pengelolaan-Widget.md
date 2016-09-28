@@ -16,7 +16,17 @@ Ada tiga jenis widget:
 
 ## Menambah Widget
 
+Untuk menambah widget, klik tombol _Tambah Widget Baru_, seperti terlihat di gambar berikut.
+
+[tampilan layar tombol menambah widget]
+
 ### Widget Dinamis
+
+Untuk menambahkan widget _dinamis_, pilih jenis widget _dinamis_ dan isi form yang ditampilkan dengan script HTML yang diperlukan. Klik _Simpan_ untuk menyimpan script yang telah diisi itu. 
+
+[tampilan layar form tambah widget dinamis]
+
+Di _contoh_data_awal_[tgl].sql_ yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
 
 ### Widget Statis
 
@@ -26,13 +36,13 @@ Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat
 
 [tampilan layar tombol aktif/non-aktifkan widget]
 
-Widget yang aktif akan ditampilkan di sidebar website desa.
+Widget yang aktif akan ditampilkan di _sidebar_ website desa.
 
 ## Mengubah Urutan Penampilan Widget
 
 Widget yang aktif akan ditampilkan di _sidebar_ web dengan urutan seperti tampak di laman Widget. Masing-masing widget bisa dinaikkan atau diturunkan dalam urutan ini dengan menekan tombol seperti terlihat di gambar berikut.
 
-[tampilan layer tombol naik/turun urutan widget]
+[tampilan layar tombol naik/turun urutan widget]
 
 ## Mengubah Widget
 
