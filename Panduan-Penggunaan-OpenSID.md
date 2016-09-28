@@ -105,7 +105,7 @@ Pengelolaan _teks berjalan_ dijelaskan di [Panduan Pengelolaan Teks Berjalan](Pe
 
 ## Widget
 
-Seperti terlihat di gambar di atas, _widget_ adalah tampilan segi empat di _sidebar_ yang menyediakan fitur-fitur seperti _Layanan Mandiri_, _Arsip Artikel_, _Lokasi Kantor Desa_, dan sebagainya.
+Seperti terlihat di gambar di atas, _widget_ adalah tampilan persegi empat di _sidebar_ yang menyediakan fitur-fitur seperti _Layanan Mandiri_, _Arsip Artikel_, _Lokasi Kantor Desa_, dan sebagainya.
 
 Pengelolaan _widget_ dijelaskan di [Panduan Pengelolaan Widget](Pengelolaan-Widget).
 
