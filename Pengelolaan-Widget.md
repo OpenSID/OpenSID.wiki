@@ -30,14 +30,14 @@ Script HTML widget _dinamis_ disimpan di database SID. Di <em>contoh_data_awal_[
 
 ### Widget Statis
 
-Sebelum menambahkan widget statis di laman Widget, file script PHP yang menampilkan widget itu perlu dibuat dulu. File script file itu perlu disimpan di folder _desa/widget_.
+Sebelum menambahkan widget _statis_ di laman Widget, file script PHP yang menampilkan widget itu perlu dibuat dulu. File script file itu perlu disimpan di folder _desa/widget_.
 
 Setelah file script PHP untuk widget tersebut selesai disusun, masukkan nama file script tersebut ke form isian seperti terlihat di gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18909961/69d5cf9e-85a8-11e6-80c5-3b9c78c516fd.jpg", width="80%">
 
 
-Contoh script PHP widget sistem (bentunknya serupa dengan widget statis) dapat dilihat di folder <em>donjo-app/views/widgets</em>.
+Contoh script PHP widget _sistem_ (bentuknya serupa dengan widget _statis_) dapat dilihat di folder <em>donjo-app/views/widgets</em>.
 
 ## Aktifkan/Non-aktifkan Widget
 
