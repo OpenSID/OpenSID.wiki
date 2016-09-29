@@ -26,7 +26,7 @@ Untuk menambahkan widget _dinamis_, pilih jenis widget _dinamis_ dan isi form ya
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18909962/69d7dfd2-85a8-11e6-85c4-3a1c2fcca05c.jpg", width="80%">
 
-Di <em>contoh_data_awal_[tgl].sql</em> yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
+Script HTML widget _dinamis_ disimpan di database SID. Di <em>contoh_data_awal_[tgl].sql</em> yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
 
 ### Widget Statis
 
