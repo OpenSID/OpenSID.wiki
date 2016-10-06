@@ -1,12 +1,20 @@
-## Perhatian
+## Install di Windows menggunakan berkas .rar
 
-Aplikasi OpenSID telah mengubah SID 3.04 dari CRI. Apabila anda ingin mendapatkan SID 3.04 asli dari CRI, bergabunglah dengan [sid.web.id](http://sid.web.id).
+Sekarang, OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
 
-OpenSID tidak memiliki installer Windows, seperti halnya release SID dari CRI di http://sid.web.id.
+1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis di https://github.com/eddieridwan/OpenSID/releases
+1. Yakinkan tidak ada folder _xampp_ di C:/
+1. Extract file _OpenSID-[versi]-Windows.rar_ ke folder _C:/xampp_
+1. Di folder _C:/xampp_, double-click file _xampp-control.exe_
+1. Di tampilan XAMPP, yakinkan _Apache_ dan _MySQL_ tampil dengan warna hijau, yang menunjukkan kedua servis itu sudah jalan
+1. Di _browser_ anda (misalnya Chrome atau Firefox), masukkan alamat _http://localhost/OpenSID/index.php/first_ untuk menampilkan modul web SID
+
+Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
+
+
+## Langkah install mempergunakan unduhan script
 
 Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
-
-## Langkah install
 
 1. Siapkan server
 1. Unduh script OpenSID
