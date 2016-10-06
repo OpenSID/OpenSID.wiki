@@ -35,7 +35,7 @@ Secara konsep dan fitur dasar, tidak ada perbedaan. Tujuan utama OpenSID hanya m
 1. memudahkan pengguna menyerap rilis baru SID, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
-Namun, karena siapa saja dapat berkontribusi untuk mengembangkan OpenSID, OpenSID bisa saja berkembang untuk menerapkan sesuatu yang belum dirilis oleh SID-CRI, seperti:
+Namun, karena OpenSID dikembangkan terus oleh pegiat SID, OpenSID sudah menerapkan banyak hal yang belum dirilis oleh SID-CRI, seperti:
 
 1. perbaikan masalah yang ditemukan 
 1. perubahan sederhana untuk memudahkan pengoperasian SID
@@ -59,7 +59,7 @@ OpenSID dibangun di atas SID-CRI untuk:
 1. memudahkan pengguna menyerap rilis SID baru, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
-Jadi OpenSID tidak menduplikasi SID-CRI, tetapi hanya menambahkan kedua konsep tersebut pada SID-CRI.
+Jadi OpenSID tidak menduplikasi SID-CRI, tetapi terus mengembangkan SID untuk manfaat semua desa berlandasan SID-CRI.
 
 ### Apakah OpenSID ingin menyempurnakan SID secara aplikasi atau ingin mengembangkan SID dalam pengertian utuh?
 
@@ -72,7 +72,7 @@ OpenSID dibangun di atas SID-CRI untuk:
 1. memudahkan pengguna menyerap rilis SID baru, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
-Jadi OpenSID tidak mengganti SID-CRI, tetapi hanya menambahkan kedua konsep tersebut pada SID-CRI. Apabila SID-CRI nantinya menerapkan kedua konsep tersebut, maka OpenSID tidak perlu diteruskan dan bisa dihentikan.
+Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. Walaupun OpenSID tidak bertujuan menggantikan SID-CRI, tetapi sementara SID-CRI belum menerapkan tambahan yang ada di OpenSID, pengguna bisa terus memanfaatkan kelebihan yang ada di OpenSID. Apabila SID-CRI nantinya menerapkan fitur dan perbaikan yang telah dilakukan di OpenSID, maka OpenSID tidak perlu diteruskan dan bisa dihentikan.
 
 ### Apakah konsep OpenSID sudah disampaikan pada CRI?
 
@@ -88,13 +88,13 @@ OpenSID dibangun di atas SID-CRI untuk:
 1. memudahkan pengguna menyerap rilis SID baru, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
-Apabila SID-CRI nantinya menerapkan kedua konsep tersebut, maka OpenSID tidak perlu diteruskan dan bisa dihentikan. 
+Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. Apabila SID-CRI nantinya menerapkan fitur dan perbaikan yang telah dilakukan di OpenSID, maka OpenSID tidak perlu diteruskan dan bisa dihentikan.
 
 ### Apakah OpenSID hanya untuk belajar SID?
 
-Tidak. Karena OpenSID adalah SID-CRI plus perubahan teknis, OpenSID memiliki fitur yang sama dengan SID-CRI. OpenSID juga akan selalu disesuaikan dengan versi SID-CRI baru.
+Tidak. Karena OpenSID adalah SID-CRI plus perbaikan dan penambahan fitur, minimal OpenSID memiliki fitur yang sama dengan SID-CRI. OpenSID juga akan selalu disesuaikan dengan versi SID-CRI baru.
 
-Tambahan pula, struktur database yang dipergunakan OpenSID persis sama dengan SID-CRI, sehingga data yang sudah diunggah dan di-edit bisa dipakai tanpa diubah dengan berbagai variasi script SID-CRI yang beredar.
+OpenSID terus dikembangkan oleh pegiat SID dan selalu terbuka untuk usulan, permintaan dan umpan balik dari semua pengguna. Versi baru OpenSID dirilis secara rutin sesuai dengan kebutuhan pengguna.
 
 Karena itu, aman untuk pengguna terus mempergunakan OpenSID.
 
