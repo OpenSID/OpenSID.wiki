@@ -4,7 +4,7 @@ Sekarang, OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awa
 
 1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis di https://github.com/eddieridwan/OpenSID/releases
 1. Yakinkan tidak ada folder _xampp_ di C:/
-1. Extract file _OpenSID-[versi]-Windows.rar_ ke folder _C:/xampp_
+1. Extract file _OpenSID-[versi]-Windows.rar_ ke folder _C:/_
 1. Di folder _C:/xampp_, double-click file _xampp-control.exe_
 1. Di tampilan XAMPP, yakinkan _Apache_ dan _MySQL_ tampil dengan warna hijau, yang menunjukkan kedua servis itu sudah jalan
 1. Di _browser_ anda (misalnya Chrome atau Firefox), masukkan alamat _http://localhost/OpenSID/index.php/first_ untuk menampilkan modul web SID
