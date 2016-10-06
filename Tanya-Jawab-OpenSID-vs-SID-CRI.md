@@ -52,6 +52,8 @@ Sampai dengan rilis v0.8, OpenSID telah menambahkan, antara lain, fitur berikut 
 * Tombol share ke Google Plus di tampilan artikel
 * Validasi data pada form pengaturan pengguna
 
+Untuk melihat semua perubahan yang telah dilakukan, silakan pergi ke https://github.com/eddieridwan/OpenSID/releases.
+
 ### Apakah OpenSID mau menduplikasi hasil karya CRI?
 
 OpenSID dibangun di atas SID-CRI untuk:
@@ -89,6 +91,10 @@ OpenSID dibangun di atas SID-CRI untuk:
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
 Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. Apabila SID-CRI nantinya menerapkan fitur dan perbaikan yang telah dilakukan di OpenSID, maka OpenSID tidak perlu diteruskan dan bisa dihentikan.
+
+Sementara itu, OpenSID terus dikembangkan oleh pegiat SID dan selalu terbuka untuk usulan, permintaan dan umpan balik dari semua pengguna. Versi baru OpenSID dirilis secara rutin sesuai dengan kebutuhan pengguna.
+
+Karena itu, aman untuk pengguna terus mempergunakan OpenSID.
 
 ### Apakah OpenSID hanya untuk belajar SID?
 
