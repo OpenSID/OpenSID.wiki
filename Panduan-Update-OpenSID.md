@@ -17,21 +17,13 @@ Semua perubahan yang dilakukan untuk setiap rilis dapat dilihat di github.
 
 Untuk melihat perubahan yang dilakukan untuk rilis tertentu, ikuti langkah-langkah berikut.
 
-1. Di https://github.com/eddieridwan/OpenSID/releases, cari rilis yang ingin diperiksa. Sebagai contoh, di gambar berikut, yang akan diperiksa adalah rilis v1.1.1. Klik tautan nomor _tag_ (v.1.1.1) untuk melihat isi versi ini.
+1. Di https://github.com/eddieridwan/OpenSID/releases, cari rilis yang ingin diperiksa. Sebagai contoh, di gambar berikut, yang akan diperiksa adalah rilis _v1.1.1._ Klik tautan rilis _v.1.1.1_ untuk melihat isi versi itu.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220949/e0aa7d06-8e6b-11e6-969e-da486368a2f5.jpg", width="80%">
 
-[tampilan layar melihat isi rilis ini]
+1. Isi rilis itu akan ditampilkan. Untuk melihat daftar _commit_ untuk rilis itu, klik tautan seperti terlihat di gambar berikut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220841/409170d8-8e69-11e6-9bea-9c8cd772c154.jpg", width="80%">
 
-1. Untuk melihat daftar commit untuk rilis ini, klik tautan seperti terlihat di gambar berikut.
+1. Semua _commit_ sampai dengan rilis ini akan ditampilkan. Gambar berikut menunjukkan _semua_ commit sejak rilis sebelumnya. Kita dapat mengetahui _commit_ mana yang merupakan bagian dari rilis sebelumnya dengan ikuti kedua langkah di atas untuk rilis sebelumnya.<br><br>Untuk melihat perubahan yang dilakukan pada suatu commit, klik tautan pada commit itu, seperti diperlihatkan pada gambar berikut. <br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220839/40685fd6-8e69-11e6-975c-ee97f5ec64e4.jpg", width="80%">
 
-<img src="https://cloud.githubusercontent.com/assets/249563/19220841/409170d8-8e69-11e6-9bea-9c8cd772c154.jpg", width="80%">
-
-1. Semua commit sampai dengan rilis ini akan ditampilkan. Gambar berikut menunjukkan semua commit sejak rilis sebelumnya. Untuk melihat commit rilis sebelumnya, ikuti kedua langkah di atas untuk rilis sebelumnya.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/19220839/40685fd6-8e69-11e6-975c-ee97f5ec64e4.jpg", width="80%">
-
-1. Untuk melihat perubahan yang dilakukan pada suatu commit, klik tautan pada commit itu, seperti diperlihatkan pada gambar berikut. Gambar ini menunjukkan ada dua file yang diubah, dan juga menunjukkan perubahan yang dilakukan di file tersebut.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/19220838/4038cd48-8e69-11e6-8aac-41e8b5471704.jpg", width="80%">
+1. Daftar perubahan dalam _commit_ itu akan ditampilkan. Sebagai contoh, gambar berikut menunjukkan ada dua file yang diubah, dan juga menunjukkan perubahan yang dilakukan di file tersebut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220838/4038cd48-8e69-11e6-8aac-41e8b5471704.jpg", width="80%">
 
 ### Update SID CRI
 
