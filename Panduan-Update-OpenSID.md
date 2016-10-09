@@ -21,7 +21,7 @@ Untuk melihat perubahan yang dilakukan untuk rilis tertentu, ikuti langkah-langk
 
 1. Isi rilis itu akan ditampilkan. Untuk melihat daftar _commit_ untuk rilis itu, klik tautan seperti terlihat di gambar berikut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220841/409170d8-8e69-11e6-9bea-9c8cd772c154.jpg", width="80%">
 
-1. Semua _commit_ sampai dengan rilis ini akan ditampilkan. Gambar berikut menunjukkan _semua_ commit sejak rilis sebelumnya. Kita dapat mengetahui _commit_ mana yang merupakan bagian dari rilis sebelumnya dengan ikuti kedua langkah di atas untuk rilis sebelumnya.<br><br>Untuk melihat perubahan yang dilakukan pada suatu commit, klik tautan pada commit itu, seperti diperlihatkan pada gambar berikut. <br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220839/40685fd6-8e69-11e6-975c-ee97f5ec64e4.jpg", width="80%">
+1. Semua _commit_ sampai dengan rilis _v1.1.1_ akan ditampilkan. Gambar berikut menunjukkan _semua_ commit sejak rilis sebelumnya. Kita dapat mengetahui _commit_ mana yang merupakan bagian dari rilis sebelumnya dengan mengikuti kedua langkah di atas untuk rilis sebelumnya.<br><br>Untuk melihat perubahan yang dilakukan pada suatu commit, klik tautan pada commit itu, seperti diperlihatkan pada gambar berikut. <br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220839/40685fd6-8e69-11e6-975c-ee97f5ec64e4.jpg", width="80%">
 
 1. Daftar perubahan dalam _commit_ itu akan ditampilkan. Sebagai contoh, gambar berikut menunjukkan ada dua file yang diubah, dan juga menunjukkan perubahan yang dilakukan di file tersebut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220838/4038cd48-8e69-11e6-8aac-41e8b5471704.jpg", width="80%">
 
