@@ -11,6 +11,28 @@ Langkah untuk memutakhirkan instalasi OpenSID:
 1. Kadangkala ada tindakan khusus yang perlu dilakukan sebelum memakai suatu release. Kalau ada, release tersebut akan menyediakan petunjuk dalam file <em>catatan_release_[nomor_versi].txt</em>. Ikuti petunjuk dalam file tersebut.
 1. Aplikasi siap dijalankan. 
 
+### Melihat daftar file yang diubah pada rilis OpenSID
+
+Semua perubahan yang dilakukan untuk setiap rilis dapat dilihat di github.
+
+Untuk melihat perubahan yang dilakukan untuk rilis tertentu, ikuti langkah-langkah berikut.
+
+1. Di https://github.com/eddieridwan/OpenSID/releases, cari rilis yang ingin diperiksa. Sebagai contoh, di gambar berikut, yang akan diperiksa adalah rilis v1.1.1. Klik tautan nomor _tag_ (v.1.1.1) untuk melihat isi versi ini.
+
+[tampilan layar melihat isi rilis ini]
+
+1. Untuk melihat daftar commit untuk rilis ini, klik tautan seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/19220841/409170d8-8e69-11e6-9bea-9c8cd772c154.jpg", width="80%">
+
+1. Semua commit sampai dengan rilis ini akan ditampilkan. Gambar berikut menunjukkan semua commit sejak rilis sebelumnya. Untuk melihat commit rilis sebelumnya, ikuti kedua langkah di atas untuk rilis sebelumnya.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/19220839/40685fd6-8e69-11e6-975c-ee97f5ec64e4.jpg", width="80%">
+
+1. Untuk melihat perubahan yang dilakukan pada suatu commit, klik tautan pada commit itu, seperti diperlihatkan pada gambar berikut. Gambar ini menunjukkan ada dua file yang diubah, dan juga menunjukkan perubahan yang dilakukan di file tersebut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/19220838/4038cd48-8e69-11e6-8aac-41e8b5471704.jpg", width="80%">
+
 ### Update SID CRI
 
 CRI sewaktu-waktu akan mengeluarkan SID versi baru. OpenSID akan menyerap dan menyesuaikan setiap release SID CRI. 
