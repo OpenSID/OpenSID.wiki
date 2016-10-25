@@ -2,45 +2,42 @@
 
 Untuk memindahkan instalasi SID CRI ke OpenSID, ikuti langkah-langkah berikut:
 
-1. Pindahkan database ke struktur OpenSID
+1. Backup database SID 3.04
+1. Backup semua file instalasi SID 3.04 
 1. Siapkan server OpenSID
-1. Pindahkan file
+1. Migrasi database SID 3.04 ke struktur OpenSID
+1. Pindahkan file dari folder SID 3.04 ke folder OpenSID
 1. Ulangi perubahan penampilan web
 
-Langkah-langkah ini dijelaskan di bawah.
-
-## Pindahkan database
-
-Pada dasarnya database yang dipergunakan OpenSID dan SID CRI 3.04 sama. Namun pada kenyataannya, ada berbagai versi SID CRI 3.04 dan pegiat SID banyak yang mengubah database SID untuk kebutuhan desa masing-masing. 
-
-Dengan demikian memindahkan data dari instalasi SID CRI ke OpenSID memerlukan proses yang cermat dan hati-hati. 
-
-Proses yang dijelaskan di bawah adalah khusus untuk kasus di mana struktur database SID CRI anda persis sama dengan yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Versi ini dapat dilihat di https://github.com/eddieridwan/OpenSID/tree/v0.4.
-
-Apabila database anda berbeda, maka proses berikut tidak bisa diikuti persis. Anda perlu meneliti perbedaan antara struktur database anda dengan database OpenSID dan melakukan proses pemindahan data yang disesuaikan.
-
-Langkah untuk memindahkan database dari SID CRI ke OpenSID adalah sebagai berikut. Lakukan mempergunakan phpmyadmin di server (komputer desa) anda.
-
-1. Buat backup database SID CRI.
-1. Buat database baru, misalnya beri nama _opensid_.
-1. Impor hasil backup SID CRI ke database _opensid_.
-1. Ubah database _opensid_ ke struktur yang dibutuhkan OpenSID dengan mengimport semua script migrasi yang disediakan rilis OpenSID, secara berurutan sampai migrasi terakhir yang diperlukan versi OpenSID yang dipergunakan. Urutan berikut ini adalah migrasi yang perlu diimport untuk OpenSID v1.2:
-    1. https://github.com/eddieridwan/OpenSID/blob/v0.8.1/migrasi_0.8_ke_0.8.1.sql
-    1. https://github.com/eddieridwan/OpenSID/blob/v9.0/migrasi_0.8.2_ke_0.9.sql
-    1. https://github.com/eddieridwan/OpenSID/blob/v0.10/migrasi_0.9.2_ke_0.10.sql
-    1. https://github.com/eddieridwan/OpenSID/blob/v1.0/migrasi_0.10_ke_1.0.sql
-    1. https://github.com/eddieridwan/OpenSID/blob/v1.1/migrasi_1.0_ke_1.1.sql
-    1. https://github.com/eddieridwan/OpenSID/blob/v1.2/migrasi_1.1.1_ke_1.2.sql
+Langkah-langkah ini dijelaskan di bawah. Langkah-langkah ini berasumsi instalasi SID 3.04 masih operasional, dan memakai XAMPP. 
 
 ## Siapkan server OpenSID
 
 1. Di XAMPP di komputer desa, buat sub-folder baru di _htdocs_, katakan _opensid_.
 1. Unduh versi terakhir OpenSID dari https://github.com/eddieridwan/OpenSID/releases, dan install di sub-folder _opensid_.
 1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
-1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses untuk database _opensid_ yang baru dibuat. 
+1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses ke database SID 3.04 yang akan dimigrasi ke OpenSID. 
 1. Kalau anda sudah memperoleh Google API Key, masukkan ke file _desa/config/config.php_.
+1. Akses OpenSID dengan membuka URL http://localhost/opensid pada _browser_ anda (misalnya Chrome atau Firefox)
 
-## Pindahkan file
+## Migrasi database dari SID 3.04 ke struktur OpenSID
+
+Pada dasarnya database yang dipergunakan OpenSID dan SID 3.04 sama. Namun pada kenyataannya, ada berbagai versi SID 3.04 dan pegiat SID banyak yang mengubah database SID untuk kebutuhan desa masing-masing. 
+
+Proses yang dijelaskan di bawah adalah khusus untuk kasus di mana struktur database SID 3.04 anda sama dengan yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Versi ini dapat dilihat di https://github.com/eddieridwan/OpenSID/tree/v0.4.
+
+Apabila database anda berbeda, proses migrasi yang disediakan OpenSID masih mungkin bisa berhasil. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/eddieridwan/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/. 
+
+Langkah untuk migrasi database dari SID 3.04 ke OpenSID adalah sebagai berikut:
+
+1. Backup database SID 3.04 yang akan dimigrasi.
+1. Siapkan server OpenSID seperti dijelaskan di atas. Pastikan database yang dipakai pada langkah (4) di atas adalah database SID 3.04 yang akan dimigrasi.
+1. Tampilkan laman migrasi di OpenSID dengan menekan tombol _Database > Migrasi DB SID 3.04_.
+1. Klik tombol _Migrasi Database SID 3.04 ke OpenSID, seperti terlihat pada gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/19690649/9390128c-9afb-11e6-84dc-4542cd3a079b.jpg", width="80%">
+
+## Pindahkan file dari folder SID 3.04 ke folder OpenSID
 
 OpenSID menyediakan folder _desa_ sebagai tempat khusus untuk menyimpan file yang telah diubah atau diunggah untuk kebutuhan desa. Struktur folder _desa_ dijelaskan di [Folder Desa](Folder-Desa). 
 
