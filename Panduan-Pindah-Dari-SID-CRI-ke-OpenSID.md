@@ -1,6 +1,6 @@
-## Langkah untuk pindah dari SID CRI ke OpenSID
+## Langkah untuk pindah dari SID 3.04 ke OpenSID
 
-Untuk memindahkan instalasi SID CRI ke OpenSID, ikuti langkah-langkah berikut:
+Untuk memindahkan instalasi SID 3.04 ke OpenSID, ikuti langkah-langkah berikut:
 
 1. Backup database SID 3.04
 1. Backup semua file instalasi SID 3.04 
