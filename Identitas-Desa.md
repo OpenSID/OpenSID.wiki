@@ -72,4 +72,4 @@ Setelah dipilih, klik tombol _Simpan_ untuk menyimpan perubahan.
 
 Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
 
-[screen shot tombol kantor desa]
+<img src="https://cloud.githubusercontent.com/assets/20512335/20085409/aa320dc6-a5a3-11e6-8b3f-b9ace7ee1168.jpg", width="80%">
