@@ -7,8 +7,6 @@
 A. Langkah ketiga melakukan penginputan data Wilayah Administrasi, untuk melakukan penginputan harus mengakses link berikut;
 
 
-[http://localhost/OpenSID/index.php/sid_core](http://localhost/OpenSID/index.php/sid_core). setelah di klik akan muncul tampilan gambar seperti di bawah ini; 
-
 
 ![gambar1](https://cloud.githubusercontent.com/assets/20694977/17206326/bd29b446-54e1-11e6-831c-f7ad4382c45d.png)
 
