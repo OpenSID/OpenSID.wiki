@@ -9,8 +9,8 @@ Fitur _Import BIP_ dapat mengimpor data penduduk dalam format:
 1. BIP 2012, atau
 1. BIP 2016
 
-[tampilan BIP 2012]
-[tampilan BIP 2016]
+<img src="https://cloud.githubusercontent.com/assets/249563/20334057/1a4c15b0-ac1c-11e6-9c5a-8c51d5f20951.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/20334111/7ed48f94-ac1c-11e6-942d-114065812793.jpg", width="80%">
 
 Untuk menampilkan laman _Import BIP_ di modul Administrasi, klik _Database > Import BIP_, seperti gambar di bawah ini.
 
