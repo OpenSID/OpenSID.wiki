@@ -24,9 +24,9 @@ Langkah-langkah ini dijelaskan di bawah. Langkah-langkah ini berasumsi instalasi
 
 Pada dasarnya database yang dipergunakan OpenSID dan SID 3.04 sama. Namun pada kenyataannya, ada berbagai versi SID 3.04 dan pegiat SID banyak yang mengubah database SID untuk kebutuhan desa masing-masing. 
 
-Proses yang dijelaskan di bawah adalah khusus untuk kasus di mana struktur database SID 3.04 anda sama dengan yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Versi ini dapat dilihat di https://github.com/eddieridwan/OpenSID/tree/v0.4.
+Proses yang dijelaskan di bawah telah diuji untuk migrasi database SID 3.04 yang lebih tua dari yang diperoleh dari Andi Anwar pada tanggal 30 Mei 2016. Bahkan pada versi SID 3.04 sebelum disediakannya fitur sub-menu atau mengaktifkan/non-aktifkan menu.
 
-Apabila database anda berbeda, proses migrasi yang disediakan OpenSID masih mungkin bisa berhasil. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/eddieridwan/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/. 
+Apabila database SID 3.04 anda berbeda, proses migrasi yang disediakan OpenSID masih mungkin bisa berhasil. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/eddieridwan/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/. 
 
 Langkah untuk migrasi database dari SID 3.04 ke OpenSID adalah sebagai berikut:
 
