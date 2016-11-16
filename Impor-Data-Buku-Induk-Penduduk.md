@@ -16,11 +16,15 @@ Untuk menampilkan laman _Import BIP_ di modul Administrasi, klik _Database > Imp
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20333583/4fd8990a-ac18-11e6-990d-2eefb8caad9f.jpg", width="80%">
 
+## Syarat Data
+
 Laman itu menampilkan petunjuk pengisian data penduduk pada file BIP yang akan diimpor. Penjelesan itu juga memberikan tautan contoh berkas BIP 2012 dan BIP 2016. Tautan itu ditunjukkan pada gambar di atas.
 
 > **Fitur _Import BIP_ hanya mengenal Excel format 2003 (Excel 97-2004 Workbook, berakhiran .xls). Apabila berkas BIP yang akan diimport tidak dalam format itu, maka perlu disimpan (_Save As_) dulu ke dalam format itu.**
 
 > **Format semua cell tanggal, seperti tanggal lahir, di berkas Excel BIP perlu diubah menjadi dd/mm/yyyy (misalnya 23/07/1964). Apabila dibiarkan dalam format dd/mm/yy (misalnya 23/07/64), tanggal tersebut tidak akan terimpor dengan benar.** 
+
+## Proses Import
 
 Setelah berkas selesai disiapkan, klik tombol _Choose File_ untuk memilih berkas BIP yang akan diimport. 
 
