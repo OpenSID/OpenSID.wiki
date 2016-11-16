@@ -12,17 +12,17 @@ Fitur _Import BIP_ dapat mengimpor data penduduk dalam format:
 [tampilan BIP 2012]
 [tampilan BIP 2016]
 
-Untuk menampilkan laman _Import BIP di modul Administrasi, klik _Database > Import BIP_, seperti gambar di bawah ini.
+Untuk menampilkan laman _Import BIP_ di modul Administrasi, klik _Database > Import BIP_, seperti gambar di bawah ini.
 
 [tampilan navigasi ke laman Import BIP]
 
 Laman itu menampilkan petunjuk pengisian data penduduk pada file BIP yang akan diimpor. Penjelesan itu juga memberikan tautan contoh berkas BIP 2012 dan BIP 2016. Tautan itu ditunjukkan pada gambar di atas.
 
-> Fitur _Import BIP_ hanya mengenal Excel format 2003 (Excel 97-2004 Workbook, berakhiran .xls). Apabila berkas BIP yang akan diimport bukan dalam format itu, maka perlu disimpan (_Save As_) dulu ke dalam format itu.
+> **Fitur _Import BIP_ hanya mengenal Excel format 2003 (Excel 97-2004 Workbook, berakhiran .xls). Apabila berkas BIP yang akan diimport tidak dalam format itu, maka perlu disimpan (_Save As_) dulu ke dalam format itu.**
 
-> Format semua cell tanggal, seperti tanggal lahir, di berkas Excel BIP perlu diubah menjadi dd/mm/yyyy (misalnya 23/07/1964). Apabila dibiarkan dalam format dd/mm/yy (misalnya 23/07/64), tanggal tersebut tidak akan terimpor dengan benar. 
+> **Format semua cell tanggal, seperti tanggal lahir, di berkas Excel BIP perlu diubah menjadi dd/mm/yyyy (misalnya 23/07/1964). Apabila dibiarkan dalam format dd/mm/yy (misalnya 23/07/64), tanggal tersebut tidak akan terimpor dengan benar.** 
 
-Setelah berkas selesai disiapkan, klik tombol "Choose File" untuk memilih berkas BIP yang akan diimport. 
+Setelah berkas selesai disiapkan, klik tombol _Choose File_ untuk memilih berkas BIP yang akan diimport. 
 
 [tampilan memilih file yang akan diimport]
 
@@ -34,7 +34,7 @@ Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum men
 
 [tampilan checkbox hapus data penduduk]
 
-Klik tombol "Import" untuk mengimport berkas pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting). 
+Klik tombol _Import_ untuk mengimport berkas pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting). 
 
 ## Perhatian
 
