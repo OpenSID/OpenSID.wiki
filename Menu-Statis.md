@@ -12,6 +12,12 @@ Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
 Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png", width="80%">
+
+##Menampilkan sub menu
+
+Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
+
+[tampilan tombol menampilkan rincian menu]
   
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
@@ -21,6 +27,19 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 Tampak seperti gambar berikut. 
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png", width="80%">
+
+###Mengubah urutan menu
+
+Urutan menu menentukan urutan penampilan menu di modul web. Urutan ini dapat diubah.
+
+Seperti tampak pada gambar berikut:
+
+* Untuk menaikkan menu pada urutan, klik tanda panah ke atas.
+* Untuk menurunkan menu pada urutan, klik tanda panah ke bawah.
+
+[tampilan tombol naik/turun urutan menu]
+
+Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
 ###Mengelola Menu Peragaan Statistik
 Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Artikel peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Artikel-Peragaan-Statistik]].
