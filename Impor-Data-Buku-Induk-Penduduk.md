@@ -14,7 +14,7 @@ Fitur _Import BIP_ dapat mengimpor data penduduk dalam format:
 
 Untuk menampilkan laman _Import BIP_ di modul Administrasi, klik _Database > Import BIP_, seperti gambar di bawah ini.
 
-[tampilan navigasi ke laman Import BIP]
+<img src="https://cloud.githubusercontent.com/assets/249563/20333583/4fd8990a-ac18-11e6-990d-2eefb8caad9f.jpg", width="80%">
 
 Laman itu menampilkan petunjuk pengisian data penduduk pada file BIP yang akan diimpor. Penjelesan itu juga memberikan tautan contoh berkas BIP 2012 dan BIP 2016. Tautan itu ditunjukkan pada gambar di atas.
 
@@ -24,15 +24,16 @@ Laman itu menampilkan petunjuk pengisian data penduduk pada file BIP yang akan d
 
 Setelah berkas selesai disiapkan, klik tombol _Choose File_ untuk memilih berkas BIP yang akan diimport. 
 
-[tampilan memilih file yang akan diimport]
+<img src="https://cloud.githubusercontent.com/assets/249563/20333582/4fd50af6-ac18-11e6-81ed-a1f13c102d39.jpg", width="80%">
 
 Setelah memilih berkas BIP yang akan diimport, maka akan muncul tampilan seperti gambar di bawah ini:
 
-[tampilan berkas BIP setelah dipilih]
+<img src="https://cloud.githubusercontent.com/assets/249563/20333580/4fd3f9ea-ac18-11e6-90cb-20f3fbe1aa5b.jpg", width="80%">
 
 Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimport yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimport akan ditambahkan pada data penduduk yang sudah ada.
 
 [tampilan checkbox hapus data penduduk]
+<img src="https://cloud.githubusercontent.com/assets/249563/20333581/4fd43752-ac18-11e6-9d03-f466dfa45eb3.jpg", width="80%">
 
 Klik tombol _Import_ untuk mengimport berkas pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting). 
 
