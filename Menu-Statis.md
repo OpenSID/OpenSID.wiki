@@ -5,7 +5,7 @@ Seperti tampak di gambar berikut, _menu statis_ adalah menu yang ditampilkan di 
 <img src="https://cloud.githubusercontent.com/assets/249563/20339584/1a24f144-ac42-11e6-84e6-d92c26cb2469.jpg", width="80%">
 
 ### Panduan Mengubah Menu Statis
-Untuk pergi ke halaman _Menu Statis_, di halaman home_desa, klik _Admin Web > Menu_. Akan tampak halaman seperti gambar berikut.
+Untuk pergi ke halaman _Menu Statis_, di modul Administrasi, klik _Admin Web > Menu_. Akan tampak halaman seperti gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277676/4f9c0dec-577b-11e6-979a-7c046c1fae98.png", width="80%">
 
@@ -18,7 +18,7 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png", width="80%">
 
-##Menampilkan sub menu
+###Menampilkan sub menu
 
 Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
 
