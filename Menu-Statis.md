@@ -17,7 +17,7 @@ Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih 
 
 Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
 
-[tampilan tombol menampilkan rincian menu]
+<img src="https://cloud.githubusercontent.com/assets/249563/20339158/aaf5b878-ac3f-11e6-99bf-a4a5ec08be43.jpg", width="80%">
   
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
@@ -37,7 +37,7 @@ Seperti tampak pada gambar berikut:
 * Untuk menaikkan menu pada urutan, klik tanda panah ke atas.
 * Untuk menurunkan menu pada urutan, klik tanda panah ke bawah.
 
-[tampilan tombol naik/turun urutan menu]
+<img src="https://cloud.githubusercontent.com/assets/249563/20339157/aad11f04-ac3f-11e6-9d62-0b5765153388.jpg", width="80%">
 
 Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
