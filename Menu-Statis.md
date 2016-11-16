@@ -1,4 +1,9 @@
 ## Pengelolaan Menu Statis
+
+Seperti tampak di gambar berikut, _menu statis_ adalah menu yang ditampilkan di bagian atas penampilan laman web. Masing-masing menu bisa berisi _sub menu_. Menu statis biasanya dipergunakan untuk menampilkan artikel yang bersifat statis, yang isinya jarang berubah, yang bukan bersifat informasi sesaat.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/20339584/1a24f144-ac42-11e6-84e6-d92c26cb2469.jpg", width="80%">
+
 ### Panduan Mengubah Menu Statis
 Untuk pergi ke halaman _Menu Statis_, di halaman home_desa, klik _Admin Web > Menu_. Akan tampak halaman seperti gambar berikut.
 
