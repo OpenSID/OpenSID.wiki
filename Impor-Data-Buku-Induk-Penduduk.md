@@ -32,7 +32,6 @@ Setelah memilih berkas BIP yang akan diimport, maka akan muncul tampilan seperti
 
 Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimport yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimport akan ditambahkan pada data penduduk yang sudah ada.
 
-[tampilan checkbox hapus data penduduk]
 <img src="https://cloud.githubusercontent.com/assets/249563/20333581/4fd43752-ac18-11e6-9d03-f466dfa45eb3.jpg", width="80%">
 
 Klik tombol _Import_ untuk mengimport berkas pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting). 
