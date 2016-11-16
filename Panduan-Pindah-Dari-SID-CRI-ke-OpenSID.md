@@ -18,7 +18,7 @@ Langkah-langkah ini dijelaskan di bawah. Langkah-langkah ini berasumsi instalasi
 1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
 1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses ke database SID 3.04 yang akan dimigrasi ke OpenSID. 
 1. Kalau anda sudah memperoleh Google API Key, masukkan ke file _desa/config/config.php_.
-1. Akses OpenSID dengan membuka URL http://localhost/opensid pada _browser_ anda (misalnya Chrome atau Firefox)
+1. Akses OpenSID dengan membuka URL http://localhost/opensid/index.php/siteman pada _browser_ anda (misalnya Chrome atau Firefox)
 
 ## Migrasi database dari SID 3.04 ke struktur OpenSID
 
@@ -34,7 +34,7 @@ Langkah untuk migrasi database dari SID 3.04 ke OpenSID adalah sebagai berikut:
 
 1. Backup database SID 3.04 yang akan dimigrasi.
 1. Siapkan server OpenSID seperti dijelaskan di atas. Pastikan database yang dipakai pada langkah (4) di atas adalah database SID 3.04 yang akan dimigrasi.
-1. Tampilkan laman migrasi di OpenSID dengan menekan tombol _Database > Migrasi DB SID 3.04_.
+1. Buka modul Administrasi SID di http://localhost/opensid/index.php/siteman. Tampilkan laman migrasi di OpenSID dengan menekan tombol _Database > Migrasi DB SID 3.04_. 
 1. Klik tombol _Migrasi Database SID 3.04 ke OpenSID_, seperti terlihat pada gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/19690649/9390128c-9afb-11e6-84dc-4542cd3a079b.jpg", width="80%">
