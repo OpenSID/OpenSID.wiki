@@ -4,26 +4,26 @@ Seperti tampak di gambar berikut, _menu dinamis_ adalah menu yang ditampilkan di
 
 Menu dinamis juga disebut sebagai _kategori_. Berbeda dengan _menu statis_, yang hanya menampilkan satu artikel, suatu _kategori_ bisa menampilkan beberapa artikel yang dikaitkan dengan _kategori_ tersebut.
 
-[tampilan menu dinamis]
+<img src="https://cloud.githubusercontent.com/assets/249563/20341426/11d68742-ac4b-11e6-9e04-3239fc7b944f.jpg", width="80%">
 
 ### Panduan Mengubah Menu Dinamis
 
-Untuk pergi ke halaman _Menu Dinamis, di modul Administrasi, klik _Admin Web > Menu > Kategori/Menu Dinamis_, seperti terlihat di gambar berikut.
+Untuk pergi ke halaman pengelolaan _Menu Dinamis_, di modul Administrasi, klik _Admin Web > Menu > Kategori/Menu Dinamis_, seperti terlihat di gambar berikut.
 
-[tampilan navigasi ke laman menu dinamis]
+<img src="https://cloud.githubusercontent.com/assets/249563/20341425/11d53df6-ac4b-11e6-9f5d-78754f62fd25.jpg", width="80%">
 
 ### Menambah Menu Baru
 
 Untuk menambah menu baru, klik tombol _Tambah kategori baru_, lalu isi nama menu dan klik _Simpan_.
 
-[tampilan tombol tambah menu]
+<img src="https://cloud.githubusercontent.com/assets/249563/20341424/11b4352a-ac4b-11e6-87b0-028835eaac13.jpg", width="80%">
 
-##Menampilkan sub menu
+###Menampilkan sub menu
 
 Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
 
-[tampilan tombol rincian menu]
-  
+<img src="https://cloud.githubusercontent.com/assets/249563/20341423/11aef5ba-ac4b-11e6-8c93-c7abe713a179.jpg", width="80%">
+
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
 - Untuk mengubah data, klik tanda pensil pada menu.
@@ -32,6 +32,7 @@ Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada men
 Tampak seperti gambar berikut. 
 
 [tampilan tombol aksi menu]
+<img src="https://cloud.githubusercontent.com/assets/249563/20341421/118053fe-ac4b-11e6-90d4-3f45add013d9.jpg", width="80%">
 
 ###Mengubah urutan menu
 
@@ -42,7 +43,7 @@ Seperti tampak pada gambar berikut:
 * Untuk menaikkan menu pada urutan, klik tanda panah ke atas.
 * Untuk menurunkan menu pada urutan, klik tanda panah ke bawah.
 
-[tampilan tombol naik/turun menu]
+<img src="https://cloud.githubusercontent.com/assets/249563/20341422/11854b3e-ac4b-11e6-9e1c-4d1b7c3051d2.jpg", width="80%">
 
 Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
