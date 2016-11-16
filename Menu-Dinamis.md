@@ -25,13 +25,13 @@ Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada men
 <img src="https://cloud.githubusercontent.com/assets/249563/20341423/11aef5ba-ac4b-11e6-8c93-c7abe713a179.jpg", width="80%">
 
 ###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
-- Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
-- Untuk mengubah data, klik tanda pensil pada menu.
-- Untuk hapus data, klik tanda tong sampah pada menu.
-- Untuk menon-aktifkan, klik tanda gembok pada menu.
-Tampak seperti gambar berikut. 
 
-[tampilan tombol aksi menu]
+Seperti tampak pada gambar di bawah: 
+- Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
+- Untuk mengubah data menu, klik tanda pensil pada menu.
+- Untuk menghapus menu, klik tanda tong sampah pada menu.
+- Untuk menon-aktifkan menu, klik tanda gembok pada menu.
+
 <img src="https://cloud.githubusercontent.com/assets/249563/20341421/118053fe-ac4b-11e6-90d4-3f45add013d9.jpg", width="80%">
 
 ###Mengubah urutan menu
