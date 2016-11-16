@@ -26,7 +26,7 @@ Setelah berkas selesai disiapkan, klik tombol _Choose File_ untuk memilih berkas
 
 [tampilan memilih file yang akan diimport]
 
-Setelah memilih berkas BIP yang akan diimport, maka akan muncul tampilan gambar seperti di bawah ini:
+Setelah memilih berkas BIP yang akan diimport, maka akan muncul tampilan seperti gambar di bawah ini:
 
 [tampilan berkas BIP setelah dipilih]
 
