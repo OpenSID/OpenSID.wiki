@@ -28,6 +28,8 @@ Proses yang dijelaskan di bawah telah diuji untuk migrasi database SID 3.04 yang
 
 Apabila database SID 3.04 anda berbeda, proses migrasi yang disediakan OpenSID masih mungkin bisa berhasil. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/eddieridwan/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/. 
 
+Proses _Migrasi DB SID 3.04_ yang disediakan tidak akan mengganggu data yang sudah ada. Data penduduk dan data lainnya yang sudah terkumpulkan akan tetap aman.
+
 Langkah untuk migrasi database dari SID 3.04 ke OpenSID adalah sebagai berikut:
 
 1. Backup database SID 3.04 yang akan dimigrasi.
