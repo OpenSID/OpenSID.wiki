@@ -1,42 +1,60 @@
 ##Pengelolaan Menu Dinamis
 
-A. Langkah pertama harus membuka link berikut ini; 
+Seperti tampak di gambar berikut, _menu dinamis_ adalah menu yang ditampilkan di bagian menu utama penampilan laman web. Masing-masing menu bisa berisi _sub menu_. Menu dinamis biasanya dipergunakan untuk menampilkan artikel yang bersifat dinamis, yang isinya bersifat informasi sesaat, seperti artikel berita.
 
-https://github.com/eddieridwan/OpenSID/wiki/Data-Desa/_edit 
+Menu dinamis juga disebut sebagai _kategori_. Berbeda dengan _menu statis_, yang hanya menampilkan satu artikel, suatu _kategori_ bisa menampilkan beberapa artikel yang dikaitkan dengan _kategori_ tersebut.
 
-kemudian link berikut akan muncul seperti gambar dibawah ini.
+[tampilan menu dinamis]
 
-![gambar01](https://cloud.githubusercontent.com/assets/20592788/17278133/9b69819e-5787-11e6-807d-f93026a10b56.png)
+### Panduan Mengubah Menu Dinamis
 
+Untuk pergi ke halaman _Menu Dinamis, di modul Administrasi, klik _Admin Web > Menu > Kategori/Menu Dinamis_, seperti terlihat di gambar berikut.
 
-Setelah melihat gambar seperti diatas, langkah berikutnya adalah klik (Admin Web), seperti gambar berikut ini;
+[tampilan navigasi ke laman menu dinamis]
 
+### Menambah Menu Baru
 
-![gambar02](https://cloud.githubusercontent.com/assets/20592788/17278157/4d080b78-5788-11e6-9fc6-12c4534de3bb.png)
+Untuk menambah menu baru, klik tombol _Tambah kategori baru_, lalu isi nama menu dan klik _Simpan_.
 
+[tampilan tombol tambah menu]
 
-jika sudah melihat gambar seperti di atas, maka langkah berikutnya silahkan klik Menu kemudian klik kategori/menu dinamis seperti gambar berikut ini. 
+##Menampilkan sub menu
 
+Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
 
-![gambar03](https://cloud.githubusercontent.com/assets/20592788/17278260/48989172-578b-11e6-868d-3ba137e7032a.png)
+[tampilan tombol rincian menu]
+  
+###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
+- Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat. 
+- Untuk mengubah data, klik tanda pensil pada menu.
+- Untuk hapus data, klik tanda tong sampah pada menu.
+- Untuk menon-aktifkan, klik tanda gembok pada menu.
+Tampak seperti gambar berikut. 
 
+[tampilan tombol aksi menu]
 
-Langkah selanjutnya akan muncul tampilan berita, jika ingin menambahkan kolom berita silahkan anda klik tambah seperti gambar berikut ini; 
+###Mengubah urutan menu
 
+Urutan menu menentukan urutan penampilan menu di modul web. Urutan ini dapat diubah.
 
-![gambar07](https://cloud.githubusercontent.com/assets/20592788/17278385/0b6e13ea-578f-11e6-9a2a-2bcc2ccea9f1.png)
+Seperti tampak pada gambar berikut:
+
+* Untuk menaikkan menu pada urutan, klik tanda panah ke atas.
+* Untuk menurunkan menu pada urutan, klik tanda panah ke bawah.
+
+[tampilan tombol naik/turun menu]
+
+Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
 ##Membuat Artikel Dinamis
 
-Untuk pergi ke halaman Artikel Dinamis, di halaman home_desa, klik Admin Web > Artikel. Akan tampak halaman seperti gambar berikut.
+Untuk pergi ke halaman Artikel Dinamis, di modul Administrasi, klik Admin Web > Artikel. Akan tampak halaman seperti gambar berikut.
 
 ![artikel dinamis](https://cloud.githubusercontent.com/assets/20592788/17303780/be719280-5854-11e6-8d32-43adde976a29.png)
-
 
 Selanjutnya, untuk membuat artikel dinamis harus membuat kategori artikel seperti sebelumnya. Kita ambil contoh membuat artikel untuk kategori Peraturan Nikah. klik Peraturan Nikah > Tambah Peraturan NIkah Baru. Akan tampak seperti gambar berikut.
 
 ![membuat artikel](https://cloud.githubusercontent.com/assets/20592788/17304143/b64aa126-5856-11e6-83fc-5c686dfa634b.png)
-
 
 Setelah Form artikel Peraturan Nikah terbuka. Isi Judul arikel, isi artikel dan klik simpan. Tampak seperti gambar berikut.
 
