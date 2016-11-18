@@ -8,7 +8,7 @@ Untuk menambah keluarga baru, klik tombol _Tambah Data Baru_.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18090057/8f3277ac-6ef5-11e6-8b5d-67c37679f605.jpg", width="80%">
 
-Isi alamat keluarga (Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data yang harus diisi adalah:
+Isi alamat keluarga (Alamat/Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data minimal yang harus diisi adalah:
 
 * Nomor KK
 * Nama
@@ -16,7 +16,15 @@ Isi alamat keluarga (Dusun/RW/RT) dan kemudian isi biodata kepala keluarga. Data
 * Agama
 * Golongan Darah
 
-Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).
+Tabel berikut menjelaskan beberapa kolom isian di form ini.
+
+|Kolom|Keterangan|
+|-----|----------|
+|Alamat|Alamat jalan atau perumahan. Contoh: 'Jl Melati Raya No. 6', 'Bintaro Jaya Blok C No. 5'|
+|NIK|Nomor Induk Kependudukan. Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).|
+|No. Akta Nikah (Buku Nikah)/Perkawinan|Bagi warga muslim, isikan No. Akta Nikah. Bagi warga non-muslim, isikan No. Akta Perkawinan|
+
+
 
 Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data keluarga dan data kepala keluarga itu.
 
@@ -32,7 +40,7 @@ Klik tombol _Tambah Data_. Di dialog yang muncul, pilih penduduk lepas yang akan
 
 ### Tambah Anggota Keluarga
 
-Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut. Isi biodata anggota keluarga baru itu dan simpan. Data yang harus diisi adalah:
+Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut. Isi biodata anggota keluarga baru itu dan simpan. Data minimal yang harus diisi adalah:
 
 * Nama
 * NIK
