@@ -10,14 +10,20 @@ Untuk menambah penduduk baru, klik tombol _Penduduk Pendatang_.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18115402/be859a26-6f71-11e6-8705-140f0168f432.jpg", width="80%">
 
-Isi alamat penduduk (Dusun/RW/RT) dan kemudian isi biodata penduduk. Data yang harus diisi adalah:
+Isi alamat penduduk (Dusun/RW/RT) dan kemudian isi biodata penduduk. Data minimal yang harus diisi adalah:
 
 * Nama
 * NIK
 * Agama
 * Golongan Darah
 
-Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).
+Tabel berikut menjelaskan beberapa kolom isian di form ini.
+
+|Kolom|Keterangan|
+|-----|----------|
+|Alamat|Alamat jalan atau perumahan. Contoh: 'Jl Melati Raya No. 6', 'Bintaro Jaya Blok C No. 5'|
+|NIK|Nomor Induk Kependudukan. Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).|
+|No. Akta Nikah (Buku Nikah)/Perkawinan|Bagi warga muslim, isikan No. Akta Nikah. Bagi warga non-muslim, isikan No. Akta Perkawinan|
 
 Sesudah data diisi, klik tombol _Simpan_ untuk menyimpan data penduduk itu.
 
