@@ -12,7 +12,13 @@ Kategori pengguna SID adalah sebagai berikut:
 ##Pengelolaan Pengguna
 
 Menambah pengguna
+
 Mengubah pengguna
+
 Menghapus pengguna
 
 ... dalam penulisan....
+
+##Kode Sandi
+
+Pola kode sandi, perubahan dsbnya
