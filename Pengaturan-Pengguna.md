@@ -22,6 +22,14 @@ Tingkat user (pengguna) dalam SID:
 1. Redaksi: adalah orang/tim yang bertugas sebagai redaksi media website desa dan hanya dapat melakukan olah informasi berupa artikel website.
     - Peran olah informasi : tulis, edit artikel
 
+>>> Usulan bung Syafri:
+Bisa dibuatkan hak akses user seperti ini :<br>
+1. Administrator > semua<br>
+2. Operator > untuk menu admin webnya dihilangkan, saat ini ada<br>
+3. Redaksi > tetap seperti yg sudah ada, cuma artikel tidak langsung muncul alias terkunci dulu<br>
+4. Kontributor >Hanya bisa akses menu Analisis<br>
+Tanggapan anda?
+
 ##Pengelolaan Pengguna
 
 Menambah pengguna
