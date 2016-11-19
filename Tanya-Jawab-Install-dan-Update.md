@@ -9,6 +9,17 @@ Apabila masalah ini dialami di hosting cPanel, pilihan anda:
 1. minta bantuan admin hosting untuk mengubah versi PHP di server anda, atau
 1. pindah ke hosting yang mendukung versi PHP yang dibutuhkan.
 
+## T: Sesudah upgrade, ada error database
+
+<img src="https://cloud.githubusercontent.com/assets/249563/20457895/c505ee0a-aefa-11e6-9e3e-bc59b0f02307.jpg", width="80%">
+
+Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan. Solusinya:
+
+1. Pada rilis yang bersangkutan, impor file migrasi yang disediakan, misalnya _migrasi_1.3_ke_1.4.sql_,
+1. Apabila masih error, kemungkinan ada migrasi yang terlewatkan dari versi-versi sebelumnya. Ini bisa terjadi apabila anda meng-upgrade dengan meloncat versi, misalnya upgrade dari v1.1 ke v1.4. Dalam hal ini, lakukan langkah-langkah berikut:
+    1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB SID 3.04_.
+    1. Jalankan _Migrasi Database SID 3.04 ke OpenSID_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
+
 ## T: Saya memakai SID CRI asli dan mengikuti rilis OpenSID untuk mengambil perubahan yang saya perlukan. Untuk bug fix kenapa OpenSID tidak buat _patch_ saja daripada rilis penuh?
 
 **J**: _Patch_ umumnya dipergunakan untuk perbaikan darurat di antara rilis penuh. Misalnya _patch_ digunakan pada operating system untuk memperbaiki kerawanan _security_ karena memang waktu di antara rilis operating system tidak cepat. Walaupun demikian, setiap _patch_ tetap kemudian akan masuk ke dalam rilis berikutnya.
