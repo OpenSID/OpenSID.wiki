@@ -24,7 +24,7 @@ Langkah tambahan (kalau perlu):
 **Itu saja! Aplikasi siap dijalankan.**
 
 >
-Apabila anda mengalami masalah sesudah proses ini, silakan melihat tanya-jawab di [Tanya-Jawah Install dan Update](Tanya-Jawab-Install-dan-Update).
+Apabila anda mengalami masalah sesudah proses ini, silakan melihat tanya-jawab di [Tanya-Jawab Install dan Update](Tanya-Jawab-Install-dan-Update).
 
 ### Melihat daftar file yang diubah pada rilis OpenSID
 
