@@ -9,7 +9,15 @@ Berikut ini terdaftar semua kode isian yang dapat dipergunakan di template surat
 | [tahun] | Tahun surat di-download |
 | [tgl_surat] | Tanggal surat, yaitu tanggal surat di-download |
 
-### Data Konfigurasi Desa
+### Data Konfigurasi Aplikasi
+
+Data untuk kode isian berikut diambil dari konfigurasi aplikasi.
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [sebutan_desa] |Kode isian ini akan diganti dengan sebutan desa yang dimasukkan di berkas _desa/config/config.php_ (lihat [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)). Penulisan huruf besar/kecil di kode_isian akan menentukan penulisan huruf besar/kecil penggantian sebutan desa: <br>(1) Kedua huruf pertama besar, yaitu [SEbutan_desa] akan diganti dengan sebutan desa huruf besar semua, misalnya _KAMPUNG_ <br>(2) Huruf pertama saja yang besar, yaitu [Sebutan_desa] akan diganti dengan sebutan desa yang hanya huruf pertama besar, misalnya _Kampung_ <br>(3) Huruf pertama kecil, yaitu [sebutan_desa] akan diganti dengan sebutan desa yang huruf kecil semua, misalnya _kampung_ |
+
+### Data Identitas Desa
 
 Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 
