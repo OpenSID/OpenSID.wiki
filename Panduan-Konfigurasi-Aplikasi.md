@@ -4,7 +4,7 @@ OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi den
 
 Setting konfigurasi aplikasi OpenSID perlu dimasukkan di berkas _desa/config/config.php_. Contoh setting dapat dilihat di berkas _desa-contoh/config/config.php_. Edit berkas _desa/config/config.php_ dan masukkan setting yang diperlukan.
 
-[tampilan config.php dari desa-contoh]
+<img src="https://cloud.githubusercontent.com/assets/249563/20505139/e9465e6a-b0af-11e6-9d17-3a2575edb40d.jpg", width="80%">
 
 ## Setting Konfigurasi Aplikasi
 
