@@ -3,8 +3,8 @@
 
     Persiapan
     ---------
-    Walaupun tidak akan tertimpa, untuk menjaga keamanan data dan perubahan yang telah dilakukan pada SID anda, 
-    sebaiknya lakukan backup sebagai berikut:
+    Walaupun tidak akan tertimpa, untuk menjaga keamanan data dan perubahan yang telah 
+    dilakukan pada SID anda, sebaiknya lakukan backup sebagai berikut:
 
         1. Backup database aplikasi SID, mempergunakan perangkat phpmyadmin yang ada di server.
         2. Backup folder desa, yang berisi semua file khusus desa.
