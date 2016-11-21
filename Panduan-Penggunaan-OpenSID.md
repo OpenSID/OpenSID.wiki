@@ -19,6 +19,10 @@ Setelah login, modul Administrasi akan ditampilkan, seperti terlihat di gambar b
 
 Berikut ini dijelaskan masing-masing menu di modul Administrasi.
 
+# Konfigurasi Aplikasi
+
+OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Panduan mengubah konfigurasi aplikasi ada di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi).
+
 # Pengaturan Pengguna
 
 Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengaturan pengguna](Tanya-Jawab-Pengaturan-Pengguna).
