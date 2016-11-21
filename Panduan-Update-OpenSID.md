@@ -1,15 +1,30 @@
 ### Memutakhirkan OpenSID
 
+
+    Persiapan
+    ---------
+    Walaupun tidak akan tertimpa, untuk menjaga keamanan data dan perubahan yang telah dilakukan pada SID anda, 
+    sebaiknya lakukan backup sebagai berikut:
+
+        1. Backup database aplikasi SID, mempergunakan perangkat phpmyadmin yang ada di server.
+        2. Backup folder desa, yang berisi semua file khusus desa.
+
+
+
 Langkah untuk memutakhirkan instalasi OpenSID:
 
-1. Walaupun tidak akan tertimpa, untuk menjaga keamanan data dan perubahan yang telah dilakukan pada SID anda, sebaiknya lakukan backup sebagai berikut:
-    1. Backup database aplikasi SID, mempergunakan perangkat phpmyadmin yang ada di server.
-    1. Backup folder _desa_, yang berisi semua file khusus desa.
 1. Unduh release OpenSID terbaru dari https://github.com/eddieridwan/OpenSID/releases.
 1. Bongkar (_extract_) file unduhan .zip atau .tar.gz untuk menggantikan file yang ada di root directory server anda. Jika memakai server XAMPP, root directory yang perlu diganti adalah folder _htdocs_.
+
+Langkah tambahan (kalau perlu):
+
 1. Apabila ada file migrasi, dengan nama berpola <em>migrasi_[versi-awal]_ke[versi_akhir].sql</em>, ini menunjukkan ada perubahan struktur database yang perlu dilakukan. Import file sql tersebut mempergunakan perangkat phpmyadmin.
 1. Kadangkala ada tindakan khusus yang perlu dilakukan sebelum memakai suatu release. Kalau ada, release tersebut akan menyediakan petunjuk dalam file <em>catatan_release_[nomor_versi].txt</em>. Ikuti petunjuk dalam file tersebut.
-1. Aplikasi siap dijalankan. 
+
+**Itu saja! Aplikasi siap dijalankan.**
+
+>
+Apabila anda mengalami masalah sesudah proses ini, silakan melihat tanya-jawab di [Tanya-Jawah Install dan Update](Tanya-Jawab-Install-dan-Update).
 
 ### Melihat daftar file yang diubah pada rilis OpenSID
 
