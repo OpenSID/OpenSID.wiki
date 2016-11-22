@@ -23,9 +23,79 @@ Berikut ini dijelaskan masing-masing menu di modul Administrasi.
 
 OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Panduan mengubah konfigurasi aplikasi ada di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi).
 
-# Pengaturan Pengguna
+# SID Home
+
+** Identitas Desa
+Di form isian ini, isi data dasar desa seperti nama desa, alamat kantor desa, logo desa dsbnynya. Petunjuk fitur ini ada di
+[Petunjuk Pengisian Identitas Desa](Identitas-Desa).
+
+** Pemerintah Desa
+Fitur ini dipakai untuk mengelola daftar perangkat desa, seperti kepala desa, sekretaris desa dan sebagainya. Perangkat desa yang terdaftar di laman ini akan tampil sebagai anggota pemerintah desa yang dapat menandatangani surat di modul _Cetak Surat_.
+
+Petunjuk fitur ini ada di [Pengisian Pemerintah Desa](Pemerintah-Desa).
+
+** SID
+Laman ini berisi informasi mengenai SID, termasuk tautan pada sumber informasi seputar OpenSID.
+
+# Penduduk
+
+# <img src="https://cloud.githubusercontent.com/assets/249563/18900332/f8403912-8572-11e6-92a8-26612f4e8c5a.jpg", width="50px"> Statistik
+
+Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
+
+# Cetak Surat
+
+Salah satu fungsi SID yang sangat membantu kantor desa adalah kemampuannya untuk mencetak berbagai surat yang biasa disiapkan oleh kantor desa.
+
+Panduan mencetak surat dapat dilihat di [Panduan Mencetak Surat](Panduan-Mencetak-Surat).
+
+Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebutuhan desa. Format surat yang disediakan OpenSID dapat diubah. Ikuti panduan berikut untuk mengubah format surat:
+
+* Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
+* Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export) 
+
+Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
+
+# Analisis
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+# Bantuan
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+# Persil
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+# Plan
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+# Peta
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+# SMS
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+# Pengguna
 
 Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengaturan pengguna](Tanya-Jawab-Pengaturan-Pengguna).
+
+# <img src="https://cloud.githubusercontent.com/assets/249563/20507180/0e30ebec-b0be-11e6-9cd8-ab50bf457774.png", width="50px"> Database
+
+Modul Database menyediakan fitur terkait administrasi database SID, termasuk impor data, ekspor data, backup/restore dan sebagainya. Penjelasan fitur yang tersedia di Modul Database ada di [Panduan Administrasi Database](Panduan-Administrasi-Database).
+
+# Admin Web
+
+## Unsur Tampilan Web
+
+<img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
+
+# Laporan
+
+Layanan Mandiri memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
+
+Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Petunjuknya ada di [Panduan Administrasi Layanan Mandiri](Administrasi-Layanan-Mandiri).
+
+***
+
 
 # Pengisian Data
 
@@ -56,32 +126,7 @@ Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data pendu
 
 Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
 
-# <img src="https://cloud.githubusercontent.com/assets/249563/18900332/f8403912-8572-11e6-92a8-26612f4e8c5a.jpg", width="50px"> Statistik
 
-Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
-
-# Cetak Surat
-
-Salah satu fungsi SID yang sangat membantu kantor desa adalah kemampuannya untuk mencetak berbagai surat yang biasa disiapkan oleh kantor desa.
-
-Panduan mencetak surat dapat dilihat di [Panduan Mencetak Surat](Panduan-Mencetak-Surat).
-
-Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebutuhan desa. Format surat yang disediakan OpenSID dapat diubah. Ikuti panduan berikut untuk mengubah format surat:
-
-* Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
-* Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export) 
-
-Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
-
-# <img src="https://cloud.githubusercontent.com/assets/249563/20507180/0e30ebec-b0be-11e6-9cd8-ab50bf457774.png", width="50px"> Database
-
-Modul Database menyediakan fitur terkait administrasi database SID, termasuk impor data, ekspor data, backup/restore dan sebagainya. Penjelasan fitur yang tersedia di Modul Database ada di [Panduan Administrasi Database](Panduan-Administrasi-Database).
-
-# Layanan Mandiri
-
-Layanan Mendiri memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
-
-Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Petunjuknya ada di [Panduan Administrasi Layanan Mandiri](Administrasi-Layanan-Mandiri).
 
 # Administrasi Web
 
