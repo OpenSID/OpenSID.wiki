@@ -17,6 +17,8 @@ Setelah login, modul Administrasi akan ditampilkan, seperti terlihat di gambar b
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18900041/6adf1dec-8570-11e6-978b-3e0633dd75da.jpg", width="80%">
 
+Modul Administrasi inilah inti dari SID. Modul Administrasi berisi fitur untuk memudahkan tugas kantor desa seperti mengelola data desa, mencetak surat dan laporan; dan untuk mengelola informasi yang ditampilkan di website desa.
+
 Berikut ini dijelaskan masing-masing menu di modul Administrasi.
 
 # Konfigurasi Aplikasi
