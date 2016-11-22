@@ -29,13 +29,23 @@ _Markdown_ menggunakan sintaks yang sederhana. Kami belum menemukan pedoman dala
 
 Styling menggunakan _Markdown_ terbatas. Misalnya, teks tidak bisa diberi warna dan paragraf tidak bisa diberi kotak.
 
+Untuk memeriksa penampilan halaman sudah betul, klik tab _Preview_, seperti terlihat di gambar berikut.
+
+[tampilan layar tab Preview]
+
 Setelah selasai melakukan penyuntingan, simpan hasil perubahan dengan menekan tombol _Save Page_ seperti terlihat di gambar berikut.
 
 [tampilan layar tombol Save Page]
 
 ## Memasukkan gambar
 
+Langkah untuk memasukkan gambar dalam halaman panduan:
 
+1. Siapkan gambar dalam format .jpg, .jpeg atau .png
+1. Pergi ke daftar issues OpenSID di https://github.com/eddieridwan/OpenSID/issues. Cari issue yang dibuat sengaja untuk upload gambar. Misalnya, issue https://github.com/eddieridwan/OpenSID/issues/162. Di ujung issue itu, upload gambar yang ingin dimasukkan ke halaman panduan, seperti terlihat di gambar berikut.<br><br>[tampilan layar upload gambar ke issue]
+1. Salin (_copy/paste_) tautan gambar ke halaman di mana gambar itu akan dipergunakan.
+1. Untuk menyesuaikan ukuran tampilan gambar, gunakan script HTML seperti contoh berikut. Ini akan menampilkan gambar selebar 80% dari lebar tempat layar yang disediakan. <br><br>[tampilan layar script untuk menampilkan gambar]
+1. Klik _Preview_ untuk melihat tampilan gambar sudah betul, sebelum menyimpan hasil suntingan.<br><br>[tampilan layar penampilan gambar preview]
 
 ## Pedoman Penulisan
 
