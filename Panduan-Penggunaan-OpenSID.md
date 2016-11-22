@@ -23,7 +23,7 @@ Berikut ini dijelaskan masing-masing menu di modul Administrasi.
 
 OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Panduan mengubah konfigurasi aplikasi ada di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi).
 
-# SID Home
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508921/e51814b8-b0c9-11e6-81ff-0e2ff92036f5.png", width="50px"> SID Home
 
 ## Identitas Desa
 Di form isian ini, isi data dasar desa seperti nama desa, alamat kantor desa, logo desa dsbnynya. Petunjuk fitur ini ada di
@@ -37,13 +37,13 @@ Petunjuk fitur ini ada di [Pengisian Pemerintah Desa](Pemerintah-Desa).
 ## SID
 Laman ini berisi informasi mengenai SID, termasuk tautan sumber informasi seputar OpenSID.
 
-# Penduduk
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508943/07540d16-b0ca-11e6-9255-9b4317079794.png", width="50px"> Penduduk
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/18900332/f8403912-8572-11e6-92a8-26612f4e8c5a.jpg", width="50px"> Statistik
 
 Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
 
-# Cetak Surat
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508959/1ea8167e-b0ca-11e6-9f60-4306d899b750.png", width="50px"> Cetak Surat
 
 Salah satu fungsi SID yang sangat membantu kantor desa adalah kemampuannya untuk mencetak berbagai surat yang biasa disiapkan oleh kantor desa.
 
@@ -56,7 +56,7 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
 
-# Analisis
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png", width="50px"> Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 # Bantuan
