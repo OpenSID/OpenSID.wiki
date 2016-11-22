@@ -38,6 +38,10 @@ Laman ini berisi informasi mengenai SID, termasuk tautan sumber informasi seputa
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508943/07540d16-b0ca-11e6-9255-9b4317079794.png", width="50px"> Penduduk
 
+Salah satu fungsi utama SID adalah untuk mengelola data penduduk desa. Petugas SID di desa perlu selalu berusaha agar data penduduk yang tersimpan dalam SID lengkap, akurat dan terkini.
+
+Petunjuk pengelolaan data penduduk ada di [Panduan Mengelola Data Penduduk](Mengelola-Data-Penduduk).
+
 # <img src="https://cloud.githubusercontent.com/assets/249563/18900332/f8403912-8572-11e6-92a8-26612f4e8c5a.jpg", width="50px"> Statistik
 
 Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
@@ -85,7 +89,11 @@ Modul Database menyediakan fitur terkait administrasi database SID, termasuk imp
 
 ## Unsur Tampilan Web
 
+Gambar berikut menunjukkan secara umum tampilan modul web, yang dapat diakses pada http://localhost/OpenSID/index.php/first.
+
 <img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
+
+Petunjuk mengelola masing-masing unsur tampilan web itu ada di [Panduan Administrasi Web](Administrasi-Web).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509036/952ff172-b0ca-11e6-970c-e880307dcd9d.png", width="50px"> Laporan
 
@@ -93,89 +101,6 @@ Layanan Mandiri memungkinkan warga untuk mengakses data mereka sendiri (seperti 
 
 Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Petunjuknya ada di [Panduan Administrasi Layanan Mandiri](Administrasi-Layanan-Mandiri).
 
-***
-
-
-# Pengisian Data
-
-Pada waktu menginstall OpenSID, biasanya pengguna mengimpor data awal. Proses mengimpor ini sekaligus membuat tabel-tabel yang diperlukan di database SID.
-
-Data yang telah diimpor itu perlu diganti dan ditambah dengan data desa sebenarnya.
-
-Ikuti petunjuk berikut untuk mengisi data ke aplikasi OpenSID.
-
-## Memasukkan Data Desa
-
-Data desa yang perlu dimasukkan adalah sebagai berikut:
-* Data identitas desa, termasuk nama desa, lokasi, alamat, logo dsbnya
-* Data pemerintah desa, mencakup semua staf kantor desa
-* Data wilayah administrasi desa, termasuk data dusun, RW dan RT.
-
-Lihat halaman berikut untuk petunjuk:
-* Pengisian data [Identitas Desa](Identitas-Desa)
-* Mengganti [lokasi kantor desa](Lokasi-Kantor-Desa) di peta
-* Pengisian data [Pemerintah Desa](Pemerintah-Desa)
-* Pengisian data [Wilayah Administrasi](Wilayah-Administrasi)
-
-## Memasukkan Data Penduduk
-
-Untuk petunjuk pengisian data penduduk satu-per-satu secara manual, lihat halaman [Administrasi Data Penduduk](Data-Penduduk).
-
-Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur Import Excel ini umumnya dipakai untuk memasukkan data penduduk awal pada saat mulai menerapkan SID di desa.
-
-Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
-
-
-
-# Administrasi Web
-
-## Unsur Tampilan Web
-
-<img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
-
-## Menu Statis
-
-_Menu Statis_ adalah menu yang tidak akan berubah, kalaupun berubah pasti dalam waktu yang lama misalnya dalam satu periode kepemimpinan di desa.
-
-Cara mengubah [[Menu Statis]]
-
-## Menu Dinamis
-Keterangan singkat.
-Cara mengubah [[Menu Dinamis]]
-
-## Slide
-
-Seperti tampak pada gambar di atas, _slide_ adalah bagian _header_ yang menampilkan kumpulan gambar bergerak.
-
-Pengelolaan _slide_ dijelaskan di [Panduan Pengelolaan Slide](Pengelolaan-Slide).
-
-## Teks Berjalan
-
-Seperti tampak pada gambar di atas, _teks berjalan_ adalah bagian _header_ yang menampilkan teks berjalan.
-
-Pengelolaan _teks berjalan_ dijelaskan di [Panduan Pengelolaan Teks Berjalan](Pengelolaan-Teks-Berjalan).
-
-## Widget
-
-Seperti terlihat di gambar di atas, _widget_ adalah tampilan persegi empat di _sidebar_ yang menyediakan fitur-fitur seperti _Layanan Mandiri_, _Arsip Artikel_, _Lokasi Kantor Desa_, dan sebagainya.
-
-Pengelolaan _widget_ dijelaskan di [Panduan Pengelolaan Widget](Pengelolaan-Widget).
-
-## Galeri
-
-_Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18194839/06652780-711b-11e6-8b6a-b002e7e9e45a.jpg", width="80%">
-
-Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
-
-## Komentar
-
-Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website desa dapat mengirimkan komentar mempergunakan form tersebut, seperti terlihat di gambar berikut.
-
-[screen shot form komentar artikel]
-
-Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan di artikel yang bersangkutan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
 
 # Daftar Bacaan
 
