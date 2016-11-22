@@ -1,3 +1,5 @@
+## Mulai Menyunting
+
     Untuk menyunting Panduan OpenSID,
     buat dulu akun di http://github.com
 
@@ -13,11 +15,26 @@ Untuk menyunting Panduan OpenSID:
 
 Cara menyunting halaman Panduan OpenSID dijelaskan berikut ini.
 
-Edit halaman
-Format biasanya memakai sintaks Markdown, walaupun ada beberapa sintaks lainnya yang juga bisa dipakai
-Pedoman Markdown
-Styling terbatas. Tidak ada warna atau kotak.
-Memasukkan gambar
+## Cara Menyunting
+
+Untuk menyunting suatu halaman, klik tombol _Edit_ seperti terlihat di gambar berikut. Untuk membuat halaman baru, klik _New Page_.
+
+[tampilan layar tombol Edit dan New Page]
+
+Anda sekarang bisa langsung menulis di laman yang ditampilkan. Penulisan biasanya dilakukan mempergunakan sintaks _Markdown_, walaupun ada beberapa sintaks lainnya yang juga bisa dipakai.
+
+[tampilan layar menyunting halaman mempergunakan Markdown]
+
+_Markdown_ menggunakan sintaks yang sederhana. Kami belum temukan pedoman dalam bahasa Indonesia, tetapi pedoman _Markdown_ dalam bahasa Inggris ada banyak. Salah satunya ada di https://guides.github.com/features/mastering-markdown/.
+
+Styling menggunakan _Markdown_ terbatas. Misalnya, text tidak bisa diberi warna dan paragraf tidak bisa diberi kotak.
+
+Setelah selasai melakukan penyuntingan, simpan hasil perubahan anda dengan menekan tombol _Save Page_ seperti terlihat di gambar berikut.
+
+[tampilan layar tombol Save Page]
+
+## Memasukkan gambar
+
 
 
 Pedoman
