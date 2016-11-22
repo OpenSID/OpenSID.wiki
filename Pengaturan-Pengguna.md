@@ -2,12 +2,12 @@
 
 Kategori pengguna SID adalah sebagai berikut:
 
-|Kategori|Keterangan|Hak Akses|
-|--------|---------|----------|
-|Administrator|Adalah orang/tim yang bertanggung jawab penuh atas olah data dan informasi dalam SID dan website desa. Umumnya orang/tim ini ditunjuk oleh pemerintah desa disahkan dengan surat keputusan kepala desa. Biasanya dibatasi pada satu atau dua orang saja.|_Peran olah data_: entry, edit, delete data dasar. <br>_Peran olah informasi_: tulis, edit, publish artikel website|
-|Operator|Adalah orang/tim yang bertugas membantu administrator mengelola data dan informasi, tetapi dengan kewenangan yang lebih terbatas. Melaksanakan tugas administrasi kantor desa sehari-hari, seperti mencetak surat, mengubah data penduduk, menjawab komentar web, dsbnya.|- Peran olah data : entry, edit data dasar. <br>_Peran olah informasi_: tulis, edit artikel website|
-|Redaksi|Adalah orang/tim yang bertugas memeriksa dan memperbaiki materi yang ditampilkan di website desa. Biasanya juga berperan menentukan isi website desa.|_Peran olah informasi_: tulis, edit semua artikel, dan semua unsur website|
-|Kontributor|Orang yang menulis artikel untuk disetujui redaksi untuk ditampilkan di website desa.|_Peran olah informasi_: tulis, edit artikel karangan sendiri|
+|Kategori|Keterangan|
+|--------|---------|
+|Administrator|Adalah orang/tim yang bertanggung jawab penuh atas olah data dan informasi dalam SID dan website desa. Umumnya orang/tim ini ditunjuk oleh pemerintah desa disahkan dengan surat keputusan kepala desa. Biasanya dibatasi pada satu atau dua orang saja.<br><br>_Peran olah data_: entry, edit, delete data dasar. <br>_Peran olah informasi_: tulis, edit, publish artikel website|
+|Operator|Adalah orang/tim yang bertugas membantu administrator mengelola data dan informasi, tetapi dengan kewenangan yang lebih terbatas. Melaksanakan tugas administrasi kantor desa sehari-hari, seperti mencetak surat, mengubah data penduduk, menjawab komentar web, dsbnya.<br><br>_Peran olah data_: entry, edit data dasar. <br>_Peran olah informasi_: tulis, edit artikel website|
+|Redaksi|Adalah orang/tim yang bertugas memeriksa dan memperbaiki materi yang ditampilkan di website desa. Biasanya juga berperan menentukan isi website desa.<br><br>_Peran olah informasi_: tulis, edit semua artikel, dan semua unsur website|
+|Kontributor|Orang yang menulis artikel untuk disetujui redaksi untuk ditampilkan di website desa.<br><br>_Peran olah informasi_: tulis, edit artikel karangan sendiri|
 
 Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SID.
 
