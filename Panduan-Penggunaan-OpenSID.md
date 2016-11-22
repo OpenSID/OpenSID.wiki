@@ -59,22 +59,22 @@ Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png", width="50px"> Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-# Bantuan
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508977/3baa7db6-b0ca-11e6-913f-8a7ae7352cc0.png", width="50px"> Bantuan
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-# Persil
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508991/4d9d046c-b0ca-11e6-9be6-a9043b8b2734.png", width="50px"> Persil
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-# Plan
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508992/4dd7e30c-b0ca-11e6-8441-c193d4125dd7.png", width="50px"> Plan
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-# Peta
+# <img src="https://cloud.githubusercontent.com/assets/249563/20509002/5b255558-b0ca-11e6-89a6-11981c205cff.png", width="50px"> Peta
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-# SMS
+# <img src="https://cloud.githubusercontent.com/assets/249563/20509017/6f087492-b0ca-11e6-8cdc-a886f70f2b5d.png", width="50px"> SMS
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-# Pengguna
+# <img src="https://cloud.githubusercontent.com/assets/249563/20509021/7bd8113c-b0ca-11e6-962f-92c079df42a9.png", width="50px"> Pengguna
 
 Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengaturan pengguna](Tanya-Jawab-Pengaturan-Pengguna).
 
@@ -82,13 +82,13 @@ Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengatur
 
 Modul Database menyediakan fitur terkait administrasi database SID, termasuk impor data, ekspor data, backup/restore dan sebagainya. Penjelasan fitur yang tersedia di Modul Database ada di [Panduan Administrasi Database](Panduan-Administrasi-Database).
 
-# Admin Web
+# <img src="https://cloud.githubusercontent.com/assets/249563/20509030/88a1e2f8-b0ca-11e6-912d-1b2416b8654e.png", width="50px"> Admin Web
 
 ## Unsur Tampilan Web
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
 
-# Laporan
+# <img src="https://cloud.githubusercontent.com/assets/249563/20509036/952ff172-b0ca-11e6-970c-e880307dcd9d.png", width="50px"> Laporan
 
 Layanan Mandiri memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
 
