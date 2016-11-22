@@ -79,6 +79,8 @@ Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509021/7bd8113c-b0ca-11e6-962f-92c079df42a9.png", width="50px"> Pengguna
 
+SID mengenal beberapa kategori pengguna, di mana masing-masing kategori mempunyai hak akses tertentu. Penjelasan kategori pengguna beserta petunjuk pengaturan pengguna lainnya ada di [Panduan Pengaturan Pengguna](Pengaturan-Pengguna).
+
 Masalah pengaturan pengguna yang sering ditemui dibahas di [Tanya jawab pengaturan pengguna](Tanya-Jawab-Pengaturan-Pengguna).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20507180/0e30ebec-b0be-11e6-9cd8-ab50bf457774.png", width="50px"> Database
