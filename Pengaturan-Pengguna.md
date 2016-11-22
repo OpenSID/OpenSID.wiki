@@ -14,7 +14,8 @@ Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SI
     Sebaiknya setiap orang yang mengakses modul Administrasi SID dibuatkan akun (pengguna SID) 
     tersendiri. Yaitu, hindari situasi di mana semua orang menggunakan akun yang sama, 
     misalnya 'admin'. Dengan adanya akun masing-masing, akan lebih mudah melacak siapa 
-    yang melakukan suatu tindakan SID, seperti mencetak surat atau mengubah status keluarga, dsbnya.
+    yang melakukan suatu tindakan SID, seperti mencetak surat, mengubah status keluarga, 
+    menulis artikel, dsbnya.
 
 > Apakah perlu kategori lain untuk pengguna yang khusus menangani analisis data. Mungkin kategori _analis_? Ada tanggapan?
 
