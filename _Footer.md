@@ -1,3 +1,3 @@
-Panduan OpenSID dibuat oleh pengguna dan pegiat OpenSID, termasuk teman-teman yang tergabung dalam [Jaringan Masyarakat Sipil Lombok](http://jmslombok.or.id). Apabila anda berminat turut membantu mengembangkan panduan ini, tinggal membuat akun di [[http://github.com]]. Silakan!
+Panduan OpenSID dibuat oleh pengguna dan pegiat OpenSID, termasuk teman-teman yang tergabung dalam [Jaringan Masyarakat Sipil Lombok](http://jmslombok.or.id). Kami juga mengajak anda untuk turut membantu mengembangkan panduan ini, untuk manfaat bersama. Silakan melihat caranya di [Mengembangkan Panduan OpenSID](Mengembangkan-Panduan-OpenSID).
 
 Petunjuk cara memakai panduan ini ada di [Petunjuk Memakai Panduan OpenSID](Petunjuk-Memakai-Panduan-OpenSID).
