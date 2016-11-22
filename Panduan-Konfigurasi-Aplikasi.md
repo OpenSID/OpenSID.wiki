@@ -16,3 +16,11 @@ Setting konfigurasi aplikasi OpenSID perlu dimasukkan di berkas _desa/config/con
 |login_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan laman login ke modul Administrasi (http://localhost/index.php/siteman).|OpenSID|
 |admin_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan modul Administrasi.|Sistem Informasi Desa|
 |sebutan_desa|Masukkan setting ini untuk mengubah sebutan desa yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kampung_ apabila ingin menampilkan kata _kampung_ untuk menggantikan _desa_ di aplikasi.|desa|
+
+## Setting sebutan_desa
+
+Berikut ini contoh tampilan layar aplikasi dan surat setelah mengubah setting sebutan_desa menjadi _kampung_.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/20515107/d8a0795c-b0f4-11e6-8126-5203b242978e.jpg", width="80%">
+
+<img src="https://cloud.githubusercontent.com/assets/249563/20515106/d89ff41e-b0f4-11e6-9bf5-265b01dfbf39.jpg", width="80%">
