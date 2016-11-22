@@ -89,9 +89,9 @@ Modul Database menyediakan fitur terkait administrasi database SID, termasuk imp
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509030/88a1e2f8-b0ca-11e6-912d-1b2416b8654e.png", width="50px"> Admin Web
 
-## Unsur Tampilan Web
+Modul Web bisa diakses pada http://localhost/OpenSID/index.php/first. Walaupun bisa diakses pada SID _offline_ (yaitu instalasi yang tidak bisa diakses dari internet), umumnya modul Web ditujukan pada instalasi SID _online_, yang bisa diakses melalui internet. Antara lain, isi modul Web adalah untuk mendukung transparansi kegiatan pemerintah desa, menggalang partisipasi warga, promosi produk dan kelebihan desa, dsbnya.
 
-Gambar berikut menunjukkan secara umum tampilan modul web, yang dapat diakses pada http://localhost/OpenSID/index.php/first.
+Gambar berikut menunjukkan secara umum tampilan modul Web, yang dapat diakses pada http://localhost/OpenSID/index.php/first.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
 
