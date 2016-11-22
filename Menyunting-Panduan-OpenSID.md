@@ -25,11 +25,11 @@ Anda sekarang bisa langsung menulis di laman yang ditampilkan. Penulisan biasany
 
 [tampilan layar menyunting halaman mempergunakan Markdown]
 
-_Markdown_ menggunakan sintaks yang sederhana. Kami belum temukan pedoman dalam bahasa Indonesia, tetapi pedoman _Markdown_ dalam bahasa Inggris ada banyak. Salah satunya ada di https://guides.github.com/features/mastering-markdown/.
+_Markdown_ menggunakan sintaks yang sederhana. Kami belum menemukan pedoman dalam bahasa Indonesia, tetapi pedoman _Markdown_ dalam bahasa Inggris ada banyak. Salah satunya ada di https://guides.github.com/features/mastering-markdown/.
 
-Styling menggunakan _Markdown_ terbatas. Misalnya, text tidak bisa diberi warna dan paragraf tidak bisa diberi kotak.
+Styling menggunakan _Markdown_ terbatas. Misalnya, teks tidak bisa diberi warna dan paragraf tidak bisa diberi kotak.
 
-Setelah selasai melakukan penyuntingan, simpan hasil perubahan anda dengan menekan tombol _Save Page_ seperti terlihat di gambar berikut.
+Setelah selasai melakukan penyuntingan, simpan hasil perubahan dengan menekan tombol _Save Page_ seperti terlihat di gambar berikut.
 
 [tampilan layar tombol Save Page]
 
@@ -37,12 +37,22 @@ Setelah selasai melakukan penyuntingan, simpan hasil perubahan anda dengan menek
 
 
 
-Pedoman
-Gunakan bahasa yang sederhana dan jelas
-Kalimat singkat dan terfokus
-Pergunakan tampilan layar untuk menjelaskan penggunaan aplikasi
-Hindari halaman yang terlalu panjang
+## Pedoman Penulisan
 
-Melihat revisi sebelumnya.
+Ikuti cara penulisan sebagai berikut:
+
+1. Gunakan bahasa yang sederhana dan jelas.
+1. Gunakan kalimat singkat dan terfokus.
+1. Gunakan tampilan layar untuk menjelaskan penggunaan aplikasi.
+1. Hindari halaman yang terlalu panjang. Buat halaman baru apabila perlu.
+1. Lihat contoh halaman lainnya di Panduan OpenSID supaya memakai pengaturan halaman dan gaya bahasa yang konsisten.
+
+## Melihat Revisi Sebelumnya
+
+Github menyimpan revisi halaman setiap kali anda melakukan _Save Page_. Dengan demikian anda tidak perlu khawatir tulisan sebelumnya akan hilang. Untuk melihat revisi sebelumnya, tekan tautan _revisions_, seperti terlihat di gambar berikut.
+
+[tampilan layar tombol melihat revisi sebelumnya]
+
+Tabel semua revisi akan ditampilkan. Klik suatu revisi untuk menampilkannya. Apabila perlu, revisi itu dapat dikembalikan menggantikan yang terkini.
 
 
