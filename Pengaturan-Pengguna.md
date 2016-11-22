@@ -32,14 +32,25 @@ Tanggapan anda?
 
 ##Pengelolaan Pengguna
 
-Menambah pengguna
+### Menambah pengguna
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-Mengubah pengguna
+### Mengubah data pengguna
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-Menghapus pengguna
+### Menghapus pengguna
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-... dalam penulisan....
+### Meng-aktif/non-aktifkan pengguna
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+### Mencari pengguna
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+### Memilah pengguna
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 ##Kode Sandi
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-Pola kode sandi, perubahan dsbnya
+Pengamanan online, anjuran pola kode sandi, perubahan dsbnya
