@@ -25,17 +25,17 @@ OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi den
 
 # SID Home
 
-** Identitas Desa
+## Identitas Desa
 Di form isian ini, isi data dasar desa seperti nama desa, alamat kantor desa, logo desa dsbnynya. Petunjuk fitur ini ada di
 [Petunjuk Pengisian Identitas Desa](Identitas-Desa).
 
-** Pemerintah Desa
+## Pemerintah Desa
 Fitur ini dipakai untuk mengelola daftar perangkat desa, seperti kepala desa, sekretaris desa dan sebagainya. Perangkat desa yang terdaftar di laman ini akan tampil sebagai anggota pemerintah desa yang dapat menandatangani surat di modul _Cetak Surat_.
 
 Petunjuk fitur ini ada di [Pengisian Pemerintah Desa](Pemerintah-Desa).
 
-** SID
-Laman ini berisi informasi mengenai SID, termasuk tautan pada sumber informasi seputar OpenSID.
+## SID
+Laman ini berisi informasi mengenai SID, termasuk tautan sumber informasi seputar OpenSID.
 
 # Penduduk
 
