@@ -19,7 +19,7 @@ Cara menyunting halaman Panduan OpenSID dijelaskan berikut ini.
 
 Untuk menyunting suatu halaman, klik tombol _Edit_ seperti terlihat di gambar berikut. Untuk membuat halaman baru, klik _New Page_.
 
-[tampilan layar tombol Edit dan New Page]
+<img src="https://cloud.githubusercontent.com/assets/249563/20545837/4a41cc06-b176-11e6-84b6-09f8cb8e82ff.jpg", width="80%">
 
 Anda sekarang bisa langsung menulis di laman yang ditampilkan. Penulisan biasanya dilakukan mempergunakan sintaks _Markdown_, walaupun ada beberapa sintaks lainnya yang juga bisa dipakai.
 
