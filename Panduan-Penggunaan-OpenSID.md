@@ -73,6 +73,10 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
 
+# <img src="https://cloud.githubusercontent.com/assets/249563/20507180/0e30ebec-b0be-11e6-9cd8-ab50bf457774.png", width="50px"> Database
+
+Modul Database menyediakan fitur terkait database SID, termasuk impor data, ekspor data, backup/restore dan sebagainya. Penjelasan fitur yang tersedia di Modul Database ada di [Panduan Database](Panduan-Database).
+
 # Layanan Mandiri
 
 Layanan Mendiri memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
