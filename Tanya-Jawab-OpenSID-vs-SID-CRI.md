@@ -30,7 +30,7 @@ OpenSID diperlukan karena SID-CRI saat ini belum menerapkan ke dua strategi tekn
 
 ### Apa perbedaan OpenSID dengan SID-CRI?
 
-Secara konsep dan fitur dasar, tidak ada perbedaan. Tujuan utama OpenSID hanya melakukan perubahan teknis struktural aplikasi SID untuk:
+Secara konsep dan fitur dasar, tidak ada perbedaan. Pada awalnya motivasi utama OpenSID hanya melakukan perubahan teknis struktural aplikasi SID untuk:
 
 1. memudahkan pengguna menyerap rilis baru SID, dan
 1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
@@ -41,18 +41,13 @@ Namun, karena OpenSID dikembangkan terus oleh pegiat SID, OpenSID sudah menerapk
 1. perubahan sederhana untuk memudahkan pengoperasian SID
 1. penambahan fitur yang belum sempat dirilis oleh SID-CRI
 
-Sampai dengan rilis v0.8, OpenSID telah menambahkan, antara lain, fitur berikut yang belum ada di rilis resmi SID-CRI:
+Sampai dengan rilis v1.3, sudah ada 32 rilis OpenSID. Biasanya setiap hari Kamis ada rilis baru OpenSID.
 
-* Menambahkan pilihan pada import excel untuk menghapus atau tidak data penduduk yang sudah ada, sehingga data yang diimport dapat ditambahkan ke data yang sudah ada
-* Menyediakan kode isian untuk setiap template surat Export Doc, untuk digantikan oleh data dari form isian surat.
-* Menyediakan validasi NIK pada waktu menambah atau mengubah data keluarga dan data penduduk
-* Menambahkan file untuk import excel yang menyediakan daftar drop-down untuk memudahkan pengisian kode kolom data
-* Menambahkan captcha pada form komentar untuk menghindari serangan pengisian form oleh robot
-* Menyediakan cara mudah bagi pengguna untuk menambahkan Google API Key untuk menampilkan peta
-* Tombol share ke Google Plus di tampilan artikel
-* Validasi data pada form pengaturan pengguna
+Daftar perbaikan/perubahan di setiap rilis ada di https://github.com/eddieridwan/OpenSID/releases. Jadi sudah banyak yang dilakukan. Bukan yang wah atau kejutan, tetapi yang lebih mendasar: memperbaiki yang error, melengkapi yang kurang, menyediakan semua template surat Export Doc, unduh surat dalam format PDF, mengelola widget dengan mudah, impor data penduduk langsung dari BIP, backup/restore dengan aman, mengubah urutan menu dgn mudah, dsbnya --- ya seperti itulah, mengikuti apa yang diminta oleh pengguna nyata. 
 
-Untuk melihat semua perubahan yang telah dilakukan, silakan pergi ke https://github.com/eddieridwan/OpenSID/releases.
+Karena memang itu prioritas OpenSID, agar betul-betul digunakan untuk memudahkan administrasi kantor desa sehari-hari --- oleh sebanyak mungkin desa.
+
+Apabila ingin melihat apalagi yang akan diterapkan, silakan lihat daftar tugas di https://github.com/eddieridwan/OpenSID/issues.
 
 ### Apakah OpenSID mau menduplikasi hasil karya CRI?
 
