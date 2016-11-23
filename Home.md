@@ -32,16 +32,22 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
 * [Panduan pindah dari OpenSID ke SID CRI](Panduan-Pindah-Dari-OpenSID-ke-SID-CRI)
 
+### Membantu Mengembangkan OpenSID
+OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu:
+
+* [Mengembangkan Panduan OpenSID](Mengembangkan Panduan OpenSID)
+* Kontribusi script
+* Mengembangkan script OpenSID di Github
+
+
 > ** Dalam penulisan
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini. Demo itu menampilkan aplikasi desa yang dikembangkan di cabang _desa_.
+Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini.
 
 Modul administrasi OpenSID dapat diaskses pada http://sid.bangundesa.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
 
 ### Forum
 
-Group OpenSID di [Google Groups](https://groups.google.com/forum/?hl=id#!forum/opensid) adalah tempat berdiskusi penggunaan dan pengembangan aplikasi OpenSID. Silakan mempergunakan forum itu untuk bertanya mengenai OpenSID dan untuk memberi usulan. 
-
-Anda dapat juga bergabung dengan [Forum Pengguna dan Pegiat OpenSID](https://www.facebook.com/groups/opensid) di Facebook. Group ini bersifat lebih informal dan juga tempat berbagi informasi dan saling membantu menggunakan dan mengembangkan aplikasi OpenSID.
+Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenSID](https://www.facebook.com/groups/opensid) di Facebook. Group ini bersifat informal dan merupakan tempat berbagi informasi dan saling membantu menggunakan dan mengembangkan aplikasi OpenSID. Silakan mempergunakan forum itu untuk bertanya mengenai OpenSID dan untuk memberi usulan.
