@@ -20,6 +20,8 @@ Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan
     1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB SID 3.04_.
     1. Jalankan _Migrasi Database SID 3.04 ke OpenSID_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
 
+<img src="https://cloud.githubusercontent.com/assets/249563/20549936/8a34bb42-b195-11e6-818b-338268f3c826.jpg", width="80%">
+
 ## T: Saya memakai SID CRI asli dan mengikuti rilis OpenSID untuk mengambil perubahan yang saya perlukan. Untuk bug fix kenapa OpenSID tidak buat _patch_ saja daripada rilis penuh?
 
 **J**: _Patch_ umumnya dipergunakan untuk perbaikan darurat di antara rilis penuh. Misalnya _patch_ digunakan pada operating system untuk memperbaiki kerawanan _security_ karena memang waktu di antara rilis operating system tidak cepat. Walaupun demikian, setiap _patch_ tetap kemudian akan masuk ke dalam rilis berikutnya.
