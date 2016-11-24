@@ -1,6 +1,6 @@
 ## Install di Windows menggunakan berkas .rar
 
-Sekarang, OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
+Untuk rilis tertentu (terakhir rilis https://github.com/eddieridwan/OpenSID/releases/tag/v1.2), OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
 
 1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis di https://github.com/eddieridwan/OpenSID/releases
 1. Yakinkan tidak ada folder _xampp_ di C:/
