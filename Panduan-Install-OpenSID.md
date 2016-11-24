@@ -42,6 +42,7 @@ Ikuti [Panduan Install XAMPP](Panduan-Install-XAMPP) untuk mengunduh dan mengins
 Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/opensid/releases. 
 
 Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. 
+
 Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID] (unduh script OpenSID).
 
 
