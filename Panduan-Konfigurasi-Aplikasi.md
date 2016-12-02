@@ -25,3 +25,7 @@ Berikut ini contoh tampilan layar aplikasi dan surat setelah mengubah setting se
 <img src="https://cloud.githubusercontent.com/assets/249563/20515107/d8a0795c-b0f4-11e6-8126-5203b242978e.jpg", width="80%">
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20515106/d89ff41e-b0f4-11e6-9bf5-265b01dfbf39.jpg", width="80%">
+
+## Setting sebutan_dusun
+
+Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusun menjadi _jorong_.
