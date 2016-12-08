@@ -10,19 +10,24 @@ Semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file 
 ## Struktur Folder Desa
 
 Struktur folder _desa_ dapat dilihat pada gambar di bawah:
-* folder _desa/arsip_ : dipakai oleh sistem untuk menyimpan, secara otomatis, semua surat yang telah diunduh mempergunakan fitur _Export Doc_ di modul Administrasi > Cetak Surat
-* folder _desa/config_ : tempat menyimpan file _database.php_ yang berisi konfigurasi akses database yang dipergunakan SID (lihat bagian _Siapkan file konfigurasi database_ di [Panduan install OpenSID](Panduan-Install-OpenSID))
-* folder _desa/css : tempat menyimpan file berisi script untuk mengubah penampilan situs web desa (lihat [Mengubah penampilan web](Mengubah-Penampilan-Web))
-* folder _desa/logo_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file logo desa yang diunggah oleh pengguna mempergunakan fitur _Identitas Desa_ di modul Administrasi > SID Home
-* folder _desa/surat/export_ : tempat menyimpan template surat _Export Doc_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat export doc](Mengubah-Template-Surat-Export))
-* folder _desa/surat/print_ : tempat menyimpan template surat _Cetak_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat cetak](Mengubah-Template-Surat-Cetak))
-* folder _desa/upload/artikel_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar artikel yang diunggah oleh pengguna
-* folder _desa/upload/dokumen_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file dokumen lampiran artikel yang diunggah oleh pengguna
-* folder _desa/upload/galeri_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar galeri yang diunggah oleh pengguna
-* folder _desa/upload/gis/area_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar area peta yang diunggah oleh pengguna
-* folder _desa/upload/gis/garis_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar obyek garis peta yang diunggah oleh pengguna
-* folder _desa/upload/gis/lokasi_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar lokasi peta yang diunggah oleh pengguna
-* folder _desa/upload/user_pict_ : dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar pengguna yang diunggah oleh pengguna
+
+|Folder|Keterangan|
+|------|----------|
+|_desa/arsip_ |dipakai oleh sistem untuk menyimpan, secara otomatis, semua surat yang telah diunduh mempergunakan fitur _Export Doc_ di modul Administrasi > Cetak Surat|
+|_desa/config_|tempat menyimpan file _database.php_ yang berisi konfigurasi akses database yang dipergunakan SID (lihat bagian _Siapkan file konfigurasi database_ di [Panduan install OpenSID](Panduan-Install-OpenSID)). Juga berisi file _config.php_ yang berisi konfigurasi aplikasi (lihat [Panduan konfigurasi aplikasi](Panduan-Konfigurasi-Aplikasi))|
+|_desa/css_|tempat menyimpan file berisi script untuk mengubah penampilan situs web desa (lihat [Mengubah penampilan web](Mengubah-Penampilan-Web))|
+|_desa/logo_|dipakai oleh sistem untuk menyimpan, secara otomatis, file logo desa yang diunggah oleh pengguna mempergunakan fitur _Identitas Desa_ di modul Administrasi > SID Home|
+|_desa/surat/export_|tempat menyimpan template surat _Export Doc_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat export doc](Mengubah-Template-Surat-Export))|
+|_desa/surat/form_|tempat menyimpan semua form isian surat (.php) yang telah disesuaikan dengan kebutuhan desa|
+|_desa/surat/print_|tempat menyimpan template surat _Cetak_ yang telah diubah sesuai kebutuhan desa (lihat [Mengubah template surat cetak](Mengubah-Template-Surat-Cetak))|
+|_desa/upload/artikel_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar artikel yang diunggah oleh pengguna|
+|_desa/upload/dokumen_|dipakai oleh sistem untuk menyimpan, secara otomatis, file dokumen lampiran artikel yang diunggah oleh pengguna|
+|_desa/upload/galeri_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar galeri yang diunggah oleh pengguna|
+|_desa/upload/gis/area_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar area peta yang diunggah oleh pengguna|
+|_desa/upload/gis/garis_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar obyek garis peta yang diunggah oleh pengguna|
+|_desa/upload/gis/lokasi_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar lokasi peta yang diunggah oleh pengguna|
+|_desa/upload/user_pict_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar pengguna yang diunggah oleh pengguna|
+|_desa/widget_|tempat menyimpan file script widget yang dibuat oleh desa|
 
 ![Folder Desa](https://cloud.githubusercontent.com/assets/249563/16940193/a6715bf6-4dba-11e6-95cb-73db22a9612e.jpg)
 
