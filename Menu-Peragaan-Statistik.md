@@ -40,11 +40,11 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 
 Program Bantuan dikelola di laman Program Bantuan, seperti terlihat di gambar berikut. Masing-masing desa membuat program bantuan sesuai kebutuhan desa.
 
-[tampilan layar Program Bantuan]
+<img src="https://cloud.githubusercontent.com/assets/249563/21008720/855c5e9a-bd75-11e6-89c5-fa69259c3022.jpg", width="80%">
 
 Statistik masing-masing program bantuan itu juga tampil di laman Statistik, seperti terlihat di gambar berikut.
 
-[tampilan layar Statistik dengan Program Bantuan]
+<img src="https://cloud.githubusercontent.com/assets/249563/21008771/c7db0f32-bd75-11e6-8f22-78281ae3022a.jpg", width="80%">
 
 Untuk menampilkan statistik suatu program bantuan di menu statis, gunakan link dengan angka seperti terlihat di laman Statistik. Sebagai contoh, untuk daftar program bantuan di atas, link yang tersedia adalah sebagai berikut.
 
