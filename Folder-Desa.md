@@ -35,7 +35,7 @@ Struktur folder _desa_ dapat dilihat pada gambar di bawah:
 
 File release OpenSID menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP). 
 
-    Pada proses install OpenSID, buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_.
+    Pada proses install OpenSID, buat folder desa dan copy semua isi desa-contoh ke folder itu.
 
 Setiap folder berisi file <em>baca-ini.txt</em>, yang menjelaskan pemakaian folder tersebut.
 
