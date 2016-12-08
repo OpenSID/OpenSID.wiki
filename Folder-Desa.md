@@ -29,15 +29,20 @@ Struktur folder _desa_ dapat dilihat pada gambar di bawah:
 |_desa/upload/user_pict_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar pengguna yang diunggah oleh pengguna|
 |_desa/widget_|tempat menyimpan file script widget yang dibuat oleh desa|
 
-![Folder Desa](https://cloud.githubusercontent.com/assets/249563/16940193/a6715bf6-4dba-11e6-95cb-73db22a9612e.jpg)
+<img src="https://cloud.githubusercontent.com/assets/249563/21012983/efcc810a-bd8a-11e6-8b0e-fe7094e0a238.jpg", width="80%">
 
 ## Contoh Folder Desa
 
 File release OpenSID menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP). Pada proses install OpenSID, buat folder _desa_ dan copy semua isi _desa-contoh_ ke folder _desa_.
 
-Struktur folder <em>desa-contoh</em> dapat dilihat di gambar berikut. Selain folder _desa/config_ dan _desa/css_, folder yang lain hanya berisi keterangan isi folder dalam file <em>baca-ini.txt</em>:
-* folder _desa/config_ : berisi contoh konfigurasi akses database
-* folder _desa/css_ : berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
+Setiap folder berisi file <em>baca-ini.txt</em>, yang menjelaskan pemakaian folder tersebut.
 
-![Folder desa-contoh](https://cloud.githubusercontent.com/assets/249563/16940270/3ab78600-4dbb-11e6-8234-23ccd034838f.png)
+Pada _desa-contoh_, perhatikan contoh berikut yang disediakan.
+
+|Folder/File Contoh| Keterangan|
+|-----------|-----------|
+|_desa/config/database.php_|Berisi contoh setting untuk akses database|
+|_desa/config/config.php_|Berisi contoh setting aplikasi (lihat [Panduan konfigurasi aplikasi](Panduan-Konfigurasi-Aplikasi))|
+|_desa/css_|Berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
+
 
