@@ -1,6 +1,6 @@
 ## Tujuan Folder Desa
 
-Semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder desa, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
+Semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder _desa_, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
 
 * tahu secara jelas, file apa saja yang telah diubah
 * tidak mengubah file asli release SID, sehingga mengurangi kemungkinan merusak script
