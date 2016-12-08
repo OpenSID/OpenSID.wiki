@@ -35,3 +35,22 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 | statistik/25 | Data Penerima PKH |
 | statistik/26 | Data Penerima Jampersal |
 | statistik/27 | Data Penerima Bedah Rumah |
+
+### Peragaan Statistik Program Bantuan
+
+Program Bantuan dikelola di laman Program Bantuan, seperti terlihat di gambar berikut. Masing-masing desa membuat program bantuan sesuai kebutuhan desa.
+
+[tampilan layar Program Bantuan]
+
+Statistik masing-masing program bantuan itu juga tampil di laman Statistik, seperti terlihat di gambar berikut.
+
+[tampilan layar Statistik dengan Program Bantuan]
+
+Untuk menampilkan statistik suatu program bantuan di menu statis, gunakan link dengan angka seperti terlihat di laman Statistik. Sebagai contoh, untuk daftar program bantuan di atas, link yang tersedia adalah sebagai berikut.
+
+| Link | Statistik Program Bantuan - Contoh |
+|------|------------|
+| statistik/501 | Data Program Kartu Indonesia Pintar |
+| statistik/502 | Data Program Bedah Rumah |
+| statistik/503 | Data Program Rumah Tangga |
+| statistik/504 | Data Program Bantuan Kelompok Tani |
