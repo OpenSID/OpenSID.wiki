@@ -44,7 +44,7 @@ Program Bantuan dikelola di laman Program Bantuan, seperti terlihat di gambar be
 
 Statistik masing-masing program bantuan itu juga tampil di laman Statistik, seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21008771/c7db0f32-bd75-11e6-8f22-78281ae3022a.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21009119/9bbe2e00-bd77-11e6-9b23-300cb11e93af.jpg", width="80%">
 
 Untuk menampilkan statistik suatu program bantuan di menu statis, gunakan link dengan angka seperti terlihat di laman Statistik. Sebagai contoh, untuk daftar program bantuan di atas, link yang tersedia adalah sebagai berikut.
 
