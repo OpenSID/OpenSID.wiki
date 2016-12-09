@@ -1,6 +1,6 @@
 ## Statistik Kependudukan
 
-...dalam penulisan
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 ## Laporan Kependudukan Bulanan
 
@@ -24,5 +24,6 @@ Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan pada hari 
 
 ## Laporan Kelompok Rentan
 
-... dalam penulisan
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
 
