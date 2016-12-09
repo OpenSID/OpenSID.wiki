@@ -65,7 +65,8 @@ Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508977/3baa7db6-b0ca-11e6-913f-8a7ae7352cc0.png", width="50px"> Bantuan
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+Program bantuan yang dikelola desa, seperti bantuan pada kelompok masyarakat tertentu, dapat direkam di SID pada modul Bantuan. 
 
 Petunjuk pengelolaan Program Bantuan ada di [Pengelolaan Program Bantuan](Pengelolaan-Program-Bantuan).
 
