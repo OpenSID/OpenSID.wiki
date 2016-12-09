@@ -67,6 +67,8 @@ Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508977/3baa7db6-b0ca-11e6-913f-8a7ae7352cc0.png", width="50px"> Bantuan
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
+Petunjuk pengelolaan Program Bantuan ada di [Pengelolaan Program Bantuan](Pengelolaan-Program-Bantuan).
+
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508991/4d9d046c-b0ca-11e6-9be6-a9043b8b2734.png", width="50px"> Persil
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
