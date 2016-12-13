@@ -1,5 +1,41 @@
 ## Statistik Kependudukan
 
+### Menampilkan Statistik Kependudukan
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+<img src="https://cloud.githubusercontent.com/assets/249563/21009119/9bbe2e00-bd77-11e6-9b23-300cb11e93af.jpg", width="80%">
+
+### Tampilkan/Sembunyikan Kelompok Statistik
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+### Tampilkan Laporan Statistik
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+**Cetak Laporan Statistik**
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+**Unduh Laporan Statistik**
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+**Tampilkan Grafik Batang**
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+**Tampilkan Grafik Pie Chart**
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+### Tampilkan Penduduk Pada Laporan Statistik
+
+    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+### Tampilkan Daftar Peserta Program Bantuan
+
     Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 ## Laporan Kependudukan Bulanan
