@@ -2,6 +2,10 @@
 
 ### Menampilkan Statistik Kependudukan
 
+Pada tab Statistik Kependudukan terdiri dari 3 item tampilan statistik, yaitu Statistik Keluarga, Statistik Penduduk, dan Statistik Program Bantuan.
+
+Silakan memilih data statistik yang ingin ditampilkan seperti tampak pada gambar di bawah.
+
     Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21009119/9bbe2e00-bd77-11e6-9b23-300cb11e93af.jpg", width="80%">
