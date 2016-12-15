@@ -35,6 +35,10 @@ Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang
 
 Cetak surat memakai fitur _Export Doc_ dapat menghasilkan surat dalam format PDF. Format PDF memberi kelebihan tidak bisa diubah, sehingga surat yang tersimpan di arsip surat SID bisa diyakini sama dengan surat yang diberikan kepada warga.
 
+Sesudah fitur cetak PDF ini diaktifkan, apabila memakai browser Firefox, suratnya akan langsung tampil di browser, seperti tampak di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/21223265/ed617132-c2f8-11e6-99d1-1c5b8ee9f041.jpg", width="80%">
+
 Untuk mengaktifkan fitur cetak PDF ini, ikuti langkah berikut:
 
 ### Untuk Windows
