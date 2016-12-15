@@ -59,16 +59,16 @@ Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat keluarga baru 
 
 ### Mengubah Status Keikutsertaan Keluarga Dalam Program
 
-SID merekam status keikutsertaan keluarga dalam program berikut:
+SID menyediakan modul Bantuan untuk mengelola status keikutsertaan keluarga dalam berbagai program bantuan dengan sasaran keluarga sesuai dengan kebutuhan desa, seperti program:
 
 * Raskin
 * BLSM
 * PKH
 * Bedah Rumah
 
-Untuk mengubah status keikutsertaan keluarga dalam program-program di atas, klik tombol seperti terlihat di gambar berikut. Setelah datanya diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
+Selain pada modul [Bantuan](Pengelolaan-Program-Bantuan), status keikutsertaan keluarga dalam program-program sasaran keluarga seperti di atas, dapat juga diubah pada fitur _Ubah Data KK_, dengan menekan tombol seperti terlihat di gambar berikut. Setelah datanya diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18089209/5ba87a84-6ef1-11e6-830a-c2a820fb4e23.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21209207/baa36410-c2a5-11e6-8f01-f8acca65e098.jpg", width="80%">
 
 ### Hapus Keluarga
 
