@@ -55,6 +55,6 @@ Untuk menampilkan statistik suatu program bantuan di menu statis, gunakan link d
 | statistik/503 | Data Program Rumah Tangga |
 | statistik/504 | Data Program Bantuan Kelompok Tani |
 
-Sebagai contoh, gambar berikut menunjukkan penampilan statistik/501 di menu statik.
+Sebagai contoh, gambar berikut menunjukkan penampilan program bantuan (dalam contoh ini statistik/506) di menu statik.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21209039/822847d2-c2a4-11e6-88e0-775b1dd6e877.jpg", width="80%">
