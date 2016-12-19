@@ -28,6 +28,7 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 | statistik/13 | Data Umur (Detail) |
 | statistik/14 | Data Pendidikan Sedang Ditempuh |
 | statistik/15 | Data Umur |
+| statistik/16 | Data Akseptor KB |
 | statistik/21 | Data Klasifikasi Sosial |
 | statistik/22 | Data Penerima Raskin |
 | statistik/23 | Data Penerima BLT |
