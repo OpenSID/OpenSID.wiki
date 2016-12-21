@@ -38,6 +38,14 @@ Panduan _Import BIP_ ada di [Panduan Impor Data Buku Induk Penduduk](Impor-Data-
 ## Backup dan Restore
  _Backup_ adalah fitur untuk membuat salinan data utama agar suatu waktu dibutuhkan bisa digunakan kembali, sedangkan _restore_ adalah mengembalikan data backup ke dalam bentuk dan format aslinya. Fitur untuk _Backup_ dan _Restore_ dijelaskan di [Panduan Backup dan Restore](Backup dan Restore).
 
+### Kosongkan Database SID
+
+Biasanya pada saat menginstall SID, desa mengimpor data awal yang merupakan contoh yang disediakan agar pengguna dapat mempelajari fitur SID. Data awal tersebut tentunya mengandung data contoh yang bukan data desa. 
+
+Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh tersebut perlu dikosongkan dulu. Pengosongan ini dapat dilakukan dengan mudah di laman Backup/Restore, seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/21410273/8bfd211c-c833-11e6-8b78-e38ac8d9d7b0.jpg", width="80%">
+
 ## Import PPLS
 
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
