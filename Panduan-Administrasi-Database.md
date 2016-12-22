@@ -42,7 +42,7 @@ Panduan _Import BIP_ ada di [Panduan Impor Data Buku Induk Penduduk](Impor-Data-
 
 Biasanya pada saat menginstall SID, desa mengimpor data awal yang merupakan contoh yang disediakan agar pengguna dapat mempelajari fitur SID. Data awal tersebut tentunya mengandung data contoh yang bukan data desa. 
 
-Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh tersebut perlu dikosongkan dulu. Pengosongan ini dapat dilakukan dengan mudah di laman Backup/Restore, seperti terlihat di gambar berikut.
+Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh tersebut perlu dikosongkan dulu. Pengosongan ini dapat dilakukan dengan mudah di laman Backup/Restore, seperti terlihat di gambar berikut. Fitur ini akan menghapus semua data contoh, termasuk data penduduk, data analisis, program bantuan, menu web, artikel dsbnya.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21410273/8bfd211c-c833-11e6-8b78-e38ac8d9d7b0.jpg", width="80%">
 
