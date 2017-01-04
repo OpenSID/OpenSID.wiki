@@ -50,6 +50,8 @@ Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh 
 
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-## Migrasi DB SID 3.04
+## Migrasi DB
 
-Fitur ini disediakan untuk membantu pengguna SID 3.04 memindahkan database mereka ke format OpenSID, tanpa kehilangan data. Petunjuk fitur ini ada di [Panduan Pindah Dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID).
+Fitur ini melakukan migrasi database SID ke struktur database OpenSID terkini. Jalankan migrasi setelah melakukan upgrade ke versi OpenSID baru, apabila catatan rilis tersebut menyatakan adanya perubahan struktur database. Catatan setiap rilis disediakan pada setiap rilis di https://github.com/eddieridwan/OpenSID/releases.
+
+Fitur ini juga dapat digunakan untuk membantu pengguna SID 3.04 memindahkan database mereka ke format OpenSID, tanpa kehilangan data. Petunjuk pindah dari SID CRI ada di [Panduan Pindah Dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID).
