@@ -28,16 +28,16 @@ Proses yang dijelaskan di bawah telah diuji untuk migrasi database SID 3.04 yang
 
 Apabila database SID 3.04 anda berbeda, proses migrasi yang disediakan OpenSID masih mungkin bisa berhasil. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/eddieridwan/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/. 
 
-Proses _Migrasi DB SID 3.04_ yang disediakan tidak akan mengganggu data yang sudah ada. Data penduduk dan data lainnya yang sudah terkumpulkan akan tetap aman.
+Proses _Migrasi DB_ yang disediakan tidak akan mengganggu data yang sudah ada. Data penduduk dan data lainnya yang sudah terkumpulkan akan tetap aman.
 
 Langkah untuk migrasi database dari SID 3.04 ke OpenSID adalah sebagai berikut:
 
 1. Backup database SID 3.04 yang akan dimigrasi.
 1. Siapkan server OpenSID seperti dijelaskan di atas. Pastikan database yang dipakai pada langkah (4) di atas adalah database SID 3.04 yang akan dimigrasi.
-1. Buka modul Administrasi SID di **http://localhost/opensid/index.php/siteman**. Tampilkan laman migrasi di OpenSID dengan menekan tombol _Database > Migrasi DB SID 3.04_. 
-1. Klik tombol _Migrasi Database SID 3.04 ke OpenSID_, seperti terlihat pada gambar berikut.
+1. Buka modul Administrasi SID di **http://localhost/opensid/index.php/siteman**. Tampilkan laman migrasi di OpenSID dengan menekan tombol _Database > Migrasi DB_. 
+1. Klik tombol _Migrasi Database Ke OpenSID [versi-terkini]_, seperti terlihat pada gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/19690649/9390128c-9afb-11e6-84dc-4542cd3a079b.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg", width="80%">
 
 ## Pindahkan file dari folder SID 3.04 ke folder OpenSID
 
