@@ -33,12 +33,17 @@ Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang
 
 ## Lampiran PDF
 
-Pada tabel Master Surat, terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Doc_.
+Pada tabel _Master Surat_, terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Doc_.
 
-[tampilan master surat lampiran]
+<img src="https://cloud.githubusercontent.com/assets/249563/21637022/2b40967a-d2b9-11e6-908b-d35331b3c707.jpg", width="80%">
 
+Setelah mencetak surat yang bersangkutan menggunakan _Export Doc_, lampiran yang dihasilkan dapat diunduh pada tabel _Surat Keluar_ dengan menekan tombol _Lampiran_ seperti terlihat pada gambar berikut.
 
+<img src="https://cloud.githubusercontent.com/assets/249563/21637023/2bc1fad0-d2b9-11e6-9b39-fb9788c973e4.jpg", width="80%">
 
+Berikut ini adalah contoh formulir lampiran PDF yang dihasilkan.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/21637258/3ab7dc34-d2ba-11e6-8359-c4e2396bea9d.jpg", width="80%">
 
 ## Mengaktifkan Fitur Cetak ke PDF
 
