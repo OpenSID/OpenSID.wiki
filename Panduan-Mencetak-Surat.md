@@ -31,6 +31,15 @@ Suratnya diunduh dalam format RTF, atau dalam format PDF apabila fitur _Cetak ke
 
 Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang dapat dilihat di laman [Surat Keluar](Surat-Keluar).
 
+## Lampiran PDF
+
+Pada tabel Master Surat, terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Doc_.
+
+[tampilan master surat lampiran]
+
+
+
+
 ## Mengaktifkan Fitur Cetak ke PDF
 
 Cetak surat memakai fitur _Export Doc_ dapat menghasilkan surat dalam format PDF. Format PDF memberi kelebihan tidak bisa diubah, sehingga surat yang tersimpan di arsip surat SID bisa diyakini sama dengan surat yang diberikan kepada warga.
