@@ -13,11 +13,11 @@ Form isian untuk surat baru akan ditampilkan.
 Isi _Kode/Klasifikasi Surat_ dengan kode klasifikasi surat yang menjelaskan kategori surat tersebut untuk memudahkan pengarsipan. Contoh daftar kode klasifikasi surat dapat ditemukan di 
 https://docs.google.com/file/d/0B5oOxjjjp5iDMFJJSy1Oa0c1ZE0/view. 
 
-Isi _Nama Layanan_ dengan nama surat yang harus unik, yang belum dipergunakan di tabel _Master Surat_.
+Isi _Nama Layanan_ dengan nama surat yang harus unik, yang belum dipergunakan di tabel _Master Surat_. Nama surat ini akan digunakan oleh sistem untuk menghasilkan _url_surat_ yang nantinya dipakai untuk penamaan berkas yang berkaitan dengan surat tersebut (seperti berkas form isian, template cetak langsung dan template export doc).
 
 Klik _Simpan_ untuk menyimpan surat baru itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18462937/fb728538-79b8-11e6-84c4-a8c75806297e.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21760302/e3fda9ce-d6af-11e6-86de-c4b70f17c37c.jpg", width="80%">
 
 ## Menyesuaikan Surat Baru
 
