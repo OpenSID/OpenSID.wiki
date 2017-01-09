@@ -13,7 +13,7 @@ Form isian untuk surat baru akan ditampilkan.
 Isi _Kode/Klasifikasi Surat_ dengan kode klasifikasi surat yang menjelaskan kategori surat tersebut untuk memudahkan pengarsipan. Contoh daftar kode klasifikasi surat dapat ditemukan di 
 https://docs.google.com/file/d/0B5oOxjjjp5iDMFJJSy1Oa0c1ZE0/view. 
 
-Isi _Nama Layanan_ dengan nama surat yang juga harus unik, yang belum dipergunakan di tabel _Master Surat_.
+Isi _Nama Layanan_ dengan nama surat yang harus unik, yang belum dipergunakan di tabel _Master Surat_.
 
 Klik _Simpan_ untuk menyimpan surat baru itu.
 
