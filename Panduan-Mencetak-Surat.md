@@ -23,6 +23,8 @@ Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _C
 
 Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh SID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
 
+> **Perhatian**: Surat yang dihasilkan oleh _Cetak_ TIDAK akan direkam dalam arsip surat SID dan TIDAK dapat dilihat di laman [Surat Keluar](Surat-Keluar).
+
 ### Tombol: Export Doc
 
 Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh SID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
