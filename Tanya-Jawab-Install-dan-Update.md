@@ -1,3 +1,7 @@
+## T: Setelah upload logo di halaman Identitas Desa, mengapa logo tidak tampil?
+
+**J**: Yakinkan folder desa/logo telah dibuat. Folder ini digunakan untuk tempat menyimpan berkas logo yang diunggah. Apabila folder ini tidak ada, berkas logo tidak akan tersimpan. Struktur dan kegunaan folder desa dijelaskan di [Folder Desa](Folder-Desa).
+
 ## T: Sesudah install, mengapa laman Database tidak bisa tampil?
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18076850/d4f9d6be-6eb3-11e6-8073-27ba40e81eb4.png", width="80%">
