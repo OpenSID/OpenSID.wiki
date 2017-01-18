@@ -1,6 +1,6 @@
 ### T: Data ayah/ibu/suami/istri salah pada surat
 
-**J:**: Perikas pengisian Nomor Induk Kependudukan (NIK). SID membolehkan pengisian NIK dengan angka 0 (nol) apabila NIK seseorang tidak diketahui. Namun perlu diperhatikan, NIK 0 (yang jelas tidak unik) bisa menghasilkan data yang salah pada surat yang menampilkan data ayah/ibu/suami/istri. Untuk mencegah masalah ini, bisa menggunakan NIK-sementara berisi 16 angka (harus unik).
+**J:**: Periksa pengisian Nomor Induk Kependudukan (NIK) untuk penduduk yang bersangkutan. SID membolehkan pengisian NIK dengan angka 0 (nol) apabila NIK seseorang tidak diketahui. Namun perlu diperhatikan, NIK 0 (yang jelas tidak unik) bisa menghasilkan data yang salah pada surat yang menampilkan data ayah/ibu/suami/istri. Untuk mencegah masalah ini, bisa menggunakan NIK-sementara berisi 16 angka (harus unik).
 
 ### T: Pada waktu mencetak surat, ukuran kertas defaultnya A4. Bagaimana mengubahnya?
 
