@@ -21,7 +21,7 @@ Tabel berikut menjelaskan beberapa kolom isian di form ini.
 |Kolom|Keterangan|
 |-----|----------|
 |Alamat|Alamat jalan atau perumahan. Contoh: 'Jl Melati Raya No. 6', 'Bintaro Jaya Blok C No. 5'|
-|NIK|Nomor Induk Kependudukan. Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol).|
+|NIK|Nomor Induk Kependudukan. Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol). Namun perlu diperhatikan, NIK 0 (yang jelas tidak unik) bisa menghasilkan data yang salah pada surat yang menampilkan data ayah/ibu/suami/istri. Untuk mencegah masalah ini, bisa menggunakan NIK-sementara berisi 16 angka (harus unik). |
 |No. Akta Nikah (Buku Nikah)/Perkawinan|Bagi warga muslim, isikan No. Akta Nikah. Bagi warga non-muslim, isikan No. Akta Perkawinan|
 |Akseptor KB|Pilih cara KB/alat kontrasepsi yang digunakan. Kolom isian ini hanya berlaku bagi penduduk dengan status kawin|
 
