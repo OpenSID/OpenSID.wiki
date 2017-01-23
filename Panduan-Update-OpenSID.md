@@ -18,7 +18,9 @@ Langkah untuk memutakhirkan instalasi OpenSID:
 
 Langkah tambahan (kalau perlu):
 
-1. Apabila ada file migrasi, dengan nama berpola <em>migrasi_[versi-awal]_ke[versi_akhir].sql</em>, ini menunjukkan ada perubahan struktur database yang perlu dilakukan. Import file sql tersebut mempergunakan perangkat phpmyadmin.
+1. Apabila keterangan rilis mengatakan ada perubahan struktur database, lakukan perubahan yang diperlukan untuk rilis tersebut dengan menjalankan menu _Migrasi DB: 
+    1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB_.
+    1. Jalankan _Migrasi Database ke OpenSID [versi-terkini]_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
 1. Kadangkala ada tindakan khusus yang perlu dilakukan sebelum memakai suatu release. Kalau ada, release tersebut akan menyediakan petunjuk dalam file <em>catatan_release_[nomor_versi].txt</em>. Ikuti petunjuk dalam file tersebut.
 
 **Itu saja! Aplikasi siap dijalankan.**
