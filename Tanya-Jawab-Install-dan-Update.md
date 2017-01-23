@@ -21,10 +21,8 @@ Apabila masalah ini dialami di hosting cPanel, pilihan anda:
 
 Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan. Solusinya:
 
-1. Pada rilis yang bersangkutan, impor file migrasi yang disediakan, misalnya _migrasi_1.3_ke_1.4.sql_,
-1. Apabila masih error, kemungkinan ada migrasi yang terlewatkan dari versi-versi sebelumnya. Ini bisa terjadi apabila anda meng-upgrade dengan melompat versi, misalnya upgrade dari v1.1 ke v1.4. Dalam hal ini, lakukan langkah-langkah berikut:
-    1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB SID 3.04_.
-    1. Jalankan _Migrasi Database SID 3.04 ke OpenSID_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
+1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB_.
+1. Jalankan _Migrasi Database ke OpenSID [versi-terkini]_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20549936/8a34bb42-b195-11e6-818b-338268f3c826.jpg", width="80%">
 
