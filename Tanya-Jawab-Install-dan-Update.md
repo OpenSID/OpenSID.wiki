@@ -24,7 +24,7 @@ Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan
 1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB_.
 1. Jalankan _Migrasi Database ke OpenSID [versi-terkini]_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20549936/8a34bb42-b195-11e6-818b-338268f3c826.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg", width="80%">
 
 ## T: Saya memakai SID CRI asli dan mengikuti rilis OpenSID untuk mengambil perubahan yang saya perlukan. Untuk bug fix kenapa OpenSID tidak buat _patch_ saja daripada rilis penuh?
 
