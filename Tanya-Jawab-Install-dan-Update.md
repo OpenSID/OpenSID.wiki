@@ -4,6 +4,8 @@
 
 Seperti dijelaskan di [Panduan Install OpenSID](Panduan-Install-OpenSID), folder _desa_ perlu dibuat. Struktur dan kegunaan folder desa dijelaskan di [Folder Desa](Folder-Desa). Panduan itu juga menjelaskan folder _desa-contoh_ yang dapat digunakan untuk membuat folder desa.
 
+Cara mudah untuk membuat folder _desa_ adalah dengan mengganti nama folder _desa-contoh_ menjadi _desa_. Tetapi perlu diperhatikan, _desa-contoh_ berisi berkas contoh yang perlu diubah sesuai dengan kebutuhan desa.
+
 ## T: Sesudah install, mengapa laman Database tidak bisa tampil?
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18076850/d4f9d6be-6eb3-11e6-8073-27ba40e81eb4.png", width="80%">
