@@ -29,7 +29,7 @@ Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya
 
 1. Form isian untuk surat baru itu, misalnya <em>desa/surat/form/surat_baru.php</em>
 1. Template _Cetak_ untuk surat baru itu di folder <em>desa/surat/print</em>, misalnya <em>desa/surat/print/print_surat_baru.php</em>
-1. Template _Export Doc_ untuk surat baru itu di folder <em>surat</em>, misalnya <em>desa/surat/surat_baru.rtf</em>
+1. Template _Export Doc_ untuk surat baru itu di folder <em>desa/surat/export</em>, misalnya <em>desa/surat/export/surat_baru.rtf</em>
 
 Setiap unsur surat tersebut di atas berisi contoh saja, dan perlu disesuaikan dengan isi dan penampilan yang diinginkan.
 
