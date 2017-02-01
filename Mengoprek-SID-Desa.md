@@ -20,3 +20,13 @@ Anda tahu nanti pada saat mengupgrade ke versi OpenSID yang baru, perubahan yang
 Staf kantor desa telah terbiasa dengan perubahan2 yang anda terapkan. Dan selama anda mendampingi desa itu, semua aman-aman saja.
 
 Tapi apa yang akan terjadi apabila anda tidak lagi mendampingi/membantu desa tersebut?
+
+Desa akan terus menggunakan SID yang telah anda kembangkan, karena memang sangat membantu desa. Selama tidak ada masalah dan tidak ada keperluan baru, semua aman-aman saja.
+
+Tetapi apa yang akan terjadi apabila desa:
+
+1. mengalami masalah, misalnya suatu fitur yang ingin mereka gunakan tidak berjalan sebagai mestinya
+2. memerlukan perbaikan pada suatu fitur yang telah anda terapkan sendiri
+3. ingin meng-upgrade ke versi OpenSID terbaru, karena ada fitur yang dibutuhkan?
+
+
