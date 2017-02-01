@@ -21,6 +21,11 @@ Staf kantor desa telah terbiasa dengan perubahan2 yang anda terapkan. Dan selama
 
 Tapi apa yang akan terjadi apabila anda tidak lagi mendampingi/membantu desa tersebut?
 
+Setelah kepergian anda, SID desa tidak di-upgrade lagi, karena:
+
+1. memang tidak ada staf kantor desa yang merasa mampu, dan 
+2. takut perubahan yang telah anda lakukan mungkin tertimpa.
+
 Desa akan terus menggunakan SID yang telah anda kembangkan, karena memang sangat membantu desa. Selama tidak ada masalah dan tidak ada keperluan baru, semua aman-aman saja.
 
 Tetapi apa yang akan terjadi apabila desa:
