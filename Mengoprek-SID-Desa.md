@@ -10,7 +10,13 @@ Anda sebagai pegiat penuh semangat ingin melakukan yang terbaik dan terkini bagi
 
 Tetapi anda tidak puas dan melihat ada banyak yang bisa diperbaiki atau dikembangkan pada OpenSID. Karena anda mampu melakukan pengoprekan dan anda tidak sabar, anda lakukan sendiri perubahan yang anda inginkan. Langsung saja anda lakukan perubahan, seperti:
 
-1. Mengubah footer pada modul Web, untuk menambahkan peran anda sebagai pendamping SID
+1. Mengubah footer pada modul Web, untuk menampilkan peran anda sebagai pendamping SID
 1. Merombak penampilan artikel di modul Web, agar lebih keren
-1. Mengubah judul dan kolom yang ditampilkan pada laman Penduduk di modul Administrasi
+1. Mengubah judul dan kolom yang ditampilkan pada laman Penduduk di modul Administrasi, sesuai permintaan staf kantor desa
 1. dsbnya
+
+Anda tahu nanti pada saat mengupgrade ke versi OpenSID yang baru, perubahan yang anda lakukan akan tertimpa oleh file inti OpenSID yang baru. Tapi apa boleh buat, apabila versi baru memang diperlukan, anda akan mengulangi perubahan yang telah anda lakukan.
+
+Staf kantor desa telah terbiasa dengan perubahan2 yang anda terapkan. Dan selama anda mendampingi desa itu, semua aman-aman saja.
+
+Tapi apa yang akan terjadi apabila anda tidak lagi mendampingi/membantu desa tersebut?
