@@ -24,7 +24,6 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 | statistik/7 | Data Golongan Darah |
 | statistik/9 | Data Cacat |
 | statistik/10 | Data Sakit Menahun |
-| statistik/11 | Data Jamkesmas |
 | statistik/13 | Data Umur (Detail) |
 | statistik/14 | Data Pendidikan Sedang Ditempuh |
 | statistik/15 | Data Umur |
