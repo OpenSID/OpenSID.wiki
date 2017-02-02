@@ -14,6 +14,7 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 
 | Link | Statistik Yang Diperagakan |
 |------|------------|
+| first/wilayah | Data Demografi Berdasar Populasi Per Wilayah |
 | statistik/0 | Data Pendidikan dalam KK |
 | statistik/1 | Data Pekerjaan |
 | statistik/2 | Data Status Perkawinan |
