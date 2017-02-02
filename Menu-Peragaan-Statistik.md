@@ -31,12 +31,6 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 | statistik/16 | Data Akseptor KB |
 | statistik/17 | Data Akta Kelahiran |
 | statistik/21 | Data Klasifikasi Sosial |
-| statistik/22 | Data Penerima Raskin |
-| statistik/23 | Data Penerima BLT |
-| statistik/24 | Data Penerima BOS |
-| statistik/25 | Data Penerima PKH |
-| statistik/26 | Data Penerima Jampersal |
-| statistik/27 | Data Penerima Bedah Rumah |
 
 ### Peragaan Statistik Program Bantuan
 
