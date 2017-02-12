@@ -12,3 +12,18 @@ Untuk Mengunduh dan memasang OpenSID ikuti langkah-langkah berikut:
    Selanjutnya
 
   ![htdoc](https://cloud.githubusercontent.com/assets/20512335/16966353/c7b68846-4e36-11e6-8f49-749b8d01731b.png)
+
+## Unduh versi pra-rilis
+
+Perubahan/perbaikan OpenSID yang telah diselesaikan, tetapi belum dirilis resmi, tersimpan di github di _branch Master_ yang dapat diunduh dari https://github.com/eddieridwan/OpenSID. Walaupun belum dirilis, anda dapat mengunduhnya, untuk:
+
+1. meng-ujicoba sebelum dirilis
+1. ingin segera memanfaatkan perubahan/perbaikan yang sudah dilakukan tanpa harus menunggu tanggal rilis resmi
+
+Untuk mengunduh script pra-rilis ini ikuti langkah-langkah berikut:
+
+1. pergi ke https://github.com/eddieridwan/OpenSID
+1. klik tombol _Clone or download_ seperti terlihat di gambar di bawah
+1. klik _Download ZIP_ seperti terlihat di gambar di bawah
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22858894/a5ed39d4-f12f-11e6-822b-883b10b251af.jpg", width="80%">
