@@ -26,7 +26,13 @@ Program bantuan yang dikelola desa, seperti bantuan pada kelompok masyarakat ter
 
 ## Menambah Peserta Program Bantuan
 
-    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Untuk menambah peserta program bantuan, pergi ke halaman detail program yang akan ditambahkan. Di halaman tersebut, klik tombol _Tambah Peserta Baru_, seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22860415/1f711ad2-f162-11e6-8ed0-79aaa7eada0e.jpg", width="80%">
+
+Form seperti gambar di bawah akan ditampilkan. Isi form tersebut dan klik tombol _Simpan_ untuk menyimpan data peserta baru yang ditambahkan.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22860414/1f57a1e2-f162-11e6-88de-30ce0ce0f32b.jpg", width="80%">
 
 ## Menghapus Peserta Program Bantuan
 
