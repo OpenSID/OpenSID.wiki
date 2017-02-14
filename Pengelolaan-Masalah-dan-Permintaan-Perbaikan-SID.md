@@ -30,6 +30,10 @@ Akun anda sudah dibuat dan anda sudah masuk ke Github.
 
 ### Buat Issue Baru
 
+Setelah login ke akun anda di http://github.com, anda dapat membuat issue baru untuk aplikasi OpenSID mengikuti langkah-langkah seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22947332/7dfb83d6-f35f-11e6-8e14-e2ee72a2c493.jpg", width="80%">
+
 ### Daftar Bacaan
 
 * tautan ke berbagai buku dan tulisan terkait
