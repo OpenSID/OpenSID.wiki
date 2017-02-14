@@ -12,6 +12,22 @@ Untuk mendaftarkan issue, ikuti langkah-langkah berikut:
 
 ### Buat Akun Github
 
+Pergi ke http://github. Untuk membuat akun baru, isi data yang diperlukan dan klik tombol _Sign up for Github_ seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22912584/061b8076-f2cb-11e6-931a-306c8769b17e.jpg", width="80%">
+
+Akan tampil halaman seperti gambar berikut. Klik tombol _Continue_ untuk meneruskan proses pembuatan akun.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22912581/0600dc4e-f2cb-11e6-98a0-8fef2d1862ad.jpg", width="80%">
+
+Pada halaman berikut, anda tidak harus mengisi profil, dan bisa menyelesaikan proses pembuatan akun dengan menekan tautan _Skip this step_.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22912582/0608b5f4-f2cb-11e6-90ef-c37fed6a4b98.jpg", width="80%">
+
+Akun anda sudah dibuat dan anda sudah masuk ke Github.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/22912583/061a5f70-f2cb-11e6-8c50-077d6db15685.jpg", width="80%">
+
 ### Buat Issue Baru
 
 ### Daftar Bacaan
