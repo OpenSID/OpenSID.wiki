@@ -23,7 +23,7 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
-* [Pengelolaan masalah dan permintaan perbaikan SID **](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
+* [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Panduan pengoprekan OpenSID](Panduan-Pengoprekan-OpenSID)
 * [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
 * [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
