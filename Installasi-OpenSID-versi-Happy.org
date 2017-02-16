@@ -1,7 +1,7 @@
 PROSES INSTALL OPENSID
 
 Bagian 1 – Installasi Xampp (Webserver)
-1. Jalankan installer xampp (xampp-win32-5.5.38-2-VC11-installer.exe) yang ada didalam flashdisk.
+1. Jalankan installer xampp.
 2. Arahkan installasi xampp ke drive “D” misal D://xampp apabila memiliki drive/partisi “D” namun apabila tidak memiliki drive/partisi “D” silahkan install xampp ke drive “C” misal C://xampp
 3. Pada saat installasi xampp pastikan hilangkan tanda cek pada “Learn About Bitnami”
 4. Biarkan installasi xampp berjalan sampai selesai.
