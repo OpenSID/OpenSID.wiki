@@ -12,7 +12,7 @@ Bagian 1 – Installasi Xampp (Webserver)
 9. Berikan juga tanda cek pada “Start Control Panel Minimized” lalu tekan tombol “Save”.
 Sampai sini proses installasi xampp sudah selesai. Sekarang lanjutkan ke bagian installasi OpenSID
 
-***Bagian 2 – Installasi OpenSID***
+Bagian 2 – Installasi OpenSID
 1. Buka folder path installasi xampp yang telah anda install sebelumnya misal di drive “C” berarti anda harus buka folder C://xampp (semua tergantung di drive mana anda install xampp)
 2. Selanjutnya buka folder “htdocs” lalu buat folder “opensid” didalam folder “htdocs” tersebut
 3. Selanjutnya extraklah Source Code/Master OpenSID yang ada didalam flashdisk kedalam folder opensid yang telah ada buat tadi 
