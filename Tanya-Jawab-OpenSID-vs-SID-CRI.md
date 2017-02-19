@@ -28,7 +28,7 @@ Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembang
 1. Memudahkan pengguna menyerap rilis baru SID, dan
 1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
 
-OpenSID diperlukan karena SID-CRI saat ini belum menerapkan strategi di atas. 
+OpenSID diperlukan karena SID-CRI maupun pengembang SID lainnya saat ini belum menerapkan strategi di atas. 
 
 ### Apa perbedaan OpenSID dengan SID-CRI?
 
