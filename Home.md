@@ -1,7 +1,7 @@
 ## Selamat datang di Panduan OpenSID!
 
 ### OpenSID
-OpenSID adalah Sistem Informasi Desa (SID) CRI 3.04 yang disesuaikan supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID. SID 3.04 CRI terakhir yang telah digabung dengan OpenSID diperoleh dari teman2 https://www.facebook.com/groups/sisteminformasidesa/ pada tanggal 30 Mei 2016. OpenSID tidak mengubah konsep maupun fitur dasar SID-CRI, sehingga anda dapat memanfaatkan SID-CRI melalui OpenSID. Apabila anda ingin memakai SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
+OpenSID adalah Sistem Informasi Desa (SID) CRI yang disesuaikan supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID. SID CRI terakhir yang telah digabung dengan OpenSID adalah SID 3.10 yang diperoleh dari teman2 https://www.facebook.com/groups/sisteminformasidesa/ pada tanggal 15 Pebruari 2017. OpenSID tidak mengubah konsep maupun fitur dasar SID-CRI, sehingga anda dapat memanfaatkan SID-CRI melalui OpenSID. Apabila anda ingin memakai SID asli dari CRI, bergabunglah dengan sid.web.id.
 
 Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab OpenSID vs SID-CRI](Tanya-Jawab-OpenSID-vs-SID-CRI).
 
