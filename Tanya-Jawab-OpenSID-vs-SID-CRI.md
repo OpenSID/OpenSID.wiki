@@ -12,6 +12,7 @@ OpenSID membayangkan skenario di mana aplikasi SID dapat membuat rilis baru seca
 
 Beranjak dari misi ini, tujuan utama OpenSID adalah untuk:
 
+1. Memudahkan pengguna untuk mendapatkan SID secara bebas, tanpa proses birokrasi
 1. Memudahkan pengguna menyerap rilis baru SID, dan
 1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
 
@@ -21,19 +22,21 @@ Strategi yang terpenting dalam menyebar luaskan SID bukan teknis, melainkan upay
 
 Namun, kemampuan aplikasi SID sendiri, dan kualitas dukungan teknis yang tersedia, juga turut menentukan penyebaran dan kesinambungan instalasi SID. Apabila dukungan teknis SID tidak memadai, atau perkembangan fitur dan kemampuan aplikasi SID tidak mampu mengikuti kebutuhan pengguna, maka penyebaran SID tidak akan setinggi potensi yang ada.
 
-Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembangan dan pelayanan teknis perangkat lunak SID perlu lebih gesit dan tangkas untuk terus mempertahankan momentum yang ada. Untuk mencapai ini, dua strategi utama adalah:
+Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembangan dan pelayanan teknis perangkat lunak SID perlu lebih gesit dan tangkas untuk terus mempertahankan momentum yang ada. Untuk mencapai ini, strategi utama adalah:
 
+1. Memudahkan pengguna untuk mendapatkan SID secara bebas, tanpa proses birokrasi
 1. Memudahkan pengguna menyerap rilis baru SID, dan
 1. Membuka peluang bagi anggota komunitas SID yang memiliki ketrampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
 
-OpenSID diperlukan karena SID-CRI saat ini belum menerapkan ke dua strategi teknis ini. 
+OpenSID diperlukan karena SID-CRI saat ini belum menerapkan strategi di atas. 
 
 ### Apa perbedaan OpenSID dengan SID-CRI?
 
 Secara konsep dan fitur dasar, tidak ada perbedaan. Pada awalnya motivasi utama OpenSID hanya melakukan perubahan teknis struktural aplikasi SID untuk:
 
-1. memudahkan pengguna menyerap rilis baru SID, dan
-1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+1. Memudahkan pengguna untuk mendapatkan SID secara bebas, tanpa proses birokrasi
+1. Memudahkan pengguna menyerap rilis baru SID, dan
+1. Mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
 Namun, karena OpenSID dikembangkan terus oleh pegiat SID, OpenSID sudah menerapkan banyak hal yang belum dirilis oleh SID-CRI, seperti:
 
@@ -41,7 +44,7 @@ Namun, karena OpenSID dikembangkan terus oleh pegiat SID, OpenSID sudah menerapk
 1. perubahan sederhana untuk memudahkan pengoperasian SID
 1. penambahan fitur yang belum sempat dirilis oleh SID-CRI
 
-Sampai dengan rilis v1.3, sudah ada 32 rilis OpenSID. Biasanya setiap hari Kamis ada rilis baru OpenSID.
+Sampai dengan rilis v1.10, sudah ada 41 rilis OpenSID. Biasanya dua minggu sekali pada hari Kamis ada rilis baru OpenSID.
 
 Daftar perbaikan/perubahan di setiap rilis ada di https://github.com/eddieridwan/OpenSID/releases. Jadi sudah banyak yang dilakukan. Bukan yang wah atau kejutan, tetapi yang lebih mendasar: memperbaiki yang error, melengkapi yang kurang, menyediakan semua template surat Export Doc, unduh surat dalam format PDF, mengelola widget dengan mudah, impor data penduduk langsung dari BIP, backup/restore dengan aman, mengubah urutan menu dgn mudah, dsbnya --- ya seperti itulah, mengikuti apa yang diminta oleh pengguna nyata. 
 
@@ -53,55 +56,47 @@ Apabila ingin melihat apalagi yang akan diterapkan, silakan lihat daftar tugas d
 
 OpenSID dibangun di atas SID-CRI untuk:
 
-1. memudahkan pengguna menyerap rilis SID baru, dan
-1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+1. Memudahkan pengguna untuk mendapatkan SID secara bebas, tanpa proses birokrasi
+1. Memudahkan pengguna menyerap rilis SID baru, dan
+1. Mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
 Jadi OpenSID tidak menduplikasi SID-CRI, tetapi terus mengembangkan SID untuk manfaat semua desa berlandasan SID-CRI.
 
 ### Apakah OpenSID ingin menyempurnakan SID secara aplikasi atau ingin mengembangkan SID dalam pengertian utuh?
 
-OpenSID semata-mata inisiatif teknis. OpenSID bukan lembaga, dan tidak terlibat dalam kegiatan non-teknis seperti kegiatan memasyarakatkan SID, atau penyuluhan, bimbingan dan pendampingan SID. 
+OpenSID semata-mata inisiatif teknis. OpenSID bukan lembaga, dan tidak terlibat dalam kegiatan non-teknis seperti kegiatan memasyarakatkan SID, atau penyuluhan, bimbingan dan pendampingan SID. Tetapi OpenSID mendukung inisiatif pihak ketiga, seperti pegiat/pendamping dan penyedia pelatihan/bimbingan yang berminat menggunakan OpenSID untuk membantu desa.
 
 ### Apakah OpenSID menggantikan SID-CRI?
 
 OpenSID dibangun di atas SID-CRI untuk:
 
-1. memudahkan pengguna menyerap rilis SID baru, dan
-1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+1. Memudahkan pengguna untuk mendapatkan SID secara bebas, tanpa proses birokrasi
+1. Memudahkan pengguna menyerap rilis SID baru, dan
+1. Mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
-Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. Walaupun OpenSID tidak bertujuan menggantikan SID-CRI, tetapi sementara SID-CRI belum menerapkan tambahan yang ada di OpenSID, pengguna bisa terus memanfaatkan kelebihan yang ada di OpenSID. Apabila SID-CRI nantinya menerapkan fitur dan perbaikan yang telah dilakukan di OpenSID, maka OpenSID tidak perlu diteruskan dan bisa dihentikan.
+Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. 
+
+OpenSID berharap dan mengajak semua pihak yang mengembangkan aplikasi SID agar bergabung dan bekerjasama mengembangkan satu aplikasi bersama-sama daripada mengembangkan aplikasi masing-masing. Konsolidasi seperti ini akan sangat bermanfaat bagi desa, tanpa mengurangi potensi masing-masing pihak untuk menawarkan jasa pelatihan, dampingan dan binaan. 
+
+Dengan demikian, OpenSID mengajak Tim SID CRI dan pengembang SID lainnya untuk ikut mengembangkan dan memanfaatkan OpenSID.
 
 ### Apakah konsep OpenSID sudah disampaikan pada CRI?
 
-Konsep OpenSID sudah disampaikan kepada Tim SID-CRI dan sudah ditawarkan bantuan secara sukarela untuk menerapkan kedua konsep utama OpenSID:
+Konsep OpenSID sudah disampaikan kepada Tim SID-CRI dan sudah ditawarkan bantuan secara sukarela untuk menerapkan konsep utama OpenSID:
 
-1. memudahkan pengguna menyerap rilis SID baru, dan
-1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
+1. Memudahkan pengguna untuk mendapatkan SID secara bebas, tanpa proses birokrasi
+1. Memudahkan pengguna menyerap rilis SID baru, dan
+1. Mendukung pengelolaan _source code_ (script) aplikasi SID di Github
 
 ### Jangka panjang OpenSID bagaimana?
 
-OpenSID dibangun di atas SID-CRI untuk:
+OpenSID telah memiliki komunitas pengguna dan pegiat (https://www.facebook.com/groups/OpenSID/) yang sangat aktif dan mendukung pengembangan OpenSID. Pengguna dan peminat OpenSID terus berkembang, karena memang filosofi OpenSID sebagai inisiatif terbuka dan pengembangan bersama untuk manfaat bersama selaras dengan apa yang diinginkan oleh banyak desa.
 
-1. memudahkan pengguna menyerap rilis SID baru, dan
-1. mendukung pengelolaan _source code_ (script) aplikasi SID di Github
-
-Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. Apabila SID-CRI nantinya menerapkan fitur dan perbaikan yang telah dilakukan di OpenSID, maka OpenSID tidak perlu diteruskan dan bisa dihentikan.
-
-Sementara itu, OpenSID terus dikembangkan oleh pegiat SID dan selalu terbuka untuk usulan, permintaan dan umpan balik dari semua pengguna. Versi baru OpenSID dirilis secara rutin sesuai dengan kebutuhan pengguna.
-
-Karena itu, aman untuk pengguna terus mempergunakan OpenSID.
-
-### Apakah OpenSID hanya untuk belajar SID?
-
-Tidak. Karena OpenSID adalah SID-CRI plus perbaikan dan penambahan fitur, minimal OpenSID memiliki fitur yang sama dengan SID-CRI. OpenSID juga akan selalu disesuaikan dengan versi SID-CRI baru.
-
-OpenSID terus dikembangkan oleh pegiat SID dan selalu terbuka untuk usulan, permintaan dan umpan balik dari semua pengguna. Versi baru OpenSID dirilis secara rutin sesuai dengan kebutuhan pengguna.
-
-Karena itu, aman untuk pengguna terus mempergunakan OpenSID.
+Dengan demikian, diharapkan OpenSID akan berkembang terus secara berkelanjutan, didorong oleh komunitas SID yang berkepentingan. OpenSID terus dikembangkan oleh pegiat SID dan selalu terbuka untuk usulan, permintaan dan umpan balik dari semua pengguna. Versi baru OpenSID dirilis secara rutin sesuai dengan kebutuhan pengguna.
 
 ### Siapa yang boleh menggunakan OpenSID?
 
-Karena SID CRI adalah aplikasi _FOSS (Free and Open Source Software)_, maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan OpenSID secara bebas tanpa bayaran, asal bukan untuk tujuan komersial. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
+OpenSID awalnya dikembangkan menggunakan SID CRI, yang memiliki lisensi GNU General Public License Version 3 (http://www.gnu.org/licenses/gpl.html). Maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan, mengubah dan menyebarkan OpenSID secara bebas tanpa bayaran. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
 
 ### Siapa yang boleh ikut mengembangkan OpenSID?
 
