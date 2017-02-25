@@ -4,7 +4,8 @@ Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, kli
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277695/b6126d46-577b-11e6-995f-8ed2f66d72e9.png", width="80%">
 
-    Siapa yang dapat membantu?: Gambar di atas perlu dimutakhirkan ke v1.11. Tambah keterangan mengenai daftar surat Favorit.
+    Siapa yang dapat membantu?: Gambar di atas perlu dimutakhirkan ke v1.11. 
+    Tambah keterangan mengenai daftar surat Favorit.
 
 ## Pencarian Surat
 
