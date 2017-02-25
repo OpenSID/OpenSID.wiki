@@ -16,7 +16,7 @@ Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat m
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18462938/fb9f1b7a-79b8-11e6-9306-70dd062f83d1.jpg", width="80%">
 
-## Form Surat Baru
+### Form Surat Baru
 
 Form isian untuk surat baru akan ditampilkan.
 
@@ -29,7 +29,7 @@ Klik _Simpan_ untuk menyimpan surat baru itu.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21760302/e3fda9ce-d6af-11e6-86de-c4b70f17c37c.jpg", width="80%">
 
-## Menyesuaikan Surat Baru
+### Menyesuaikan Surat Baru
 
 Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk di-klik.
 
@@ -49,5 +49,6 @@ Untuk menyesuaikan template _Export Doc_, ikuti [Panduan Mengubah Template Surat
 
 Untuk menyesuaikan form isian surat, ubah file form isian yang ada di folder <em>desa/surat/form</em>. Untuk melakukan perubahan ini, dibutuhkan pengetahuan PHP, HTML dan CSS.
 
+## Menghapus Surat
 
-
+    Siapa yang dapat membantu?: Menulis petunjuk cara menghapus surat.
