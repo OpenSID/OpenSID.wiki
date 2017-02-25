@@ -2,6 +2,16 @@
 
 Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Pergi ke laman _Master Surat_, dengan men-klik _Cetak Surat > Master Surat_.
 
+## Menandai Surat Favorit
+
+    Siapa yang dapat membantu?: Membuat petunjuk cara menandai surat sebagai favorit.
+
+## Aktif/non-aktifkan Surat
+
+    Siapa yang dapat membantu?: Membuat petunjuk cara mengaktifkan/non-aktifkan surat.
+
+## Menambah Surat Baru
+
 Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan menekan tombol _Tambah Surat Baru_.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18462938/fb9f1b7a-79b8-11e6-9306-70dd062f83d1.jpg", width="80%">
