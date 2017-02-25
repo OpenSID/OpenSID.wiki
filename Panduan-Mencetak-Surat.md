@@ -97,6 +97,6 @@ Untuk mengubah isi dan penampilan _Surat Cetak_, ikuti [Panduan Mengubah Templat
 
 Untuk mengubah isi dan penampilan _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export Doc](Mengubah-Template-Surat-Export).
 
-Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan mengikuti [Panduan Menambah Surat Baru](Menambah-Surat-Baru).
+Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan mengikuti [Panduan Mengelola Master Surat](Mengelola-Master-Surat).
 
 Tanya jawab cetak surat lainnya ada di laman [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
