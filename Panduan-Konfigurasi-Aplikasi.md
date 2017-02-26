@@ -1,4 +1,8 @@
-OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Setiap setting dijelaskan di laman ini.
+OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Juga disediakan fitur untuk mengaktifkan/non-aktifkan modul-modul utama (seperti _Peta_, _Bantuan_ atau _Persil_) sesuai kebutuhan desa. 
+
+## Pengaturan Modul
+
+    Siapa yang bisa bantu menulis petunjuk ini?
 
 ## Berkas Konfigurasi
 
