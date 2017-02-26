@@ -26,6 +26,12 @@ Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 
 Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Export Doc_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
 
+OpenSID menganjurkan desa untuk menggunakan surat _Export Doc_, karena formatnya lebih mudah disesuaikan oleh pengguna dan salinan suratnya disimpan di arsip [Surat Keluar](Surat-Keluar).
+
+### Manajemen Dokumen Kelengkapan Penduduk
+
+    Siapa yang bisa membantu menulis panduan ini?
+
 ### Tombol: Cetak
 
 Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh SID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
