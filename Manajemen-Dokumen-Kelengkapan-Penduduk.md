@@ -7,7 +7,7 @@ Untuk mengakses laman Manajemen Dokumen Kelengkapan Penduduk ikuti langkah-langk
 
 Dua gambar berikut menunjukkan ke dua langkah tersebut.
 
-[tampilan layar menampilkan biodata penduduk]
+[tampilan layar menampilkan biodata penduduk]<br>
 [tampilan layar tombol manajemen dokumen]
 
 Laman Manajemen Dokumen Kelengkapan Penduduk akan tampil, seperti terlihat di gambar berikut.
