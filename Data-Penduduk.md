@@ -2,7 +2,7 @@ Berikut ini petunjuk pengisian data penduduk secara manual. Untuk petunjuk mengi
 * [Impor Data Buku Induk Penduduk](Impor-Data-Buku-Induk-Penduduk), untuk mengimpor data dari Disdukcapil
 * [Impor Data Penduduk Mempergunakan Excel](Impor-Data-Penduduk-Import-Excel), untuk mengimpor data penduduk yang dikumpulkan sendiri oleh desa.
 
-Pengisian data penduduk secara manual, yang dijelaskan di halaman ini, biasanya dilakukan dengan urutan sebagai berikut:
+Pengisian data penduduk satu-per-satu secara manual, yang dijelaskan di halaman ini, biasanya dilakukan dengan urutan sebagai berikut:
 
 1. Masukkan data per keluarga:
     * masukkan dulu data kepala keluarga, diikuti dengan 
