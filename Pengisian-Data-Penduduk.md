@@ -88,7 +88,7 @@ Biodata penduduk yang ditampilkan itu dapat di Edit atau di Cetak.
 
 ## Manajemen Dokumen Kelengkapan Penduduk
 
-SID menyediakan fitur untuk dilampirkannya dokumen pada berkas seorang penduduk, seperti hasil scan Kartu Keluarga, KTP, kartu/surat peserta bantuan atau surat keterangan dari instansi lain. Pelampiran dokumen ini dapat membantu kantor desa mengetahui kelengkapan dokumen yang dimiliki warga, pada saat warga mengakses layanan dari kantor desa.
+SID menyediakan fitur untuk melampirkan dokumen pada berkas seorang penduduk, seperti hasil scan Kartu Keluarga, KTP, kartu/surat peserta bantuan atau surat keterangan dari instansi lain. Pelampiran dokumen ini dapat membantu kantor desa mengetahui kelengkapan dokumen yang dimiliki warga, pada saat warga mengakses layanan dari kantor desa.
 
 Klik tombol _Manajemen Dokumen_ untuk mengakses laman _Manajemen Dokumen Kelengkapan Penduduk_ seperti terlihat di gambar berikut. Petunjuk manajemen dokumen kelengkapan penduduk ada di [Manajemen Dokumen Kelengkapan Penduduk](Manajemen Dokumen Kelengkapan Penduduk).
 
