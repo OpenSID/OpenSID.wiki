@@ -18,9 +18,31 @@ Untuk Hasil nya ada pada tab _Cetak Surat_.
 <img src="http://imagizer.imageshack.us/a/img922/4575/GqKeYg.png", width="80%">
 
 ## Aktif/non-aktifkan Surat
+Untuk mengaktifkan/non-aktifkan Surat,  pergi ke halaman Cetak Surat,
 
-    Siapa yang dapat membantu?: Membuat petunjuk cara mengaktifkan/non-aktifkan surat.
+Gambar 1.
 
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367604/65094556-fd3d-11e6-9009-58981cd96e93.png", width="80%">
+
+akan tampil gambar berikut 
+
+Gambar 2
+
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367607/656c7bb2-fd3d-11e6-8202-6ff755c4fef3.png", width="80%">
+
+klik Ya tunggu beberapa saat, icon gembok akan terkunci 
+
+Gambar 3
+
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367605/655062a6-fd3d-11e6-8c6a-e06a6c045ecc.png", width="80%">
+
+Kita cek efek dari non-aktif surat
+
+Gambar 4
+
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367606/65619fb2-fd3d-11e6-9548-ee016c3ed77b.png", width="80%">
+
+    
 ## Menambah Surat Baru
 
 Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan menekan tombol _Tambah Surat Baru_.
