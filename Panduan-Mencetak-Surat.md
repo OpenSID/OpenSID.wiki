@@ -2,7 +2,7 @@
 
 Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. di versi v1.11 ini ada penambahan menu pencarian cepan dan Daftar Surat Favorit
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23361386/0414331a-fd23-11e6-8686-251a33b9af19.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/19701605/23361604/0a094232-fd24-11e6-8ab3-510a6377d877", width="80%">
 
     Siapa yang dapat membantu?: Gambar di atas perlu dimutakhirkan ke v1.11. 
     Tambah keterangan mengenai daftar surat Favorit.
