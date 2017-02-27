@@ -1,6 +1,6 @@
 ## Modul Cetak Surat
 
-Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. di versi v1.11 ini ada penambahan menu pencarian cepan dan Daftar Surat Favorit
+Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. di versi v1.11 ini ada penambahan menu pencarian cepat dan Daftar Surat Favorit
 
 <img src="https://cloud.githubusercontent.com/assets/19701605/23361604/0a094232-fd24-11e6-8ab3-510a6377d877.png", width="80%">
 
