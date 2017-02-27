@@ -4,7 +4,18 @@ Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Per
 
 ## Menandai Surat Favorit
 
-    Siapa yang dapat membantu?: Membuat petunjuk cara menandai surat sebagai favorit.
+Supaya Manajemen Surat Lebih Efisien ada fasilitas didalam OpenSID yang digunakan untuk menandai beberapa daftar surat menjadi surat favorit berdasarkan intensitas penggunaan daftar surat tersebut.
+
+<img src="http://imagizer.imageshack.us/a/img922/313/vwG4WI.png", width="80%">
+
+untuk menjadikan surat favorit pergi ke laman _Master Surat_. Kemudian akan muncul daftar pilihan surat yang dan pilih surat yang ingin dijadikan surat favorit kemudian Klik pada Icon Bintang.
+<img src="http://imagizer.imageshack.us/a/img923/9800/UwiuJl.png", width="80%">
+
+Kemudian akan muncul notifikasi "Ubah Surat Keterangan Pengantar dalam daftar surat Favorit?" kemudian pilih "ya"
+<img src="http://imagizer.imageshack.us/a/img921/6353/j1SMk1.png", width="80%">
+
+Untuk Hasil nya ada pada tab _Cetak Surat_.
+<img src="http://imagizer.imageshack.us/a/img922/4575/GqKeYg.png", width="80%">
 
 ## Aktif/non-aktifkan Surat
 
