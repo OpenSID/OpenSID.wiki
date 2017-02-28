@@ -48,7 +48,7 @@ Setiap langkah dijelaskan lebih lanjut di bawah ini.
 
 ### Menginstal SID
 
-1. Mengunduh OpenSID versi terakhir
+1. Mengunduh OpenSID versi terakhir dari https://github.com/eddieridwan/OpenSID/releases
 1. Memasang SID di server utama kantor desa
 1. Memasang SID di server cadangan (seperti pada laptop petugas teknis)
 
