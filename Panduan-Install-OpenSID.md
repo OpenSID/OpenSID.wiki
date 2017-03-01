@@ -1,46 +1,50 @@
-## Perhatian
+## Install di Windows menggunakan berkas .rar
 
-Aplikasi OpenSID telah mengubah SID 3.04 dari CRI. Apabila anda ingin mendapatkan SID 3.04 asli dari CRI, bergabunglah dengan [sid.web.id](http://sid.web.id).
+Untuk rilis tertentu (terakhir rilis https://github.com/eddieridwan/OpenSID/releases/tag/v1.2), OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
 
-OpenSID tidak memiliki installer Windows, seperti halnya release SID dari CRI di http://sid.web.id.
+1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis di https://github.com/eddieridwan/OpenSID/releases
+1. Yakinkan tidak ada folder _xampp_ di C:/
+1. Extract file _OpenSID-[versi]-Windows.rar_ ke folder _C:/_
+1. Di folder _C:/xampp_, double-click file _xampp-control.exe_
+1. Di tampilan XAMPP, yakinkan _Apache_ dan _MySQL_ tampil dengan warna hijau, yang menunjukkan kedua servis itu sudah jalan
+1. Di _browser_ anda (misalnya Chrome atau Firefox), masukkan alamat _http://localhost/OpenSID/index.php/first_ untuk menampilkan modul web SID
+
+Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
+
+
+## Langkah install mempergunakan unduhan script
 
 Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
 
-## Langkah install
-
 1. Siapkan server
 1. Unduh script OpenSID
+1. Buat folder _desa_
 1. Buat database SID
 1. Siapkan file konfigurasi database
 1. Import data awal
+1. Dapatkan Google API key and masukkan ke SID
 
 ### 1. Siapkan server
 
 Perangkat lunak yang diperlukan:
-* PHP 5.x
+* PHP 5.x, minimal 5.3
 
 Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Apache
 * Mysql 5.x
 
-Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. seperti gambar Berikut (untuk pengguna windows).
+Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. 
 
-[Download XAMPP](https://drive.google.com/file/d/0B4wF83BjOgKbZXo1cE5XTVVtYlk/view)
-
- Ikutilah petunjuk berikut untuk menginstall XAMPP.
- 1. Klik dua kali XAMPP, maka akan tampil seperti berikut. lalu pilih Yes.
- 2. Selanjutnya Pilih Next.
- 3. Pilih next lagi.
- 4. selanjutnya pilih lokasi install XAMPP (Disarankan Pilih defaultnya di Drive C saja) dan pilih Next Lagi.
- 5. Pilih Next lagi dan tunggu sampai proses install selesai.
+Ikuti [Panduan Install XAMPP](Panduan-Install-XAMPP) untuk mengunduh dan menginstal XAMPP.
 
 ### 2. Unduh script OpenSID
 
-Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/sid304-jms/releases. 
+Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/opensid/releases. 
 
-Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. Tinggal pilih branch dan commit yang dibutuhkan, kemudian klik tombol _Clone or download_ untuk mengunduh aplikasi dalam format file zip.
+Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. 
 
-Bongkar file zip yang telah diunduh dan letakkan isinya di folder _htdocs_ di server XAMPP anda.
+Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID] (unduh script OpenSID).
+
 
 ### 3. Buat folder desa
 
@@ -48,19 +52,33 @@ Di direktori root di server anda (_htdocs_ kalau memakai XAMPP), disediakan fold
 
 Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
-### 4. Buat database SID
+### 4. Buat Database SID
 
 Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
 
 Catat nama database, nama user and password yang anda pergunakan.
+Untuk membuat database Mysql lihat langkah [Membuat Database SID](Membuat Database).
 
 ### 5. Siapkan file konfigurasi database
-Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah _buat database SID_ di atas.
+Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah _buat database SID_ di atas. Tampak seperti gambar berikut:
+
+<img src="https://cloud.githubusercontent.com/assets/20512335/17801703/311bb172-661e-11e6-95de-ac4cf2d2f1c0.png", width="80%">
 
 ### 6. Import data awal
-Di folder _htdocs_ ada file <em>sid304_contoh_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
+Di folder _htdocs_ ada file <em>contoh_data_awal_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda. 
+
+Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID. 
+
+### 7. Dapatkan Google API Key dan masukkan ke SID
+
+SID menyediakan berbagai fitur yang memakai fasilitas peta dari Google Maps. Untuk mempergunakan fasilitas Google tersebut, Google mengharuskan pemakai memiliki Google API Key.
+
+Sebagai contoh, widget _Lokasi Kantor Desa_ di sidebar modul web tidak akan menampilkan peta apabila Google API Key belum terpasang.
+
+Ikuti [Panduan Memasang Google API Key](Memasang-Google-API-Key) untuk mendapatkan Google API Key dan memasangnya di OpenSID.
 
 ## Daftar Bacaan
 
+* [Panduan Install OpenSID di Linux Ubuntu atau LinuxMint](Install-OpenSID-di-Linux-Ubuntu-LinuxMint)
 * [Panduan penggunaan SID yang dikeluarkan CRI](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
 * [Video: Instalasi SID Secara Lokal (Offline) di Linux](https://www.youtube.com/watch?v=rN37HvFT__0) oleh Ari Widodo

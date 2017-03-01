@@ -1,27 +1,29 @@
-## Selamat datang di wiki OpenSID!
+## Selamat datang di Panduan OpenSID!
 
 ### OpenSID
-OpenSID adalah Sistem Informasi Desa (SID) CRI 3.04 yang disesuaikan supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID. SID 3.04 CRI terakhir yang telah digabung dengan OpenSID diperoleh dari teman2 https://www.facebook.com/groups/sisteminformasidesa/ pada tanggal 30 Mei 2016. OpenSID tidak mengubah konsep maupun fitur dasar SID-CRI, sehingga anda dapat memanfaatkan SID-CRI melalui OpenSID. Apabila anda ingin memakai SID 3.04 asli dari CRI, bergabunglah dengan sid.web.id.
+OpenSID adalah Sistem Informasi Desa (SID) yang sengaja dirancang supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID. OpenSID awalnya dikembangkan menggunakan SID dari Combine Resource Institution (CRI). SID CRI terakhir yang telah digabung dengan OpenSID adalah SID 3.10 yang diperoleh dari teman2 https://www.facebook.com/groups/OpenSID pada tanggal 15 Pebruari 2017. OpenSID tidak mengubah konsep maupun fitur dasar SID-CRI, sehingga anda dapat memanfaatkan SID-CRI melalui OpenSID. Apabila anda ingin memakai SID asli dari CRI, bergabunglah dengan sid.web.id.
 
 Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab OpenSID vs SID-CRI](Tanya-Jawab-OpenSID-vs-SID-CRI).
+
+Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID](Petunjuk-Memakai-Panduan-OpenSID).
 
 ### Install dan Update
 
 * [Panduan install OpenSID](https://github.com/eddieridwan/sid304-jms/wiki/Panduan-Install-OpenSID)
 * [Panduan update OpenSID](Panduan-Update-OpenSID)
-* [Panduan menginstall OpenSID di hosting web **](Panduan-Menginstall-SID-di-Hosting-Web)
-* [Changelog](https://github.com/eddieridwan/sid304-jms/wiki/Changelog)
-* [Daftar file yang diubah](https://github.com/eddieridwan/sid304-jms/wiki/Daftar-file-yang-diubah)
+* [Panduan memasang jaringan lokal](Panduan-Memasang-Jaringan-Lokal)
+* [Panduan menginstall OpenSID di hosting web](Panduan-Menginstall-SID-di-Hosting-Web)
+* [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
 ### Penerapan
-* [Peran dan manfaat sistem informasi desa **](Peran-dan-Manfaat-Sistem-Informasi-Desa)
-* [Proses penerapan sistem informasi desa **](Proses-Penerapan-Sistem-Informasi-Desa)
-* [Daftar tugas petugas sistem informasi desa **](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
-* [Panduan penggunaan OpenSID **](Panduan-Penggunaan-OpenSID)
+* [Peran dan manfaat sistem informasi desa](Peran-dan-Manfaat-Sistem-Informasi-Desa)
+* [Proses penerapan sistem informasi desa](Proses-Penerapan-Sistem-Informasi-Desa)
+* [Daftar tugas petugas sistem informasi desa](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
+* [Panduan penggunaan OpenSID](Panduan-Penggunaan-OpenSID)
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengoprekan
-* [Pengelolaan masalah dan permintaan perbaikan SID **](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
+* [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Panduan pengoprekan OpenSID](Panduan-Pengoprekan-OpenSID)
 * [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
 * [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
@@ -30,14 +32,27 @@ Untuk melihat perbedaan antara OpenSID dan SID-CRI, silakan klik [Tanya-Jawab Op
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
 * [Panduan pindah dari OpenSID ke SID CRI](Panduan-Pindah-Dari-OpenSID-ke-SID-CRI)
 
+### Membantu Mengembangkan OpenSID
+OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu. Banyak cara anda dapat membantu, termasuk:
+
+1. Bantu sebarkan info keberadaan OpenSID -- share pada medsos anda
+1. Terapkan OpenSID pada desa dampingan anda
+1. Beri tanggapan, masukan, usulan. Tambahkan tugas bagi pegiat OpenSID di https://github.com/eddieridwan/OpenSID/issues
+1. Ikut membantu menjawab pertanyaan di forum Facegroup https://www.facebook.com/groups/OpenSID/
+1. Bantu menulis panduan OpenSID. Lihat caranya di [Mengembangkan Panduan OpenSID](Mengembangkan Panduan OpenSID)
+1. Beri kontribusi script, share hasil oprekan anda
+1. Ikut kembangkan aplikasi OpenSID yang sengaja dipasang di platform open source https://github.com/eddieridwan/OpenSID supaya bisa dikembangkan ramai-ramai.
+
+
+
 > ** Dalam penulisan
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini. Demo itu menampilkan aplikasi desa yang dikembangkan di cabang _desa_.
+Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini.
 
 Modul administrasi OpenSID dapat diaskses pada http://sid.bangundesa.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
 
 ### Forum
 
-Group OpenSID di [Google Groups](https://groups.google.com/forum/?hl=id#!forum/opensid) adalah tempat berdiskusi penggunaan dan pengembangan aplikasi OpenSID. Silakan mempergunakan forum itu untuk bertanya mengenai OpenSID dan untuk memberi usulan. Tentunya pula, kami mengharapkan anda akan juga ikut menjawab pertanyaan dan menanggapi usulan.
+Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenSID](https://www.facebook.com/groups/opensid) di Facebook. Group ini bersifat informal dan merupakan tempat berbagi informasi dan saling membantu menggunakan dan mengembangkan aplikasi OpenSID. Silakan mempergunakan forum itu untuk bertanya mengenai OpenSID dan untuk memberi usulan.

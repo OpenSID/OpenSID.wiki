@@ -1,0 +1,79 @@
+Berikut ini terdaftar semua kode isian yang dapat dipergunakan di template surat _Export Doc_. Pada waktu mencetak surat, kode isian yang ada di template akan digantikan dengan data sesuai dengan kodenya. Misalnya '_[nomor_surat]_' akan diganti dengan nomor surat yang diisi pada form input surat.
+
+### Data Surat
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [judul_surat] | Judul surat seperti tertulis di tabel _Master Surat_ |
+| [kode_surat] | Kode surat seperti tertulis di tabel _Master Surat_ |
+| [tahun] | Tahun surat di-download |
+| [tgl_surat] | Tanggal surat, yaitu tanggal surat di-download |
+
+### Data Konfigurasi Aplikasi
+
+Data untuk kode isian berikut diambil dari konfigurasi aplikasi.
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [sebutan_desa] |Kode isian ini akan diganti dengan sebutan desa yang dimasukkan di berkas _desa/config/config.php_ (lihat [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)). Penulisan huruf besar/kecil di kode_isian akan menentukan penulisan huruf besar/kecil penggantian sebutan desa: <br>(1) Kedua huruf pertama besar, yaitu [SEbutan_desa] akan diganti dengan sebutan desa huruf besar semua, misalnya _KAMPUNG_ <br>(2) Huruf pertama saja yang besar, yaitu [Sebutan_desa] akan diganti dengan sebutan desa yang hanya huruf pertama besar, misalnya _Kampung_ <br>(3) Huruf pertama kecil, yaitu [sebutan_desa] akan diganti dengan sebutan desa yang huruf kecil semua, misalnya _kampung_ |
+
+### Data Identitas Desa
+
+Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [alamat_desa] | Alamat kantor desa beserta kode pos |
+| [kode_desa] | Kode desa |
+| [kode_pos] | Kode pos desa |
+| [nama_desa] | Nama desa |
+| [nama_kabupaten] | Nama kabupaten |
+| [nama_kecamatan] | Nama kecamatan |
+| [nama_kepala_camat] | Nama Kepala Kecamatan |
+| [nama_provinsi] | Nama provinsi |
+| [nip_kepala_camat] | NIP Kepala Kecamatan |
+
+### Data Penduduk
+
+Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [agama] | Agama penduduk |
+| [alamat] | Alamat penduduk termasuk jalan/perumahan, RW, RT dan dusunnya |
+| [ayah_nik] | NIK ayah penduduk |
+| [gol_darah] | Golongan darah penduduk |
+| [hubungan] | Status hubungan penduduk dalam keluarga |
+| [ibu_nik] | NIK ibu penduduk |
+| [kepala_kk] | Nama kepala keluarga penduduk |
+| [nama] | Nama penduduk |
+| [nama_ayah] | Nama ayah penduduk |
+| [nama_ibu] | Nama ibu penduduk |
+| [no_kk] | Nomor Kartu Keluarga penduduk |
+| [no_ktp] | Nomor KTP penduduk |
+| [pendidikan] | Pendidikan penduduk dalam KK |
+| [pekerjaan] | Pekerjaan penduduk |
+| [sex] | Jenis kelamin penduduk |
+| [status] | Status kawin penduduk |
+| [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
+| [tempatlahir] | Tempat lahir penduduk |
+| [tanggallahir] | Tanggal lahir penduduk |
+| [usia] | Usia penduduk sekarang |
+| [warga_negara] | Kewarganegaraan penduduk |
+
+### Data Input Surat
+
+Data untuk kode isian berikut diambil dari data yang diisi di form input surat. Kode isian ini berlaku untuk semua jenis surat.
+
+| Kode isian | Keterangan |
+|------------|------------|
+| [jabatan] | Jabatan staf desa yang menandatangani surat |
+| [keperluan] | Data isian Keperluan |
+| [keterangan] | Data isian Keterangan |
+| [mulai_berlaku] | Tanggal surat mulai berlaku |
+| [nama_pamong] | Nama staf desa yang menandatangani surat |
+| [nomor_surat] | Nomor surat |
+| [tgl_akhir] | Tanggal keberlakuan surat berakhir |
+
+Selain kode isian umum di atas, juga disediakan kode isian khusus untuk setiap jenis surat. Kode isian ini dijelaskan di [[Kode-Isian-Form-Surat]].
+
