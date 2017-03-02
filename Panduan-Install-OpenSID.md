@@ -69,6 +69,12 @@ Di folder _htdocs_ ada file <em>contoh_data_awal_[yyyymmdd].sql</em>. File ini b
 
 Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID. 
 
+Setelah contoh data awal selesai diimport, anda dapat mengakses modul Admin di http://localhost/index.php/siteman dengan menggunakan:
+```
+    Username: admin
+    Password: sid304
+```
+
 ### 7. Dapatkan Google API Key dan masukkan ke SID
 
 SID menyediakan berbagai fitur yang memakai fasilitas peta dari Google Maps. Untuk mempergunakan fasilitas Google tersebut, Google mengharuskan pemakai memiliki Google API Key.
