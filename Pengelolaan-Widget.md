@@ -75,12 +75,12 @@ Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yan
 
 Widget sistem tidak untuk diubah (tidak ada menu ubah untuk widget sistem di Admin Web > Widget).
 
-Perhatikan bahwa semua widget sistem jenis statis, yaitu ada script php-nya. Apabila anda ingin menyesuaikan widget yang disediakan sistem, misalnya widget Komentar, caranya dengan membuat salinannya:
+Perhatikan bahwa semua widget sistem jenis statis, yaitu ada script php-nya. Apabila anda ingin menyesuaikan widget yang disediakan sistem, misalnya widget _Komentar_, caranya dengan membuat salinannya:
 
 1. Copy _views/widgets/komentar.php_ ke _desa/widgets/komentar.php_
 1. Ubah file _desa/widgets/komentar.php_ sesuai kebutuhan
 1. Buat widget statis baru, mengikuti panduan di atas, dengan memasukkan nama file widget 'komentar.php'
-1. Non-aktifkan widget sistem 'Komentar'
+1. Non-aktifkan widget sistem _Komentar_
 1. Aktifkan widget baru anda dan sesuaikan urutannya menurut kebutuhan
 
 ## Menghapus Widget
