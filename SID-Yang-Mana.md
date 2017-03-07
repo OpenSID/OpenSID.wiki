@@ -1,6 +1,6 @@
 ##Kriteria Memilih SID
 
-1. Biaya memperoleh aplikasi
+1. Biaya
 1. Cakupan fitur
 1. Dukungan teknis
 1. Kegiatan pengembangan
