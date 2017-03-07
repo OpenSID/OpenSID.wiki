@@ -32,3 +32,26 @@ Beberapa hal untuk dipertimbangkan:
 Dukungan teknis adalah kriteria penting, karena keberlangsungan penggunaan SID sangat bergantung pada kepercayaan pengguna atas operasional SID yang konsisten dengan masalah teknis yang terkendali dan seminim mungkin.
 
     Siapa yang dapat meneruskan penulisan halaman ini?
+
+## Skema Perbandingan SID
+
+Contoh skala penilaian:
+
+1: sangat tidak memadai<br>
+2: tidak memadai<br>
+3: netral<br>
+4: memadai<br>
+5: sangat memadai<br>
+
+|Kriteria | OpenSID | SID Lainnya |
+|---------|---------|-------------|
+|Biaya    | 5-Gratis | 5-Gratis |
+|Fitur    | 4-Memadai        | 4-Memadai         |
+|Dukungan Teknis | 4-Memadai. Ada forum tempat bertanya yang cepat memberi respons yang memberi resolusi masalah.  | 2-Kurang Memadai  |
+|Tingkat Pengembangan | 4-Memadai. Daftar kerja jelas. Pengguna bisa langsung mempengaruhi daftar kerja. Rilis baru rutin dan sering. | 3-Netral  |
+|Kemudahan Penyesuaian |  |  |
+|Jumlah Pengguna|  |  |
+|Komunitas Pengguna dan Pegiat |  |  |
+
+
+    Siapa yang dapat meneruskan penulisan halaman ini?
