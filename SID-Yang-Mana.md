@@ -12,7 +12,8 @@
 
 Dalam mempertimbangkan biaya aplikasi, desa perlu memikirkan biaya yang diperlukan untuk menggunakan aplikasinya secara berkelanjutan:
 
-* Apakah ada biaya untuk memperoleh aplikasi pertama kali
+* Apakah ada biaya untuk memperoleh aplikasi
+* Apakah ada biaya untuk lisensi menggunakan aplikasi
 * Apakah lisensi berbatas waktu, yaitu apakah perlu ada bayaran langganan untuk terus menggunakan aplikasi
 * Apakah ada biaya untuk memperoleh versi atau revisi baru aplikasi
 
@@ -33,16 +34,16 @@ Dukungan teknis adalah kriteria penting, karena keberlangsungan penggunaan SID s
 
     Siapa yang dapat meneruskan penulisan halaman ini?
 
-## Kegiatan pengembangan
+## Kegiatan Pengembangan
     Siapa yang dapat meneruskan penulisan halaman ini?
 
-## Kemudahan penyesuaian aplikasi
+## Kemudahan Penyesuaian Aplikasi
     Siapa yang dapat meneruskan penulisan halaman ini?
 
-## Banyaknya pengguna
+## Banyaknya Pengguna
     Siapa yang dapat meneruskan penulisan halaman ini?
 
-## Peran komunitas pengguna dan pegiat
+## Peran Komunitas Pengguna dan Pegiat
     Siapa yang dapat meneruskan penulisan halaman ini?
 
 ## Skema Perbandingan SID
