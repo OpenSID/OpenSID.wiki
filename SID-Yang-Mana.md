@@ -32,10 +32,11 @@ Beberapa hal untuk dipertimbangkan:
 
 Dukungan teknis adalah kriteria penting, karena keberlangsungan penggunaan SID sangat bergantung pada kepercayaan pengguna atas operasional SID yang konsisten di mana masalah teknis terkendali dan seminim mungkin.
 
-    Siapa yang dapat meneruskan penulisan halaman ini?
-
 ## Kegiatan Pengembangan
-    Siapa yang dapat meneruskan penulisan halaman ini?
+
+* Seberapa sering dirilis versi baru
+* Sejauh mana permintaan atau usul pengguna diterapkan. Apakah ada sistem untuk merekam dan membahas usulan dan permintaan pengguna secara bebas dan terbuka
+* Apakah daftar kerja pengembangan aplikasi dipublikasi dan transparan bagi komunitas pengguna
 
 ## Kemudahan Penyesuaian Aplikasi
     Siapa yang dapat meneruskan penulisan halaman ini?
@@ -47,6 +48,8 @@ Dukungan teknis adalah kriteria penting, karena keberlangsungan penggunaan SID s
     Siapa yang dapat meneruskan penulisan halaman ini?
 
 ## Skema Perbandingan SID
+
+Perbandingan SID sebaiknya dilakukan dengan memberikan skor untuk setiap kriteria, di mana setiap skor menunjukkan sejauh mana suatu aplikasi memenuhi kriteria tersebut.
 
 Contoh skala penilaian:
 
@@ -61,7 +64,7 @@ Contoh skala penilaian:
 |Biaya    | 5-Gratis | 5-Gratis |
 |Fitur    | 4-Memadai        | 4-Memadai         |
 |Dukungan Teknis | 4-Memadai. Ada forum online tempat bertanya yang cepat memberi respons dan memberi resolusi masalah. Ada panduan online yang terus berkembang | 2-Kurang Memadai  |
-|Tingkat Pengembangan | 4-Memadai. Daftar kerja jelas. Pengguna bisa langsung mempengaruhi daftar kerja. Rilis baru rutin dan sering. | 3-Netral  |
+|Kegiatan Pengembangan | 4-Memadai. Daftar kerja jelas. Pengguna bisa langsung mempengaruhi daftar kerja. Rilis baru rutin dan sering. | 3-Netral  |
 |Kemudahan Penyesuaian | 4-Memadai. Mudah mengupdate ke versi baru. Banyak kemudahan mengubah penampilan, seperti urutan menu dan widget. Mudah menyesuaikan surat. | 2-Kurang Memadai. Sukar update ke versi baru. |
 |Jumlah Pengguna| 3-Netral. Jumlah pengguna baru puluhan, walaupun terus berkembang. | 4-Memadai |
 |Komunitas Pengguna dan Pegiat | 5-Sangat memadai. Ada kelompok Facebook yang aktif mengawal pengembangan aplikasi dan yang aktif saling membantu | 4-Memadai. |
