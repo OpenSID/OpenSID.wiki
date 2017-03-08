@@ -62,9 +62,10 @@ Contoh skala penilaian:
 |Fitur    | 4-Memadai        | 4-Memadai         |
 |Dukungan Teknis | 4-Memadai. Ada forum tempat bertanya yang cepat memberi respons yang memberi resolusi masalah.  | 2-Kurang Memadai  |
 |Tingkat Pengembangan | 4-Memadai. Daftar kerja jelas. Pengguna bisa langsung mempengaruhi daftar kerja. Rilis baru rutin dan sering. | 3-Netral  |
-|Kemudahan Penyesuaian |  |  |
-|Jumlah Pengguna|  |  |
-|Komunitas Pengguna dan Pegiat |  |  |
+|Kemudahan Penyesuaian | 4-Memadai. Mudah mengupdate ke versi baru. Banyak kemudahan mengubah penampilan, seperti urutan menu dan widget. Mudah menyesuaikan surat. |  |
+|Jumlah Pengguna| 3-Netral. Jumlah pengguna baru puluhan, walaupun terus berkembang. |  |
+|Komunitas Pengguna dan Pegiat | 5. Sangat memadai. Ada kelompok Facebook yang aktif mengawal pengembangan aplikasi dan yang aktif saling membantu |  |
+|<strong>Total</strong>| | |
 
 
     Siapa yang dapat meneruskan penulisan halaman ini?
