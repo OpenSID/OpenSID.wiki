@@ -60,7 +60,7 @@ Contoh skala penilaian:
 |---------|---------|-------------|
 |Biaya    | 5-Gratis | 5-Gratis |
 |Fitur    | 4-Memadai        | 4-Memadai         |
-|Dukungan Teknis | 4-Memadai. Ada forum tempat bertanya yang cepat memberi respons yang memberi resolusi masalah.  | 2-Kurang Memadai  |
+|Dukungan Teknis | 4-Memadai. Ada forum tempat bertanya yang cepat memberi respons dan memberi resolusi masalah.  | 2-Kurang Memadai  |
 |Tingkat Pengembangan | 4-Memadai. Daftar kerja jelas. Pengguna bisa langsung mempengaruhi daftar kerja. Rilis baru rutin dan sering. | 3-Netral  |
 |Kemudahan Penyesuaian | 4-Memadai. Mudah mengupdate ke versi baru. Banyak kemudahan mengubah penampilan, seperti urutan menu dan widget. Mudah menyesuaikan surat. | 2-Kurang Memadai. Sukar update ke versi baru. |
 |Jumlah Pengguna| 3-Netral. Jumlah pengguna baru puluhan, walaupun terus berkembang. | 4-Memadai |
