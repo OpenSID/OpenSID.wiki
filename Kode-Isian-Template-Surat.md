@@ -42,6 +42,7 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [agama] | Agama penduduk |
 | [alamat] | Alamat penduduk termasuk jalan/perumahan, RW, RT dan dusunnya |
 | [ayah_nik] | NIK ayah penduduk |
+| [dusun] | Nama dusun tempat tinggal penduduk |
 | [gol_darah] | Golongan darah penduduk |
 | [hubungan] | Status hubungan penduduk dalam keluarga |
 | [ibu_nik] | NIK ibu penduduk |
@@ -53,6 +54,8 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [no_ktp] | Nomor KTP penduduk |
 | [pendidikan] | Pendidikan penduduk dalam KK |
 | [pekerjaan] | Pekerjaan penduduk |
+| [rt] | Nomor RT tempat tinggal penduduk |
+| [rw] | Nomor RW tempat tinggal penduduk |
 | [sex] | Jenis kelamin penduduk |
 | [status] | Status kawin penduduk |
 | [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
