@@ -1,6 +1,6 @@
 ## T: Setelah upload logo di halaman Identitas Desa, mengapa logo tidak tampil?
 
-**J**: Yakinkan folder _desa/logo_ telah dibuat. Folder ini digunakan untuk tempat menyimpan berkas logo yang diunggah. Apabila folder ini tidak ada, berkas logo tidak akan tersimpan. 
+**J**: Yakinkan folder _desa/logo_ telah dibuat. Folder ini digunakan untuk tempat menyimpan berkas logo yang diunggah. Apabila folder ini tidak ada, berkas logo tidak akan tersimpan.
 
 Seperti dijelaskan di [Panduan Install OpenSID](Panduan-Install-OpenSID), folder _desa_ perlu dibuat. Struktur dan kegunaan folder desa dijelaskan di [Folder Desa](Folder-Desa). Panduan itu juga menjelaskan folder _desa-contoh_ yang dapat digunakan untuk membuat folder desa.
 
@@ -8,7 +8,7 @@ Cara mudah untuk membuat folder _desa_ adalah dengan mengganti nama folder _desa
 
 ## T: Sesudah install, mengapa laman Database tidak bisa tampil?
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18076850/d4f9d6be-6eb3-11e6-8073-27ba40e81eb4.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18076850/d4f9d6be-6eb3-11e6-8073-27ba40e81eb4.png" width="80%">
 
 **J**: Kemungkinan besar ini disebabkan server SID memakai versi PHP yang tidak di-support OpenSID. Cek versi PHP dengan menampilkan http://localhost/OpenSID/info.php. Lebih aman memakai XAMPP 5.5 seperti yang ditunjukkan di [Panduan Install XAMPP](Panduan-Install-XAMPP).
 
@@ -19,14 +19,14 @@ Apabila masalah ini dialami di hosting cPanel, pilihan anda:
 
 ## T: Sesudah upgrade, ada error database
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20457895/c505ee0a-aefa-11e6-9e3e-bc59b0f02307.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/20457895/c505ee0a-aefa-11e6-9e3e-bc59b0f02307.jpg" width="80%">
 
 Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan. Solusinya:
 
 1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB_.
 1. Jalankan _Migrasi Database ke OpenSID [versi-terkini]_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg" width="80%">
 
 ## T: Saya memakai SID CRI asli dan mengikuti rilis OpenSID untuk mengambil perubahan yang saya perlukan. Untuk bug fix kenapa OpenSID tidak buat _patch_ saja daripada rilis penuh?
 
@@ -34,7 +34,7 @@ Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan
 
 Tetapi, di konteks SID, sangat jarang dibutuhkan penambalan darurat, karena cukup mudah untuk membuat rilis penuh. Pemakaian _patch_ juga memerlukan penguasaan teknis yang lebih tinggi, karena pengguna harus mengetahui file-file apa saja yang perlu diganti.
 
-Penggunaan pola _patching_ yang selama ini memang umum dipakai oleh pegiat SID menimbulkan kerancuan kumpulan script yang dipergunakan. _Patch_ diperoleh dari berbagai sumber, sehingga apabila terjadi kesulitan, tidak mudah untuk melaporkan masalah yang dialami. Sumber masalah tidak jelas karena memakai script dari berbagai versi dan sumber, dan tidak jelas script apa saja yang ikut berperan dalam menimbulkan masalah tersebut. 
+Penggunaan pola _patching_ yang selama ini memang umum dipakai oleh pegiat SID menimbulkan kerancuan kumpulan script yang dipergunakan. _Patch_ diperoleh dari berbagai sumber, sehingga apabila terjadi kesulitan, tidak mudah untuk melaporkan masalah yang dialami. Sumber masalah tidak jelas karena memakai script dari berbagai versi dan sumber, dan tidak jelas script apa saja yang ikut berperan dalam menimbulkan masalah tersebut.
 
 OpenSID muncul antara lain untuk mengatasi kerancuan versi SID tersebut. OpenSID sengaja menjaga keutuhan versi, dan sengaja dirancang agar mudah untuk meng-upgrade suatu versi secara penuh, sehingga akan sangat jarang memerlukan _patch_. OpenSID juga bertujuan untuk mengurangi sejauh mungkin tingkat penguasaan teknis yang diperlukan pengguna.
 

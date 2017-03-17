@@ -35,15 +35,15 @@ Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Apache
 * Mysql 5.x
 
-Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. 
+Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan.
 
 Ikuti [Panduan Install XAMPP](Panduan-Install-XAMPP) untuk mengunduh dan menginstal XAMPP.
 
 ### 2. Unduh script OpenSID
 
-Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/opensid/releases. 
+Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/opensid/releases.
 
-Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid. 
+Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid.
 
 Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID] (unduh script OpenSID).
 
@@ -64,12 +64,12 @@ Untuk membuat database Mysql lihat langkah [Membuat Database SID](Membuat Databa
 ### 5. Siapkan file konfigurasi database
 Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini dengan memasukkan nama database, nama user database dan password yang anda catat di langkah _buat database SID_ di atas. Tampak seperti gambar berikut:
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17801703/311bb172-661e-11e6-95de-ac4cf2d2f1c0.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/20512335/17801703/311bb172-661e-11e6-95de-ac4cf2d2f1c0.png" width="80%">
 
 ### 6. Import data awal
-Di folder _htdocs_ ada file <em>contoh_data_awal_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda. 
+Di folder _htdocs_ ada file <em>contoh_data_awal_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
 
-Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID. 
+Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID.
 
 Setelah contoh data awal selesai diimport, anda dapat mengakses modul Admin di http://localhost/index.php/siteman dengan menggunakan:
 ```

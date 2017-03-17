@@ -2,7 +2,7 @@
 
 Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. di versi v1.11 ini ada penambahan menu pencarian cepat dan Daftar Surat Favorit
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23361604/0a094232-fd24-11e6-8ab3-510a6377d877.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/19701605/23361604/0a094232-fd24-11e6-8ab3-510a6377d877.png" width="80%">
 
 
 ## Pencarian Surat
@@ -13,7 +13,7 @@ Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, kli
 
 Klik surat yang akan dicetak, misalnya _Surat Keterangan Pengantar_. Setelah diklik, akan ditampilkan form input untuk _Surat Keterangan Pengantar_, seperti gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg" width="80%">
 
 Isi semua isian di form input itu. Setelah selesai diisi, suratnya dapat dicetak.
 
@@ -50,15 +50,15 @@ Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang
 
 Pada tabel _Master Surat_, terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Doc_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21637022/2b40967a-d2b9-11e6-908b-d35331b3c707.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21637022/2b40967a-d2b9-11e6-908b-d35331b3c707.jpg" width="80%">
 
 Setelah mencetak surat yang bersangkutan menggunakan _Export Doc_, lampiran yang dihasilkan dapat diunduh pada tabel _Surat Keluar_ dengan menekan tombol _Lampiran_ seperti terlihat pada gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21637023/2bc1fad0-d2b9-11e6-9b39-fb9788c973e4.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21637023/2bc1fad0-d2b9-11e6-9b39-fb9788c973e4.jpg" width="80%">
 
 Berikut ini adalah contoh formulir lampiran PDF yang dihasilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21637258/3ab7dc34-d2ba-11e6-8359-c4e2396bea9d.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21637258/3ab7dc34-d2ba-11e6-8359-c4e2396bea9d.jpg" width="80%">
 
 ## Mengaktifkan Fitur Cetak ke PDF
 
@@ -66,7 +66,7 @@ Cetak surat memakai fitur _Export Doc_ dapat menghasilkan surat dalam format PDF
 
 Sesudah fitur cetak PDF ini diaktifkan, apabila memakai browser Firefox, suratnya akan langsung tampil di browser, seperti tampak di gambar berikut. Kalau pakai Chrome, suratnya akan terunduh dan akan dibuka secara otomatis sesuai dengan setting di Chrome.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21223265/ed617132-c2f8-11e6-99d1-1c5b8ee9f041.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21223265/ed617132-c2f8-11e6-99d1-1c5b8ee9f041.jpg" width="80%">
 
 Untuk mengaktifkan fitur cetak PDF ini, ikuti langkah berikut:
 

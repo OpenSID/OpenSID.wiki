@@ -6,67 +6,67 @@ Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Per
 
 Supaya Manajemen Surat Lebih Efisien ada fasilitas didalam OpenSID yang digunakan untuk menandai beberapa daftar surat menjadi surat favorit berdasarkan intensitas penggunaan daftar surat tersebut.
 
-<img src="http://imagizer.imageshack.us/a/img922/313/vwG4WI.png", width="80%">
+<img src="http://imagizer.imageshack.us/a/img922/313/vwG4WI.png" width="80%">
 
 untuk menjadikan surat favorit pergi ke laman _Master Surat_. Kemudian akan muncul daftar pilihan surat yang dan pilih surat yang ingin dijadikan surat favorit kemudian Klik pada Icon Bintang.
-<img src="http://imagizer.imageshack.us/a/img923/9800/UwiuJl.png", width="80%">
+<img src="http://imagizer.imageshack.us/a/img923/9800/UwiuJl.png" width="80%">
 
 Kemudian akan muncul notifikasi "Ubah Surat Keterangan Pengantar dalam daftar surat Favorit?" kemudian pilih "ya"
-<img src="http://imagizer.imageshack.us/a/img921/6353/j1SMk1.png", width="80%">
+<img src="http://imagizer.imageshack.us/a/img921/6353/j1SMk1.png" width="80%">
 
 Untuk Hasil nya ada pada tab _Cetak Surat_.
-<img src="http://imagizer.imageshack.us/a/img922/4575/GqKeYg.png", width="80%">
+<img src="http://imagizer.imageshack.us/a/img922/4575/GqKeYg.png" width="80%">
 
 ## Aktif/non-aktifkan Surat
 Untuk mengaktifkan/non-aktifkan Surat,  pergi ke halaman Cetak Surat,
 
 Gambar 1.
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367604/65094556-fd3d-11e6-9009-58981cd96e93.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367604/65094556-fd3d-11e6-9009-58981cd96e93.png" width="80%">
 
-akan tampil gambar berikut 
+akan tampil gambar berikut
 
 Gambar 2
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367607/656c7bb2-fd3d-11e6-8202-6ff755c4fef3.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367607/656c7bb2-fd3d-11e6-8202-6ff755c4fef3.png" width="80%">
 
-klik Ya tunggu beberapa saat, icon gembok akan terkunci 
+klik Ya tunggu beberapa saat, icon gembok akan terkunci
 
 Gambar 3
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367605/655062a6-fd3d-11e6-8c6a-e06a6c045ecc.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367605/655062a6-fd3d-11e6-8c6a-e06a6c045ecc.png" width="80%">
 
 Kita cek efek dari non-aktif surat
 
 Gambar 4
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367606/65619fb2-fd3d-11e6-9548-ee016c3ed77b.png", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/19701605/23367606/65619fb2-fd3d-11e6-9548-ee016c3ed77b.png" width="80%">
 
-    
+
 ## Menambah Surat Baru
 
 Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan menekan tombol _Tambah Surat Baru_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18462938/fb9f1b7a-79b8-11e6-9306-70dd062f83d1.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18462938/fb9f1b7a-79b8-11e6-9306-70dd062f83d1.jpg" width="80%">
 
 ### Form Surat Baru
 
 Form isian untuk surat baru akan ditampilkan.
 
-Isi _Kode/Klasifikasi Surat_ dengan kode klasifikasi surat yang menjelaskan kategori surat tersebut untuk memudahkan pengarsipan. Contoh daftar kode klasifikasi surat dapat ditemukan di 
-https://docs.google.com/file/d/0B5oOxjjjp5iDMFJJSy1Oa0c1ZE0/view. 
+Isi _Kode/Klasifikasi Surat_ dengan kode klasifikasi surat yang menjelaskan kategori surat tersebut untuk memudahkan pengarsipan. Contoh daftar kode klasifikasi surat dapat ditemukan di
+https://docs.google.com/file/d/0B5oOxjjjp5iDMFJJSy1Oa0c1ZE0/view.
 
 Isi _Nama Layanan_ dengan nama surat yang harus unik, yang belum dipergunakan di tabel _Master Surat_. Nama surat ini akan digunakan oleh sistem untuk menghasilkan _url_surat_ yang nantinya dipakai untuk penamaan berkas yang berkaitan dengan surat tersebut (seperti berkas form isian, template cetak langsung dan template export doc).
 
 Klik _Simpan_ untuk menyimpan surat baru itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21760302/e3fda9ce-d6af-11e6-86de-c4b70f17c37c.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/21760302/e3fda9ce-d6af-11e6-86de-c4b70f17c37c.jpg" width="80%">
 
 ### Menyesuaikan Surat Baru
 
 Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk di-klik.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18462936/fb333964-79b8-11e6-86b1-cdd0375918b0.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18462936/fb333964-79b8-11e6-86b1-cdd0375918b0.jpg" width="80%">
 
 Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya disimpan di folder _desa_, mencakup:
 

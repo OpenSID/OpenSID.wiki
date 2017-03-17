@@ -1,4 +1,4 @@
-OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Juga disediakan fitur untuk mengaktifkan/non-aktifkan modul-modul utama (seperti _Peta_, _Bantuan_ atau _Persil_) sesuai kebutuhan desa. 
+OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Juga disediakan fitur untuk mengaktifkan/non-aktifkan modul-modul utama (seperti _Peta_, _Bantuan_ atau _Persil_) sesuai kebutuhan desa.
 
 ## Pengaturan Modul
 
@@ -8,7 +8,7 @@ OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi den
 
 Setting konfigurasi aplikasi OpenSID perlu dimasukkan di berkas _desa/config/config.php_. Contoh setting dapat dilihat di berkas _desa-contoh/config/config.php_. Edit berkas _desa/config/config.php_ dan masukkan setting yang diperlukan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20505139/e9465e6a-b0af-11e6-9d17-3a2575edb40d.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/20505139/e9465e6a-b0af-11e6-9d17-3a2575edb40d.jpg" width="80%">
 
 ## Setting Konfigurasi Aplikasi
 
@@ -28,12 +28,12 @@ Setting konfigurasi aplikasi OpenSID perlu dimasukkan di berkas _desa/config/con
 
 Berikut ini contoh tampilan layar aplikasi dan surat setelah mengubah setting sebutan_desa menjadi _kampung_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20515107/d8a0795c-b0f4-11e6-8126-5203b242978e.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/20515107/d8a0795c-b0f4-11e6-8126-5203b242978e.jpg" width="80%">
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20515106/d89ff41e-b0f4-11e6-9bf5-265b01dfbf39.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/20515106/d89ff41e-b0f4-11e6-9bf5-265b01dfbf39.jpg" width="80%">
 
 ## Setting sebutan_dusun
 
 Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusun menjadi _jorong_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20827952/2e7654ba-b8c9-11e6-8c87-27633e972756.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/20827952/2e7654ba-b8c9-11e6-8c87-27633e972756.jpg" width="80%">
