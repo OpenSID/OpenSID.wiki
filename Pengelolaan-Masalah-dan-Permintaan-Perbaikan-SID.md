@@ -28,6 +28,12 @@ Akun anda sudah dibuat dan anda sudah masuk ke Github.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/22912583/061a5f70-f2cb-11e6-8c50-077d6db15685.jpg" width="80%">
 
+### Memasang File Atau Gambar Pada Issue
+
+Untuk membuat suatu issue sejelas mungkin, sebaiknya melampirkan gambar, script, dokumen aturan atau lainnya yang bisa membantu pegiat yang akan mengerjakan issue tersebut. Untuk melampirkan file atau gambar, klik tautan seperti terlihat di gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/24045954/23b1b928-0b64-11e7-875d-42d14df0dce3.jpg" title="upload-file-di-issue" width="80%">
+
 ### Buat Issue Baru
 
 Setelah login ke akun anda di http://github.com, anda dapat membuat issue baru untuk aplikasi OpenSID mengikuti langkah-langkah seperti terlihat di gambar berikut.
