@@ -2,7 +2,7 @@
 
 Gambar berikut menunjukkan secara umum tampilan modul web, yang dapat diakses pada http://localhost/OpenSID/index.php/first.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/17466325/f2903d9c-5d3f-11e6-840b-1f66d4e194de.jpg" width="80%">
 
 Petunjuk mengelola masing-masing unsur tampilan web itu dijelaskan berikut ini.
 
@@ -38,7 +38,7 @@ Pengelolaan _widget_ dijelaskan di [Panduan Pengelolaan Widget](Pengelolaan-Widg
 
 _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194839/06652780-711b-11e6-8b6a-b002e7e9e45a.jpg", width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/18194839/06652780-711b-11e6-8b6a-b002e7e9e45a.jpg" width="80%">
 
 Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
 
