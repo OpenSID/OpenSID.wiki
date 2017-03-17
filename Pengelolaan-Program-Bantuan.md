@@ -12,6 +12,10 @@ Program bantuan yang dikelola desa, seperti bantuan pada kelompok masyarakat ter
 
     Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
+Contoh nomor peserta program bantuan.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/23574647/732cf56e-00e5-11e7-8f2d-b94d5c635272.jpg", width="80%">
+
 ## Mengubah Program Bantuan
 
     Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?

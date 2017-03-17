@@ -34,6 +34,22 @@ Setelah login ke akun anda di http://github.com, anda dapat membuat issue baru u
 
 <img src="https://cloud.githubusercontent.com/assets/249563/22947332/7dfb83d6-f35f-11e6-8e14-e2ee72a2c493.jpg", width="80%">
 
+### Memberi Prioritas Pada Issue
+
+Pegiat OpenSID memroses daftar _issue_ sesuai minat, kemampuan dan waktu masing-masing pegiat. Issue yang telah dipilih oleh pegiat untuk dikerjakan dimasukkan ke daftar prioritas di https://github.com/eddieridwan/OpenSID/projects/1. Setiap saat, di laman proyek ini, anda dapat melihat issue yang direncanakan akan dikerjakan, yang sedang dikerjakan, dan yang sudah dikerjakan.
+
+[tampilan layar project rilis]
+
+Untuk membuat suatu issue lebih tinggi kemungkinannya dipilih, lakukan hal-hal berikut:
+
+1. Tulis issuenya sejelas mungkin. Edit issuenya supaya berisi hanya satu fitur. Issue yang berisi berbagai permintaan akan dianggap terlalu rumit dan cenderung dihindari oleh pegiat.
+1. Jelaskan secara detail aturan-aturan yang berlaku untuk fitur yang diinginkan. Ingat programmer yang mengerjakan issue umumnya bukan perangkat desa sehingga anda perlu menjelaskan segala rinci -- jangan berasumsi programmer 'harusnya sudah mengerti'.
+1. Lampirkan gambar konsep apa yang diinginkan (misalnya tata letak laporan). Lebih banyak detail maka akan lebih mudah untuk pegiat menerapkan usulan anda.
+1. Ceritakan mengapa issue itu penting bagi desa anda dan desa lainnya. Pegiat biasanya memilih issue yang akan bermanfaat bagi banyak desa.
+1. Di laman issue, klik jempol untuk menunjukkan anda menganggap issue itu penting. Issue dengan banyak jempol akan dilihat oleh pegiat sebagai issue yang mendapat banyak perhatian dari pengguna.
+
+[tampilan layar tombol jempol]
+
 ### Daftar Bacaan
 
 * tautan ke berbagai buku dan tulisan terkait

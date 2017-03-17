@@ -29,6 +29,8 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 Perangkat lunak yang diperlukan:
 * PHP 5.x, minimal 5.3
 
+    > PERHATIAN: Saat ini, OpenSID tidak support PHP v7
+
 Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Apache
 * Mysql 5.x
@@ -68,6 +70,12 @@ Di folder _desa/config_, anda akan temukan file _database.php_. Ubah file ini de
 Di folder _htdocs_ ada file <em>contoh_data_awal_[yyyymmdd].sql</em>. File ini berisi data contoh untuk aplikasi SID. Import data awal ini ke dalam database anda mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda. 
 
 Ikuti [Panduan Import Data Awal](Import-Data-Awal) untuk melakukan _Import data_ awal ke dalam database SID. 
+
+Setelah contoh data awal selesai diimport, anda dapat mengakses modul Admin di http://localhost/index.php/siteman dengan menggunakan:
+```
+    Username: admin
+    Password: sid304
+```
 
 ### 7. Dapatkan Google API Key dan masukkan ke SID
 

@@ -59,17 +59,29 @@ Untuk mengubah isi suatu widget, klik tombol seperti terlihat di gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18904523/fd51be12-8590-11e6-8606-37f23bcf8298.jpg", width="80%">
 
-### Widget Dinamis
+### Mengubah Widget Dinamis
 
 Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18909959/69d0a44c-85a8-11e6-91ef-4dd79349adfa.jpg", width="80%">
 
-### Widget Statis
+### Mengubah Widget Statis
 
 Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yang bersangkutan. Widgetnya disimpan di folder _desa/widget_. Apabila nama file scriptnya berubah, perubahan itu perlu dilakukan juga di form berikut. Klik _Simpan_ untuk menyimpan perubahan tersebut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18909960/69d18d8a-85a8-11e6-8a8c-3d2d4a3b9367.jpg", width="80%">
+
+### Mengubah Widget Sistem
+
+Widget sistem tidak untuk diubah (tidak ada menu ubah untuk widget sistem di Admin Web > Widget).
+
+Perhatikan bahwa semua widget sistem jenis statis, yaitu ada script php-nya. Apabila anda ingin menyesuaikan widget yang disediakan sistem, misalnya widget _Komentar_, caranya dengan membuat salinannya:
+
+1. Copy _views/widgets/komentar.php_ ke _desa/widgets/komentar.php_
+1. Ubah file _desa/widgets/komentar.php_ sesuai kebutuhan
+1. Buat widget statis baru, mengikuti panduan di atas, dengan memasukkan nama file widget 'komentar.php'
+1. Non-aktifkan widget sistem _Komentar_
+1. Aktifkan widget baru anda dan sesuaikan urutannya menurut kebutuhan
 
 ## Menghapus Widget
 
