@@ -1,4 +1,4 @@
-##Backup
+## Backup
 
 Proses _backup_ adalah proses membuat salinan data untuk menjaga kejadian kerusakan pada data SID. Kantor desa perlu menugaskan seorang staf untuk melakukan _backup_ secara rutin. Dianjurkan _backup_ dilakukan sedikitnya setiap minggu. File hasil _backup_ sebaiknya disimpan terpisah dari server SID, seperti di server cadangan. Ini untuk menjaga terjadinya kerusakan _hard drive_ di server SID.
 
@@ -13,7 +13,7 @@ Untuk melakukan _Backup_ masuk ke laman tersebut dengan menekan _Database_ > _Ba
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/18682889/9188fd9e-7fa0-11e6-81ec-28bd22149109.png" width="80%">
 
-##Restore
+## Restore
 
 Lakukan _restore_ database SID apabila terjadi kerusakan pada database SID yang ada, sehingga perlu dikembalikan ke status pada saat dilakukan _backup_ terakhir.
 
