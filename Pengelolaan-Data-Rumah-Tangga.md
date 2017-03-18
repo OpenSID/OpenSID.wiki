@@ -15,7 +15,6 @@ Ada yang bisa berikan contoh praktis penggunaan data rumah tangga? Apakah hanya 
 
 ## Mengubah nomor rumah tangga
 
-    Untuk masuk ke halaman Rumah tangga?
 Untuk masuk ke halaman Rumah tangga pilih menu penduduk=>Rumah tangga
 setelah terklik maka akan muncul halaman Rumah tangga seperti pada gambar berikut
 
