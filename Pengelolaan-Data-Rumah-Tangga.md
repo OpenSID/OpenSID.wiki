@@ -1,4 +1,4 @@
-    Siapa bisa bantu menulis panduan ini?
+
 
 Rumah Tangga bisa disebut suatu rumah utuh/besar, didalamnya bisa terdapat 2 bahkan lebih kepala keluarga
 jadi Rumah Tangga adalah yang memasak/dapur sendiri, didalamnya bisa terdapat 2 atau lebih kepala keluarga (kartu keluarga) 
@@ -11,7 +11,6 @@ jadi SID bisa menghimpun kedua data tersebut
 
 Ada yang bisa berikan contoh praktis penggunaan data rumah tangga? Apakah hanya laporan cetak dan excel yang ada di laman Rumah Tangga? 
 
-..ayo, siapa yang dapat membuat panduan untuk pengelolaan rumah tangga?
 
 ## Mengubah nomor rumah tangga
 
