@@ -45,7 +45,7 @@ Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridw
 
 Tentunya anda juga bisa saja men-download commit mana saja yang diinginkan dari https://github.com/eddieridwan/opensid.
 
-Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID] (Unduh-script-OpenSID).
+Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID](Unduh-script-OpenSID).
 
 
 ### 3. Buat folder desa
