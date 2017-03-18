@@ -18,7 +18,7 @@ Ada yang bisa berikan contoh praktis penggunaan data rumah tangga? Apakah hanya 
 Untuk masuk ke halaman Rumah tangga pilih menu penduduk=>Rumah tangga
 setelah terklik maka akan muncul halaman Rumah tangga seperti pada gambar berikut
 
-
+![1](https://cloud.githubusercontent.com/assets/22760871/24071086/562f333e-0c05-11e7-9bb3-ce6901138ef6.png)
 
 
 
@@ -30,7 +30,7 @@ setelah terklik maka akan muncul halaman Rumah tangga seperti pada gambar beriku
 
 Untuk menambahkan Kepala rumah tangga pilih “Tambah Rumah tangga” =>Pilih nama yang telah terimput ketikkan nama/NIK Kepala Rumah tangga pada command button yang disediakan sesuai arah panah merah pada gambar berikut, setelah itu lanjut memilih “simpan”.
 
-
+![2](https://cloud.githubusercontent.com/assets/22760871/24071087/563faee4-0c05-11e7-8479-3509d9574a86.png)
 
 
 
@@ -40,8 +40,7 @@ Untuk menambahkan Kepala rumah tangga pilih “Tambah Rumah tangga” =>Pilih na
 
 
 Untuk menambahkan Anggota Rumah tangga klik tanda + pada kolom aksi sesuai gambar dibawah =>pilih nama anggota rumah tangga yang telah terinput pada arah panah tersebut kemidian klik “simpan”
-
-
+![3](https://cloud.githubusercontent.com/assets/22760871/24071088/564472b2-0c05-11e7-9ec5-c345c0b62df0.png)
 
 
 
@@ -53,7 +52,7 @@ Untuk menambahkan Anggota Rumah tangga klik tanda + pada kolom aksi sesuai gamba
 
 Untuk mengubah Nomor Rumah Tangga Klik “edit data”  kemudian akan muncul Nomor rumah tangga dari situ kita bisa mengedit sesuai nomor Rumah tangga yang benar, setelah itu klik “simpan”
 
-
+![4](https://cloud.githubusercontent.com/assets/22760871/24071089/564dd0dc-0c05-11e7-81da-4964bde43b1c.png)
 
 
 
