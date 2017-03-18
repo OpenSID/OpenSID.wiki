@@ -15,4 +15,51 @@ Ada yang bisa berikan contoh praktis penggunaan data rumah tangga? Apakah hanya 
 
 ## Mengubah nomor rumah tangga
 
-    Siapa yang bisa membantu menulis panduan ini?
+    Untuk masuk ke halaman Rumah tangga?
+Untuk masuk ke halaman Rumah tangga pilih menu penduduk=>Rumah tangga
+setelah terklik maka akan muncul halaman Rumah tangga seperti pada gambar berikut
+
+
+
+
+
+
+
+
+
+
+
+Untuk menambahkan Kepala rumah tangga pilih “Tambah Rumah tangga” =>Pilih nama yang telah terimput ketikkan nama/NIK Kepala Rumah tangga pada command button yang disediakan sesuai arah panah merah pada gambar berikut, setelah itu lanjut memilih “simpan”.
+
+
+
+
+
+
+
+
+
+
+Untuk menambahkan Anggota Rumah tangga klik tanda + pada kolom aksi sesuai gambar dibawah =>pilih nama anggota rumah tangga yang telah terinput pada arah panah tersebut kemidian klik “simpan”
+
+
+
+
+
+
+
+
+
+
+
+Untuk mengubah Nomor Rumah Tangga Klik “edit data”  kemudian akan muncul Nomor rumah tangga dari situ kita bisa mengedit sesuai nomor Rumah tangga yang benar, setelah itu klik “simpan”
+
+
+
+
+
+
+
+
+
+
