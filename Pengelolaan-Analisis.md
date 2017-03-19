@@ -1,4 +1,4 @@
-## Apa dan Mengapa Analisis
+![](http://imgur.com/fqIdiez)## Apa dan Mengapa Analisis
 
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
