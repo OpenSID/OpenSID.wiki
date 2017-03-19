@@ -50,7 +50,9 @@ Langkah untuk memasukkan gambar dalam halaman panduan:
 
 ## Pedoman Penulisan
 
-Ikuti cara penulisan sebagai berikut:
+Cara yang sistematik untuk membuat panduan untuk suatu modul dilakukan dengan pertama-tama menuliskan judul bagian untuk setiap fungsi yang disediakan oleh modul tersebut, misalnya menambah, mengubah, menghapus, mengimpor dstnya. Dengan cara ini, kita akan ketahui mana yang sudah dijelaskan dan mana yang masih kurang.
+
+Ikuti cara penulisan teks panduan sebagai berikut:
 
 1. Gunakan bahasa yang sederhana dan jelas.
 1. Gunakan kalimat singkat dan terfokus.
