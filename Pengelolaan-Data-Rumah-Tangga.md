@@ -41,15 +41,27 @@ Untuk mengubah Nomor Rumah Tangga Klik “edit data”  kemudian akan muncul Nom
 
 ## Mencetak Rumah Tangga
 
+    Siapa yang dapat membantu menulis petunjuk ini?
+
 ## Ekspor Rumah Tangga ke Excel
+
+    Siapa yang dapat membantu menulis petunjuk ini?
 
 ## Menghapus Rumah Tangga
 
+    Siapa yang dapat membantu menulis petunjuk ini?
+
 ## Daftar Anggota Rumah Tangga
+
+    Siapa yang dapat membantu menulis petunjuk ini?
 
 ## Menghapus Anggota Rumah Tangga
 
+    Siapa yang dapat membantu menulis petunjuk ini?
+
 ## Mengubah Hubungan Anggota Dalam Rumah Tangga
+
+    Siapa yang dapat membantu menulis petunjuk ini?
 
 
 
