@@ -16,7 +16,9 @@ Nilai pet indikator atas kesepakatan masyarakat
 
 ## Modul Analisis
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+    Analisis  adalah  module  yang  akan  membawa  aplikasi  SID  ke  wujud  visinya  sebagai  alat  pendukung pengelolaan data dan informasi sumber daya komunitas. Berdasarkan data dasar kependudukan yang menjadi  data dasar, komunitas desa pengguna SID akan bisa mendapatkan manfaat hasil olah data sumber daya, baik  sumber daya manusia maupun sumber daya lainnya, yang bersifat  tangible dan  intangible.  Fungsi  module “Analisis”  yang  pada  tahap  ini  disediakan  untuk  mewadahi  kebutuhan  tujuan  Analisis  Kemiskinan Partisipatif  (AKP),  ke  depan  bisa  dimanfaatkan  untuk  memenuhi  kebutuhan  analisis  beragam  sektor/isu.  Model pendataan AKP yang sederhana itu menyimpan potensi fungsi yang sangat luas dan terbuka. Dengan  berlandaskan pada data dasar kependudukan, AKP bisa menjadi model atau contoh pemanfaatan olah data  dengan  SID  untuk  isu  yang  beragam  pada  sektor  apapun.  Hal  ini  menjadikan  aspek  kebermanfaatan  SID  untuk lingkaran komunitas yang lebih luas bisa semakin dekat. 
+   
+    Fungsi analisis pada aplikasi SID diluncurkan dengan merujuk pada fungsi olah data untuk Analisis  Kemiskinan  Partisipatif  (AKP)  yang  bisa diterapkan  di  Masing-masing desa.  Fungsi  analisis  dalam  module  ini  menggunakan  satu  fungsi  rumus  saja  karena  penggunaannya  memang  difokuskan  untuk  AKP  tersebut. . <<dikutip dari panduan analisis SID 3.04>>>
 
 ## Menambah Analisis Baru
 
