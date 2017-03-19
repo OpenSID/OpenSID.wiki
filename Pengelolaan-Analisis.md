@@ -21,8 +21,9 @@ Nilai pet indikator atas kesepakatan masyarakat
     Fungsi analisis pada aplikasi SID diluncurkan dengan merujuk pada fungsi olah data untuk Analisis  Kemiskinan  Partisipatif  (AKP)  yang  bisa diterapkan  di  Masing-masing desa.  Fungsi  analisis  dalam  module  ini  menggunakan  satu  fungsi  rumus  saja  karena  penggunaannya  memang  difokuskan  untuk  AKP  tersebut. . <<dikutip dari panduan analisis SID 3.04>>>
 
 ## Menambah Analisis Baru
+ Untuk Menambahkan Analisis Baru Klik >Menu Analisis>>>Tambah Analisis Baru
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+    
 
 > Penjelasan form isian Master Analisis
 
