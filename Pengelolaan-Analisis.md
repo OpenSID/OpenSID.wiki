@@ -1,3 +1,5 @@
+## Apa dan Mengapa Analisis
+
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 _Dari Kanak Sasak, Syafri_
@@ -12,3 +14,60 @@ seperti mengisi data analisis di prodeskel, bedanya nilai ditentukan sendiri
 
 Nilai pet indikator atas kesepakatan masyarakat
 
+## Modul Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+## Menambah Analisis Baru
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+> Penjelasan form isian Master Analisis
+
+## Ubah Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+## Hapus Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+## Rincian Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Kategori Pertanyaan
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Tipe Pertanyaan
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Klasifikasi Hasil Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Periode Sensus
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Input Data Sensus
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Laporan Hasil
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+### Statistik Jawaban
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+## Import Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
+
+## Export Data Analisis
+
+    Siapa yang dapat membantu menulis petunjuk ini?
