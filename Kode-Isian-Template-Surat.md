@@ -40,8 +40,14 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | Kode isian | Keterangan |
 |------------|------------|
 | [agama] | Agama penduduk |
+| [akta lahir] | Nomor Akta Kelahiran penduduk |
+| [akta_perceraian | Nomor Akta Perceraian penduduk |
+| [akta_perkawinan | Nomor Akta Perkawinan/Buku Nikah penduduk |
 | [alamat] | Alamat penduduk termasuk jalan/perumahan, RW, RT dan dusunnya |
+| [alamat_sebelumnya] | Alamat penduduk sebelumnya |
 | [ayah_nik] | NIK ayah penduduk |
+| [cacat] | Kelainan fisik/mental penduduk |
+| [dokumen_pasport] | Nomor Paspor penduduk |
 | [dusun] | Nama dusun tempat tinggal penduduk |
 | [gol_darah] | Golongan darah penduduk |
 | [hubungan] | Status hubungan penduduk dalam keluarga |
@@ -58,9 +64,12 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [rw] | Nomor RW tempat tinggal penduduk |
 | [sex] | Jenis kelamin penduduk |
 | [status] | Status kawin penduduk |
-| [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
-| [tempatlahir] | Tempat lahir penduduk |
 | [tanggallahir] | Tanggal lahir penduduk |
+| [tanggalperceraian | Tanggal pelaksanaan perceraian penduduk |
+| [tanggalperkawinan] | Tanggal pelaksanaan perkawinan penduduk |
+| [tanggal_akhir_paspor | Tanggal berakhir paspor penduduk |
+| [tempatlahir] | Tempat lahir penduduk |
+| [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
 | [usia] | Usia penduduk sekarang |
 | [warga_negara] | Kewarganegaraan penduduk |
 
