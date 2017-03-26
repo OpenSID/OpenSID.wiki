@@ -42,7 +42,7 @@ Setelah selasai melakukan penyuntingan, simpan hasil perubahan dengan menekan to
 Langkah untuk memasukkan gambar dalam halaman panduan:
 
 1. Siapkan gambar dalam format .jpg, .jpeg atau .png
-1. Pergi ke daftar issues OpenSID di https://github.com/eddieridwan/OpenSID/issues. Cari issue yang dibuat sengaja untuk upload gambar. Misalnya, issue https://github.com/eddieridwan/OpenSID/issues/162. Di ujung issue itu, upload gambar yang ingin dimasukkan ke halaman panduan, seperti terlihat di gambar berikut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/20546225/c82ebd70-b178-11e6-8715-e78d8f37b33e.jpg" width="80%">
+1. Pergi ke daftar issues OpenSID di https://github.com/eddieridwan/OpenSID/issues. Cari issue yang dibuat sengaja untuk upload gambar. Misalnya, issue https://github.com/eddieridwan/OpenSID/issues/162. Di issue itu, edit salah satu comment dan upload gambar yang ingin dimasukkan ke halaman panduan, seperti terlihat di gambar berikut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/20546225/c82ebd70-b178-11e6-8715-e78d8f37b33e.jpg" width="80%">
 1. Salin (_copy/paste_) tautan gambar ke halaman di mana gambar itu akan dipergunakan.
 1. Untuk menyesuaikan ukuran tampilan gambar, gunakan script HTML seperti contoh berikut. Ini akan menampilkan gambar selebar 80% dari lebar tempat layar yang disediakan. <br><br><img src="https://cloud.githubusercontent.com/assets/249563/20546220/c82b78a4-b178-11e6-9aeb-59591161f79c.jpg" width="80%">
 
