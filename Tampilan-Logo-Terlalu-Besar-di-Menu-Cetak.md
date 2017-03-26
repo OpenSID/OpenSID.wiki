@@ -1,0 +1,1 @@
+Logo yang tampil dalam menu cetak, akan ditentukan dari ukuran (size dalam pixel). semakin besar ukuran logo yang di upload dalam menu identitas maka semakin besar pula logo yang akan tampil di menu cetak. berikut contoh tampilan ketika ukuran (pixel) terlalu besar, 
