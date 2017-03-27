@@ -41,9 +41,10 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 |------------|------------|
 | [agama] | Agama penduduk |
 | [akta lahir] | Nomor Akta Kelahiran penduduk |
-| [akta_perceraian | Nomor Akta Perceraian penduduk |
-| [akta_perkawinan | Nomor Akta Perkawinan/Buku Nikah penduduk |
-| [alamat] | Alamat penduduk termasuk jalan/perumahan, RW, RT dan dusunnya |
+| [akta_perceraian] | Nomor Akta Perceraian penduduk |
+| [akta_perkawinan] | Nomor Akta Perkawinan/Buku Nikah penduduk |
+| [alamat] | Alamat-wilayah penduduk termasuk jalan/perumahan, RW, RT dan dusunnya |
+| [alamat_jalan] | Alamat jalan/perumahan penduduk |
 | [alamat_sebelumnya] | Alamat penduduk sebelumnya |
 | [ayah_nik] | NIK ayah penduduk |
 | [cacat] | Kelainan fisik/mental penduduk |
