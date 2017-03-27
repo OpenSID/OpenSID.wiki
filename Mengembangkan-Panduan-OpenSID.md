@@ -9,7 +9,9 @@ Adanya Panduan OpenSID yang lengkap, akurat dan jelas akan sangat membantu penye
 1. Memudahkan pengguna pemula untuk memakai OpenSID.
 1. Mengurangi perlunya pengguna bertanya cara memakai OpenSID.
 1. Memudahkan pendamping SID untuk menjelaskan penggunaan OpenSID pada desa dampingannya.
-1. Memudahkan lembaga pelatihan SID untuk menjelaskan penggunaan OpenSID pada peserta pelatihan yang mereka selenggarakan.
+1. Memudahkan lembaga pelatihan SID untuk menjelaskan penggunaan OpenSID kepada peserta pelatihan yang mereka selenggarakan.
+1. Membantu pihak-pihak yang sedang melakukan evaluasi SID untuk mengetahui fitur apa saja yang tersedia pada OpenSID.
+1. Memudahkan programmer OpenSID untuk mengetahui ruang lingkup modul-modul OpenSID tanpa harus coba-coba atau tebak-tebak.
 
 Tidak kalah pentingnya, Panduan OpenSID yang jelas akan menggalang pengertian yang konsisten di antara sesama pengguna dan pegiat OpenSID mengenai tujuan, konsep dan cara memakai OpenSID.
 
