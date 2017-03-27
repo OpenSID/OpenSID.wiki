@@ -66,9 +66,9 @@ Data untuk kode isian berikut diambil dari data penduduk yang meminta surat.
 | [sex] | Jenis kelamin penduduk |
 | [status] | Status kawin penduduk |
 | [tanggallahir] | Tanggal lahir penduduk |
-| [tanggalperceraian | Tanggal pelaksanaan perceraian penduduk |
+| [tanggalperceraian] | Tanggal pelaksanaan perceraian penduduk |
 | [tanggalperkawinan] | Tanggal pelaksanaan perkawinan penduduk |
-| [tanggal_akhir_paspor | Tanggal berakhir paspor penduduk |
+| [tanggal_akhir_paspor] | Tanggal berakhir paspor penduduk |
 | [tempatlahir] | Tempat lahir penduduk |
 | [tempat_tgl_lahir] | Tempat dan tanggal lahir penduduk |
 | [usia] | Usia penduduk sekarang |
