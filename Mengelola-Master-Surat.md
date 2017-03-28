@@ -2,23 +2,28 @@
 
 Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Pergi ke laman _Master Surat_, dengan men-klik _Cetak Surat > Master Surat_.
 
+Surat berlatar-belakang kuning adalah jenis surat _sistem_ yang disediakan oleh rilis OpenSID. Surat jenis sistem tidak bisa dihapus. Jenis surat yang dibuat pengguna tampil dengan latar belakang putih.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/24392055/3cc66db6-13cd-11e7-8ca5-a032937719f4.jpg" title="master-surat" width="80%">
+
 ## Menandai Surat Favorit
 
-Supaya Manajemen Surat Lebih Efisien ada fasilitas didalam OpenSID yang digunakan untuk menandai beberapa daftar surat menjadi surat favorit berdasarkan intensitas penggunaan daftar surat tersebut.
+Supaya Manajemen Surat lebih efisien ada fasilitas di dalam OpenSID yang digunakan untuk menandai beberapa daftar surat menjadi surat favorit berdasarkan intensitas penggunaan daftar surat tersebut.
 
 <img src="http://imagizer.imageshack.us/a/img922/313/vwG4WI.png" width="80%">
 
-untuk menjadikan surat favorit pergi ke laman _Master Surat_. Kemudian akan muncul daftar pilihan surat yang dan pilih surat yang ingin dijadikan surat favorit kemudian Klik pada Icon Bintang.
+Untuk menjadikan surat favorit pergi ke laman _Master Surat_. Kemudian akan muncul daftar pilihan surat yang dan pilih surat yang ingin dijadikan surat favorit kemudian Klik pada icon Bintang.
+
 <img src="http://imagizer.imageshack.us/a/img923/9800/UwiuJl.png" width="80%">
 
-Kemudian akan muncul notifikasi "Ubah Surat Keterangan Pengantar dalam daftar surat Favorit?" kemudian pilih "ya"
+Kemudian akan muncul notifikasi "Ubah Surat Keterangan Pengantar dalam daftar surat Favorit?" kemudian pilih "ya".
 <img src="http://imagizer.imageshack.us/a/img921/6353/j1SMk1.png" width="80%">
 
-Untuk Hasil nya ada pada tab _Cetak Surat_.
+Untuk hasilnya ada pada tab _Cetak Surat_.
 <img src="http://imagizer.imageshack.us/a/img922/4575/GqKeYg.png" width="80%">
 
 ## Aktif/non-aktifkan Surat
-Untuk mengaktifkan/non-aktifkan Surat,  pergi ke halaman Cetak Surat,
+Untuk mengaktifkan/non-aktifkan Surat, pergi ke halaman _Cetak Surat > Master Surat_,
 
 Gambar 1.
 
