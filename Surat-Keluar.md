@@ -18,6 +18,12 @@ Salinan surat yang telah dicetak dapat diunduh dengan menekan tombol seperti ter
 
 Untuk meningkatkan ketertiban administrasi surat, desa sebaiknya mempergunakan fitur _Cetak ke PDF_ ini. Dengan memakai fitur ini, _Arsip Surat Keluar_ di SID bisa menggantikan arsip surat hardcopy desa.
 
+## Mengunduh Lampiran Surat
+
+Beberapa surat, seperti _Surat Keterangan Pindah Penduduk_, menghasilkan lampiran yang ditampilkan di daftar _Surat Keluar_. Untuk mengunduh lampiran yang dihasilkan, tekan tombol _Lampiran_ seperti terlihat pada gambar berikut.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/21637023/2bc1fad0-d2b9-11e6-9b39-fb9788c973e4.jpg" width="80%">
+
 ## Menghapus Surat Keluar
 
 Ada kalanya surat yang terrekam di tabel Surat Keluar perlu dihapus, karena mungkin dicetak sebagai contoh, percobaan atau keliru. Sebaiknya, surat dihapus hanya apabila betul-betul yakin bukan bagian dari arsip kantor desa.
