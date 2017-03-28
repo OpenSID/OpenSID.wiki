@@ -53,9 +53,11 @@ Untuk menambah anggota keluarga, klik tombol seperti terlihat di gambar berikut.
 
 Untuk mengganti alamat keluarga yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18089211/5baad8e2-6ef1-11e6-8880-45c689aac6f6.jpg" width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/24392637/c8e89ef2-13cf-11e7-8bf0-d2aca6cbe259.jpg" title="pindah-keluarga-di-desa" width="80%">
 
-Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat keluarga baru itu.
+Isi kolom isian Alamat, Dusun, RW dan RT. Klik tombol _Simpan_ untuk menyimpan alamat keluarga baru itu.
+
+    Jika hanya alamat jalan/perumahan yang diubah, pilihan Dusun/RW/RT jangan diisi.
 
 ### Mengubah Status Keikutsertaan Keluarga Dalam Program
 
