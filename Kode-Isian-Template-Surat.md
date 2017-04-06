@@ -24,14 +24,19 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 | Kode isian | Keterangan |
 |------------|------------|
 | [alamat_desa] | Alamat kantor desa beserta kode pos |
+| [email_desa] | Alamat email desa |
 | [kode_desa] | Kode desa |
 | [kode_pos] | Kode pos desa |
 | [nama_desa] | Nama desa |
 | [nama_kabupaten] | Nama kabupaten |
 | [nama_kecamatan] | Nama kecamatan |
 | [nama_kepala_camat] | Nama Kepala Kecamatan |
+| [nama_kepala_desa] | Nama Kepala Desa |
 | [nama_provinsi] | Nama provinsi |
 | [nip_kepala_camat] | NIP Kepala Kecamatan |
+| [nip_kepala_desa] | NIP Kepala Desa |
+| [telepon_desa] | Nomor telepon resmi kantor desa |
+| [website_desa] | URL website resmi desa |
 
 ### Data Penduduk
 
