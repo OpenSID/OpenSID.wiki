@@ -13,18 +13,18 @@ Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277729/c4b661e4-577c-11e6-9a01-8413657be4ea.png" width="80%">
 
-###Menambahkan Menu Baru
+### Menambahkan Menu Baru
 Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png" width="80%">
 
-###Menampilkan sub menu
+### Menampilkan sub menu
 
 Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20339158/aaf5b878-ac3f-11e6-99bf-a4a5ec08be43.jpg" width="80%">
 
-###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
+### Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat.
 - Untuk mengubah data, klik tanda pensil pada menu.
 - Untuk hapus data, klik tanda tong sampah pada menu.
@@ -33,7 +33,7 @@ Tampak seperti gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png" width="80%">
 
-###Mengubah urutan menu
+### Mengubah urutan menu
 
 Urutan menu menentukan urutan penampilan menu di modul web. Urutan ini dapat diubah.
 
@@ -49,7 +49,7 @@ Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 ###Mengelola Menu Peragaan Statistik
 Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Menu peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Menu-Peragaan-Statistik]].
 
-##Membuat Artikel Statis
+## Membuat Artikel Statis
 Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17278220/679546f2-578a-11e6-9d7f-e99d1934d210.png" width="80%">
