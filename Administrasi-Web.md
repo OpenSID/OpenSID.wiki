@@ -66,4 +66,4 @@ Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan di artikel yang b
 
 Jika anda tidak lakukan apa-apa-pun, lama-kelamaan situs anda juga akan di-crawl oleh FB dan gambarnya akan tampil.
 
-Anda bisa coba memaksa Facebook untuk 'crawl' situs anda, dengan mengunjungi https://developers.facebook.com/tools/debug/sharing/batch/ untuk info lebih lanjut dan memasukkan URL yang akan di-crawl di kotak di halaman itu. Silakan lihat keterangan lebih lanjut di situs Facebook itu.
+Anda bisa coba memaksa Facebook untuk 'crawl' situs anda, dengan mengunjungi https://developers.facebook.com/tools/debug/sharing/batch/ dan memasukkan URL artikel yang akan di-crawl di kotak di halaman itu. Silakan lihat keterangan lebih lanjut di situs Facebook itu.
