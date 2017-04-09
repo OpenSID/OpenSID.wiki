@@ -69,13 +69,13 @@ Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan pada hari 
 ### Catatan jumlah keluarga
 | Baris laporan | Keterangan |
 |------|-------|
-|Awal bulan | diambil dari jumlah penduduk dan keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan |
-|Keluarga baru | diambil dari entri log_keluarga yang direkam setiap kali menambah kepala keluarga baru (tombol _Tambah Data Baru_) atau membuat keluarga baru dari penduduk lepas (tombol _Tambah Data_) di laman Keluarga. <br><br>**Perhatian**. Keluarga yang diimpor tidak dihitung. Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
+|Awal bulan | Diambil dari jumlah penduduk dan keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan |
+|Keluarga baru | Dihitung dari entri log_keluarga yang direkam setiap kali menambah kepala keluarga baru (tombol _Tambah Data Baru_) atau membuat keluarga baru dari penduduk lepas (tombol _Tambah Data_) di laman Keluarga. <br><br>**Perhatian**. Keluarga yang diimpor tidak dihitung. Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
 |Kematian|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi mati. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
 |Pendatang|Tidak berlaku bagi keluarga|
 |Pindah|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi pindah. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
 |Hilang|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi hilang. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
-|Akhir bulan| diambil dari jumlah penduduk dan keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan|
+|Akhir bulan| Diambil dari jumlah penduduk dan keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan|
 ## Laporan Kelompok Rentan
 
     Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
