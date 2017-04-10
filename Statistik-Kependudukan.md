@@ -51,7 +51,7 @@ Silakan memilih data statistik yang ingin ditampilkan seperti tampak pada gambar
 Laporan ini menggunakan tiga tabel di database SID:
 
 1. _log_bulanan_, yang digunakan untuk menampilkan jumlah penduduk di baris _awal_bulan_ dan _akhir_bulan_. Data jumlah direkam setiap kali pengguna login ke modul _Admin_ atau menampilkan laporan perkembangan penduduk.
-1. _log_keluarga_, yang digunakan untuk menampilkan jumlah keluarga baru. Data ini direkam setiap kali keluarga baru dibuat melalui tombol _Tambah Data Baru_) atau tombol _Tambah Data_ di laman Keluarga.
+1. _log_keluarga_, yang digunakan untuk menampilkan jumlah keluarga baru. Data ini direkam setiap kali keluarga baru dibuat melalui tombol _Tambah Data Baru_ atau tombol _Tambah Data_ di laman Keluarga.
 1. _log_penduduk_, yang digunakan untuk menampilkan jumlah penduduk di baris _kelahiran_, _kematian_, _pendatang_, _pindah_ dan _hilang_. Data ini rekam setiap kali membuat penduduk baru atau status penduduk diubah.
 
 ### Rekaman jumlah awal bulan
@@ -65,6 +65,17 @@ Dalam hal ini, pada bulan berikutnya, September, jumlah _awal bulan_ untuk Agust
 Sayangnya ini adalah karena keterbatasan teknik yang diterapkan, yaitu pencatatan jumlah penduduk dilakukan pada waktu pengguna menampilkan laporan bulanan atau login ke modul _Admin_. Untuk mengubah ini, yaitu agar dihitung secara otomatis oleh sistem pada tanggal tertentu (misalnya akhir bulan), memerlukan perangkat teknis tambahan.
 
 Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan atau login ke modul _Admin_ pada hari terakhir setiap bulan.
+
+### Keterbatasan lainnya
+
+Saat ini ada beberapa perubahan data penduduk dan keluarga yang tidak terhitung di laporan perkembangan penduduk:
+
+1. Penduduk yang diimpor tidak dihitung. Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
+1. Keluarga yang boleh dihapus hanya yang tidak ada kepala keluarga, karena tidak akan tercatat di laporan bulanan.
+1. Kalau kepala keluarga pecah dari KK, apa yang dilaporkan di laporan bulanan keluarga? Yaitu dilaporkan di baris mana, sebagai apa?
+1. log_penduduk dari bulan2 sebelumnya tidak boleh dihapus, karena akan mengubah laporan bulan yang bersangkutan (yang mungkin sudah dicetak dan dirilis)
+1. Kalau penduduk hilang->hidup, mati->hidup, pindah->hidup dalam bulan sedang berjalan (misalnya karena keliru) tidak perlu penanganan khusus. Tapi bila berbeda bulan, perlu penanganan khusus supaya laporan perkembangan penduduk menunjukkan penambahan yang betul dari laporan bulan sebelumnya
+1. Jika penduduk dihapus, apa yang dilaporkan di laporan bulanan? Sebagai pindah? Atau lainnya?
 
 ### Catatan laporan jumlah penduduk
 | Baris laporan | Keterangan |
@@ -81,7 +92,7 @@ Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan atau login
 | Baris laporan | Keterangan |
 |------|-------|
 |Awal bulan | Diambil dari jumlah kepala keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan |
-|Keluarga baru | Dihitung dari entri log_keluarga yang direkam setiap kali menambah kepala keluarga baru (tombol _Tambah Data Baru_) atau membuat keluarga baru dari penduduk lepas (tombol _Tambah Data_) di laman Keluarga. <br><br>**Perhatian**. Keluarga yang diimpor tidak dihitung. Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
+|Keluarga baru | Dihitung dari entri log_keluarga yang direkam setiap kali menambah kepala keluarga baru (tombol _Tambah Data Baru_) atau membuat keluarga baru dari penduduk lepas (tombol _Tambah Data_) di laman Keluarga.|
 |Kematian|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi mati. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
 |Pendatang|Tidak berlaku bagi keluarga|
 |Pindah|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi pindah. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
