@@ -33,7 +33,7 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Panduan pindah dari OpenSID ke SID CRI](Panduan-Pindah-Dari-OpenSID-ke-SID-CRI)
 
 ### Lain-Lain
-* [Penggunaan untuk Kelurahan](Penggunaan-Untuk-Kelurahan]
+* [Penggunaan untuk Kelurahan](Penggunaan-Untuk-Kelurahan)
 
 ### Membantu Mengembangkan OpenSID
 OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu. Banyak cara anda dapat membantu, termasuk:
