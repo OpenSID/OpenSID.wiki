@@ -74,7 +74,7 @@ Saat ini ada beberapa perubahan data penduduk dan keluarga yang tidak terhitung 
 1. Keluarga yang boleh dihapus hanya yang tidak ada kepala keluarga, karena tidak akan tercatat di laporan bulanan.
 1. Kalau kepala keluarga pecah dari KK, apa yang dilaporkan di laporan bulanan keluarga? Yaitu dilaporkan di baris mana, sebagai apa?
 1. log_penduduk dari bulan2 sebelumnya tidak boleh dihapus, karena akan mengubah laporan bulan yang bersangkutan (yang mungkin sudah dicetak dan dirilis)
-1. Kalau penduduk hilang->hidup, mati->hidup, pindah->hidup dalam bulan sedang berjalan (misalnya karena keliru) tidak perlu penanganan khusus. Tapi bila berbeda bulan, perlu penanganan khusus supaya laporan perkembangan penduduk menunjukkan penambahan yang betul dari laporan bulan sebelumnya
+1. Kalau penduduk hilang->hidup (yaitu diubah statusnya menjadi _hilang_ di laman _Penduduk_, tapi kemudian diubah balik menjadi _hidup_ di laman _Log Penduduk_), mati->hidup, pindah->hidup dalam bulan sedang berjalan (misalnya karena keliru) tidak perlu penanganan khusus. Tapi bila berbeda bulan, perlu penanganan khusus supaya laporan perkembangan penduduk menunjukkan penambahan yang betul dari laporan bulan sebelumnya
 1. Jika penduduk dihapus, apa yang dilaporkan di laporan bulanan? Sebagai pindah? Atau lainnya?
 
 ### Catatan laporan jumlah penduduk
