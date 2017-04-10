@@ -48,28 +48,39 @@ Silakan memilih data statistik yang ingin ditampilkan seperti tampak pada gambar
 
 ## Laporan Kependudukan Bulanan
 
-Jumlah _Keluarga_ yang ditampilkan akan tergantung kapan fitur penampilan jumlah keluarga di-unduh (yaitu upgrade ke v1.1). Karena jumlah _Keluarga Baru_ dan _Keluarga Pindah_ tercatat pada saat keluarga ditambah atau dihapus, maka apabila penambahan/penghapusan keluarga telah dilakukan sebelum upgrade ke v1.1, perubahan keluarga tersebut tidak akan terhitung.
+Laporan ini menggunakan tiga tabel di database SID:
 
-Sedangkan jumlah _awal bulan_ dan _akhir bulan_ dicatat setiap kali menjalankan laporan bulanan berdasarkan data di tabel penduduk.
+1. _log_bulanan_, yang digunakan untuk menampilkan jumlah penduduk di baris _awal_bulan_ dan _akhir_bulan_. Data jumlah direkam setiap kali pengguna login ke modul _Admin_ atau menampilkan laporan perkembangan penduduk.
+1. _log_keluarga_, yang digunakan untuk menampilkan jumlah keluarga baru. Data ini direkam setiap kali keluarga baru dibuat melalui tombol _Tambah Data Baru_) atau tombol _Tambah Data_ di laman Keluarga.
+1. _log_penduduk_, yang digunakan untuk menampilkan jumlah penduduk di baris _kelahiran_, _kematian_, _pendatang_, _pindah_ dan _hilang_. Data ini rekam setiap kali membuat penduduk baru atau status penduduk diubah.
 
-Jadi untuk bulan pertama setelah upgrade ke OpenSID v1.1, hasilnya mungkin tidak menampilkan semua perubahan keluarga yang terjadi di bulan itu. Untuk bulan-bulan berikutnya, karena tambah/hapus keluarga tercatat, jumlah perubahan keluarga akan ikut tampil.
-
-**Perhatian.**
+### Rekaman jumlah awal bulan
 >>>
-Jumlah _awal bulan_ yang ditampilkan juga bisa tidak akurat, apabila _laporan bulanan_ tidak dilakukan pada akhir bulan yang lalu. Misalnya:
+Jumlah _awal bulan_ yang ditampilkan bisa tidak akurat, apabila _laporan bulanan_ atau login ke modul _Admin_ tidak dilakukan pada akhir bulan yang lalu. Misalnya:
 - pencetakan laporan bulanan dilakukan pada tanggal 25 Agustus
 - pada tgl 26 Agustus, ada penduduk yang pindah/mati/hilang
 >>>
 Dalam hal ini, pada bulan berikutnya, September, jumlah _awal bulan_ untuk Agustus akan selisih 1 (satu) dari yang sebenarnya, karena pencatatan jumlah penduduk untuk bulan itu tercatat pada tgl 25 Agustus.
 
-Sayangnya ini adalah karena keterbatasan teknik yang diterapkan, yaitu pencatatan jumlah penduduk dilakukan pada waktu pengguna menampilkan laporan bulanan. Untuk mengubah ini, agar dihitung secara otomatis oleh sistem pada tanggal tertentu (misalnya akhir bulan), memerlukan perangkat teknis tambahan.
+Sayangnya ini adalah karena keterbatasan teknik yang diterapkan, yaitu pencatatan jumlah penduduk dilakukan pada waktu pengguna menampilkan laporan bulanan atau login ke modul _Admin_. Untuk mengubah ini, yaitu agar dihitung secara otomatis oleh sistem pada tanggal tertentu (misalnya akhir bulan), memerlukan perangkat teknis tambahan.
 
-Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan pada hari terakhir setiap bulan.
+Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan atau login ke modul _Admin_ pada hari terakhir setiap bulan.
 
-### Catatan jumlah keluarga
+### Catatan laporan jumlah penduduk
 | Baris laporan | Keterangan |
 |------|-------|
-|Awal bulan | Diambil dari jumlah penduduk dan keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan |
+|Awal bulan | Diambil dari jumlah penduduk yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan |
+|Kelahiran | Dihitung dari entri tweb_penduduk yang tanggal lahirnya pada bulan/tahun laporan yang bersangkutan.
+|Kematian|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi mati.|
+|Pendatang|Dihitung dari log_penduduk yang direkam setiap kali penduduk baru ditambah, yang tanggal lahirnya pada waktu ditambah bukan pada bulan ditambah|
+|Pindah|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi pindah.|
+|Hilang|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi hilang. |
+|Akhir bulan| Diambil dari jumlah penduduk yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan|
+
+### Catatan laporan jumlah keluarga
+| Baris laporan | Keterangan |
+|------|-------|
+|Awal bulan | Diambil dari jumlah kepala keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan |
 |Keluarga baru | Dihitung dari entri log_keluarga yang direkam setiap kali menambah kepala keluarga baru (tombol _Tambah Data Baru_) atau membuat keluarga baru dari penduduk lepas (tombol _Tambah Data_) di laman Keluarga. <br><br>**Perhatian**. Keluarga yang diimpor tidak dihitung. Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
 |Kematian|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi mati. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
 |Pendatang|Tidak berlaku bagi keluarga|
