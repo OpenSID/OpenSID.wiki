@@ -32,6 +32,9 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
 * [Panduan pindah dari OpenSID ke SID CRI](Panduan-Pindah-Dari-OpenSID-ke-SID-CRI)
 
+### Lain-Lain
+* [Penggunaan untuk Kelurahan](Penggunaan-Untuk-Kelurahan]
+
 ### Membantu Mengembangkan OpenSID
 OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu. Banyak cara anda dapat membantu, termasuk:
 
@@ -39,7 +42,7 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 1. Terapkan OpenSID pada desa dampingan anda
 1. Beri tanggapan, masukan, usulan. Tambahkan tugas bagi pegiat OpenSID di https://github.com/eddieridwan/OpenSID/issues
 1. Ikut membantu menjawab pertanyaan di forum Facegroup https://www.facebook.com/groups/OpenSID/
-1. Bantu menulis panduan OpenSID. Lihat caranya di [Mengembangkan Panduan OpenSID](Mengembangkan Panduan OpenSID)
+1. Bantu menulis panduan OpenSID. Lihat caranya di [Mengembangkan Panduan OpenSID](Mengembangkan-Panduan-OpenSID)
 1. Beri kontribusi script, share hasil oprekan anda
 1. Ikut kembangkan aplikasi OpenSID yang sengaja dipasang di platform open source https://github.com/eddieridwan/OpenSID supaya bisa dikembangkan ramai-ramai.
 
