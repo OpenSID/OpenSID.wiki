@@ -72,7 +72,7 @@ Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan atau login
 Saat ini ada beberapa perubahan data penduduk dan keluarga yang tidak terhitung di laporan perkembangan penduduk:
 
 1. Penduduk yang diimpor melalui Excel atau BIP tidak dihitung (kecuali untuk rekaman jumlah penduduk). Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
-1. Keluarga yang boleh dihapus hanya yang tidak ada kepala keluarga, karena tidak akan tercatat di laporan bulanan.
+1. Keluarga yang boleh dihapus hanya yang tidak ada kepala keluarga, karena perubahan jumlah keluarga ini tidak akan tercatat di laporan bulanan.
 1. Kalau kepala keluarga pecah dari KK, apa yang dilaporkan di laporan bulanan keluarga? Yaitu dilaporkan di baris mana, sebagai apa?
 1. log_penduduk dari bulan2 sebelumnya tidak boleh dihapus, karena akan mengubah laporan bulan yang bersangkutan (yang mungkin sudah dicetak dan dirilis)
 1. Kalau penduduk hilang->hidup (yaitu diubah statusnya menjadi _hilang_ di laman _Penduduk_, tapi kemudian diubah balik menjadi _hidup_ di laman _Log Penduduk_), mati->hidup, pindah->hidup dalam bulan sedang berjalan (misalnya karena keliru) tidak perlu penanganan khusus. Tapi bila berbeda bulan, perlu penanganan khusus supaya laporan perkembangan penduduk menunjukkan penambahan yang betul dari laporan bulan sebelumnya
