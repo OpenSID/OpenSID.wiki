@@ -76,7 +76,7 @@ Saat ini ada beberapa perubahan data penduduk dan keluarga yang tidak terhitung 
 1. log_penduduk dari bulan2 sebelumnya tidak boleh dihapus, karena akan mengubah laporan bulan yang bersangkutan (yang mungkin sudah dicetak dan dirilis)
 1. Kalau penduduk hilang->hidup (yaitu diubah statusnya menjadi _hilang_ di laman _Penduduk_, tapi kemudian diubah balik menjadi _hidup_ di laman _Log Penduduk_), mati->hidup, pindah->hidup dalam bulan sedang berjalan (misalnya karena keliru) tidak perlu penanganan khusus. Tapi bila berbeda bulan, perlu penanganan khusus supaya laporan perkembangan penduduk menunjukkan penambahan yang betul dari laporan bulan sebelumnya
 1. Jika penduduk dihapus, apa yang dilaporkan di laporan bulanan? Sebagai pindah? Atau lainnya?
-1. Jika penduduk baru lahir direkam pada bulan SESUDAH bulan lahirnya (misalnya lahir bulan Agustus, direkam bulan September), maka penduduk itu akan tampil di baris _pendatang_ tidak di baris _kelahiran_.
+1. Jika penduduk baru lahir direkam pada bulan SESUDAH bulan lahirnya (misalnya lahir bulan Agustus, direkam bulan September), maka penduduk itu akan ditambahkan pada baris _pendatang_ di bulan September dan di baris _kelahiran_ pada bulan Agustus (tapi tidak akan mengubah jumlah penduduk/keluarga untuk bulan Agustus karena sudah direkam). 
 
 ### Catatan laporan jumlah penduduk
 | Baris laporan | Keterangan |
