@@ -48,11 +48,12 @@ Silakan memilih data statistik yang ingin ditampilkan seperti tampak pada gambar
 
 ## Laporan Kependudukan Bulanan
 
-Laporan ini menggunakan tiga tabel di database SID:
+Laporan ini menggunakan tabel berikut di database SID:
 
 1. _log_bulanan_, yang digunakan untuk menampilkan jumlah penduduk di baris _awal_bulan_ dan _akhir_bulan_. Data jumlah direkam setiap kali pengguna login ke modul _Admin_ atau menampilkan laporan perkembangan penduduk.
 1. _log_keluarga_, yang digunakan untuk menampilkan jumlah keluarga baru. Data ini direkam setiap kali keluarga baru dibuat melalui tombol _Tambah Data Baru_ atau tombol _Tambah Data_ di laman Keluarga.
-1. _log_penduduk_, yang digunakan untuk menampilkan jumlah penduduk di baris _kelahiran_, _kematian_, _pendatang_, _pindah_ dan _hilang_. Data ini rekam setiap kali membuat penduduk baru atau status penduduk diubah.
+1. _log_penduduk_, yang digunakan untuk menampilkan jumlah penduduk di baris _kematian_, _pendatang_, _pindah_ dan _hilang_. Data ini rekam setiap kali membuat penduduk baru atau status penduduk diubah.
+1. _tweb_penduduk_, yang digunakan untuk menampilkan jumlah penduduk di baris _kelahiran_.
 
 ### Rekaman jumlah awal/akhir bulan
 >>>
