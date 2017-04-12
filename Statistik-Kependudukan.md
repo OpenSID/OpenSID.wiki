@@ -73,7 +73,7 @@ Sementara itu, pengguna harus rajin untuk menjalankan laporan bulanan atau login
 Saat ini ada beberapa perubahan data penduduk dan keluarga yang tidak terhitung di laporan perkembangan penduduk:
 
 1. Penduduk yang diimpor melalui Excel atau BIP tidak dihitung (kecuali untuk rekaman jumlah penduduk). Impor penduduk seharusnya hanya dilakukan pada saat pertama kali menyiapkan data penduduk awal.
-1. Jika menghapus keluarga dengan men-seleksi beberapa baris keluarga dan kemudian menggunakan tombol _Hapus Data_ di laman Keluarga, maka perubahan jumlah keluarga ini tidak akan tercatat di laporan bulanan.
+1. Jika menghapus keluarga di halaman Keluarga (misalnya dengan men-seleksi beberapa baris keluarga dan kemudian menggunakan tombol _Hapus Data_), jumlah kepala keluarga di laporan akan berkurang di baris Penduduk Akhir. Tetapi perubahan ini tidak tercatat di baris lainnya di laporan bulanan (karena tidak ada informasi apakah hilang/pindah/mati).
 1. log_penduduk dari bulan2 sebelumnya tidak boleh dihapus, karena akan mengubah laporan bulan yang bersangkutan (yang mungkin sudah dicetak dan dirilis)
 1. Kalau penduduk hilang->hidup (yaitu diubah statusnya menjadi _hilang_ di laman _Penduduk_, tapi kemudian diubah balik menjadi _hidup_ di laman _Log Penduduk_), mati->hidup, pindah->hidup dalam bulan sedang berjalan (misalnya karena keliru) tidak perlu penanganan khusus. Tapi bila berbeda bulan, perlu penanganan khusus supaya laporan perkembangan penduduk menunjukkan penambahan yang betul dari laporan bulan sebelumnya
 1. Jika penduduk dihapus, apa yang dilaporkan di laporan bulanan? Sebagai pindah? Atau lainnya?
