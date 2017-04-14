@@ -39,7 +39,8 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu. Banyak cara anda dapat membantu, termasuk:
 
 1. Bantu sebarkan info keberadaan OpenSID -- share pada medsos anda
-1. Terapkan OpenSID pada desa dampingan anda
+1. Terapkan OpenSID pada desa dampingan anda. Undang desa lain untuk mengunjungi desa anda dan ikut belajar dari hasil OpenSID anda
+1. Buat tulisan yang menceritakan keberhasilan desa anda menerapkan dan memanfaatkan OpenSID dan sebarkan cerita itu
 1. Beri tanggapan, masukan, usulan. Tambahkan tugas bagi pegiat OpenSID di https://github.com/eddieridwan/OpenSID/issues
 1. Ikut membantu menjawab pertanyaan di forum Facegroup https://www.facebook.com/groups/OpenSID/
 1. Bantu menulis panduan OpenSID. Lihat caranya di [Mengembangkan Panduan OpenSID](Mengembangkan-Panduan-OpenSID)
