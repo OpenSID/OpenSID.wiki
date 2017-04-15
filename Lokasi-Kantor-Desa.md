@@ -11,3 +11,5 @@ Di laman _Identitas Desa_ klik tombol _Kantor Desa_ seperti terlihat di gambar d
 Tombol itu akan menampilkan peta berisi marker yang menunjukkan lokasi kantor desa. Geser marker ke lokasi kantor desa yang diinginkan, dan klik Simpan.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17438135/e3ec116e-5b53-11e6-90e2-8d79f8d1802e.jpg" width="80%">
+<img src="https://cloud.githubusercontent.com/assets/249563/25062968/10936134-221b-11e7-91fe-b1aff64abb11.png" width="80%">
+
