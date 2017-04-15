@@ -3,9 +3,9 @@
 <img src="https://cloud.githubusercontent.com/assets/249563/25061510/7893d43c-21fb-11e7-8b14-3e6c26ce50de.jpg" title="lampiran-kosong" width="80%">
 
 
-File lampiran (misalnya f-1.01.php) perlu tersimpan di folder yang sama dengan template .rtf untuk surat yang bersangkutan. Jika template .rtf-nya telah diubah sesuai kebutuhan desa, maka template tersebut akan tersimpan di folder _desa/surat/export_. Dalam hal ini file lampiran perlu ada di folder itu juga. 
+File lampiran (misalnya _f-1.01.php_) perlu tersimpan di folder yang sama dengan template .rtf untuk surat yang bersangkutan. Jika template .rtf-nya telah diubah sesuai kebutuhan desa, maka template tersebut akan tersimpan di folder _desa/surat/export_. Dalam hal ini file lampiran perlu ada di folder itu juga. 
 
-Apabila file lampiran (misalnya f-1.01.php) untuk suatu surat dirilis sesudah suratnya diubah, maka file lampiran tersebut belum tersalin ke folder _desa/surat/export_.
+Apabila file lampiran (misalnya _f-1.01.php_) untuk suatu surat dirilis sesudah suratnya diubah, maka file lampiran tersebut belum tersalin ke folder _desa/surat/export_.
 
 Untuk memindahkan file lampiran suatu surat ke folder _desa/surat/export_, lakukan:
 
