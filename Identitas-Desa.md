@@ -1,6 +1,6 @@
-#Home SID:
+# Home SID:
 
-##Identitas Desa
+## Identitas Desa
 
 
 Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik SID Home, kemudian langkah kedua adalah klik Identitas Desa;
@@ -40,7 +40,7 @@ Berikut contoh gambarnya:
 ![gambar3](https://cloud.githubusercontent.com/assets/20592788/18204140/afa19388-714d-11e6-8064-e49c7e9f06d9.png)
 
 
-##Pemerintah Desa
+## Pemerintah Desa
 
 Pengisian pemerintah desa harus di isi berdasakan nama lengkap dan jabatan dalam pemerintahan desa, dalam pengisiannya hal pertama yang harus disiapkan adalah, menyiapkan nama-nama pemerintah desa, baik itu meliputi kepala desa hingga staf desa itu sendiri berdasarkan jabatan masing.
 
@@ -68,7 +68,7 @@ Setelah dipilih, klik tombol _Simpan_ untuk menyimpan perubahan.
 
 [screen shot ganti logo]
 
-#Lokasi Kantor Desa
+# Lokasi Kantor Desa
 
 Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
 
