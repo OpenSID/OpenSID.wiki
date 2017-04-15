@@ -1,3 +1,17 @@
+### T: Lampiran surat (F-1.01 atau lainnya) kosong
+
+<img src="https://cloud.githubusercontent.com/assets/249563/25061510/7893d43c-21fb-11e7-8b14-3e6c26ce50de.jpg" title="lampiran-kosong" width="80%">
+
+
+File lampiran (misalnya f-1.01.php) perlu tersimpan di folder yang sama dengan template .rtf untuk surat yang bersangkutan. Jika template .rtf-nya telah diubah sesuai kebutuhan desa, maka template tersebut akan tersimpan di folder _desa/surat/export_. Dalam hal ini file lampiran perlu ada di folder itu juga. 
+
+Apabila file lampiran (misalnya f-1.01.php) untuk suatu surat dirilis sesudah suratnya diubah, maka file lampiran tersebut belum tersalin ke folder _desa/surat/export_.
+
+Untuk memindahkan file lampiran suatu surat ke folder _desa/surat/export_, lakukan:
+
+1. Di laman _Master Surat_, lakukan _Download_ untuk surat yang bersangkutan
+1. Kemudian langsung _Upload_ file template yang telah di-download tersebut (tanpa diubah). Sistem akan menyalin file lampiran yang diperlukan secara otomatis.
+ 
 ### T: Data ayah/ibu/suami/istri salah pada surat
 
 **J:**: Periksa pengisian Nomor Induk Kependudukan (NIK) untuk penduduk yang bersangkutan. SID membolehkan pengisian NIK dengan angka 0 (nol) apabila NIK seseorang tidak diketahui. Namun perlu diperhatikan, NIK 0 (yang jelas tidak unik) bisa menghasilkan data yang salah pada surat yang menampilkan data ayah/ibu/suami/istri. Untuk mencegah masalah ini, bisa menggunakan NIK-sementara berisi 16 angka (harus unik).
