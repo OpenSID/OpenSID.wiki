@@ -34,6 +34,14 @@ Seperti terlihat di gambar di atas, _widget_ adalah tampilan persegi empat di _s
 
 Pengelolaan _widget_ dijelaskan di [Panduan Pengelolaan Widget](Pengelolaan-Widget).
 
+## Komentar
+
+Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website desa dapat mengirimkan komentar mempergunakan form tersebut, seperti terlihat di gambar berikut.
+
+[screen shot form komentar artikel]
+
+Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan di artikel yang bersangkutan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
+
 ## Galeri
 
 _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
@@ -42,13 +50,13 @@ _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dala
 
 Pengelolaan _galeri_ dijelaskan di [Panduan Pengelolaan Galeri](Pengelolaan-Galeri).
 
-## Komentar
+## Slider Header
 
-Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website desa dapat mengirimkan komentar mempergunakan form tersebut, seperti terlihat di gambar berikut.
+Pada halaman muka Web (http://localhost/), slideshow sekumpulan gambar (_slider header_) dapat ditampilkan di atas artikel utama, seperti terlihat di gambar berikut.
 
-[screen shot form komentar artikel]
+<img width="80%" alt="slider-header" src="https://cloud.githubusercontent.com/assets/249563/25068658/5dadfe00-22ae-11e7-99c4-db56a495baef.png">
 
-Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan di artikel yang bersangkutan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
+Pengelolaan _slider header_ dijelaskan di [Panduan Slider Header](Slider-Header).
 
 ## Dokumen
 
