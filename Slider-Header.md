@@ -10,4 +10,6 @@ Untuk menambahkan suatu album ke _slider header_, pergi ke halaman _Admin Web > 
 
 Hanya satu album yang dapat ditampilkan. Setelah menambahkan suatu album ke _slider header_, album sebelumnya akan dikeluarkan secara otomatis.
 
+Apabila tidak ada album galeri yang ditambahkan, maka _slider header_ tidak akan ditampilkan.
+
 <img width="80%" alt="tampilkan-galeri-di-slider" src="https://cloud.githubusercontent.com/assets/249563/25068659/5db06c76-22ae-11e7-97a4-45e572709825.png">
