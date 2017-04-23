@@ -15,7 +15,10 @@ Data untuk kode isian berikut diambil dari konfigurasi aplikasi.
 
 | Kode isian | Keterangan |
 |------------|------------|
+| [sebutan_dusun |Kode isian ini akan diganti dengan sebutan dusun yang dimasukkan di berkas _desa/config/config.php_. Lihat keterangan [sebutan_desa] di bawah untuk penjelasan lebih lanjut |
 | [sebutan_desa] |Kode isian ini akan diganti dengan sebutan desa yang dimasukkan di berkas _desa/config/config.php_ (lihat [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)). Penulisan huruf besar/kecil di kode_isian akan menentukan penulisan huruf besar/kecil penggantian sebutan desa: <br>(1) Kedua huruf pertama besar, yaitu [SEbutan_desa] akan diganti dengan sebutan desa huruf besar semua, misalnya _KAMPUNG_ <br>(2) Huruf pertama saja yang besar, yaitu [Sebutan_desa] akan diganti dengan sebutan desa yang hanya huruf pertama besar, misalnya _Kampung_ <br>(3) Huruf pertama kecil, yaitu [sebutan_desa] akan diganti dengan sebutan desa yang huruf kecil semua, misalnya _kampung_ |
+| [sebutan_kecamatan] |Kode isian ini akan diganti dengan sebutan kecamatan yang dimasukkan di berkas _desa/config/config.php_. Lihat keterangan [sebutan_desa] di atas untuk penjelasan lebih lanjut |
+| [sebutan_kabupaten] |Kode isian ini akan diganti dengan sebutan kabupaten yang dimasukkan di berkas _desa/config/config.php_. Lihat keterangan [sebutan_desa] di atas untuk penjelasan lebih lanjut |
 
 ### Data Identitas Desa
 
