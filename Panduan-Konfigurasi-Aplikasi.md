@@ -53,7 +53,7 @@ Di folder root (biasanya _htdocs_) disediakan berkas _htaccess.txt_. Jika server
     Perhatian: pada hosting, ada kalanya .htaccess tidak berfungsi, tetapi file .htaccess 
     tetap disediakan oleh hosting secara default (walaupun mungkin tidak tampak di 
     File Manager CPanel). Dalam hal ini, anda akan mengalami error di mana
-    halaman yang anda tuju, misalnya http://mulyajaya.next/index.php/surat) tidak ditemukan, 
+    halaman yang anda tuju, misalnya http://mulyajaya.next/index.php/surat, tidak ditemukan, 
     sedangkan yang muncul di address bar browser anda adalah http://mulyajaya.next/surat
     (yaitu, tidak ada 'index.php'). Jika ini terjadi, anda perlu hapus file .htaccess tersebut.
     Biasanya pada File Manager CPanel, anda perlu mengaktifkan dulu setting untuk menampilkan 
