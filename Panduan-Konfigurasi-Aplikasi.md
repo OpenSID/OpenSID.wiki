@@ -57,7 +57,7 @@ Di folder root (biasanya _htdocs_) disediakan berkas _htaccess.txt_. Jika server
     sedangkan yang muncul di address bar browser anda adalah http://mulyajaya.next/surat
     (yaitu, tidak ada 'index.php'). Jika ini terjadi, anda perlu hapus file .htaccess tersebut.
     Biasanya pada File Manager CPanel, anda perlu mengaktifkan dulu setting untuk menampilkan 
-    'hidden' file (yang mulai dengan titik, seperti .htaccess), supaya anda bisa hapus.
+    'hidden' (yang mulai dengan titik, seperti .htaccess) file, supaya bisa hapus.
     
 
 <img src="https://cloud.githubusercontent.com/assets/249563/24393059/92578b12-13d1-11e7-95e0-e1cfa76641d7.jpg" title="htaccess" width="80%">
