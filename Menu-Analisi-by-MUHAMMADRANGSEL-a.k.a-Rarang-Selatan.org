@@ -15,12 +15,29 @@ Unit Analisis 	: Pilih Salah satu sesuai dengan kebutuhan pendataan
 Satus Analisis	: Pilih salah satunya Tidak Terkunci atau terkunci
 Bilangan Pembagi : diisi dengan angka contoh : 1
 
-## Ubah Analisis
+*** ## Ubah Analisis
 Klik ikon “Ubah” untuk mengubah nama analisis.
 [[http://www.opensid.info/analisis/analisis_4.jpg]]
 
 Muncul seperti ini
 [[http://www.opensid.info/analisis/analisis_5.jpg]]
+
+*** ## Hapus Analisis
+Klik ikon “Tempat Sampah” untuk menghapus nama analisis.
+[[http://www.opensid.info/analisis/analisis_6.jpg]]
+
+*** ## Rincian Analisis
+Klik ikon “Rincian” untuk melihat rincian analisis.
+[[http://www.opensid.info/analisis/analisis_7.jpg]]
+
+[[http://www.opensid.info/analisis/analisis_8.jpg]]
+
+*** ### Kategori Pertanyaan
+Klik ikon “Kategori Pertanyaan” untuk menambahkan kategori pertanyaan
+
+[[http://www.opensid.info/analisis/analisis_9.jpg]]
+
+[[http://www.opensid.info/analisis/analisis_10.jpg]]
 
 
 
