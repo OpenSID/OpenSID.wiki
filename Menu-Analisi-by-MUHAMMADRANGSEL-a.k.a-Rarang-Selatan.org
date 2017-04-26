@@ -10,4 +10,17 @@ Atau Import data PPLS2 berbentuk excel dengan menekan tombol Import Analisis
 > Penjelasan form isian Master Analisis
 [[http://www.opensid.info/analisis/analisis_3.jpg]]
 
+Nama Analisis	:  diisi dengan nama pendataan cth : Pendataan DDK 2017
+Unit Analisis 	: Pilih Salah satu sesuai dengan kebutuhan pendataan
+Satus Analisis	: Pilih salah satunya Tidak Terkunci atau terkunci
+Bilangan Pembagi : diisi dengan angka contoh : 1
+
+## Ubah Analisis
+Klik ikon “Ubah” untuk mengubah nama analisis.
+[[http://www.opensid.info/analisis/analisis_4.jpg]]
+
+Muncul seperti ini
+[[http://www.opensid.info/analisis/analisis_5.jpg]]
+
+
 
