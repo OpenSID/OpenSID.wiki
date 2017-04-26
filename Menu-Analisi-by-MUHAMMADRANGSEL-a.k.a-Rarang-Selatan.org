@@ -3,4 +3,6 @@
 *** Menambah Analisis Baru
 Untuk Menambahkan Analisis Baru Klik >Menu Analisis>>>Tambah Analisis Baru
 [[http://www.opensid.info/analisis/analisis_1.jpg]]
+Atau Import data PPLS2 berbentuk excel dengan menekan tombol Import Analisis
+
 
