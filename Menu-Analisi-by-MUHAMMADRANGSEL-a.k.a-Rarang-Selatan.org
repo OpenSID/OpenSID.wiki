@@ -44,6 +44,7 @@ Klik ikon “Tipe Pertanyaan” untuk menambahkan indikator pertanyaan
 
 Untuk menambahkan indikator pertanyaan klik icon “Tambah Indikator Baru”
 [[http://www.opensid.info/analisis/analisis_13.jpg]]
+
 Sedangkan untuk mengubah indikator pertanyaan Klik icon “ubah”
 [[http://www.opensid.info/analisis/analisis_14.jpg]]
 
@@ -54,6 +55,7 @@ Klik icon ”Klasifikasi Hasil Analisis”
 
 Untuk menambahkan kalsifikasi baru klik icon “Tambah Klasifikasi Baru”
 [[http://www.opensid.info/analisis/analisis_17.jpg]]
+
 Untuk menghapus Klasifikasi Klik Icon “Tempat Sampah”
 [[http://www.opensid.info/analisis/analisis_18.jpg]]
 
