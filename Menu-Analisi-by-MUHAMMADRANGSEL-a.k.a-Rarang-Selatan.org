@@ -29,15 +29,36 @@ Klik ikon “Tempat Sampah” untuk menghapus nama analisis.
 *** ## Rincian Analisis
 Klik ikon “Rincian” untuk melihat rincian analisis.
 [[http://www.opensid.info/analisis/analisis_7.jpg]]
-
 [[http://www.opensid.info/analisis/analisis_8.jpg]]
 
 *** ### Kategori Pertanyaan
 Klik ikon “Kategori Pertanyaan” untuk menambahkan kategori pertanyaan
-
 [[http://www.opensid.info/analisis/analisis_9.jpg]]
-
 [[http://www.opensid.info/analisis/analisis_10.jpg]]
 
 
+*** ### Tipe Pertanyaan
+Klik ikon “Tipe Pertanyaan” untuk menambahkan indikator pertanyaan
+[[http://www.opensid.info/analisis/analisis_11.jpg]]
+[[http://www.opensid.info/analisis/analisis_12.jpg]]
+
+Untuk menambahkan indikator pertanyaan klik icon “Tambah Indikator Baru”
+[[http://www.opensid.info/analisis/analisis_13.jpg]]
+Sedangkan untuk mengubah indikator pertanyaan Klik icon “ubah”
+[[http://www.opensid.info/analisis/analisis_14.jpg]]
+
+*** ### Klasifikasi Hasil Analisis
+Klik icon ”Klasifikasi Hasil Analisis”
+[[http://www.opensid.info/analisis/analisis_15.jpg]]
+[[http://www.opensid.info/analisis/analisis_16.jpg]]
+
+Untuk menambahkan kalsifikasi baru klik icon “Tambah Klasifikasi Baru”
+[[http://www.opensid.info/analisis/analisis_17.jpg]]
+Untuk menghapus Klasifikasi Klik Icon “Tempat Sampah”
+[[http://www.opensid.info/analisis/analisis_18.jpg]]
+
+*** ### Periode Sensus
+Klik icon “Periode Sensus”
+[[http://www.opensid.info/analisis/analisis_19.jpg]]
+[[http://www.opensid.info/analisis/analisis_20.jpg]]
 
