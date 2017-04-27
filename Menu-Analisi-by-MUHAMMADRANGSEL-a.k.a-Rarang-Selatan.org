@@ -64,3 +64,64 @@ Klik icon “Periode Sensus”
 [[http://www.opensid.info/analisis/analisis_19.jpg]]
 [[http://www.opensid.info/analisis/analisis_20.jpg]]
 
+Untuk menambahkan Periode Klik icon “Tambah Periode Baru”
+[[http://www.opensid.info/analisis/analisis_21.jpg]]
+[[http://www.opensid.info/analisis/analisis_22.jpg]]
+
+Untuk mengubah periode sensus klik icon “ubah”
+[[http://www.opensid.info/analisis/analisis_23.jpg]]
+[[http://www.opensid.info/analisis/analisis_24.jpg]]
+
+*** ### Input Data Sensus
+Untuk menghapus klik icon “tempat sampah” atau Icon “Hapus Data”
+[[http://www.opensid.info/analisis/analisis_25.jpg]]
+[[http://www.opensid.info/analisis/analisis_26.jpg]]
+[[http://www.opensid.info/analisis/analisis_27.jpg]]
+
+*** ### Input Data Sensus
+Klik icon “Infut Data Sensus”
+[[http://www.opensid.info/analisis/analisis_28.jpg]]
+[[http://www.opensid.info/analisis/analisis_29.jpg]]
+
+*** ### Input Data
+Untuk menginput data sesuai dengan pertanyaan yang sudah diisi dengan klik icon “input Data”
+[[http://www.opensid.info/analisis/analisis_30.jpg]]
+[[http://www.opensid.info/analisis/analisis_31.jpg]]
+Setelah selesai klik icon “simpan”
+
+*** ### Laporan Hasil
+Untuk melihat laporan hasil analisis klik icon “Laporan Hasil”
+[[http://www.opensid.info/analisis/analisis_32.jpg]]
+[[http://www.opensid.info/analisis/analisis_33.jpg]]
+
+Untuk meilhat hasil masing2 penduduk/Keluarga yang didata sesuai dengan jumlah pertanyaan dengan Klik Icon “Rincian”
+[[http://www.opensid.info/analisis/analisis_34.jpg]]
+[[http://www.opensid.info/analisis/analisis_35.jpg]]
+
+Untuk Mencetak Laporan Anasilis klik icon “cetak” dan “Excel”
+[[http://www.opensid.info/analisis/analisis_36.jpg]]
+[[http://www.opensid.info/analisis/analisis_37.jpg]]
+
+Untuk memfilter jawaban dan pertanyan dengan klik icon “Filter Indikator”
+[[http://www.opensid.info/analisis/analisis_38.jpg]]
+[[http://www.opensid.info/analisis/analisis_39.jpg]]
+
+*** ### Statistik Jawaban
+Untuk meilhat Statistik Jawaban klik icon “Statistik Jawaban” 
+[[http://www.opensid.info/analisis/analisis_40.jpg]]
+[[http://www.opensid.info/analisis/analisis_41.jpg]]
+
+*** ## Import Analisis
+Untuk menambahkan data sensus bisa melalui import >>> Klik icon Import 
+[[http://www.opensid.info/analisis/analisis_42.jpg]]
+
+Dengan menggunakan excel dan mengikuti aturan pengisian data yang ada
+[[http://www.opensid.info/analisis/analisis_43.jpg]]
+
+*** ## Export Data Analisis
+Klik Icon “Excel” untuk export data analis dan statistik Jawaban
+[[http://www.opensid.info/analisis/analisis_44.jpg]]
+[[http://www.opensid.info/analisis/analisis_45.jpg]]
+
+SEKIAN
+Hanya ini yang bisa saya berikan, mohon di koreksi dan tambahkan yang masih kurang
