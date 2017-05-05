@@ -47,11 +47,13 @@ Seperti tampak pada gambar berikut:
 
 Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
-## Membuat Artikel Dinamis
+## Artikel Dinamis
 
 Untuk pergi ke halaman Artikel Dinamis, di modul Administrasi, klik Admin Web > Artikel. Akan tampak halaman seperti gambar berikut.
 
 ![artikel dinamis](https://cloud.githubusercontent.com/assets/20592788/17303780/be719280-5854-11e6-8d32-43adde976a29.png)
+
+### Membuat Artikel Dinamis
 
 Selanjutnya, untuk membuat artikel dinamis harus membuat kategori artikel seperti sebelumnya. Kita ambil contoh membuat artikel untuk kategori Peraturan Nikah. klik Peraturan Nikah > Tambah Peraturan NIkah Baru. Akan tampak seperti gambar berikut.
 
@@ -61,3 +63,22 @@ Setelah Form artikel Peraturan Nikah terbuka. Isi Judul arikel, isi artikel dan 
 
 ![contoh artikel](https://cloud.githubusercontent.com/assets/20592788/17304279/748f4358-5857-11e6-8349-63fb8452faff.png)
 
+### Mengubah Artikel Dinamis
+
+    Apakah anda dapat melengkapi panduan ini?
+
+### Menghapus Artikel Dinamis
+
+    Apakah anda dapat melengkapi panduan ini?
+
+### Mengaktifkan/non-aktifkan Artikel Dinamis
+
+    Apakah anda dapat melengkapi panduan ini?
+
+### Buat Artikel Menjadi Headline
+
+    Apakah anda dapat melengkapi panduan ini?
+
+### Ganti Kategori Artikel
+
+    Apakah anda dapat melengkapi panduan ini?
