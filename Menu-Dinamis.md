@@ -1,4 +1,4 @@
-##Pengelolaan Menu Dinamis
+## Pengelolaan Menu Dinamis
 
 Seperti tampak di gambar berikut, _menu dinamis_ adalah menu yang ditampilkan di bagian menu utama penampilan laman web. Masing-masing menu bisa berisi _sub menu_. Menu dinamis biasanya dipergunakan untuk menampilkan artikel yang bersifat dinamis, yang isinya bersifat informasi sesaat, seperti artikel berita.
 
@@ -18,13 +18,13 @@ Untuk menambah menu baru, klik tombol _Tambah kategori baru_, lalu isi nama menu
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20341424/11b4352a-ac4b-11e6-87b0-028835eaac13.jpg" width="80%">
 
-###Menampilkan sub menu
+### Menampilkan sub menu
 
 Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20341423/11aef5ba-ac4b-11e6-8c93-c7abe713a179.jpg" width="80%">
 
-###Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
+### Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
 
 Seperti tampak pada gambar di bawah:
 - Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat.
@@ -34,7 +34,7 @@ Seperti tampak pada gambar di bawah:
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20341421/118053fe-ac4b-11e6-90d4-3f45add013d9.jpg" width="80%">
 
-###Mengubah urutan menu
+### Mengubah urutan menu
 
 Urutan menu menentukan urutan penampilan menu di modul web. Urutan ini dapat diubah.
 
@@ -47,7 +47,7 @@ Seperti tampak pada gambar berikut:
 
 Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
-##Membuat Artikel Dinamis
+## Membuat Artikel Dinamis
 
 Untuk pergi ke halaman Artikel Dinamis, di modul Administrasi, klik Admin Web > Artikel. Akan tampak halaman seperti gambar berikut.
 
