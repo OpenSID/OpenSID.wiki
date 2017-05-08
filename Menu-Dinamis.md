@@ -81,4 +81,8 @@ Setelah Form artikel Peraturan Nikah terbuka. Isi Judul arikel, isi artikel dan 
 
 ### Ganti Kategori Artikel
 
-    Apakah anda dapat melengkapi panduan ini?
+Setiap artikel dinamis mempunyai satu kategori. Kategori itu menentukan di menu mana artikel tersebut ditampilkan di modul Web. Kategori awal ditentukan pada saat artikel pertama kali dibuat.
+
+Untuk mengubah kategori suatu artikel, pada halaman _Admin Web > Artikel_ klik tombol seperti terlihat di gambar berikut. Pilih kategori baru untuk artikel tersebut dan klik _Simpan_. Selanjutnya, artikel tersebut akan tampil di menu kategori baru itu di modul Web.
+
+<img width="80%" alt="ubah-kategori-artikel" src="https://cloud.githubusercontent.com/assets/249563/25802600/4d73e7e0-3436-11e7-8c0b-870ee22d9b8e.png">
