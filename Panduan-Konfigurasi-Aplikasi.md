@@ -28,6 +28,7 @@ Setting konfigurasi aplikasi OpenSID perlu dimasukkan di berkas _desa/config/con
 |sebutan_camat|Masukkan setting ini untuk mengubah sebutan camat yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kepala distrik_ apabila ingin menampilkan kata _kepala distrik_ untuk menggantikan _camat_ di aplikasi|camat|
 |offline_mode|Bila nilainya _TRUE_, _http://localhost_ atau _http://[domain_anda]_ akan langsung ke modul Admin (_http://localhost/siteman_). Setting ini untuk memudahkan bagi yang belum online dan tidak ingin menampilkan modul Web secara default.|FALSE|
 |nomor_terakhir_semua_surat|Setting ini untuk menentukan apakah nomor surat terakhir yang ditampilkan di form surat merupakan nomor terakhir untuk surat sejenis (_FALSE_) atau nomor surat terakhir untuk semua jenis surat (_TRUE_).|FALSE|
+|web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema default yang tersedia adalah tema 'hadakewa' yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
 
 ## Setting sebutan_desa
 
