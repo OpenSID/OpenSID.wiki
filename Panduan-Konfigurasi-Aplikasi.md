@@ -44,6 +44,14 @@ Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusu
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20827952/2e7654ba-b8c9-11e6-8c87-27633e972756.jpg" width="80%">
 
+## Setting web_theme
+
+Style untuk setiap tema harus ada di folder tersendiri di bawah folder desa/css. Misalnya, untuk tema 'hadakewa', file styling yang digunakan oleh tema ini perlu diletakkan di folder desa/css/hadakewa.
+
+Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hadakewa_.
+
+<img width="80%" alt="contoh-tema-hadakewa" src="https://cloud.githubusercontent.com/assets/249563/25802599/4d72916a-3436-11e7-9798-bf7d28ba1520.png">
+
 ## Menghapus index.php dari URL OpenSID
 
 Di folder root (biasanya _htdocs_) disediakan berkas _htaccess.txt_. Jika server SID mengizinkan penggunaan _.htaccess_, ubah nama file _htaccess.txt_ menjadi _.htaccess_ untuk menghilangkan _index.php_ dari URL OpenSID. Setelah itu, misalnya, modul Web yang biasanya diakses menggunakan URL  _http://localhost/index.php/first_ sekarang bisa diakses dengan URL _http://localhost/first_. 
