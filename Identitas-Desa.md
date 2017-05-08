@@ -21,6 +21,7 @@ Didalam tampilan gambar ini, menjelaskan tentang tata cara pengisian kolom Ident
 
 
 
+### Logo/lambang Desa
 
 Berikutnya cara pengisian Logo Desa:
 
