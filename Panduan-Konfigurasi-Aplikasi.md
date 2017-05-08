@@ -46,7 +46,7 @@ Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusu
 
 ## Setting web_theme
 
-Style untuk setiap tema harus ada di folder tersendiri di bawah folder desa/css. Misalnya, untuk tema 'hadakewa', file styling yang digunakan oleh tema ini perlu diletakkan di folder desa/css/hadakewa.
+Style untuk setiap tema harus ada di folder tersendiri di bawah folder _desa/css_. Misalnya, untuk tema 'hadakewa', file styling yang digunakan oleh tema ini perlu diletakkan di folder _desa/css/hadakewa_.
 
 Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hadakewa_.
 
