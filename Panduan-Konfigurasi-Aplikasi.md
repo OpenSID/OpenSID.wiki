@@ -2,7 +2,23 @@ OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi den
 
 ## Pengaturan Modul
 
-    Siapa yang bisa bantu menulis petunjuk ini?
+Di modul Admin, pengguna dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
+
+Setting modul dilakukan di halaman _Manajemen Modul_. Untuk menampilkan halaman _Manajemen Modul_, klik menu seperti terlihat di gambar berikut.
+
+<img width="80%" alt="menu-pengaturan-modul" src="https://cloud.githubusercontent.com/assets/249563/25831926/ac197566-34aa-11e7-9a16-63d033298595.png">
+
+Untuk mengubah setting suatu modul, klik tombol _Ubah_ seperti ditunjukkan pada gambar berikut untuk menampilkan _Form Manajemen Modul_.
+
+<img width="80%" alt="tombol-ubah-setting-modul" src="https://cloud.githubusercontent.com/assets/249563/25831928/ac1af440-34aa-11e7-9d25-02ea46ff5231.png">
+
+Klik tombol _Aktif_ untuk mengaktifkan modul itu dan klik tombol _Tidak Aktif_ untuk me-nonaktifkan modul tersebut. Klik _Simpan_ untuk menyimpan setting yang dipilih.
+
+<img width="80%" alt="aktif-nonaktifkan-modul" src="https://cloud.githubusercontent.com/assets/249563/25831925/ac186c98-34aa-11e7-870f-b3fe5788cd0d.png">
+
+Gambar berikut menunjukkan tampilan menu modul utama setelah modul _Persil_, _Plan_, _Peta_ dan _SMS_ di-nonaktifkan.
+
+<img width="80%" alt="tampilan-modul-setelah-dinonaktifkan" src="https://cloud.githubusercontent.com/assets/249563/25831927/ac1a9572-34aa-11e7-81bc-6bf5b7561698.png">
 
 ## Berkas Konfigurasi
 
