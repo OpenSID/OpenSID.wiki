@@ -76,7 +76,7 @@ Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk 
 Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya disimpan di folder _desa_, mencakup:
 
 1. Form isian untuk surat baru itu, misalnya <em>desa/surat/form/surat_baru.php</em>
-1. Template _Cetak_ untuk surat baru itu di folder <em>desa/surat/print</em>, misalnya <em>desa/surat/print/print_surat_baru.php</em>
+1. Template _Cetak_ untuk surat baru itu di folder <em>desa/surat/print</em>, misalnya <em>desa/surat/print/print_surat_baru.php</em> Jika surat _cetak langsung_ tidak diperlukan, hapus file ini. Setelah dihapus, tombol _Cetak_ tidak akan tampil di form isian untuk surat yang bersangkutan.
 1. Template _Export Doc_ untuk surat baru itu di folder <em>desa/surat/export</em>, misalnya <em>desa/surat/export/surat_baru.rtf</em>
 
 Setiap unsur surat tersebut di atas berisi contoh saja, dan perlu disesuaikan dengan isi dan penampilan yang diinginkan.
