@@ -79,7 +79,8 @@ Petunjuk pengelolaan Program Bantuan ada di [Pengelolaan Program Bantuan](Pengel
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509002/5b255558-b0ca-11e6-89a6-11981c205cff.png" width="50px"> Peta
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+Petunjuk pengelolaan Peta ada di [Panduan Pengelolaan Peta](Pengelolaan-Peta).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509017/6f087492-b0ca-11e6-8cdc-a886f70f2b5d.png" width="50px"> SMS
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
