@@ -1,4 +1,4 @@
-##Kategori Pengguna
+## Kategori Pengguna
 
 Kategori pengguna SID adalah sebagai berikut:
 
@@ -19,7 +19,7 @@ Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SI
 
 > Apakah perlu kategori lain untuk pengguna yang khusus menangani analisis data. Mungkin kategori _analis_? Ada tanggapan?
 
-##Pengelolaan Pengguna
+## Pengelolaan Pengguna
 
 ### Menambah pengguna
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
@@ -39,7 +39,7 @@ Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SI
 ### Memilah pengguna
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-##Kode Sandi
+## Kode Sandi
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 Pengamanan online, anjuran pola kode sandi, perubahan dsbnya
