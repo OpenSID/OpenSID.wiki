@@ -25,7 +25,7 @@ Di setiap form surat, biasanya pengguna dapat memilih perangkat desa mana yang a
 
 [tampilan layar form surat]
 
-Penandatangan default dapat ditentukan di halaman _Pemerintah Desa_. Untuk mengaktifkan/non-aktifkan seorang perangkat desa sebagai penandatangan default, klik tombol seperti terlihat digambar berikut. Hanya satu perangkat desa yang bisa menjadi penandatangan default. Penandatangan default akan terpilih secara otomatis di form surat.
+_Penandatangan default_ dapat ditentukan di halaman _Pemerintah Desa_. Untuk mengaktifkan/non-aktifkan seorang perangkat desa sebagai _penandatangan default_, klik tombol seperti terlihat di gambar berikut. Hanya satu perangkat desa yang bisa menjadi _penandatangan default_. _Penandatangan default_ akan terpilih secara otomatis di form surat.
 
-[tampilan layar setting penandatangan default]
+<img width="80%" alt="penandatangan-default" src="https://cloud.githubusercontent.com/assets/249563/26307702/449b6e28-3f39-11e7-84bb-3c64883e60b7.png">
 
