@@ -57,4 +57,4 @@ Fitur ini melakukan migrasi database SID ke struktur database OpenSID terkini. J
 <img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg" width="80%">
 
 
-Fitur ini juga dapat digunakan untuk membantu pengguna SID 3.04 memindahkan database mereka ke format OpenSID, tanpa kehilangan data. Petunjuk pindah dari SID CRI ada di [Panduan Pindah Dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID).
+Fitur ini juga dapat digunakan untuk membantu pengguna SID CRI (3.04, 3.10) memindahkan database mereka ke format OpenSID, tanpa kehilangan data. Petunjuk pindah dari SID CRI ada di [Panduan Pindah Dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID).
