@@ -23,13 +23,13 @@ Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/def
 Sebagai contoh, di file _desa-web.css_ pada contoh di atas, bisa ditemukan css berikut:
 
 `body{`    
-`  background: url(images/img1.jpg) no-repeat center center fixed;; /*warna background bodi web*/`    
+`  background: url(../images/img1.jpg) no-repeat center center fixed;; /*warna background bodi web*/`    
 `  background-size: cover;`      
 `    -webkit-background-size: cover;`      
 `    -moz-background-size: cover;`     
 `    -o-background-size: cover;`    
 `}`
 
-Script css ini akan secara otomatis menggantikan setting css yang sama di file _first.css_. Penampilan situs web akan menampilkan latar belakang memakai gambar _img1.jpg_ (yang disimpan di folder _desa/css/images_) sesuai setting di atas.
+Script css ini akan secara otomatis menggantikan setting css yang sama di file _first.css_. Penampilan situs web akan menampilkan latar belakang memakai gambar _img1.jpg_ (yang disimpan di folder _css/images_) sesuai setting di atas.
 
-Folder _desa-contoh_ juga menyediakan contoh perubahan css untuk tema _hadakewa_, di folder _desa/css/hadakewa_, yang disusun oleh Happy Agung. Ikuti petunjuk di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi) untuk mengaktifkan tema ini.
+Folder _desa-contoh_ juga menyediakan contoh perubahan css untuk tema _hadakewa_, di folder _css/hadakewa_, yang disusun oleh Happy Agung. Ikuti petunjuk di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi) untuk mengaktifkan tema ini.
