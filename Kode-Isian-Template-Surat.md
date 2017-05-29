@@ -99,6 +99,7 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 | [mulai_berlaku] | Tanggal surat mulai berlaku |
 | [nama_pamong] | Nama staf desa yang menandatangani surat |
 | [nomor_surat] | Nomor surat |
+| [pamong_nip] | NIP staf desa yang menandatangani surat |
 | [tgl_akhir] | Tanggal keberlakuan surat berakhir |
 
 Selain kode isian umum di atas, juga disediakan kode isian khusus untuk setiap jenis surat. Kode isian ini dijelaskan di [[Kode-Isian-Form-Surat]].
