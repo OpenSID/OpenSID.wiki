@@ -63,6 +63,8 @@ https://docs.google.com/file/d/0B5oOxjjjp5iDMFJJSy1Oa0c1ZE0/view.
 
 Isi _Nama Layanan_ dengan nama surat yang harus unik, yang belum dipergunakan di tabel _Master Surat_. Nama surat ini akan digunakan oleh sistem untuk menghasilkan _url_surat_ yang nantinya dipakai untuk penamaan berkas yang berkaitan dengan surat tersebut (seperti berkas form isian, template cetak langsung dan template export doc).
 
+Pilih apakah pemohon surat adalah warga desa atau penduduk dari luar desa. Pilihan ini akan menentukan template mana yang akan digunakan untuk berkas awal (form isian, template cetak langsung dan template export doc) untuk surat baru itu. Template untuk warga desa mengambil data dari data penduduk di database SID, sedangkan template untuk non-warga mengambil semua data dari isian pengguna.
+
 Klik _Simpan_ untuk menyimpan surat baru itu.
 
 <img width="80%" alt="form-surat-baru" src="https://cloud.githubusercontent.com/assets/249563/26624260/b2e70116-4633-11e7-9d6a-44d6a17880b2.png">
