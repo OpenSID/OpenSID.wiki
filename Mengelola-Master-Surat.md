@@ -75,11 +75,12 @@ Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18462936/fb333964-79b8-11e6-86b1-cdd0375918b0.jpg" width="80%">
 
-Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya disimpan di folder _desa_, mencakup:
+Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya disimpan bersama-sama di folder khusus untuk surat itu, di folder _desa_, yang namanya adalah _url_surat_ yang dijelaskan di atas. Unsur untuk surat dengan _url_ <em>surat_baru</em> mencakup:
 
-1. Form isian untuk surat baru itu, misalnya <em>desa/surat/form/surat_baru.php</em>
-1. Template _Cetak_ untuk surat baru itu di folder <em>desa/surat/print</em>, misalnya <em>desa/surat/print/print_surat_baru.php</em> Jika surat _cetak langsung_ tidak diperlukan, hapus file ini. Setelah dihapus, tombol _Cetak_ tidak akan tampil di form isian untuk surat yang bersangkutan.
-1. Template _Export Doc_ untuk surat baru itu di folder <em>desa/surat/export</em>, misalnya <em>desa/surat/export/surat_baru.rtf</em>
+1. Form isian untuk surat baru itu, misalnya <em>desa/surat/surat_baru/surat_baru.php</em>
+1. Template _Cetak_ untuk surat baru itu, misalnya <em>desa/surat/surat_baru/print_surat_baru.php</em> Jika surat _cetak langsung_ tidak diperlukan, hapus file ini. Setelah dihapus, tombol _Cetak_ tidak akan tampil di form isian untuk surat yang bersangkutan.
+1. Template _Export Doc_ untuk surat baru itu, misalnya <em>desa/surat/surat_baru/surat_baru.rtf</em>
+1. Contoh script untuk menyediakan data <em>drop-down</em> (seperti pilihan _pekerjaan_) bagi surat untuk pemohon non_warga, misalnya <em>desa/surat/surat_baru/data_form_surat_baru.php</em>
 
 Setiap unsur surat tersebut di atas berisi contoh saja, dan perlu disesuaikan dengan isi dan penampilan yang diinginkan.
 
