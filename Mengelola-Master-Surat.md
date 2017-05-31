@@ -65,7 +65,7 @@ Isi _Nama Layanan_ dengan nama surat yang harus unik, yang belum dipergunakan di
 
 Klik _Simpan_ untuk menyimpan surat baru itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21760302/e3fda9ce-d6af-11e6-86de-c4b70f17c37c.jpg" width="80%">
+<img width="80%" alt="form-surat-baru" src="https://cloud.githubusercontent.com/assets/249563/26624260/b2e70116-4633-11e7-9d6a-44d6a17880b2.png">
 
 ### Menyesuaikan Surat Baru
 
