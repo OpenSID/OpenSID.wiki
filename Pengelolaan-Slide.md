@@ -2,7 +2,7 @@
 
 _Slide_ merupakan bagian _header_ yang berisi kumpulan gambar bergerak.
 
-Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dalam _slide_.
+Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dalam _slide_. Gambar jika diklik akan membuka halaman artikel yang terkait.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17467760/42a673fa-5d54-11e6-8a9d-e20209c8d170.jpg" width="80%">
 
