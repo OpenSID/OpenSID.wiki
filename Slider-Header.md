@@ -4,9 +4,16 @@ Pada halaman muka Web (http://localhost/), slideshow sekumpulan gambar (_slider 
 
 ## Pengelolaan Slider Header
 
-Gambar yang ditampilkan di _slider header_ diambil dari [album galeri](Pengelolaan-Galeri). Setiap gambar dalam album tersebut akan ditampilkan secara berurutan.
+Gambar yang ditampilkan di _slider header_ diambil dengan prioritas berikut:
 
-Untuk menambahkan suatu album ke _slider header_, pergi ke halaman _Admin Web > Galeri_. Pada album yang akan ditambahkan, klik tombol seperti terlihat di gambar berikut. Gambar itu juga menunjukkan tombol untuk ditekan untuk mengeluarkan suatu album dari _slider header_.
+1. Kumpulan gambar artikel yang dimasukkan ke slide (lihat [Panduan Pengelolaan Slide](Pengelolaan-Slide)).
+2. Jika tidak ada artikel yang dimasukkan ke slide, tampilkan kumpulan gambar yang diambil dari [album galeri](Pengelolaan-Galeri).
+
+Setiap gambar dalam kumpulan yang dipilih akan ditampilkan secara berurutan.
+
+## Memilih Album Galeri untuk ditampikan
+
+Untuk menambahkan suatu album galeri ke _slider header_, pergi ke halaman _Admin Web > Galeri_. Pada album yang akan ditambahkan, klik tombol seperti terlihat di gambar berikut. Gambar itu juga menunjukkan tombol untuk ditekan untuk mengeluarkan suatu album dari _slider header_.
 
 Hanya satu album yang dapat ditampilkan. Setelah menambahkan suatu album ke _slider header_, album sebelumnya akan dikeluarkan secara otomatis.
 
