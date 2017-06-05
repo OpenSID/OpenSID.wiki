@@ -1,4 +1,4 @@
-## Mengoprek OpenSID
+## Kustomisasi OpenSID
 
 Salah satu strategi utama OpenSID adalah untuk menghindari pengguna OpenSID mengubah file inti SID (semua file dalam rilis OpenSID). Dengan strategi ini, instalasi SID desa akan lebih mudah di-upgrade apabila ada rilis baru. Selebihnya, dengan mempertahankan keutuhan file inti SID, pengguna akan lebih mudah mendapatkan bantuan apabila terjadi masalah, karena pengguna dapat melaporkan versi yang dipergunakan secara utuh sehingga pihak yang membantu dapat mengetahui secara persis script apa saja yang ada di instalasi SID pengguna.
 
