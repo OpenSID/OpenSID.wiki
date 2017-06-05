@@ -35,7 +35,7 @@ Apabila ingin melakukan kustomisasi yang lebih canggih, ada baiknya juga menguas
 * Javascript
 * debugger PHP, seperti xdebug
 
-## Pengoprekan Yang Umum Dilakukan
+## Kustomisasi Yang Umum Dilakukan
 
 Untuk petunjuk kustomisasi yang umum dilakukan, ikutilah tautan berikut:
 
