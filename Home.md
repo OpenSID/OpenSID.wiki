@@ -24,7 +24,7 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 
 ### Pengoprekan
 * [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
-* [Panduan pengoprekan OpenSID](Panduan-Pengoprekan-OpenSID)
+* [Panduan kustomisasi OpenSID](Panduan-Kustomisasi-OpenSID)
 * [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
 * [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 
