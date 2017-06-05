@@ -4,10 +4,10 @@ Salah satu strategi utama OpenSID adalah untuk menghindari pengguna OpenSID meng
 
 Apabila diperlukan, pengguna dapat menyesuaikan OpenSID dengan kebutuhan desa mempergunakan _folder desa_, sebagaimana dijelaskan di panduan ini.
 
-Jika perubahan yang diinginkan tidak didukung oleh cantelan pengoprekan yang dijelaskan di panduan ini, langkah yang dapat anda lakukan adalah:
+Jika perubahan yang diinginkan tidak didukung oleh kustomisasi yang dijelaskan di panduan ini, langkah yang dapat anda lakukan adalah:
 
 1. Kalau perubahan yang diperlukan bermanfaat bagi desa lain, menambahkan usulan atau permintaan fitur di https://github.com/eddieridwan/OpenSID/issues, untuk dimasukkan pada rilis yang akan datang
-1. Kalau perubahan yang diperlukan khusus bagi desa anda saja, menambahkan usulan atau permintaan di https://github.com/eddieridwan/OpenSID/issues untuk disediakannya cantelan pengoprekan yang memungkinkan pengguna melakukan perubahan tersebut tanpa mengubah file inti. 
+1. Kalau perubahan yang diperlukan khusus bagi desa anda saja, menambahkan usulan atau permintaan di https://github.com/eddieridwan/OpenSID/issues untuk disediakannya kustomisasi yang memungkinkan pengguna melakukan perubahan tersebut tanpa mengubah file inti. 
 
 ## Folder _desa_
 
@@ -21,7 +21,7 @@ Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa).
 
 ## Pengetahuan Yang Diperlukan
 
-Untuk melakukan pengoprekan SID sederhana, seperti perubahan surat atau penampilan web, bisa dilakukan dengan coba-coba. Tetapi sebaiknya mempelajari dan mendalami ketrampilan dalam teknologi yang dipergunakan oleh SID:
+Untuk melakukan kustomisasi SID sederhana, seperti perubahan surat atau penampilan web, bisa dilakukan dengan coba-coba. Tetapi sebaiknya mempelajari dan mendalami ketrampilan dalam teknologi yang dipergunakan oleh SID:
 * PHP
 * HTML
 * CSS
@@ -30,14 +30,14 @@ Untuk melakukan pengoprekan SID sederhana, seperti perubahan surat atau penampil
     * menjalankan Apache
     * menjalankan Mysql
 
-Apabila ingin melakukan pengoprekan yang lebih canggih, ada baiknya juga menguasai:
+Apabila ingin melakukan kustomisasi yang lebih canggih, ada baiknya juga menguasai:
 * SQL versi Mysql
 * Javascript
 * debugger PHP, seperti xdebug
 
 ## Pengoprekan Yang Umum Dilakukan
 
-Untuk petunjuk pengoprekan yang umum dilakukan, ikutilah tautan berikut:
+Untuk petunjuk kustomisasi yang umum dilakukan, ikutilah tautan berikut:
 
 * [Mengubah surat cetak](Mengubah-Template-Surat-Cetak)
 * [Mengubah surat export](Mengubah-Template-Surat-Export)
