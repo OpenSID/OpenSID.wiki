@@ -63,5 +63,6 @@ Setelah form artikel statis terbuka, isi judul artikel, isi artikel dan klik sim
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17278324/4242598c-578d-11e6-888f-a4f5584dd376.png" width="80%">
 
+Untuk keterangan lebih lanjut penulisan artikel, silakan lihat [Menulis Artikel](Menulis-Artikel).
 
 
