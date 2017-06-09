@@ -63,6 +63,8 @@ Setelah Form artikel Peraturan Nikah terbuka. Isi Judul arikel, isi artikel dan 
 
 ![contoh artikel](https://cloud.githubusercontent.com/assets/20592788/17304279/748f4358-5857-11e6-8349-63fb8452faff.png)
 
+Untuk keterangan lebih lanjut penulisan artikel, silakan lihat [Menulis Artikel](Menulis-Artikel).
+
 ### Mengubah Artikel Dinamis
 
     Apakah anda dapat melengkapi panduan ini?
