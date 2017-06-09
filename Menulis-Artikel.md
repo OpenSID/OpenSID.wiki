@@ -10,4 +10,4 @@ Setelah form artikel terbuka, isi judul artikel, isi artikel dan klik Simpan. Ta
 
 ## Memasukkan video ke artikel
 
-Ikuti petunjuk berikut untuk memasukkan media video ke dalam artikel: [Cara-Membuat-Artikel-Berita-Disertai-Video-pada-Opensid.pdf](https://github.com/eddieridwan/OpenSID/files/1065096/Cara-Membuat-Artikel-Berita-Disertai-Video-pada-Opensid.pdf)
+Ikuti petunjuk berikut untuk memasukkan media video ke dalam artikel: [Cara-Membuat-Artikel-Berita-Disertai-Video-pada-Opensid.pdf](https://github.com/eddieridwan/OpenSID/files/1065096/Cara-Membuat-Artikel-Berita-Disertai-Video-pada-Opensid.pdf).
