@@ -1,3 +1,11 @@
+## T: Error 404: Not Found, sedangkan yang muncul di address bar browser anda seperti http://mulyajaya.next/surat (yaitu, tidak ada 'index.php')
+
+**J**: Error ini umumnya terjadi di SID online, yaitu di hosting CPanel. Di server hosting di folder root (biasanya _htdocs_) sering ada berkas _htaccess.txt_. Ini akan menyebabkan server OpenSID mencoba mengaktifkan penghilangan _index.php_ dari URL (lihat [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)). 
+
+Tetapi jika server hosting tidak mengizinkan penggunaan _.htaccess_, maka anda akan mengalami error di mana halaman yang anda tuju, misalnya _http://mulyajaya.next/index.php/surat_, tidak ditemukan, sedangkan yang muncul di address bar browser anda adalah _http://mulyajaya.next/surat_ (yaitu, tidak ada 'index.php'). 
+
+Jika ini terjadi, anda perlu menghapus file _.htaccess_ tersebut. Biasanya pada File Manager CPanel, anda perlu mengaktifkan dulu setting untuk menampilkan 'hidden' file (berkas yang namanya mulai dengan titik, seperti _.htaccess_), supaya bisa hapus.
+
 ## T: Setelah upload logo di halaman Identitas Desa, mengapa logo tidak tampil?
 
 **J**: Yakinkan folder _desa/logo_ telah dibuat. Folder ini digunakan untuk tempat menyimpan berkas logo yang diunggah. Apabila folder ini tidak ada, berkas logo tidak akan tersimpan.
