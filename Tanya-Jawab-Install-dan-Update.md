@@ -1,4 +1,4 @@
-## T: Error 404: Not Found, sedangkan yang muncul di address bar browser anda seperti http://mulyajaya.next/surat (yaitu, tidak ada 'index.php')
+## T: Error 404: Not Found, sedangkan yang muncul di address bar browser anda berbentuk http://mulyajaya.next/surat (yaitu, tidak ada 'index.php')
 
 **J**: Error ini umumnya terjadi di SID online, yaitu di hosting CPanel. Di server hosting di folder root (biasanya _htdocs_) sering ada berkas _htaccess.txt_. Ini akan menyebabkan server OpenSID mencoba mengaktifkan penghilangan _index.php_ dari URL (lihat [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)). 
 
