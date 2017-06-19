@@ -8,13 +8,14 @@ Halaman _Pemerintah Desa_ digunakan untuk mengelola data staf desa. Data ini dig
 
 Untuk navigasi ke halaman _Pemerintah Desa_ ikuti langkah seperti di gambar berikut.
  
-[tampilan navigasi ke halaman pemerintah desa]
+<img width="80%" alt="halaman-pemerintah-desa
+" src="https://user-images.githubusercontent.com/249563/27306544-57005a9a-5589-11e7-8ee4-1bdb28296c26.png">
 
 Halaman ini menampilkan data semua staf desa yang sudah dimasukkan. Untuk melihat foto seorang staf desa yang sudah diunggah, geser _mouse_ di atas nama file foto, seperti terlihat di gambar di atas.
 
 ## Menambah Staf Desa
 
-Untuk menambah staf desa, klik tombol _Tambah Staf Desa_ seperti di gambar berikut ini.
+Untuk menambah staf desa, klik tombol _Tambah Staf Pemerintah Desa_ seperti di gambar berikut ini.
 
 <img src="https://cloud.githubusercontent.com/assets/20592788/17737682/be0bb762-64c0-11e6-8e9e-9037b34fd28d.png" width="80%"> 
 
@@ -23,7 +24,7 @@ Selanjutnya isi kolom pemerintah desa di form yang ditampilkan. Foto yang diungg
 
 Klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 
-<img src="https://cloud.githubusercontent.com/assets/20592788/17738410/bb103698-64c3-11e6-82f1-951614690738.png" width="80%">
+<img width="80%" alt="form-isian-pemerintah-desa" src="https://user-images.githubusercontent.com/249563/27306661-c99d793e-5589-11e7-9cc9-4e682b506d81.png">
 
 ## Mengubah Data Staf Desa
     Apakah anda dapat membantu menulis petunjuk ini?
@@ -52,5 +53,5 @@ _Widget Aparatur Desa_ adalah widget yang ditampilkan di modul web untuk menunju
 
 Foto yang ditampilkan adalah foto yang diunggah untuk masing-masing staf desa di halaman _Pemerintah Desa_ seperti dijelaskan di atas. Jika belum ada foto yang diunggah, _Widget Aparatur Desa_ akan tampil kosong.
 
-[tampilan widget aparatur desa]
+<img width="80%" alt="widget-aparatur-desa-2" src="https://user-images.githubusercontent.com/249563/27306545-57024684-5589-11e7-90b3-cfc602d09e83.png">
 
