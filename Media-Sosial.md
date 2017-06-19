@@ -5,7 +5,33 @@ Halaman _Media Sosial_ digunakan untuk mengelola tautan ke berbagai situs media 
 1. _Widget Media Sosial_
 2. Menu media sosial di tema _hadakewa_.
 
+Untuk navigasi ke halaman _Media Sosial_, klik menu _Admin Web > Media Sosial_ seperti terlihat di gambar berikut.
 
+[tampilan navigasi ke halaman media sosial]
+
+### Widget Media Sosial
+
+Widget ini menampilkan tautan ke berbagai situs sosial media yang dikelola desa. Widget ini hanya menampilkan icon sosial media jika tautannya telah diisi di halaman _Media Sosial_ ini.
+
+Informasi lebih lanjut mengenai widget ada di [[Pengelolaan Widget]].
+
+[tampilan widget media sosial]
+
+## Menu Media Sosial Tema Hadakewa
+
+Menu media sosial di tema _hadakewa_ juga menyediakan tautan ke situs sosial media yang dikelola desa. Tautan masing-masing icon adalah yang diisi di halaman _Media Sosial_ ini. Setiap icon media sosial di menu ini tetap tampil walaupun tautannya belum diisi. 
+
+Informasi lebih lanjut mengenai tema, termasuk tema _hadakewa_ ada di [[Panduan Konfigurasi Aplikasi]].
+
+[tampilan menu media sosial tema hadakewa]
+
+## Mengubah Tautan Situs Media Sosial
+
+Untuk mengubah tautan ke suatu situs media sosial, klik menu samping untuk situs yang bersangkutan. Di form yang tampil, isi tautan yang diinginkan. Klik tombol _Simpan_ untuk menyimpan data yang telah diisi. Data untuk suatu situs sosial media harus disimpan sebelum pindah ke situs lain. Kalau tidak disimpan langsung, datanya tidak akan tersimpan.
+
+Tautan yang diisi akan secara otomatis digunakan di _Widget Sosial Media_ dan di menu sosial media di tema _hadakewa_.
+
+[tampilan mengubah tautan situs media sosial]
 
 ### Tanya-jawab Media Sosial
 
