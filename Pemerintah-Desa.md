@@ -10,9 +10,7 @@ Untuk navigasi ke halaman _Pemerintah Desa_ ikuti langkah seperti di gambar beri
  
 [tampilan navigasi ke halaman pemerintah desa]
 
-Halaman ini menampilkan data semua staf desa yang sudah dimasukkan. Untuk melihat foto seorang staf desa yang sudah diunggah, geser _mouse_ di atas nama file foto, seperti terlihat di gambar berikut.
-
-[tampilan melihat foto staf desa]
+Halaman ini menampilkan data semua staf desa yang sudah dimasukkan. Untuk melihat foto seorang staf desa yang sudah diunggah, geser _mouse_ di atas nama file foto, seperti terlihat di gambar di atas.
 
 ## Menambah Staf Desa
 
