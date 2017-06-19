@@ -1,13 +1,16 @@
 ## Halaman Media Sosial
 
-Halaman _Media Sosial_ digunakan untuk mengelola tautan ke berbagai situs media sosial yang ditampilkan di:
+Halaman _Media Sosial_ digunakan untuk mengelola tautan ke berbagai situs media sosial yang ditampilkan di modul web di:
 
 1. _Widget Media Sosial_
 2. Menu media sosial di tema _hadakewa_.
 
+<img width="80%" alt="widget-menu-sosial-media" src="https://user-images.githubusercontent.com/249563/27309334-ae9be9c4-5596-11e7-9b13-f1fc7b4c13b1.png">
+
+<span>&nbsp;</span><br>
 Untuk navigasi ke halaman _Media Sosial_, klik menu _Admin Web > Media Sosial_ seperti terlihat di gambar berikut.
 
-[tampilan navigasi ke halaman media sosial]
+<img width="80%" alt="halaman-media-sosial" src="https://user-images.githubusercontent.com/249563/27309332-ae9a17ac-5596-11e7-8eac-6ce88b38fe3f.png">
 
 ### Widget Media Sosial
 
@@ -15,15 +18,11 @@ Widget ini menampilkan tautan ke berbagai situs sosial media yang dikelola desa.
 
 Informasi lebih lanjut mengenai widget ada di [[Pengelolaan Widget]].
 
-[tampilan widget media sosial]
-
-## Menu Media Sosial Tema Hadakewa
+### Menu Media Sosial Tema Hadakewa
 
 Menu media sosial di tema _hadakewa_ juga menyediakan tautan ke situs sosial media yang dikelola desa. Tautan masing-masing icon adalah yang diisi di halaman _Media Sosial_ ini. Setiap icon media sosial di menu ini tetap tampil walaupun tautannya belum diisi. 
 
 Informasi lebih lanjut mengenai tema, termasuk tema _hadakewa_ ada di [[Panduan Konfigurasi Aplikasi]].
-
-[tampilan menu media sosial tema hadakewa]
 
 ## Mengubah Tautan Situs Media Sosial
 
@@ -31,7 +30,7 @@ Untuk mengubah tautan ke suatu situs media sosial, klik menu samping untuk situs
 
 Tautan yang diisi akan secara otomatis digunakan di _Widget Sosial Media_ dan di menu sosial media di tema _hadakewa_.
 
-[tampilan mengubah tautan situs media sosial]
+<img width="80%" alt="mengubah-tautan-media-sosial" src="https://user-images.githubusercontent.com/249563/27309333-ae9b1d96-5596-11e7-8dd4-a411e3e76495.png">
 
 ### Tanya-jawab Media Sosial
 
