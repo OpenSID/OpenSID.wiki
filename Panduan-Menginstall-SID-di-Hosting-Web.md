@@ -34,6 +34,7 @@ Beberapa penyedia hosting yang dipergunakan oleh desa:
 * idhostinger.com
 * indoreg.co.id
 * cangkirhost.net, menyediakan ssl
+* hoststres.com, menyediakan ssl
 * dll
 
 Kriteria memilih hosting, antara lain:
