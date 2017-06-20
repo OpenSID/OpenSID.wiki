@@ -64,9 +64,11 @@ Pengelolaan _slider header_ dijelaskan di [Panduan Slider Header](Slider-Header)
 
 ## Media Sosial
 
-Halaman _Media Sosial_ digunakan untuk mengelola tautan ke berbagai situs media sosial yang ditampilkan di:
+Tampilan web menyediakan tautan ke berbagai situs media sosial yang ditampilkan di:
 
 1. _Widget Media Sosial_
 2. Menu media sosial di tema _hadakewa_.
+
+Klik icon di elemen web tersebut untuk membuka situs media sosial yang bersangkutan.
 
 Petunjuk pengelolaan tautan media sosial ada di [[Media Sosial]].
