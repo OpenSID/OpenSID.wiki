@@ -77,8 +77,9 @@ Petunjuk pengelolaan tautan media sosial ada di [[Media Sosial]].
 
 Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ di website desa. Setelah masuk ke Layanan Mandiri, warga dapat memeriksa data kependudukan mereka dan melaporkan perubahan data jika perlu.
 
-[tampilan widget layanan mandiri]
+<img width="80%" alt="widget-layanan-mandiri" src="https://user-images.githubusercontent.com/249563/27315198-93f6bd9a-55bb-11e7-862c-09da7b63d78d.png">
 
+<span>&nbsp;</span><br>
 Petunjuk penggunaan Layanan Mandiri ada di [[Layanan Mandiri]].
 
 Pedoman pengelolaan Layanan Mandiri oleh admin ada di [[Administrasi Layanan Mandiri]].
