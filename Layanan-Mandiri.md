@@ -1,6 +1,8 @@
 ## Widget Layanan Mandiri
 
-    Apakah anda dapat membantu menulis petunjuk ini?
+Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ di website desa. Setelah masuk ke Layanan Mandiri, warga dapat memeriksa data kependudukan mereka dan melaporkan perubahan data jika perlu.
+
+[tampilan widget layanan mandiri]
 
 ## Mendaftar 
 
