@@ -1,4 +1,4 @@
-OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Juga disediakan fitur untuk mengaktifkan/non-aktifkan modul-modul utama (seperti _Peta_, _Bantuan_ atau _Persil_) sesuai kebutuhan desa.
+OpenSID menyediakan berbagai setting konfigurasi aplikasi untuk menyesuaikan aplikasi dengan kebutuhan desa. Misalnya, ada setting untuk menggantikan sebutan _desa_ dengan kata lain, misalnya _kampung_. Juga disediakan fitur untuk mengaktifkan/non-aktifkan modul-modul utama (seperti _Peta_, _Bantuan_ atau _Persil_) sesuai kebutuhan desa.
 
 ## Pengaturan Modul
 
@@ -29,11 +29,12 @@ Di modul Admin, admin dapat menentukan setting aplikasi sesuai dengan kebutuhan 
 
 Setting aplikasi dilakukan di halaman _Setting Aplikasi_. Untuk menampilkan halaman _Setting Aplikasi_, klik menu seperti terlihat di gambar berikut.
 
-[tampilan navigasi ke halaman setting aplikasi]
+<img width="80%" alt="navigasi-halaman-setting-aplikasi" src="https://user-images.githubusercontent.com/249563/27312815-11760306-55ae-11e7-9b9e-0c24d1ce944a.png">
 
+<span>&nbsp;</span><br>
 Di halaman _Setting Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk menyimpan perubahan yang dibuat.
 
-[tampilan mengubah setting aplikasi]
+<img width="80%" alt="navigasi-halaman-setting-aplikasi" src="https://user-images.githubusercontent.com/249563/27312815-11760306-55ae-11e7-9b9e-0c24d1ce944a.png">
 
 ## Daftar Setting
 
