@@ -2,49 +2,58 @@ OpenSID menyediakan berbagai setting konfigurasi untuk menyesuaikan aplikasi den
 
 ## Pengaturan Modul
 
-Di modul Admin, pengguna dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
+Di modul Admin, admin dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
 
 Setting modul dilakukan di halaman _Manajemen Modul_. Untuk menampilkan halaman _Manajemen Modul_, klik menu seperti terlihat di gambar berikut.
 
 <img width="80%" alt="menu-pengaturan-modul" src="https://cloud.githubusercontent.com/assets/249563/25831926/ac197566-34aa-11e7-9a16-63d033298595.png">
 
+<span>&nbsp;</span><br>
 Untuk mengubah setting suatu modul, klik tombol _Ubah_ seperti ditunjukkan pada gambar berikut untuk menampilkan _Form Manajemen Modul_.
 
 <img width="80%" alt="tombol-ubah-setting-modul" src="https://cloud.githubusercontent.com/assets/249563/25831928/ac1af440-34aa-11e7-9d25-02ea46ff5231.png">
 
+<span>&nbsp;</span><br>
 Klik tombol _Aktif_ untuk mengaktifkan modul itu dan klik tombol _Tidak Aktif_ untuk me-nonaktifkan modul tersebut. Klik _Simpan_ untuk menyimpan setting yang dipilih.
 
 <img width="80%" alt="aktif-nonaktifkan-modul" src="https://cloud.githubusercontent.com/assets/249563/25831925/ac186c98-34aa-11e7-870f-b3fe5788cd0d.png">
 
+<span>&nbsp;</span><br>
 Gambar berikut menunjukkan tampilan menu modul utama setelah modul _Persil_, _Plan_, _Peta_ dan _SMS_ di-nonaktifkan.
 
 <img width="80%" alt="tampilan-modul-setelah-dinonaktifkan" src="https://cloud.githubusercontent.com/assets/249563/25831927/ac1a9572-34aa-11e7-81bc-6bf5b7561698.png">
 
-## Berkas Konfigurasi
+## Setting Aplikasi
 
-Setting konfigurasi aplikasi OpenSID perlu dimasukkan di berkas _desa/config/config.php_. Contoh setting dapat dilihat di berkas _desa-contoh/config/config.php_. Edit berkas _desa/config/config.php_ dan masukkan setting yang diperlukan.
+Di modul Admin, admin dapat menentukan setting aplikasi sesuai dengan kebutuhan desa. Misalnya, untuk menentukan sebutan wilayah desa (seperti _kampung_, _nagari_, dsbnya) atau untuk memilih tema yang akan digunakan untuk menampilkan website desa. 
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20505139/e9465e6a-b0af-11e6-9d17-3a2575edb40d.jpg" width="80%">
+Setting aplikasi dilakukan di halaman _Setting Aplikasi_. Untuk menampilkan halaman _Setting Aplikasi_, klik menu seperti terlihat di gambar berikut.
 
-## Setting Konfigurasi Aplikasi
+[tampilan navigasi ke halaman setting aplikasi]
+
+Di halaman _Setting Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk menyimpan perubahan yang dibuat.
+
+[tampilan mengubah setting aplikasi]
+
+## Daftar Setting
 
 |Setting|Keterangan|Default|
 | ---   | ---      | ---   |
+|admin_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan modul Administrasi.|Sistem Informasi Desa|
 |google_key|Masukkan Google API Key yang diperoleh dari Google. API Key ini diperlukan untuk menampilkan peta di modul web. Panduan memperoleh Google API Key ada di [Panduan Memasang Google API Key](Memasang-Google-API-Key).||
 |libreoffice_path|Apabila server SID memakai sistem operasi Windows dan LibreOffice terpasang, masukkan di sini path ke program LibreOffice di server SID. LibreOffice dibutuhkan untuk menampilkan surat dalam format PDF, bukun RTF. Petunjuk lebih lanjut ada di [Panduan Mencetak Surat](Panduan-Mencetak-Surat). Kosongkan apabila libreoffice tidak terpasang di server SID.||
-|website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 |login_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan laman login ke modul Administrasi (http://localhost/index.php/siteman).|OpenSID|
-|admin_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan modul Administrasi.|Sistem Informasi Desa|
+|nomor_terakhir_semua_surat|Setting ini untuk menentukan apakah nomor surat terakhir yang ditampilkan di form surat merupakan nomor terakhir untuk surat sejenis (_Tidak_) atau nomor surat terakhir untuk semua jenis surat (_Ya_).|Tidak|
+|offline_mode|Setting ini menyediakan tiga pilihan yang menentukan apakah website desa bisa diakses atau tidak: <br>1. <em>Web bisa diakses publik</em> <br>2. <em>Web dan peta hanya bisa diakses admin/operator/redaksi</em>. Setting ini bermanfaat bagi desa yang masih dalam tahap menyiapkan materi website, dan belum siap untuk disajikan ke publik <br> 3. <em>Web dan peta non-aktif sama sekali</em>. Setting ini dapat digunakan desa yang belum mempunyai rencana sama sekali untuk menyediakan akses ke/dari internet melalui OpenSID.|Web bisa diakses publik|
+|sebutan_camat|Masukkan setting ini untuk mengubah sebutan camat yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kepala distrik_ apabila ingin menampilkan kata _kepala distrik_ untuk menggantikan _camat_ di aplikasi|camat|
 |sebutan_desa|Masukkan setting ini untuk mengubah sebutan desa yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kampung_ apabila ingin menampilkan kata _kampung_ untuk menggantikan _desa_ di aplikasi.|desa|
 |sebutan_dusun|Masukkan setting ini untuk mengubah sebutan dusun yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _jorong_ apabila ingin menampilkan kata _jorong_ untuk menggantikan _dusun_ di aplikasi.|dusun|
 |sebutan_kabupaten|Masukkan setting ini untuk mengubah sebutan kabupaten yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kota_ apabila ingin menampilkan kata _kota_ untuk menggantikan _kabupaten_ di aplikasi|kabupaten|
 |sebutan_kabupaten_singkat|Masukkan setting ini untuk mengubah sebutan kabupaten singkat yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kota_ apabila ingin menampilkan kata _kota_ untuk menggantikan _kab._ di aplikasi|kab.|
 |sebutan_kecamatan|Masukkan setting ini untuk mengubah sebutan kecamatan yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _distrik_ apabila ingin menampilkan kata _distrik_ untuk menggantikan _kecamatan_ di aplikasi|kecamatan|
 |sebutan_kecamatan_singkat|Masukkan setting ini untuk mengubah sebutan kecamatan singkat yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _dis._ apabila ingin menampilkan kata _dis._ untuk menggantikan _kec._ di aplikasi|kec.|
-|sebutan_camat|Masukkan setting ini untuk mengubah sebutan camat yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _kepala distrik_ apabila ingin menampilkan kata _kepala distrik_ untuk menggantikan _camat_ di aplikasi|camat|
-|offline_mode|Bila nilainya _TRUE_, _http://localhost_ atau _http://[domain_anda]_ akan langsung ke modul Admin (_http://localhost/siteman_). Setting ini untuk memudahkan bagi yang belum online dan tidak ingin menampilkan modul Web secara default.|FALSE|
-|nomor_terakhir_semua_surat|Setting ini untuk menentukan apakah nomor surat terakhir yang ditampilkan di form surat merupakan nomor terakhir untuk surat sejenis (_FALSE_) atau nomor surat terakhir untuk semua jenis surat (_TRUE_).|FALSE|
-|web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema 'hadakewa' yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
+|web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema _hadakewa_ yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
+|website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 
 ## Setting sebutan_desa
 
@@ -62,12 +71,13 @@ Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusu
 
 ## Setting web_theme
 
-Style untuk setiap tema harus ada di folder tersendiri di bawah folder _desa/css_. Misalnya, untuk tema 'hadakewa', file styling yang digunakan oleh tema ini perlu diletakkan di folder _desa/css/hadakewa_.
+Style untuk setiap tema harus ada di folder tersendiri di bawah folder _desa/css_. Misalnya, untuk tema _hadakewa_, file styling yang digunakan oleh tema ini perlu diletakkan di folder _desa/css/hadakewa_.
 
 Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hadakewa_.
 
 <img width="80%" alt="contoh-tema-hadakewa" src="https://cloud.githubusercontent.com/assets/249563/25802599/4d72916a-3436-11e7-9798-bf7d28ba1520.png">
 
+<span>&nbsp;</span><br>
 Jika setting <em>web_theme</em> dikosongkan atau dihapus, tema yang diaktifkan adalah tema _default_ yang tersimpan di folder _desa/css/default_.
 
 ## Menghapus index.php dari URL OpenSID
