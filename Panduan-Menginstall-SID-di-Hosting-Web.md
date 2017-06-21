@@ -35,7 +35,7 @@ Beberapa penyedia hosting yang dipergunakan oleh desa:
 * indoreg.co.id
 * cangkirhost.net, menyediakan ssl
 * hoststres.com, menyediakan ssl
-* [Happy Agung](https://www.facebook.com/agung.adi.5623)(Free SSL untuk akses HTTPS)
+* [Happy Agung](https://www.facebook.com/agung.adi.5623) (Free SSL untuk akses HTTPS)
 * dll
 
 Kriteria memilih hosting, antara lain:
