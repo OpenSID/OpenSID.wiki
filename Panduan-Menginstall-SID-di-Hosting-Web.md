@@ -28,7 +28,7 @@ Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. De
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
-Beberapa penyedia hosting yang dipergunakan oleh desa:
+Beberapa penyedia hosting yang digunakan desa:
 
 * dapurhosting.com
 * idhostinger.com
@@ -36,6 +36,7 @@ Beberapa penyedia hosting yang dipergunakan oleh desa:
 * cangkirhost.net, menyediakan ssl
 * hoststres.com, menyediakan ssl
 * [Happy Agung](https://www.facebook.com/agung.adi.5623) (Free SSL untuk akses HTTPS)
+* rumahweb.com, mengizinkan penggunaan .htaccess
 * dll
 
 Kriteria memilih hosting, antara lain:
