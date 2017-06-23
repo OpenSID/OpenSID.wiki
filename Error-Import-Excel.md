@@ -4,9 +4,9 @@ Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Excel_ dan
 
 Beberapa pengguna melaporkan masalah di mana kolom _tanggal lahir_ terimpor salah, di mana banyak tanggal lahir menjadi _1 Januari 1970_ padahal yang ada di file Excel bukan itu.
 
-Error ini bisa terjadi jika format tanggal di file Excel bukan _yyyy-mm-dd_ (seperti 1978-03-28). Misalnya, jika tanggal lahir di file Excel mempunyai format dd/mm/yy (seperti 28/03/78), akan terimpor salah. Dalam hal ini, ubah format semua tanggal lahir menjadi yyyy-mm-dd. 
+Error ini bisa terjadi jika format tanggal di file Excel bukan _yyyy-mm-dd_ (seperti 1978-03-28). Misalnya, jika tanggal lahir di file Excel mempunyai format _dd/mm/yy_ (seperti 28/03/78), akan terimpor salah. Dalam hal ini, ubah format semua tanggal lahir menjadi _yyyy-mm-dd_. 
 
-OpenSID juga dapat mengimpor tanggal lahir yang menggunakan format dd/mm/yyyy atau dd-mm-yyyy. Tetapi ada kalanya versi perangkat lunak Office yang digunakan menghasilkan format tanggal yang tidak kompatibel dengan plug-in Excel (versi Excel 2003) yang digunakan di OpenSID. Jika terjadi kesalahan tanggal lahir sewaktu menggunakan salah satu format ini, ubah format semua tanggal lahir menjadi yyyy-mm-dd.
+OpenSID juga dapat mengimpor tanggal lahir yang menggunakan format _dd/mm/yyyy_ atau _dd-mm-yyyy_. Tetapi ada kalanya versi perangkat lunak Office yang digunakan menghasilkan format tanggal yang tidak kompatibel dengan plug-in Excel (versi Excel 2003) yang digunakan di OpenSID. Jika terjadi kesalahan tanggal lahir sewaktu menggunakan salah satu format ini, ubah format semua tanggal lahir menjadi _yyyy-mm-dd_.
 
 ## File terlalu besar
 
