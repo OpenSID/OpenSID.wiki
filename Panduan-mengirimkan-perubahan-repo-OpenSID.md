@@ -23,3 +23,6 @@ Berikut ini adalah ringkasan langkah-langkah untuk membuat pull request, yang di
 1. Periksa perubahan yang telah anda lakukan di branch baru itu (lihat langkah _Reviewing the pull request_ di https://help.github.com/articles/using-pull-requests/)
 1. Setelah siap untuk dikirim, klik tombol _Create pull request_ (lihat langkah _Sending the pull request_ di https://help.github.com/articles/using-pull-requests/)
 
+## Daftar Bacaan
+
+1. https://git-scm.com/book/id/v1, Belajar Git berbahasa Indonesia
