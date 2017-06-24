@@ -1,3 +1,5 @@
+Panduan ini hanya berlaku untuk hosting yang support SSL
+
 Step 1 - Buka cPanel Hosting
 ![Step 1](http://www.opensid.info/1.jpg)
 
