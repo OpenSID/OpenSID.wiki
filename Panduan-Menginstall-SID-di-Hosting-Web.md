@@ -186,6 +186,8 @@ Dengan meng-onlinekan SID, anda meletakkan data penduduk desa pada media yang bi
 
 Dalam hal ini, pengguna yang bisa mengakses modul Administrasi perlu ditinjau ulang. Pengguna yang tidak perlu mengakses SID online sebaiknya dihapus saja. Untuk pengguna lainnya, yang dianggap perlu mengakses modul Administrasi SID online, ubah kode sandi mereka supaya mempergunakan pola yang lebih ketat, yang lebih sulit ditebak secara manual ataupun secara otomatis.
 
+Untuk membuat website aman atau akses HTTPS dengan SSL silahkan ikuti tautan panduan [Akses Aman (HTTPS) SSL](https://github.com/eddieridwan/OpenSID/wiki/Akses-Aman-(HTTPS)-SSL)
+
 ## Daftar Bacaan
 
 * [Cara Upload Website SID Dari Localhost ke Hosting/ Cpanel](https://drive.google.com/file/d/0B7LNzEl-w45qU2s1SE5DOGdDZ3M/view), oleh Dwi Asih Wahyu Saptoto
