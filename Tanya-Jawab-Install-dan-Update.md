@@ -1,6 +1,6 @@
 ## T: Browser di hosting menampilkan pesan "Tidak aman". Bagaimana cara menghilangkan?
 
-![hosting-tidak-aman](https://user-images.githubusercontent.com/249563/27519999-93b75768-5a43-11e7-9601-94264f0e6ad8.jpg)
+<img width="80%" title="tangkapan layar 2017-06-04 22 32 43" src="https://cloud.githubusercontent.com/assets/25834335/26833389/7d5ceea2-4afc-11e7-964b-db0a9d0b5beb.png">
 
 **J**: Pesan ini terjadi pada hosting yang tidak menyediakan _SSL_, yaitu yang tidak menyediakan akses melalui protocol _https_. Ini berarti, semua komunikasi antara browser dengan server SID tidak ter-enkripsi, sehingga potensial dapat dibaca oleh hacker yang mencegat jalur komunikasi tersebut. Untuk mencegah kelemahan ini, dan untuk lebih mengamankan data SID, sebaiknya desa menggunakan hosting yang menyediakan _SSL_. 
 
