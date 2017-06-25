@@ -1,3 +1,13 @@
+## T: Browser di hosting menampilkan pesan "Tidak aman". Bagaimana cara menghilangkan?
+
+![hosting-tidak-aman](https://user-images.githubusercontent.com/249563/27519999-93b75768-5a43-11e7-9601-94264f0e6ad8.jpg)
+
+**J**: Pesan ini terjadi pada hosting yang tidak menyediakan _SSL_, yaitu yang tidak menyediakan akses melalui protocol _https_. Ini berarti, semua komunikasi antara browser dengan server SID tidak ter-enkripsi, sehingga potensial dapat dibaca oleh hacker yang mencegat jalur komunikasi tersebut. Untuk mencegah kelemahan ini, dan untuk lebih mengamankan data SID, sebaiknya desa menggunakan hosting yang menyediakan _SSL_. 
+
+Pada saat memilih hosting (misalnya lihat daftar hosting di [[Panduan Menginstall SID di Hosting Web]]), tanyakan apakah mereka menyediakan SSL.
+
+Untuk mengaktifkan _https_ pada hosting yang menyediakan _SSL_, lihat panduan [[Akses Aman (HTTPS) SSL]].
+
 ## T: Error 404: Not Found, sedangkan yang muncul di address bar browser anda berbentuk http://mulyajaya.next/surat (yaitu, tidak ada 'index.php')
 
 **J**: Error ini umumnya terjadi di SID online, yaitu di hosting CPanel. Di server hosting di folder root (biasanya _htdocs_) sering ada berkas _htaccess.txt_. Ini akan menyebabkan server OpenSID mencoba mengaktifkan penghilangan _index.php_ dari URL (lihat [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)). 
