@@ -44,6 +44,7 @@ Kriteria memilih hosting, antara lain:
 1. _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
 1. Kecepatan akses, mengunduh, mengunggah
 1. Apakah menyediakan versi perangkat aplikasi (PHP, Mysql, server web, dsbnya) yang diperlukan
+1. Apakah menyediakan _SSL_, untuk lebih mengamankan akses ke data SIS
 1. Dukungan teknis, apakah ada layanan _chat online_, apakah ada sistem _tiket_ untuk memberi nomor layanan teknis
 1. Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
 1. Harga untuk paket layanan yang diperlukan
@@ -186,7 +187,9 @@ Dengan meng-onlinekan SID, anda meletakkan data penduduk desa pada media yang bi
 
 Dalam hal ini, pengguna yang bisa mengakses modul Administrasi perlu ditinjau ulang. Pengguna yang tidak perlu mengakses SID online sebaiknya dihapus saja. Untuk pengguna lainnya, yang dianggap perlu mengakses modul Administrasi SID online, ubah kode sandi mereka supaya mempergunakan pola yang lebih ketat, yang lebih sulit ditebak secara manual ataupun secara otomatis.
 
-Untuk membuat website aman atau akses HTTPS dengan SSL silahkan ikuti tautan panduan [Akses Aman (HTTPS) SSL](https://github.com/eddieridwan/OpenSID/wiki/Akses-Aman-(HTTPS)-SSL)
+### Aktifkan SSL/HTTPS
+
+Untuk membuat website aman atau akses _HTTPS_ dengan _SSL_ silahkan ikuti tautan panduan [Akses Aman (HTTPS) SSL](https://github.com/eddieridwan/OpenSID/wiki/Akses-Aman-(HTTPS)-SSL). Panduan ini hanya berlaku pada hosting yang menyediakan _SSL_.
 
 ## Daftar Bacaan
 
