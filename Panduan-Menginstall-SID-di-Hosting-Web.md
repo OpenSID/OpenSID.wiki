@@ -189,6 +189,8 @@ Dalam hal ini, pengguna yang bisa mengakses modul Administrasi perlu ditinjau ul
 
 ### Aktifkan SSL/HTTPS
 
+Desa sebaiknya menggunakan hosting yang menyediakan _SSL_, sehingga website bisa diakses dengan protocol _https_. Jika hanya menggunakan _http_, semua komunikasi antara browser dengan server SID tidak ter-enkripsi, sehingga potensial dapat dibaca oleh hacker yang mencegat jalur komunikasi tersebut. Untuk mencegah kelemahan ini, dan untuk lebih mengamankan data SID, sebaiknya desa menggunakan hosting yang menyediakan _SSL_. 
+
 Untuk membuat website aman atau akses _HTTPS_ dengan _SSL_ silahkan ikuti tautan panduan [Akses Aman (HTTPS) SSL](https://github.com/eddieridwan/OpenSID/wiki/Akses-Aman-(HTTPS)-SSL). Panduan ini hanya berlaku pada hosting yang menyediakan _SSL_.
 
 ## Daftar Bacaan
