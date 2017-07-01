@@ -1,11 +1,11 @@
 ## Tujuan Folder Desa
 
-Semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder _desa_, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap release baru SID. Dengan demikian, pegiat SID desa akan:
+Semua file oprekan untuk keperluan desa, disimpan di folder khusus di luar file release SID inti. Folder yang dipakai, folder _desa_, tidak berisi file SID inti, dan tidak akan ditimpa sewaktu menyerap rilis baru SID. Dengan demikian, pegiat SID desa akan:
 
 * tahu secara jelas, file apa saja yang telah diubah
 * tidak mengubah file asli release SID, sehingga mengurangi kemungkinan merusak script
 * mudah melakukan backup file khusus desa
-* lebih mudah menyerap release baru SID
+* lebih mudah menyerap rilis baru SID
 
 ## Struktur Folder Desa
 
@@ -35,7 +35,7 @@ Struktur folder _desa_ dapat dilihat pada gambar di bawah:
 
 ## Contoh Folder Desa
 
-File release OpenSID menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP).
+File rilis OpenSID menyediakan contoh folder desa bernama <em>desa-contoh</em>, yang dapat ditemukan di direktori root di instalasi SID anda (_htdocs_ kalau memakai XAMPP).
 
     Pada proses install OpenSID, buat folder desa dan copy semua isi desa-contoh ke folder itu.
 
@@ -45,8 +45,8 @@ Pada _desa-contoh_, perhatikan contoh berikut yang disediakan.
 
 |Folder/File Contoh| Keterangan|
 |-----------|-----------|
-|_desa/config/database.php_|Berisi contoh setting untuk akses database|
-|_desa/config/config.php_|Berisi contoh setting aplikasi (lihat [Panduan konfigurasi aplikasi](Panduan-Konfigurasi-Aplikasi))|
-|_desa/css_|Berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
+|_desa-contoh/config/database.php_|Berisi contoh setting untuk akses database|
+|_desa-contoh/surat_|Berisi contoh surat yang disesuaikan untuk keperluan desa (lihat [[Mengelola Master Surat]])|
+|_desa-contoh/css_|Berisi contoh file CSS yang mengubah penampilan situs web desa. Contoh yang tersedia dijelaskan di [Mengubah penampilan web](Mengubah-Penampilan-Web).
 
 
