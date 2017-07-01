@@ -28,6 +28,7 @@ Struktur folder _desa_ dapat dilihat pada gambar di bawah:
 |_desa/upload/gis/garis_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar obyek garis peta yang diunggah oleh pengguna|
 |_desa/upload/gis/lokasi_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar lokasi peta yang diunggah oleh pengguna|
 |_desa/upload/user_pict_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar pengguna yang diunggah oleh pengguna|
+|_desa/upload/widget_|dipakai oleh sistem untuk menyimpan, secara otomatis, file gambar yang diunggah untuk digunakan widget|
 |_desa/widget_|tempat menyimpan file script widget yang dibuat oleh desa|
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21012983/efcc810a-bd8a-11e6-8b0e-fe7094e0a238.jpg" width="60%">
