@@ -99,11 +99,21 @@ Untuk mencari widget berdasarkan judul dan isinya, masukkan kata yang dicari ke 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18905187/8d981734-8594-11e6-9f86-076f0d5b45e5.jpg" width="80%">
 
-
 ## Memilah Widget
 
 Daftar widget bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar widget, pilih status yang diinginkan seperti terlihat di gambar berikut. Widget dengan status yang dipilih akan ditampilkan.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18905185/8d948fc4-8594-11e6-8a1b-11c71cddb38b.jpg" width="80%">
 
+## Pengaturan Widget
+
+Bagi widget sistem yang dapat diubah settingnya oleh pengguna, kolom _Aksi_ di halaman Widget menampilkan tombol _Admin_ yang bila di-klik akan membuka halaman pengaturan widget yang bersangkutan.
+
+<img width="80%" alt="tombol-setting-widget" src="https://user-images.githubusercontent.com/249563/27818638-d7b9cb5c-60d9-11e7-8b54-2e24bc94a8ab.png">
+
+<p>&nbsp;</p>
+
+Sebagai contoh, pada widget _Media Sosial_, tombol _Admin_ akan membuka halaman pengaturan tautan untuk masing-masing jenis media sosial yang akan tampil di widget _Media Sosial_.
+
+Contoh lainnya, untuk widget _Sinergitas Program_, petunjuk halaman pengaturannya ada di [[Pengaturan Sinergitas Program]].
 
