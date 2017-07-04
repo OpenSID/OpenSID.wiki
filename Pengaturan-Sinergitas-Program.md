@@ -11,10 +11,11 @@ Gambar dan tautan yang tampil di widget _Sinergitas Program_ diatur di halaman _
 <img width="80%" alt="setting_sinergitas_program" src="https://user-images.githubusercontent.com/249563/27818637-d7884cf8-60d9-11e7-8a46-c92fbe293fa7.png">
 
 <p>&nbsp;</p>
+
 Perhatikan gambar di atas. 
 
 Pilih baris dan kolom di mana gambar dan tautan suatu program akan ditampilkan. Satu baris di widget _Sinergitas Program_ bisa diisi maksimum tiga gambar. Jika ada dua atau lebih isian dengan baris dan kolom sama, yang berlaku adalah isian yang terakhir.
 
 Unggah gambar yang akan ditampilkan. Ukuran gambar akan disesuaikan secara otomatis untuk muat dalam baris tersebut. Gambar yang diunggah akan tersimpan secara otomatis di folder _desa/upload/widget_. Yakinkan folder tersebut sudah ada di instalasi OpenSID anda. Jika folder itu tidak ada, gambar yang diunggah tidak akan tersimpan.
 
-Klik tombokl _Simpan untuk menyimpan isian halaman ini.
+Klik tombok _Simpan_ untuk menyimpan isian halaman ini.
