@@ -39,7 +39,7 @@ Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup sty
 
 Rilis OpenSID menyediakan contoh di folder _desa-contoh_. Apabila anda belum membuat folder _desa_, anda dapat men-copy keseluruhan folder _desa-contoh_ ke folder _desa_.
 
-Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/default_ dan di folder _css/hadakewa_
+Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/default_ dan di folder _css/hadakewa_. 
 Sebagai contoh, di berkas _css/hadakewa/desa-web.css_, bisa ditemukan css berikut:
 
 ```
