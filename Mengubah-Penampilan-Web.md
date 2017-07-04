@@ -1,16 +1,37 @@
+## Struktur Tema
+
+OpenSID menyediakan dua tema penampilan web:
+
+1. Tema _default_, dan
+2. Tema _hadakewa_.
+
+Setting tema yang akan digunakan dijelaskan di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi), lihat bagian <em>Setting web_theme</em>. Jika setting ini dikosongkan, yang akan ditampilkan adalah tema _default_.
+
+Pada SID inti (berkas asli rilis unduhan), berkas tema ada di folder _themes_. Style/css masing-masing tema ada di:
+
+1. Style/css tema _default_ ada di folder _themes/default/css_, dan
+2. Style/css tema _hadakewa_ ada di folder _themes/hadakewa/css_.
+
+Di masing-masing folder tersebut bisa ditemukan berkas berikut:
+
+1. _first.css_ yang mengubah style yang ada di _assets/front/css/first.css_, dan
+2. _default.css_ yang mengubah style yang ada di _assets/front/css/default.css_.
+
+Kedua berkas tersebut berisi setting css yang terpenting untuk menentukan penampilan modul Web.
+
 ## Folder _desa/css_
 
-OpenSID menyediakan folder khusus _desa/css_ untuk menyimpan tema web yang berisi css yang mengubah penampilan web SID. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa). 
+OpenSID menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah penampilan web SID sesuai dengan kebutuhan desa. Untuk penjelasan struktur folder _desa_ lihat [Folder Desa](Folder-Desa). 
 
-Setting tema yang akan digunakan dijelaskan di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi), lihat bagian <em>Setting web_theme</em>. Jika setting ini dikosongkan, yang akan ditampilkan adalah tema _default_ yang tersimpan di folder _desa/css/default_.
+Untuk mengubah penampilan masing-masing tema, letakkan berkas css di:
 
-Pada SID inti (asli rilis unduhan), ada dua file css utama yang menentukan penampilan situs web:
-* _assets/front/css/default.css_
-* _assets/front/css/first.css_
+1. untuk tema _default_, letakkan di folder _desa/css/default_, dan
+2. untuk tema _hadakewa_, letakkan di folder _desa/css/hadakewa_.
 
-Untuk mengubah css di kedua file tersebut pada tema _default_, letakkan perubahan css yang diinginkan di folder _desa/css/default_ sebagai berikut:
-* file _desa-default.css_ untuk mengubah styles yang diatur oleh _default.css_. Script css di dalam file _desa/css/default/desa-default.css_ secara otomatis akan menggantikan setting css yang sama di file _default.css_.
-* file _desa-web.css_ mengubah styles yang diatur oleh _first.css_. Script css di dalam file _desa/css/default/desa-web.css_ secara otomatis akan menggantikan setting css yang sama di file _first.css_.
+Pada masing-masing folder ini, letakkan perubahan css di berkas sebagai berikut:
+
+1. berkas _desa-default.css_. Script css di dalam berkas ini secara otomatis akan menggantikan setting css yang sama di berkas _themes/[tema]/default.css_ dan di _assets/front/css/default.css_.
+2. berkas _desa-web.css_. Script css di dalam berkas ini secara otomatis akan menggantikan setting css yang sama di file _themes/[tema]/first.css_ dan di _assets/front/css/default.css_.
 
 Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup style yang akan diubah saja. Tidak perlu menyalin keseluruhan style yang ada di file _default.css_ ataupun _first.css_.
 
@@ -18,18 +39,19 @@ Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup sty
 
 Rilis OpenSID menyediakan contoh di folder _desa-contoh_. Apabila anda belum membuat folder _desa_, anda dapat men-copy keseluruhan folder _desa-contoh_ ke folder _desa_.
 
-Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/default_ yang mengikuti contoh theme.2 yang diperoleh dari http://tambahrejo.web.id/first/artikel/201. Tema ini disusun oleh Augush Harry & Dwi Asih Wahyu Saptoto.
+Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/default_ dan di folder _css/hadakewa_
+Sebagai contoh, di berkas _css/hadakewa/desa-web.css_, bisa ditemukan css berikut:
 
-Sebagai contoh, di file _desa-web.css_ pada contoh di atas, bisa ditemukan css berikut:
+```
+body{
+  background: url(images/img1.jpg) no-repeat center center fixed;; /*warna background bodi web*/
+}
 
-`body{`    
-`  background: url(../images/img1.jpg) no-repeat center center fixed;; /*warna background bodi web*/`    
-`  background-size: cover;`      
-`    -webkit-background-size: cover;`      
-`    -moz-background-size: cover;`     
-`    -o-background-size: cover;`    
-`}`
+#topsection{
+  background: url(images/bg_header.jpg);
+}
+```
 
-Script css ini akan secara otomatis menggantikan setting css yang sama di file _first.css_. Penampilan situs web akan menampilkan latar belakang memakai gambar _img1.jpg_ (yang disimpan di folder _css/images_) sesuai setting di atas.
+Script css ini akan secara otomatis menggantikan setting css yang sama di file _first.css_. Penampilan situs web akan menampilkan latar belakang memakai gambar _img1.jpg_ (yang disimpan di folder _css/hadakewa/images_) sesuai setting di atas.
 
-Folder _desa-contoh_ juga menyediakan contoh perubahan css untuk tema _hadakewa_, di folder _css/hadakewa_, yang disusun oleh Happy Agung. Ikuti petunjuk di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi) untuk mengaktifkan tema ini.
+Background header juga akan secara otomatis menggunakan gambar <em>bg_header.jpg</em> (yang disimpan di folder _css/hadakewa/images_) sesuai setting di atas.
