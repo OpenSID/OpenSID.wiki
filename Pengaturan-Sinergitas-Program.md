@@ -18,4 +18,4 @@ Pilih baris dan kolom di mana gambar dan tautan suatu program akan ditampilkan. 
 
 Unggah gambar yang akan ditampilkan. Ukuran gambar akan disesuaikan secara otomatis untuk muat dalam baris tersebut. Gambar yang diunggah akan tersimpan secara otomatis di folder _desa/upload/widget_. Yakinkan folder tersebut sudah ada di instalasi OpenSID anda. Jika folder itu tidak ada, gambar yang diunggah tidak akan tersimpan.
 
-Klik tombok _Simpan_ untuk menyimpan isian halaman ini.
+Klik tombol _Simpan_ untuk menyimpan isian halaman ini.
