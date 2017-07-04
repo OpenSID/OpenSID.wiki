@@ -31,7 +31,7 @@ Untuk mengubah penampilan masing-masing tema, letakkan berkas css di:
 Pada masing-masing folder ini, letakkan perubahan css di berkas sebagai berikut:
 
 1. berkas _desa-default.css_. Script css di dalam berkas ini secara otomatis akan menggantikan setting css yang sama di berkas _themes/[tema]/default.css_ dan di _assets/front/css/default.css_.
-2. berkas _desa-web.css_. Script css di dalam berkas ini secara otomatis akan menggantikan setting css yang sama di file _themes/[tema]/first.css_ dan di _assets/front/css/default.css_.
+2. berkas _desa-web.css_. Script css di dalam berkas ini secara otomatis akan menggantikan setting css yang sama di file _themes/[tema]/first.css_ dan di _assets/front/css/first.css_.
 
 Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup style yang akan diubah saja. Tidak perlu menyalin keseluruhan style yang ada di file _default.css_ ataupun _first.css_.
 
