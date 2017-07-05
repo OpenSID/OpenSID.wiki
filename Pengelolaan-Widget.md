@@ -115,5 +115,5 @@ Bagi widget sistem yang dapat diubah settingnya oleh pengguna, kolom _Aksi_ di h
 
 Sebagai contoh, pada widget _Media Sosial_, tombol _Admin_ akan membuka halaman pengaturan tautan untuk masing-masing jenis media sosial yang akan tampil di widget _Media Sosial_.
 
-Contoh lainnya, untuk widget _Sinergitas Program_, petunjuk halaman pengaturannya ada di [[Pengaturan Sinergitas Program]].
+Contoh lainnya, untuk widget _Sinergi Program_, petunjuk halaman pengaturannya ada di [[Pengaturan Sinergi Program]].
 
