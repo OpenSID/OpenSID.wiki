@@ -6,7 +6,7 @@ Pada halaman muka Web (http://localhost/), slideshow sekumpulan gambar (_slider 
 
 Gambar yang ditampilkan di _slider header_ diambil dengan prioritas berikut:
 
-1. Kumpulan gambar artikel yang dimasukkan ke slide (lihat [Panduan Pengelolaan Slide](Pengelolaan-Slide)). Berbeda dengan _slider atas_ (yang berbentuk _carousel_), yang menampilkan 10 gambar artikel yang dipilih secara acak, pada _slider header_ yang ditampilkan hanya 10 gambar utama artikel terbaru.
+1. Kumpulan gambar artikel yang dimasukkan ke slide (lihat [Panduan Pengelolaan Slide](Pengelolaan-Slide)). Berbeda dengan _slider atas_ (yang berbentuk _carousel_), yang menampilkan 10 gambar artikel yang dipilih secara acak, pada _slider header_ yang ditampilkan hanya 10 gambar utama artikel terbaru di antara kumpulan artikel yang dimasukkan ke slide.
 2. Jika tidak ada artikel yang dimasukkan ke slide, tampilkan kumpulan gambar yang diambil dari [album galeri](Pengelolaan-Galeri).
 
 Setiap gambar dalam kumpulan yang dipilih akan ditampilkan secara berurutan.
