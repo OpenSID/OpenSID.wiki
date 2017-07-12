@@ -1,17 +1,24 @@
-Pada halaman muka Web (http://localhost/), slideshow sekumpulan gambar (_slider header_) dapat ditampilkan di atas artikel utama, seperti terlihat di gambar berikut.
+Pada halaman muka Web (http://localhost/), slideshow sekumpulan gambar (_slider header_ atau _slider besar_) dapat ditampilkan di atas artikel utama, seperti terlihat di gambar berikut.
 
 <img width="80%" alt="slider-header" src="https://cloud.githubusercontent.com/assets/249563/25068658/5dadfe00-22ae-11e7-99c4-db56a495baef.png">
 
-## Pengelolaan Slider Header
+## Pengelolaan Slider Besar
 
-Gambar yang ditampilkan di _slider header_ diambil dengan prioritas berikut:
+Kumpulan gambar yang ditampilkan di _slider besar_ ditentukan pada halaman _Pengaturan Slider Besar_. Untuk navigasi ke halaman ini klik _Admin Web > Slider_, seperti terlihat di gambar berikut.
 
-1. Kumpulan gambar artikel yang dimasukkan ke slide (lihat [Panduan Pengelolaan Slide](Pengelolaan-Slide)). Berbeda dengan _slider atas_ (yang berbentuk _carousel_), yang menampilkan 10 gambar artikel yang dipilih secara acak, pada _slider header_ yang ditampilkan hanya 10 gambar utama artikel terbaru di antara kumpulan artikel yang dimasukkan ke slide.
-2. Jika tidak ada artikel yang dimasukkan ke slide, tampilkan kumpulan gambar yang diambil dari [album galeri](Pengelolaan-Galeri).
+<img width="80%" alt="pilihan-sumber-gambar-slider" src="https://user-images.githubusercontent.com/249563/28096711-3294d1d8-66ee-11e7-82d9-11970d1a3d4b.png">
+<p>&nbsp;</p>
+Pilih sumber gambar untuk ditampilkan:
+
+1. Gambar utama dari artikel terbaru
+2. Gambar utama dari artikel terbaru yang dimasukkan ke slide (lihat [Panduan Pengelolaan Slide](Pengelolaan-Slide)). Berbeda dengan _slider atas_ (yang berbentuk _carousel_), yang menampilkan 10 gambar artikel yang dipilih secara acak, pada _slider header_ yang ditampilkan hanya 10 gambar utama artikel terbaru di antara kumpulan artikel yang dimasukkan ke slide.
+3. Gambar yang diambil dari [album galeri](Pengelolaan-Galeri) yang dimasukkan ke slide.
+
+Klik _Simpan_ untuk menyimpan pilihan anda.
 
 Setiap gambar dalam kumpulan yang dipilih akan ditampilkan secara berurutan.
 
-Apabila tidak ada album galeri yang ditambahkan dan tidak ada artikel yang dimasukkan ke slide, maka _slider header_ tidak akan ditampilkan.
+Apabila kumpulan gambar yang dipilih kosong, maka _slider besar_ tidak akan ditampilkan.
 
 ## Memilih Album Galeri untuk ditampikan
 
