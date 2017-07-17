@@ -36,7 +36,13 @@ Untuk menambah peserta program bantuan, pergi ke halaman rincian program yang ak
 
 Form seperti gambar di bawah akan ditampilkan. Isi form tersebut dan klik tombol _Simpan_ untuk menyimpan data peserta baru yang ditambahkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/22860414/1f57a1e2-f162-11e6-88de-30ce0ce0f32b.jpg" width="80%">
+<img width="80%" alt="tambah-peserta-program-bantuan" src="https://user-images.githubusercontent.com/249563/28264907-79fa6182-6b30-11e7-881c-d20bea643816.png">
+
+## Mengubah Data Peserta Program Bantuan
+
+Untuk mengubah data peserta program bantuan, klik tombol seperti terlihat di gambar berikut. Ubah data peserta dan klik _Simpan_ untuk menyimpan data yang diubah.
+
+<img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/249563/28264906-79f8d7ea-6b30-11e7-9438-90475ae7159c.png">
 
 ## Menghapus Peserta Program Bantuan
 
