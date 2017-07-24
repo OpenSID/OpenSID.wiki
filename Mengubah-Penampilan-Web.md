@@ -55,3 +55,7 @@ body{
 Script css ini akan secara otomatis menggantikan setting css yang sama di file _first.css_. Penampilan situs web akan menampilkan latar belakang memakai gambar _img1.jpg_ (yang disimpan di folder _css/hadakewa/images_) sesuai setting di atas.
 
 Background header juga akan secara otomatis menggunakan gambar <em>bg_header.jpg</em> (yang disimpan di folder _css/hadakewa/images_) sesuai setting di atas.
+
+## Buat Issue Jika Perlu
+
+Jika ada kustomisasi tema yang diinginkan tetapi tidak bisa dilakukan melalui css di folder desa/css, sebaiknya anda buat issue di https://github.com/eddieridwan/OpenSID/issues untuk diterapkan oleh pegiat OpenSID. Petunjuk membuat issue ada di [[Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID]].
