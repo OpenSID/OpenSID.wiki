@@ -132,4 +132,5 @@ Ekstrak ke folder wordpress, lalu ganti namanya menjadi opensid. ![](https://ps.
 [wpsid_data_agama type="tabel"]
 
 [wpsid_data_agama type="grafik"]
+
 [wpsid_data_pekerjaan type="grafik"]
