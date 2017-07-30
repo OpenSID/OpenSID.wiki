@@ -12,7 +12,7 @@ beberapa fitur dalam surat masuk
 
 ### Mencari surat
 
-    Siapa yang dapat menulis panduan ini?
+    fitur pencarian ini berdasarkan data pada ISI SINGKAT dan PENGIRIM, sesuai data yang kita tulis pada saat pengentryan data.
 
 ### Mengubah urutan surat
 
