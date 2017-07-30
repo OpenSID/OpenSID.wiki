@@ -1,10 +1,14 @@
 ## Arsip Surat Masuk
 
-    Siapa yang dapat menulis panduan ini?
+   Modul surat masuk mulai dimasukan dalam prarilis opensid 2.3, dimana fungsi ini untuk mengakomodir pengarsipan surat masuk. Untuk mengakses fitur ini bisa melalui baris menu CETAK SURAT -> SURAT MASUK, fitur ini memungkinkan user untuk mengupload dokumen dalam bentuk image/gambar.
+beberapa fitur dalam surat masuk 
+1. Lembar disposisi
+2. cetak daftar surat masuk
+3. Tahun agenda surat
 
 ### Filter menurut tahun
 
-    Siapa yang dapat menulis panduan ini?
+    fitur ini memungkinan pengguna untuk menseleksi tahun penerimaan surat. untuk mengakases cuku pilih Tahun Penerimaan.
 
 ### Mencari surat
 
