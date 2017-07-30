@@ -61,6 +61,8 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
 
+Menu _Cetak Surat_ juga menyediakan sub-menu _Surat Masuk_, yang digunakan untuk mengelola surat masuk yang diterima oleh kantor desa. Petunjuk pengelolaan surat masuk menggunakan OpenSID ada di [[Surat Masuk]].
+
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png" width="50px"> Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
