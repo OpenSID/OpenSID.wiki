@@ -50,16 +50,26 @@ Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasu
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508959/1ea8167e-b0ca-11e6-9f60-4306d899b750.png" width="50px"> Cetak Surat
 
+## Cetak Surat
+
 Salah satu fungsi SID yang sangat membantu kantor desa adalah kemampuannya untuk mencetak berbagai surat yang biasa disiapkan oleh kantor desa.
 
 Panduan mencetak surat dapat dilihat di [Panduan Mencetak Surat](Panduan-Mencetak-Surat).
+
+Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
+
+## Surat Keluar
+
+Setiap kali mencetak surat _Export Doc_, surat yang dihasilkan akan direkam dalam _Arsip Surat Keluar_. Petunjuk pengelolaan _Arsip Surat Keluar_ ada di [[Surat Keluar]].
+
+## Master Surat
 
 Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebutuhan desa. Format surat yang disediakan OpenSID dapat diubah. Ikuti panduan berikut untuk mengubah format surat:
 
 * Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
 * Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export)
 
-Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
+## Surat Masuk
 
 Menu _Cetak Surat_ juga menyediakan sub-menu _Surat Masuk_, yang digunakan untuk mengelola surat masuk yang diterima oleh kantor desa. Petunjuk pengelolaan surat masuk menggunakan OpenSID ada di [[Surat Masuk]].
 
