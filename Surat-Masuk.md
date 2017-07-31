@@ -44,16 +44,24 @@ Untuk menghapus beberapa surat sekaligus, klik kotak pilihan setiap surat dan kl
 
 ## Mengunduh Berkas Surat Masuk
 
-    Siapa yang dapat menulis panduan ini?
+Jika berkas scan surat masuk telah diunggah ke arsip, tombol _Unduh_ akan tampil. Klik tombol itu untuk mengunduh berkas scan surat masuk tersebut, seperti terlihat di gambar berikut.
+
+[tampilan layar mengunduh berkas scan]
 
 ## Lembar Disposisi
 
-    Siapa yang dapat menulis panduan ini?
+Setelah data surat masuk telah di-input, petugas dapat mencetak lembar disposisi untuk ditempelkan pada _hardcopy_ surat masuk sebelum surat itu diteruskan ke pada perangkat desa yang akan menindaklanjuti surat tersebut.
+
+Untuk mencetak _Lembar Disposisi_ suatu surat, klik tombol seperti terlihat di gambar berikut.
+
+[tampilan layar cetak lembar disposisi]
 
 ## Laporan Agenda Surat Masuk
 
-    Siapa yang dapat menulis panduan ini?
+Sebelum mencetak laporan _Agenda Surat Masuk_, seperti terlihat di gambar berikut, pilih dulu _Tahun Penerimaan_ yang diinginkan dan tentukan siapa yang akan menandatangani laporan tersebut. Juga periksa urutan daftar surat dan kotak isian _Cari_, karena daftar surat di laporan akan tampil sesuai dengan yang tampak di _Daftar Surat Masuk_.
 
-[Memilih perangkat desa yang menandatangani laporan.]
+[tampilan layar filter dan pilih penandatangan]
 
-[Mengunduh laporan dalam format Excel.]
+Klik tombol _Cetak_ untuk menampilkan _Agenda Surat Masuk_, seperti terlihat di gambar berikut. Klik tombol _Excel_ untuk mengunduh laporan tersebut dalam format Excel.
+
+[tampilan layar cetak agenda surat masuk]
