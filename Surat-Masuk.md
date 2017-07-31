@@ -22,7 +22,7 @@ Gunakan fitur _Cari_ untuk menampilkan surat berdasarkan isi kolom _Isi Singkat_
 
 ### Mengubah urutan surat
 
-Urutan daftar surat masuk dapat diubah dengan menekan judul kolom yang ada simbol "sort", seperti terlihat di gambar berikut. Misalnya, untuk mengurut berdasarkan PENGIRIM, klik judul kolom PENGIRIM. Klik satu kali untuk urutan ke atas dan sekali lagi untuk mengurut menurun.
+Urutan daftar surat masuk dapat diubah dengan menekan judul kolom yang ada simbol "sort", seperti terlihat di gambar berikut. Misalnya, untuk mengurut berdasarkan pengirim, klik judul kolom _Pengirim_. Klik satu kali untuk urutan ke atas dan sekali lagi untuk mengurut menurun.
 
 <img width="80%" alt="urut-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767101-ba74aade-7615-11e7-85a5-7fad38812211.png">
 
