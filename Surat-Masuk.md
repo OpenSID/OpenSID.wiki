@@ -6,6 +6,8 @@ beberapa fitur dalam surat masuk
 2. cetak daftar surat masuk
 3. Tahun agenda surat
 
+[tampilan layar navigasi ke halaman Surat Masuk]
+
 ### Filter menurut tahun
 
 Daftar surat masuk dapat difilter menurut tahun penerimaan surat. Untuk menampilkan surat masuk untuk tahun tertentu, klik pilihan di isian _Tahun Penerimaan_ seperti terlihat di gambar berikut. Pilihan tahun yang tampil hanya tahun penerimaan untuk surat masuk yang ada di arsip.
