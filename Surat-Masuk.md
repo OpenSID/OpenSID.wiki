@@ -1,10 +1,16 @@
 ## Arsip Surat Masuk
 
-   Modul surat masuk mulai dimasukan dalam prarilis opensid 2.3, dimana fungsi ini untuk mengakomodir pengarsipan surat masuk. Untuk mengakses fitur ini bisa melalui baris menu CETAK SURAT -> SURAT MASUK, fitur ini memungkinkan user untuk mengupload dokumen dalam bentuk image/gambar.
-beberapa fitur dalam surat masuk 
-1. Lembar disposisi
-2. cetak daftar surat masuk
-3. Tahun agenda surat
+OpenSID menyediakan modul untuk mengelola surat yang diterima kantor desa. Gunakan modul _Surat Masuk_ ini untuk menyimpan data semua surat masuk sesuai dengan berkas _hardcopy_ Agenda Surat Masuk desa.
+
+Setelah data surat dimasukkan ke dalam database OpenSID, modul _Surat Masuk_ dapat digunakan untuk:
+
+1. Memudahkan pencarian surat masuk
+2. Mengunduh berkas scan surat, sehingga isi surat dapat dilihat tanpa harus mengaskses arsip _hardcopy_
+3. Mencetak _Lembar Disposisi_ surat secara otomatis
+4. Mencetak laporan _Agenda Surat Masuk_ secara otomatis
+5. Arsip cadangan, untuk menjaga-jaga masalah dengan arsip _hardcopy_.
+
+Untuk menampilkan halaman _Surat Masuk_ klik menu _Cetak Surat > Surat Masuk_ seperti terlihat di gambar di bawah.
 
 <img width="80%" alt="halaman-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767102-ba756fdc-7615-11e7-9676-fd138275f468.png">
 
