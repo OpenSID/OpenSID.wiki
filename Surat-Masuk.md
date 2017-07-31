@@ -14,7 +14,7 @@ Daftar surat masuk dapat difilter menurut tahun penerimaan surat. Untuk menampil
 
 ### Mencari surat
 
-Gunakan fitur _Cari_ untuk menampilkan surat berdasarkan isi kolom ISI SINGKAT dan PENGIRIM. Masukan kata yang ingin dicari di kotak isian dan klik tombol _Cari_, seperti terlihat di gambar berikut. Daftar surat akan menampilkan hanya surat di mana kolom ISI SINGKAT atau PENGIRIM berisi kata tersebut.
+Gunakan fitur _Cari_ untuk menampilkan surat berdasarkan isi kolom _Isi Singkat_ dan _Pengirim_. Masukan kata yang ingin dicari di kotak isian dan klik tombol _Cari_, seperti terlihat di gambar berikut. Daftar surat akan menampilkan hanya surat di mana kolom _Isi Singkat_ atau _Pengirim_ berisi kata tersebut.
 
 [tampilan layar fitur cari]
 
@@ -26,11 +26,21 @@ Urutan daftar surat masuk dapat diubah dengan menekan judul kolom yang ada simbo
 
 ## Menambah Surat Masuk
 
-    Siapa yang dapat menulis panduan ini?
+Untuk menambah surat masuk, klik tombol _Tambah Surat Masuk_ seperti terlihat di gambar berikut.
+
+[tampilan layar tombol tambah surat masuk]
+
+Form isian akan tampil, seperti terlihat di gambar berikut. Isi form isian tersebut sesuai dengan data surat masuk yang sedang diproses. Sebaiknya surat masuk tersebut discan ke format PDF dan diunggah ke arsip surat masuk. Dalam pengisian kolom _Pengirim_, dianjurkan menggunakan penulisan yang seragam, untuk memudahkan pencarian dan penampilan daftar surat. Untuk memudahkan, pilih dari contoh tulisan _Pengirim_ yang tampil secara otomatis dari surat masuk yang sudah ada di arsip. Untuk surat masuk dinas/resmi, pastikan kolom _Kode/Klasifikasi Surat_ terisi dengan benar.
+
+Jangan lupa klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
+
+[tampilan layar form isian surat masuk]
 
 ## Mengubah Surat Masuk
 
-    Siapa yang dapat menulis panduan ini?
+Untuk mengubah suatu surat masuk, klik tombol seperti terlihat di gambar berikut. Form isian akan tampil, seperti contoh di gambar di atas. Ubah data di form isian tersebut, dan klik tombol _Simpan_ untuk menyimpan perubahan data.
+
+[tampilan layar tombol ubah surat masuk]
 
 ## Menghapus Surat Masuk
 
