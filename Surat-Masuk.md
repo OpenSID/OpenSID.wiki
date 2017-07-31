@@ -6,37 +6,37 @@ beberapa fitur dalam surat masuk
 2. cetak daftar surat masuk
 3. Tahun agenda surat
 
-[tampilan layar navigasi ke halaman Surat Masuk]
+<img width="80%" alt="halaman-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767102-ba756fdc-7615-11e7-9676-fd138275f468.png">
 
 ### Filter menurut tahun
 
 Daftar surat masuk dapat difilter menurut tahun penerimaan surat. Untuk menampilkan surat masuk untuk tahun tertentu, klik pilihan di isian _Tahun Penerimaan_ seperti terlihat di gambar berikut. Pilihan tahun yang tampil hanya tahun penerimaan untuk surat masuk yang ada di arsip.
 
-[tampilan layar filter menurut tahun penerimaan]
+<img width="80%" alt="filter-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767098-ba6e4a5e-7615-11e7-88ea-b69d7ba8ee09.png">
 
 ### Mencari surat
 
 Gunakan fitur _Cari_ untuk menampilkan surat berdasarkan isi kolom _Isi Singkat_ dan _Pengirim_. Masukan kata yang ingin dicari di kotak isian dan klik tombol _Cari_, seperti terlihat di gambar berikut. Daftar surat akan menampilkan hanya surat di mana kolom _Isi Singkat_ atau _Pengirim_ berisi kata tersebut.
 
-[tampilan layar fitur cari]
+<img width="80%" alt="cari-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767097-ba6d2a8e-7615-11e7-9b4b-872962408c63.png">
 
 ### Mengubah urutan surat
 
 Urutan daftar surat masuk dapat diubah dengan menekan judul kolom yang ada simbol "sort", seperti terlihat di gambar berikut. Misalnya, untuk mengurut berdasarkan PENGIRIM, klik judul kolom PENGIRIM. Klik satu kali untuk urutan ke atas dan sekali lagi untuk mengurut menurun.
 
-[tampilan layar mengurut surat]
+<img width="80%" alt="urut-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767101-ba74aade-7615-11e7-85a5-7fad38812211.png">
 
 ## Menambah Surat Masuk
 
 Untuk menambah surat masuk, klik tombol _Tambah Surat Masuk_ seperti terlihat di gambar berikut.
 
-[tampilan layar tombol tambah surat masuk]
+<img width="80%" alt="tombol-tambah-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767100-ba736322-7615-11e7-950a-b319b99bf31a.png">
 
 Form isian akan tampil, seperti terlihat di gambar berikut. Isi form isian tersebut sesuai dengan data surat masuk yang sedang diproses. Sebaiknya surat masuk tersebut discan ke format PDF dan diunggah ke arsip surat masuk. Dalam pengisian kolom _Pengirim_, dianjurkan menggunakan penulisan yang seragam, untuk memudahkan pencarian dan penampilan daftar surat. Untuk memudahkan, pilih dari contoh tulisan _Pengirim_ yang tampil secara otomatis dari surat masuk yang sudah ada di arsip. Untuk surat masuk dinas/resmi, pastikan kolom _Kode/Klasifikasi Surat_ terisi dengan benar.
 
 Jangan lupa klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 
-[tampilan layar form isian surat masuk]
+<img width="80%" alt="form-isian-surat-masuk" src="https://user-images.githubusercontent.com/249563/28767099-ba6ee1b2-7615-11e7-8562-2886641d51c4.png">
 
 ## Mengubah Surat Masuk
 
