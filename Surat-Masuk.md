@@ -88,5 +88,5 @@ Klik tombol _Cetak_ untuk menampilkan _Agenda Surat Masuk_, seperti terlihat di 
 
 Contoh _Agenda Surat Masuk_:
 
-<img width="80%" alt="agenda-surat-masuk" src="https://user-images.githubusercontent.com/249563/28771030-a49aa6b4-7624-11e7-92a6-8c3792afd9d8.png">
+<img width="100%" alt="agenda-surat-masuk" src="https://user-images.githubusercontent.com/249563/28771030-a49aa6b4-7624-11e7-92a6-8c3792afd9d8.png">
 
