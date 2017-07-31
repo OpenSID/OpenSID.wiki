@@ -48,23 +48,23 @@ Jangan lupa klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 
 Untuk mengubah suatu surat masuk, klik tombol seperti terlihat di gambar berikut. Form isian akan tampil, seperti contoh di gambar di atas. Ubah data di form isian tersebut, dan klik tombol _Simpan_ untuk menyimpan perubahan data.
 
-[tampilan layar tombol ubah surat masuk]
+<img width="80%" alt="ubah-surat-masuk" src="https://user-images.githubusercontent.com/249563/28770486-bbff3e70-7622-11e7-8917-bb36933b626b.png">
 
 ## Menghapus Surat Masuk
 
 Untuk menghapus suatu surat, klik tombol seperti terlihat di gambar berikut.
 
-[tampilan layar menghapus surat masuk]
+<img width="80%" alt="hapus-surat-masuk" src="https://user-images.githubusercontent.com/249563/28770529-d749df82-7622-11e7-8062-d2058760001c.png">
 
 Untuk menghapus beberapa surat sekaligus, klik kotak pilihan setiap surat dan klik tombol _Hapus Surat_, seperti terlihat di gambar berikut.
 
-[tampilan layar menghapus beberapa surat masuk]
+<img width="80%" alt="hapus-beberapa-surat-masuk" src="https://user-images.githubusercontent.com/249563/28770534-d8254f5e-7622-11e7-98e7-a3dc5c3056c5.png">
 
 ## Mengunduh Berkas Surat Masuk
 
 Jika berkas scan surat masuk telah diunggah ke arsip, tombol _Unduh_ akan tampil. Klik tombol itu untuk mengunduh berkas scan surat masuk tersebut, seperti terlihat di gambar berikut.
 
-[tampilan layar mengunduh berkas scan]
+<img width="80%" alt="unduh-surat-masuk" src="https://user-images.githubusercontent.com/249563/28770652-4bebbb76-7623-11e7-86f4-40e27e108d86.png">
 
 ## Lembar Disposisi
 
@@ -72,14 +72,13 @@ Setelah data surat masuk telah di-input, petugas dapat mencetak lembar disposisi
 
 Untuk mencetak _Lembar Disposisi_ suatu surat, klik tombol seperti terlihat di gambar berikut.
 
-[tampilan layar cetak lembar disposisi]
+<img width="80%" alt="cetak-lembar-disposisi" src="https://user-images.githubusercontent.com/249563/28770528-d7464444-7622-11e7-9bd3-44c9c08b00ed.png">
 
 ## Laporan Agenda Surat Masuk
 
 Sebelum mencetak laporan _Agenda Surat Masuk_, seperti terlihat di gambar berikut, pilih dulu _Tahun Penerimaan_ yang diinginkan dan tentukan siapa yang akan menandatangani laporan tersebut. Juga periksa urutan daftar surat dan kotak isian _Cari_, karena daftar surat di laporan akan tampil sesuai dengan yang tampak di _Daftar Surat Masuk_.
 
-[tampilan layar filter dan pilih penandatangan]
-
 Klik tombol _Cetak_ untuk menampilkan _Agenda Surat Masuk_, seperti terlihat di gambar berikut. Klik tombol _Excel_ untuk mengunduh laporan tersebut dalam format Excel.
 
-[tampilan layar cetak agenda surat masuk]
+<img width="80%" alt="cetak-agenda-surat-masuk" src="https://user-images.githubusercontent.com/249563/28770684-689ba13c-7623-11e7-89f0-06b9464677af.png">
+
