@@ -8,15 +8,21 @@ beberapa fitur dalam surat masuk
 
 ### Filter menurut tahun
 
-    fitur ini memungkinan pengguna untuk menseleksi tahun penerimaan surat. untuk mengakases cuku pilih Tahun Penerimaan.
+Daftar surat masuk dapat difilter menurut tahun penerimaan surat. Untuk menampilkan surat masuk untuk tahun tertentu, klik pilihan di isian _Tahun Penerimaan_ seperti terlihat di gambar berikut. Pilihan tahun yang tampil hanya tahun penerimaan untuk surat masuk yang ada di arsip.
+
+[tampilan layar filter menurut tahun penerimaan]
 
 ### Mencari surat
 
-    fitur pencarian ini berdasarkan data pada ISI SINGKAT dan PENGIRIM, sesuai data yang kita tulis pada saat pengentryan data.
+Gunakan fitur _Cari_ untuk menampilkan surat berdasarkan isi kolom ISI SINGKAT dan PENGIRIM. Masukan kata yang ingin dicari di kotak isian dan klik tombol _Cari_, seperti terlihat di gambar berikut. Daftar surat akan menampilkan hanya surat di mana kolom ISI SINGKAT atau PENGIRIM berisi kata tersebut.
+
+[tampilan layar fitur cari]
 
 ### Mengubah urutan surat
 
-    Siapa yang dapat menulis panduan ini?
+Urutan daftar surat masuk dapat diubah dengan menekan judul kolom yang ada simbol "sort", seperti terlihat di gambar berikut. Misalnya, untuk mengurut berdasarkan PENGIRIM, klik judul kolom PENGIRIM. Klik satu kali untuk urutan ke atas dan sekali lagi untuk mengurut menurun.
+
+[tampilan layar mengurut surat]
 
 ## Menambah Surat Masuk
 
@@ -28,7 +34,13 @@ beberapa fitur dalam surat masuk
 
 ## Menghapus Surat Masuk
 
-    Siapa yang dapat menulis panduan ini?
+Untuk menghapus suatu surat, klik tombol seperti terlihat di gambar berikut.
+
+[tampilan layar menghapus surat masuk]
+
+Untuk menghapus beberapa surat sekaligus, klik kotak pilihan setiap surat dan klik tombol _Hapus Surat_, seperti terlihat di gambar berikut.
+
+[tampilan layar menghapus beberapa surat masuk]
 
 ## Mengunduh Berkas Surat Masuk
 
