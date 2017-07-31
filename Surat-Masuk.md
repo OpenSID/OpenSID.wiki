@@ -74,6 +74,10 @@ Untuk mencetak _Lembar Disposisi_ suatu surat, klik tombol seperti terlihat di g
 
 <img width="80%" alt="cetak-lembar-disposisi" src="https://user-images.githubusercontent.com/249563/28770528-d7464444-7622-11e7-9bd3-44c9c08b00ed.png">
 
+Contoh _Lembar Disposisi_:
+
+<img width="667" alt="lembar-disposisi" src="https://user-images.githubusercontent.com/249563/28771031-a49da44a-7624-11e7-8c78-6d062bc57115.png">
+
 ## Laporan Agenda Surat Masuk
 
 Sebelum mencetak laporan _Agenda Surat Masuk_, seperti terlihat di gambar berikut, pilih dulu _Tahun Penerimaan_ yang diinginkan dan tentukan siapa yang akan menandatangani laporan tersebut. Juga periksa urutan daftar surat dan kotak isian _Cari_, karena daftar surat di laporan akan tampil sesuai dengan yang tampak di _Daftar Surat Masuk_.
@@ -81,4 +85,8 @@ Sebelum mencetak laporan _Agenda Surat Masuk_, seperti terlihat di gambar beriku
 Klik tombol _Cetak_ untuk menampilkan _Agenda Surat Masuk_, seperti terlihat di gambar berikut. Klik tombol _Excel_ untuk mengunduh laporan tersebut dalam format Excel.
 
 <img width="80%" alt="cetak-agenda-surat-masuk" src="https://user-images.githubusercontent.com/249563/28770684-689ba13c-7623-11e7-89f0-06b9464677af.png">
+
+Contoh _Agenda Surat Masuk_:
+
+<img width="80%" alt="agenda-surat-masuk" src="https://user-images.githubusercontent.com/249563/28771030-a49aa6b4-7624-11e7-92a6-8c3792afd9d8.png">
 
