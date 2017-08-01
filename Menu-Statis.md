@@ -65,4 +65,7 @@ Setelah form artikel statis terbuka, isi judul artikel, isi artikel dan klik sim
 
 Untuk keterangan lebih lanjut penulisan artikel, silakan lihat [Menulis Artikel](Menulis-Artikel).
 
+## Aksi Lain Pada Artikel
+
+Di kolom _Aksi_ pada daftar artikel terlihat berbagai tombol untuk mengubah, menghapus dan aksi lain pada artikel. Keterangan aksi yang tersedia bagi artikel dijelaskan di panduan [[Menu Dinamis]].
 
