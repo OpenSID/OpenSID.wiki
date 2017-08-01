@@ -42,6 +42,8 @@ Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website
 
 Komentar yang dikirim perlu disetujui dulu sebelum ditampilkan di artikel yang bersangkutan. Fitur untuk mengelola komentar dijelaskan di [Panduan Pengelolaan Komentar](Pengelolaan-Komentar).
 
+Jika komentar tidak diinginkan bagi suatu artikel, form komentar dapat ditutup untuk artikel tersebut. Lihat panduan [[Menu Dinamis]].
+
 ## Galeri
 
 _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dalam album-album. Widget untuk menampilkan _galeri_ ada di _sidebar_ Web.
