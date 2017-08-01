@@ -81,6 +81,12 @@ Untuk keterangan lebih lanjut penulisan artikel, silakan lihat [Menulis Artikel]
 
     Apakah anda dapat melengkapi panduan ini?
 
+### Menutup/buka Komentar Bagi Artikel
+
+Tampilan artikel pada website desa menyediakan form komentar. Pengunjung website desa dapat mengirimkan komentar mempergunakan form tersebut. Jika komentar tidak diinginkan bagi suatu artikel, komentar dapat ditutup dengan menekan tombol seperti terlihat di gambar berikut. Untuk membuka komentar kembali, klik tombol itu sekali lagi.
+
+<img width="80%" alt="menutup-buka-komentar-artikel" src="https://user-images.githubusercontent.com/249563/28811096-7a62b984-76d0-11e7-8194-145bcf51cbfe.png">
+
 ### Ganti Kategori Artikel
 
 Setiap artikel dinamis mempunyai satu kategori. Kategori itu menentukan di menu mana artikel tersebut ditampilkan di modul Web. Kategori awal ditentukan pada saat artikel pertama kali dibuat.
