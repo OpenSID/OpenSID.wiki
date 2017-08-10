@@ -33,6 +33,24 @@ Tampak seperti gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png" width="80%">
 
+
+Untuk menambah sub menu pada "menu statis" seperti tampak pada gambar di bawah.
+
+
+<img src="https://user-images.githubusercontent.com/28327817/29054743-30465f02-7c22-11e7-94fc-7202d749be01.png" width="80%">
+
+
+Ketika di ketikan "keyword judul artikel" link yang akan di tuju, tampak seperti gambar di bawah.
+
+
+<img src="https://user-images.githubusercontent.com/28327817/29054775-6c8e364c-7c22-11e7-975f-becd9abaff0e.png" width="80%">
+
+
+Maka "saran judul artikel" yang akan muncul hanya artikel yang berada di halaman statis seperti gambar di bawah ini.
+
+
+<img src="https://user-images.githubusercontent.com/28327817/29054833-be769f9e-7c22-11e7-9cbc-b9bd8f5be714.png" width="80%">
+
 ### Mengubah urutan menu
 
 Urutan menu menentukan urutan penampilan menu di modul web. Urutan ini dapat diubah.
