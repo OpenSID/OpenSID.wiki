@@ -18,6 +18,12 @@ Laman Manajemen Dokumen Kelengkapan Penduduk akan tampil, seperti terlihat di ga
 
     Siapa yang dapat membantu menulis petunjuk ini?
 
+Dokumen yang dapat diunggah terbatas pada berkas jenis berikut:
+
+1. Dokumen dengan ekstensi .pdf, .ppt, .pptx, .pps, .ppsx, .doc, .docx, .rtf, .xls, .xlsx
+2. Gambar dengan ekstensi .jpg, .jpeg, .png
+3. Arsip dengan ekstensi .zip, .rar
+
 ## Menghapus Dokumen
 
     Siapa yang dapat membantu menulis petunjuk ini?
