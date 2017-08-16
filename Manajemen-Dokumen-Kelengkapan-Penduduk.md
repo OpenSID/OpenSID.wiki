@@ -1,11 +1,11 @@
 SID menyediakan fitur untuk melampirkan dokumen pada berkas data seorang penduduk, seperti hasil scan Kartu Keluarga, KTP, kartu/surat peserta bantuan atau surat keterangan dari instansi lain. Pelampiran dokumen ini dapat membantu kantor desa mengetahui kelengkapan dokumen yang dimiliki warga, pada saat warga mengakses layanan dari kantor desa.
 
-Untuk mengakses laman Manajemen Dokumen Kelengkapan Penduduk ikuti langkah-langkah berikut:
+Untuk mengakses laman _Manajemen Dokumen Kelengkapan Penduduk_ ikuti langkah-langkah berikut:
 
 1. Tampilkan laman _Biodata Penduduk_ untuk warga yang bersangkutan.
 1. Klik tombol _Manajemen Dokumen_.
 
-Tampilkan halaman _Biodata Penduduk_ dengan menekan tombol _Rincian_ atau tautan NIK di halaman _Penduduk > Penduduk_, seperti terlihat di gambar berikut. 
+Tampilkan halaman _Biodata Penduduk_ dengan menekan tombol _Rincian_ atau tautan _NIK_ di halaman _Penduduk > Penduduk_, seperti terlihat di gambar berikut. 
 
 <img width="80%" alt="tampilkan-biodata" src="https://user-images.githubusercontent.com/249563/29352101-dc3d4c3a-82a8-11e7-9b2f-06598a1bddae.png">
 <p>&nbsp;</p>
