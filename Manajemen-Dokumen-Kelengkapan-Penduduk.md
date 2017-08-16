@@ -17,7 +17,7 @@ Di halaman _Biodata Penduduk_, daftar dokumen untuk penduduk yang bersangkutan t
 
 Laman _Manajemen Dokumen Kelengkapan Penduduk_ akan tampil, seperti terlihat di gambar berikut.
 
-[tampilan layar laman Manajemen Dokumen Kelengkapan Penduduk]
+<img width="80%" alt="halaman-dokumen-kependudukan" src="https://user-images.githubusercontent.com/249563/29353213-c84dec6c-82ac-11e7-9d0d-43f05b25fe38.png">
 
 ## Menambah Dokumen
 
