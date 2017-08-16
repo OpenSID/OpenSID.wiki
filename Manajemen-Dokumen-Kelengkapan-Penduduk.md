@@ -13,6 +13,7 @@ Tampilkan halaman _Biodata Penduduk_ dengan menekan tombol _Rincian_ atau tautan
 Di halaman _Biodata Penduduk_, daftar dokumen untuk penduduk yang bersangkutan tampil di bagian bawah halaman. Klik tombol _Manajemen Dokumen_ untuk mengubah dokumen kependudukan, seperti terlihat di gambar berikut.
 
 <img width="80%" alt="daftar-dokumen-di-biodata" src="https://user-images.githubusercontent.com/249563/29352100-dc373c6e-82a8-11e7-9d2b-c45a501a9007.png">
+<p>&nbsp;</p>
 
 Laman _Manajemen Dokumen Kelengkapan Penduduk_ akan tampil, seperti terlihat di gambar berikut.
 
