@@ -31,7 +31,7 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 
 | Kode isian | Keterangan |
 |------------|------------|
-| [alamat_desa] | Alamat kantor desa beserta kode pos |
+| [alamat_desa] | Alamat kantor desa beserta alamat email dan kode pos |
 | [email_desa] | Alamat email desa |
 | [kode_desa] | Kode desa |
 | [kode_pos] | Kode pos desa |
