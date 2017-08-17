@@ -63,4 +63,4 @@ Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenSID](https://www.faceboo
 
 ### Grafik Penggunaan
 
-![powered-by-opensid](https://user-images.githubusercontent.com/249563/29410255-1fd904b2-8393-11e7-8a4c-af7766ca84a6.png)
+![powered-by-opensid](http://bit.ly/2i8L9Wj)
