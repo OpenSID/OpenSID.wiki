@@ -7,7 +7,7 @@ Install dan Update<br>
 
 Admin Web<br>
 * Artikel
-* [Widget](Pengelolaan Widget)
+* [Widget](Pengelolaan-Widget)
 * Menu
     * [Menu Statis](Menu-Statis)
     * [Menu Dinamis](Menu-Dinamis)
