@@ -62,7 +62,13 @@ Pengelolaan _slider header_ dijelaskan di [Panduan Slider Header](Slider-Header)
 
 ## Dokumen
 
-    Siapa yang dapat melengkapi panduan ini?
+OpenSID menyediakan Arsip Dokumen desa untuk memudahkan penyimpanan, pencarian dan penampakan dokumen. OpenSID dapat menyimpan dokumen dengan kategori berikut:
+
+1. _SK Kades_, untuk semua surat keputusan Kepala Desa
+2. _Perdes_, untuk semua Peraturan Desa
+3. _Umum_, untuk semua dokumen lainnya
+
+Petunjuk pengelolaan arsip dokumen ada di [[Pengelolaan Dokumen]].
 
 ## Media Sosial
 
