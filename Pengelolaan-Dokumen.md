@@ -22,18 +22,17 @@ Untuk menambah dokumen baru untuk kategori yang tampil, klik tombol _Tambah Doku
 
 [tampilan layar tombol tambah dokumen baru]
 
-Di form yang ditampilkan, isi judul dokumen atau keterangan singkat dan unggah berkas dokumen.
- yang akan dipergunakan sebagai _cover_ untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di Modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
+Di form yang ditampilkan, isi judul dokumen/keterangan singkat dan unggah berkas dokumen. Kemudian isi data lain yang diperlukan sesuai kategori dokumen. Klik _Simpan_ untuk menyimpan data album baru itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194838/0662d5e8-711b-11e6-841f-b503587e7908.jpg" width="80%">
+[tampilan layar form dokumen baru]
 
 ## Ubah Data Dokumen
 
-Untuk mengubah data suatu album, klik tombol seperti terlihat di gambar berikut.
+Untuk mengubah data suatu dokumen, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194837/06610c4a-711b-11e6-9f88-884a8d72f7f9.jpg" width="80%">
+[tampilan layar tombol ubah dokumen]
 
-Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dipergunakan sebagai _cover_ untuk album tersebut. Klik _Simpan_ untuk menyimpan perubahan itu.
+Di form yang ditampilkan, ganti judul dokumen/keterangan singkat, unggah berkas dokumen baru atau data khusus kategori dokumen. Klik _Simpan_ untuk menyimpan perubahan itu.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18194831/06324c20-711b-11e6-9c05-1a399211cc54.jpg" width="80%">
 
