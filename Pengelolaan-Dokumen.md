@@ -6,7 +6,7 @@ OpenSID dapat menyimpan dokumen dengan kategori berikut:
 * _Perdes_, untuk semua Peraturan Desa
 * _Umum_, untuk semua dokumen lainnya
 
-Arsip Dokumen dikelola di halaman Dokumen, yang dapat diakses melalui menu _Admin Web > Dokumen, seperti terlihat di gambar berikut.
+Arsip Dokumen dikelola di halaman Dokumen, yang dapat diakses melalui menu _Admin Web > Dokumen_, seperti terlihat di gambar berikut.
 
 [tampilan layar halaman Dokumen]
 
@@ -27,7 +27,7 @@ Di form yang ditampilkan, isi judul dokumen atau keterangan singkat dan unggah b
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18194838/0662d5e8-711b-11e6-841f-b503587e7908.jpg" width="80%">
 
-## Ubah Data Album
+## Ubah Data Dokumen
 
 Untuk mengubah data suatu album, klik tombol seperti terlihat di gambar berikut.
 
