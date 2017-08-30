@@ -6,7 +6,7 @@ OpenSID dapat menyimpan dokumen dengan kategori berikut:
 * _Perdes_, untuk semua Peraturan Desa
 * _Umum_, untuk semua dokumen lainnya
 
-Arsip Dokumen dikelola di halaman Dokumen, yang dapat diakses melalui menu _Admin Web > Dokumen_, seperti terlihat di gambar berikut.
+Arsip Dokumen dikelola di halaman _Dokumen_, yang dapat diakses melalui menu _Admin Web > Dokumen_, seperti terlihat di gambar berikut.
 
 <img width="80%" alt="halaman-dokumen" src="https://user-images.githubusercontent.com/249563/29861359-57ad6e50-8dac-11e7-845c-3adc51135d33.png">
 
@@ -18,7 +18,7 @@ Untuk menampilkan dokumen untuk suatu kategori, klik menu pilihan di samping kir
 
 ## Tambahkan Dokumen Baru
 
-Untuk menambah dokumen baru untuk kategori yang tampil, klik tombol _Tambah Dokumen Baru_.
+Untuk menambah dokumen baru dengan kategori yang ditampilkan, klik tombol _Tambah Dokumen Baru_.
 
 <img width="80%" alt="tambah-dokumen-baru" src="https://user-images.githubusercontent.com/249563/29861366-57f2117c-8dac-11e7-88f5-67ff2c81d11a.png">
 
@@ -48,7 +48,7 @@ Untuk mengaktifkan atau non-aktifkan dokumen, klik tombol seperti terlihat di ga
 
 <img width="80%" alt="aktifkan-dokumen" src="https://user-images.githubusercontent.com/249563/29861356-57a0c768-8dac-11e7-9314-439a5956f0da.png">
 
-Dokumen aktif akan tampil di laporan, termasuk laporan di Modul Web, sedangkan album non-aktif tidak akan tampil. [Fitur ini belum diterapkan]
+Dokumen aktif akan tampil di laporan, termasuk laporan di Modul Web, sedangkan dokumen non-aktif tidak akan tampil. [Fitur ini belum diterapkan]
 
 ## Hapus Dokumen
 
