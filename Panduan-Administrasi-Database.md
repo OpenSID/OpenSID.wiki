@@ -23,6 +23,12 @@ Untuk mengekspor data penduduk dalam format _Import Excel_, klik tombol _Downloa
 ### Export Data Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
+### Export Data CSV
+
+Tombol _Export Data CSV_ mengekspor data penduduk dalam format CSV. Format ini biasanya digunakan untuk menyediakan data penduduk untuk diimport ke aplikasi lain. 
+
+Data dalam format CSV dapat juga diedit menggunakan Excel atau aplikasi spreadsheet lainnya.
+
 ## Import Excel
 
 Data penduduk dapat diimpor secara massal melalui fitur _Import Excel_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur _Import Excel_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
