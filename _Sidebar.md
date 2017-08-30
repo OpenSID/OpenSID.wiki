@@ -6,6 +6,14 @@ Install dan Update<br>
 * [Install OpenSID online](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
+[Database](Panduan-Administrasi-Database)<br>
+* [Export](Panduan-Administrasi-Database)
+* [Import Excel](Impor-Data-Penduduk-Import-Excel)
+* [Import BIP](Impor-Data-Buku-Induk-Penduduk)
+* [Backup/Restore](Backup-dan-Restore)
+* [Import PPLS](Panduan-Administrasi-Database)
+* [Migrasi DB](Panduan-Administrasi-Database)
+
 Admin Web<br>
 * Artikel
 * [Widget](Pengelolaan-Widget)
