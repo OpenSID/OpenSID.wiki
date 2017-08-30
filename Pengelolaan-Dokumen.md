@@ -22,7 +22,7 @@ Untuk menambah dokumen baru untuk kategori yang tampil, klik tombol _Tambah Doku
 
 [tampilan layar tombol tambah dokumen baru]
 
-Di form yang ditampilkan, isi judul dokumen/keterangan singkat dan unggah berkas dokumen. Kemudian isi data lain yang diperlukan sesuai kategori dokumen. Klik _Simpan_ untuk menyimpan data album baru itu.
+Di form yang ditampilkan, isi judul dokumen/keterangan singkat dan unggah berkas dokumen. Kemudian isi data lain yang diperlukan sesuai kategori dokumen. Klik _Simpan_ untuk menyimpan data dokumen baru itu.
 
 [tampilan layar form dokumen baru]
 
@@ -32,36 +32,36 @@ Untuk mengubah data suatu dokumen, klik tombol seperti terlihat di gambar beriku
 
 [tampilan layar tombol ubah dokumen]
 
-Di form yang ditampilkan, ganti judul dokumen/keterangan singkat, unggah berkas dokumen baru atau data khusus kategori dokumen. Klik _Simpan_ untuk menyimpan perubahan itu.
+Di form yang ditampilkan, ganti judul dokumen/keterangan singkat, unggah berkas dokumen baru atau ubah data khusus kategori dokumen. Klik _Simpan_ untuk menyimpan perubahan itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194831/06324c20-711b-11e6-9c05-1a399211cc54.jpg" width="80%">
+[tampilan layar form ubah dokumen]
 
-## Aktifkan/Non-aktifkan Album
+## Aktifkan/Non-aktifkan Dokumen
 
-Untuk mengaktifkan atau non-aktifkan album, klik tombol seperti terlihat di gambar berikut.
+Untuk mengaktifkan atau non-aktifkan dokumen, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194835/0636ae50-711b-11e6-9843-40b4ce7adf5a.jpg" width="80%">
+[tampilan layar aktifkan dokumen]
 
-Album aktif akan tampil di Arsip Galeri di Modul Web, sedangkan album non-aktif tidak akan tampil.
+Dokumen aktif akan tampil di laporan, termasuk laporan di Modul Web, sedangkan album non-aktif tidak akan tampil. [Fitur ini belum diterapkan]
 
-## Hapus Album
+## Hapus Dokumen
 
-Untuk menghapus suatu album, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+Untuk menghapus suatu dokumen, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194836/065b4abc-711b-11e6-82d5-45deefd856e9.jpg" width="80%">
+[tampilan layar menghapus dokumen]
 
-Beberapa album dapat dihapus sekaligus, dengan mencentang album yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
+Beberapa dokumen dapat dihapus sekaligus, dengan mencentang dokumen yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194833/06346f6e-711b-11e6-940a-7d25ce857158.jpg" width="80%">
+[tampilan layar menghapus beberapa dokumen]
 
-## Cari Album
+## Cari Dokumen
 
-Untuk mencari album berdasarkan namanya, masukkan nama yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Album yang namanya berisi nama yang dicari akan ditampilkan.
+Untuk mencari dokumen berdasarkan judulnya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Dokumen yang judulnya berisi kata yang dicari akan ditampilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194832/0633b682-711b-11e6-83ab-e75be994e3f3.jpg" width="80%">
+[tampilan layar mencari dokumen]
 
-## Memilah Album
+## Memilah Dokumen
 
-Daftar album bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar album, pilih status yang diinginkan seperti terlihat di gambar berikut. Album dengan status yang dipilih akan ditampilkan.
+Daftar dokumen bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar dokumen, pilih status yang diinginkan seperti terlihat di gambar berikut. Dokumen dengan status yang dipilih akan ditampilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194830/062d62c8-711b-11e6-834e-e227022fb0fe.jpg" width="80%">
+[tampilan memilah daftar dokumen]
