@@ -42,7 +42,9 @@ Untuk membuat suatu issue sejelas mungkin, sebaiknya melampirkan gambar, script,
 
 ### Memberi Prioritas Pada Issue
 
-Pegiat OpenSID memroses daftar _issue_ sesuai minat, kemampuan dan waktu masing-masing pegiat. Issue yang telah dipilih oleh pegiat untuk dikerjakan dimasukkan ke daftar prioritas di https://github.com/eddieridwan/OpenSID/projects/1. Setiap saat, di laman proyek ini, anda dapat melihat issue yang direncanakan akan dikerjakan, yang sedang dikerjakan, dan yang sudah dikerjakan.
+Prioritas issue dievaluasi dan direkomendasikan oleh _Kelompok Kerja Analisis Kebutuhan OpenSID_. Issue yang telah dipilih oleh _Pokja Analisis Kebutuhan_ untuk dikerjakan dimasukkan ke daftar prioritas di https://github.com/eddieridwan/OpenSID/projects/1. Setiap saat, di laman proyek ini, anda dapat melihat issue yang direncanakan akan dikerjakan, yang sedang dikerjakan, dan yang sudah dikerjakan. Pengerjaan issue yang diprioritaskan dilakukan oleh pegiat OpenSID sesuai minat, kemampuan dan waktu masing-masing pegiat.
+
+Prinsip prioritasi yang menjadi pegangan _Pokja Analisis Kebutuhan_ diuraikan di [[Prioritas Pengembangan]].
 
 [tampilan layar project rilis]
 
