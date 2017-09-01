@@ -2,9 +2,11 @@
 
 Dalam menentukan prioritas issue yang diajukan komunitas OpenSID, _Pokja Analisis Kebutuhan OpenSID_ akan memperhatikan misi dan visi komunitas OpenSID:
 
-    Misi forum ini: berupaya agar sebanyak mungkin desa menerapkan OpenSID untuk memajukan desa.
+    Misi forum ini: berupaya agar sebanyak mungkin desa menerapkan 
+    OpenSID untuk memajukan desa.
 
-    Visi forum ini: OpenSID merupakan SID pilihan utama bagi desa dan OpenSID dikenali di seluruh Indonesia.
+    Visi forum ini: OpenSID merupakan SID pilihan utama bagi desa dan OpenSID 
+    dikenali di seluruh Indonesia.
 
 Dengan demikian, pada waktu mengevaluasi suatu issue, _Pokja_ akan mempertimbangkan:
 
