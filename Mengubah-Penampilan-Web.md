@@ -44,7 +44,7 @@ Sebagai contoh, di berkas _css/hadakewa/desa-web.css_, bisa ditemukan css beriku
 
 ```
 body{
-  background: url(images/img1.jpg) no-repeat center center fixed;; /*warna background bodi web*/
+  background: url(images/img1.jpg) no-repeat center fixed;
 }
 
 #topsection{
