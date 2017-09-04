@@ -1,4 +1,5 @@
-Domain desa.id kelola oleh Kominfo, yang diatur oleh Permen Kominfo 5/2015.
+Domain desa.id kelola oleh Kominfo, yang diatur oleh [PERATURAN MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA
+NOMOR 5 TAHUN 2015](http://peraturan.go.id/permen/kemenkominfo-nomor-5-tahun-2015.html).
 
 Informasi cara mendaftar ada di [http://desa.web.id/](http://desa.web.id/). 
 
