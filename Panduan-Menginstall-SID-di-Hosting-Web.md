@@ -44,7 +44,7 @@ Kriteria memilih hosting, antara lain:
 1. _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
 1. Kecepatan akses, mengunduh, mengunggah
 1. Apakah menyediakan versi perangkat aplikasi (PHP, Mysql, server web, dsbnya) yang diperlukan
-1. Apakah menyediakan _SSL_, untuk lebih mengamankan akses ke data SIS
+1. Apakah menyediakan _SSL_, untuk lebih mengamankan akses ke data SID
 1. Dukungan teknis, apakah ada layanan _chat online_, apakah ada sistem _tiket_ untuk memberi nomor layanan teknis
 1. Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
 1. Harga untuk paket layanan yang diperlukan
