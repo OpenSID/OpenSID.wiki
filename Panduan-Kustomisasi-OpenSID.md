@@ -42,3 +42,4 @@ Untuk petunjuk kustomisasi yang umum dilakukan, ikutilah tautan berikut:
 * [Mengubah surat cetak](Mengubah-Template-Surat-Cetak)
 * [Mengubah surat export](Mengubah-Template-Surat-Export)
 * [Mengubah penampilan web](Mengubah-Penampilan-Web)
+* [Mengubah penampilan modul Admin](Mengubah-Penampilan-Modul-Admin)
