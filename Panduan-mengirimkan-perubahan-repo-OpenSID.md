@@ -8,8 +8,8 @@ Beberapa catatan:
 
 Materi di tautan berikut menjelaskan cara membuat fork and pull request:
 
-* https://help.github.com/articles/fork-a-repo/,
-* https://help.github.com/articles/using-pull-requests/
+* [Fork A Repo](https://help.github.com/articles/fork-a-repo/),
+* [About pull requests](https://help.github.com/articles/using-pull-requests/)
 
 Berikut ini adalah ringkasan langkah-langkah untuk membuat pull request, yang diambil dari kedua sumber di atas: 
 
