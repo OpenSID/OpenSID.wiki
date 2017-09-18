@@ -1,3 +1,11 @@
+## T: Error import menggunakan phpmyadmin
+
+<img width="80%" title="phpmyadmin-import-error" src="https://user-images.githubusercontent.com/249563/30526619-bf15469e-9c5c-11e7-86dd-47db30ab9176.jpg">
+
+**J:** Error ini biasanya terjadi di server hosting pada waktu mengimport data yang diexport menggunakan phpmyadmin di server lokal. Untuk mengatasi masalah ini, hapus script `DEFINER='root'@'localhost'`. Error terjadi karena di hosting account 'root'@'localhost' tidak ada.
+
+Cara lain adalah dengan menggunakan fitur backup/restore yang disediakan oleh OpenSID. Masalah ini tidak akan terjadi jika menggunakan fitur yang dijelaskan di https://github.com/eddieridwan/OpenSID/wiki/Backup-dan-Restore.
+
 ## T: Browser di hosting menampilkan pesan "Tidak aman". Bagaimana cara menghilangkan?
 
 <img width="80%" title="tangkapan layar 2017-06-04 22 32 43" src="https://cloud.githubusercontent.com/assets/25834335/26833389/7d5ceea2-4afc-11e7-964b-db0a9d0b5beb.png">
