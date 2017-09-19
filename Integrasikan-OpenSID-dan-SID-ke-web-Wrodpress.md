@@ -36,55 +36,35 @@ Ekstrak ke folder wordpress, lalu ganti namanya menjadi opensid. ![](https://ps.
 
 ### SHORTCODE TERBARU
 
-[wpsid_version]
-
-[wpsid_data_jenis_kelamin]
-
-[wpsid_data_jenis_kelamin type="pie"]
-
-[wpsid_data_jenis_kelamin type="tabel"]
-
+`[wpsid_version]`
+`[wpsid_layanan_mandiri_widget]`
+`[wpsid_layanan_mandiri_detail]`
+`[wpsid_data_jenis_kelamin]`
+`[wpsid_data_jenis_kelamin type="pie"]`
+`[wpsid_data_jenis_kelamin type="tabel"]`
 [wpsid_data_jenis_kelamin type="grafik"]
-
 [wpsid_data_warga_negara]
-
 [wpsid_data_warga_negara type="pie"]
-
 [wpsid_data_warga_negara type="tabel"]
-
 [wpsid_data_warga_negara type="grafik"]
-
 [wpsid_data_status_penduduk]
-
 [wpsid_data_status_penduduk type="pie"]
-
 [wpsid_data_status_penduduk type="tabel"]
-
 [wpsid_data_status_penduduk type="grafik"]
-
 [wpsid_data_golongan_darah]
-
 [wpsid_data_golongan_darah type="pie"]
-
 [wpsid_data_golongan_darah type="tabel"]
-
 [wpsid_data_golongan_darah type="grafik"]
-
 [wpsid_data_cacat]
-
 [wpsid_data_cacat type="pie"]
-
 [wpsid_data_cacat type="tabel"]
-
 [wpsid_data_cacat type="grafik"]
-
-[wpsid_data_menahun]
-
-[wpsid_data_menahun type="pie"]
-
-[wpsid_data_menahun type="tabel"]
+`[wpsid_data_menahun]`
+`[wpsid_data_menahun type="pie"]`
+`[wpsid_data_menahun type="tabel"]`
 
 [wpsid_data_menahun type="grafik"]
+
 [wpsid_data_umur]
 
 [wpsid_data_umur type="pie"]
