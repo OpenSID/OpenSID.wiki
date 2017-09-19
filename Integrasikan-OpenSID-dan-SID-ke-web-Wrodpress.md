@@ -6,9 +6,9 @@ WPSID-Shortcode adalah sebuah plugin wordpress, plugin ini memungkinkan penguna 
 ### MENGAPA WPSID-Shortcode
 1. Free plugin wordpress ini bisa didapatkan secara gratis
 2. Tampilan Website Desa tidak terbatas ( disesuaikan dengan wordpress tema yang dipilih).
+3. Telah terintegrasi dengan Layanan mandiri OpenSID.
 ### KEKURANGAN
-1. Belum terintegrasi dengan Layanan mandiri OpenSID.
-2. Membutuhkan Disk Space hosting lebih besar.
+1. Membutuhkan Disk Space hosting lebih besar.
 ## PANDUAN PENGUNAAN WPSID-Shortcode
 Disini kami berangapan bahwa anda telah mengerti cara instal dan menjalankan CMS Wordpress.
 
