@@ -125,4 +125,4 @@ Setiap langkah dijelaskan lebih lanjut di bawah ini.
 
 * [Presentasi SID CRI 22 April 2016](https://drive.google.com/file/d/0B7LNzEl-w45qYzdmQzIyUnFYbkU/view)
 * [Apa dan mengapa SID](https://drive.google.com/…/0BydIHLwFyifSZlBtSFlwaGh5YWc/view), buku oleh Combine Resource Institution, Februari 2012
-* [Buku Pintar Sistem Administrasi & Informasi Desa](https://drive.google.com/…/0B-zCZdE8wuz0UDJqb29mWDI5UHM/view), buku oleh Australian Community Development and Civil Society Strengthening Scheme (ACCESS) Tahap II, Januari 2014.
+* [Buku Pintar Sistem Administrasi & Informasi Desa](https://github.com/eddieridwan/OpenSID/files/946627/2.1.1.Buku.Pintar.Sistem.Administrasi.Informasi.Desa.pdf), buku oleh Australian Community Development and Civil Society Strengthening Scheme (ACCESS) Tahap II, Januari 2014.
