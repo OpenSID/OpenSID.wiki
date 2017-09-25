@@ -1,6 +1,17 @@
-## v0.5.2 dan selanjutnya
+## v0.6 dan selanjutnya
 
 Lihat isi setiap rilis langsung di https://github.com/eddieridwan/OpenSID/releases.
+
+## v0.5.2 
+
+Perbaikan beberapa masalah dan pindahkan file upload ke folder desa
+
+Dalam rilis ini:
+
+1. Masalah #58 sudah diperbaiki. Sekarang gambar kecil di daftar galeri akan ditampilkan pada waktu mengunggah foto yang namanya mengandung spasi.
+1. Tombol share ke Google Plus telah ditambahkan pada artikel (fitur #46).
+1. Simpan foto yang diupload untuk pengguna, artikel, dokumen dan gis di folder desa, supaya semua file desa terkumpul terpisah dari file SID inti (fitur #56)
+1. Masalah #60 sudah diperbaiki. Sekarang apabila ada error mengunggah dokumen dengan jenis file yang tidak diizinkan, pengguna diberitahu.
 
 ## v0.5.1
 Perbaikan beberapa masalah:
