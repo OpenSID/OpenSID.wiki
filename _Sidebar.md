@@ -1,4 +1,12 @@
-Install dan Update<br>
+[[[https://github.com/eddieridwan/OpenSID/blob/3c89127040933c56ce763e2835eed7bf3a151e4f/desa-contoh/logo/opensid_logo.png|alt="Logo OpenSID"|height=210px|width=210px]]](https://github.com/eddieridwan/OpenSID)
+
+Panduan OpenSID
+=====================
+
+- [[Home]]
+- [[Tanya Jawab]]
+
+### Install dan Update
 * [Install OpenSID](Panduan-Install-OpenSID)
 * [Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)
 * [Update OpenSID](Panduan-Update-OpenSID)
