@@ -8,13 +8,23 @@
 
 ## Mengelola Kategori Kelompok
 
+    Siapa yang dapat membantu menulis petunjuk ini?
+
 ### Menambah Kategori Kelompok
+
+    Siapa yang dapat membantu menulis petunjuk ini?
 
 ### Mengubah Kategori Kelompok
 
+    Siapa yang dapat membantu menulis petunjuk ini?
+
 ### Menghapus Kategori Kelompok
 
+    Siapa yang dapat membantu menulis petunjuk ini?
+
 ### Mencari Kategori Kelompok
+
+    Siapa yang dapat membantu menulis petunjuk ini?
 
 ## Menambah Kelompok
 
@@ -52,7 +62,7 @@
 
     Siapa yang dapat membantu menulis petunjuk ini?
 
-## Mengubah Hubungan Anggota Dalam Kelompok
+## Mengubah Nomor Anggota Kelompok
 
     Siapa yang dapat membantu menulis petunjuk ini?
 
