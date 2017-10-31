@@ -39,6 +39,12 @@ Data penduduk dapat diimpor secara massal melalui fitur _Impor Data Kependudukan
 
 Panduan _Impor Data Kependudukan_ ada di [Panduan Impor Data Kependudukan](Impor-Data-Kependudukan).
 
+### Impor Pengelompokan Data Rumah Tangga
+
+> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+Penduan _Impor Pengelompokan Data Rumah Tangga_ ada di [[Impor-Pengelompokan-Data-Rumah-Tangga]]
+
 ## Impor Buku Induk Penduduk
 
 Buku Induk Penduduk (BIP) yang diperoleh dari Disdukcapil dalam format Excel dapat diimpor langsung ke dalam database SID melalui fitur _Import BIP_. Fitur _Import BIP_ ini umumnya dipakai untuk memasukkan data penduduk awal, pada saat mulai menerapkan SID di desa.
@@ -55,10 +61,6 @@ Biasanya pada saat menginstall SID, desa mengimpor data awal yang merupakan cont
 Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh tersebut perlu dikosongkan dulu. Pengosongan ini dapat dilakukan dengan mudah di laman Backup/Restore, seperti terlihat di gambar berikut. Fitur ini akan menghapus semua data contoh, termasuk data penduduk, data analisis, program bantuan, menu web, artikel dsbnya.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21410273/8bfd211c-c833-11e6-8b78-e38ac8d9d7b0.jpg" width="80%">
-
-## Import PPLS
-
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 ## Migrasi DB
 
