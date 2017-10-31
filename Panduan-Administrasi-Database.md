@@ -4,14 +4,14 @@
 
 Modul Database menyediakan fitur terkait administrasi database SID, termasuk impor data, ekspor data, backup/restore dan sebagainya. Penjelasan fitur yang tersedia di Modul Database dijelaskan berikut ini.
 
-## Export Data Desa
+## Ekspor Data Desa
 
-### Export Data Penduduk Format Import Excel
+### Ekspor Data Penduduk Format Excel
 
-Fitur ini meng-ekspor data penduduk dalam format yang bisa langsung diimpor dengan fitur _Import Excel_. Dengan demikian, apabila diperlukan, desa dapat mengekspor data penduduk untuk di-verifikasi/edit secara massal mempergunakan Excel. Misalnya, desa dapat memasukkan data penduduk awal mengikuti strategi berikut:
+Fitur ini meng-ekspor data penduduk dalam format yang bisa langsung diimpor dengan fitur _Impor Data Kependudukan_. Dengan demikian, apabila diperlukan, desa dapat mengekspor data penduduk untuk di-verifikasi/edit secara massal mempergunakan Excel. Misalnya, desa dapat memasukkan data penduduk awal mengikuti strategi berikut:
 
 1. Impor data BIP, menggunakan fitur _Import BIP_.
-1. Expor data penduduk ke format _Import Excel_, menggunakan fitur _Export Data Penduduk Format Import Excel_.
+1. Ekspor data penduduk ke format _Impor Data Kependudukan_, menggunakan fitur _Ekspor Data Penduduk Format Excel_.
 1. Verifikasi data asal BIP dan edit untuk memutakhirkan data.
 1. Impor balik data yang telah diverifikasi menggunakan fitur _Import Excel_.
 
@@ -19,23 +19,25 @@ Untuk mengekspor data penduduk dalam format _Import Excel_, klik tombol _Downloa
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20508254/284c3bce-b0c5-11e6-8009-dd673fdfdee9.jpg" width="80%">
 
-### Export Data Dasar Kependudukan
+### Ekspor Data Dasar Kependudukan
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-### Export Data Analisis
+### Ekspor Data Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-### Export Data CSV
+### Ekspor Data CSV
 
-Tombol _Export Data CSV_ mengekspor data penduduk dalam format CSV. Format ini biasanya digunakan untuk menyediakan data penduduk untuk diimport ke aplikasi lain. 
+Tombol _Ekspor Data CSV_ mengekspor data penduduk dalam format CSV. Format ini biasanya digunakan untuk menyediakan data penduduk untuk diimpor ke aplikasi lain. 
 
 Data dalam format CSV dapat juga diedit menggunakan Excel atau aplikasi spreadsheet lainnya.
 
-## Import Excel
+## Impor Database
 
-Data penduduk dapat diimpor secara massal melalui fitur _Import Excel_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur _Import Excel_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
+### Impor Data Kependudukan
 
-Panduan _Import Excel_ ada di [Panduan Impor Data Penduduk Menggunakan Import Excel](Impor-Data-Penduduk-Import-Excel).
+Data penduduk dapat diimpor secara massal melalui fitur _Impor Data Kependudukan_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimpor. Fitur _Impor Data Kependudukan_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
+
+Panduan _Impor Data Kependudukan_ ada di [Panduan Impor Data Kependudukan](Impor-Data-Kependudukan).
 
 ## Impor Buku Induk Penduduk
 
