@@ -1,4 +1,4 @@
-Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Excel_ dan penanganannya.
+Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kependudukan_ dan penanganannya.
 
 ## Tanggal lahir terimpor salah
 
@@ -10,7 +10,7 @@ OpenSID juga dapat mengimpor tanggal lahir yang menggunakan format _dd/mm/yyyy_ 
 
 ## File terlalu besar
 
-Apabila file yang dimport terlalu besar, pengguna akan mendapat error seperti berikut:
+Apabila file yang dimpor terlalu besar, pengguna akan mendapat error seperti berikut:
 
 > **_Data Gagal Disimpan -> Ukuran file melebihi batas 2 MB_**
 
