@@ -15,11 +15,11 @@ Panduan OpenSID
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
 [Database](Panduan-Administrasi-Database)<br>
-* [Export](Panduan-Administrasi-Database)
-* [Import Excel](Impor-Data-Penduduk-Import-Excel)
-* [Import BIP](Impor-Data-Buku-Induk-Penduduk)
+* [Ekspor Database](Panduan-Administrasi-Database)
+* [Impor Data Kependudukan](Impor-Data-Kependudukan)
+* [Impor Pengelompokan Data Rumah Tangga](Impor-Pengelompokan-Data-Rumah-Tangga)
+* [Impor BIP](Impor-Data-Buku-Induk-Penduduk)
 * [Backup/Restore](Backup-dan-Restore)
-* [Import PPLS](Panduan-Administrasi-Database)
 * [Migrasi DB](Panduan-Administrasi-Database)
 
 Admin Web<br>
