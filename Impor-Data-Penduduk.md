@@ -50,7 +50,7 @@ Bila data yang diimpor akan ditambahkan (yaitu data yang ada tidak dihapus dulu)
 * Apabila di database sudah ada penduduk dengan NIK sama, maka data penduduk tersebut akan di-update dengan data yang diimport
 * Pada waktu mengupdate data penduduk yang sudah ada, kolom data (misalnya Nama Ayah) tidak akan diupdate apabila kolom data tersebut kosong di baris file Excel yang sedang diimpor. Yaitu, hanya kolom data yang berisi yang akan diupdate.
 
-Apabila anda mengalami masalah pada waktu _Impor Data Kependudukan_, coba lihat lihat laman [Error Impor Excel](Error-Import-Excel). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
+Apabila anda mengalami masalah pada waktu _Impor Data Kependudukan_, coba lihat lihat laman [Error Impor Data Kependudukan](Error-Impor-Data-Kependudukan). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
 
 
 
