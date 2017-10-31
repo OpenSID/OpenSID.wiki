@@ -73,6 +73,12 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 Sub-menu _Surat Masuk_ digunakan untuk mengelola surat masuk yang diterima oleh kantor desa. Petunjuk pengelolaan surat masuk menggunakan OpenSID ada di [[Surat Masuk]].
 
+# <img src="https://cloud.githubusercontent.com/assets/249563/20508959/1ea8167e-b0ca-11e6-9f60-4306d899b750.png" width="50px"> Sekretariat
+
+    Siapa yang akan melengkapi panduan ini?
+
+Petunjuk modul Sekretariat ada di [Panduan modul Sekretariat](Sekretariat).
+
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png" width="50px"> Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
