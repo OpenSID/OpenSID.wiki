@@ -1,8 +1,8 @@
-## Fitur Import Excel
+## Fitur Import Data Kependudukan
 
-Data penduduk dapat diimpor secara massal melalui fitur _Import Excel_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimport. Fitur _Import Excel_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
+Data penduduk dapat diimpor secara massal melalui fitur _Impor Data Kependudukan_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimpor. Fitur _Import Data Kependudukan_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
 
-Untuk menampilkan laman _Import Excel_ di modul Administrasi, klik _Database > Import Excel_, seperti gambar di bawah ini.
+Untuk menampilkan laman _Impor Data Kependudukan_ di modul Administrasi, klik _Database > Impor Data Kependudukan_, seperti gambar di bawah ini.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17589493/bcd1a662-6007-11e6-9b5f-32730e811cd7.jpg" width="80%">
 
@@ -16,17 +16,17 @@ Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada,
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17589495/bcd7fc9c-6007-11e6-848a-52841a6d79f5.jpg" width="80%">
 
-Setelah memilih file Excel yang akan diimport, maka akan muncul tampilan gambar seperti di bawah ini:
+Setelah memilih file Excel yang akan diimpor, maka akan muncul tampilan gambar seperti di bawah ini:
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17589492/bcd02cb0-6007-11e6-95fe-aa50366d051a.jpg" width="80%">
 
-Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimport yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimport akan ditambahkan pada data penduduk yang sudah ada.
+Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17589805/4da63d00-6009-11e6-8c7f-037fc65c5cd2.jpg" width="80%">
 
-Klik tombol "Import" untuk mengimport file pilihan anda. Lamanya proses import ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting).
+Klik tombol "Impor Data Penduduk" untuk mengimpor file pilihan anda. Lamanya proses impor ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting).
 
-Berikut tampilan gambar proses import data setelah anda klik "Import":
+Berikut tampilan gambar proses impor data setelah anda klik "Impor Data Penduduk":
 
 <img src="https://cloud.githubusercontent.com/assets/20571259/17046538/17915400-5007-11e6-9e6e-e6e08a84a495.png" width="80%">
 
@@ -45,12 +45,12 @@ Rilis OpenSID menyediakan contoh file Excel yang dapat dipergunakan untuk memasu
 
 ## Perhatian
 
-Bila data yang diimport akan ditambahkan (yaitu data yang ada tidak dihapus dulu), maka ketentuan berikut berlaku:
+Bila data yang diimpor akan ditambahkan (yaitu data yang ada tidak dihapus dulu), maka ketentuan berikut berlaku:
 
 * Apabila di database sudah ada penduduk dengan NIK sama, maka data penduduk tersebut akan di-update dengan data yang diimport
-* Pada waktu mengupdate data penduduk yang sudah ada, kolom data (misalnya Nama Ayah) tidak akan diupdate apabila kolom data tersebut kosong di baris file Excel yang sedang diimport. Yaitu, hanya kolom data yang berisi yang akan diupdate.
+* Pada waktu mengupdate data penduduk yang sudah ada, kolom data (misalnya Nama Ayah) tidak akan diupdate apabila kolom data tersebut kosong di baris file Excel yang sedang diimpor. Yaitu, hanya kolom data yang berisi yang akan diupdate.
 
-Apabila anda mengalami masalah pada waktu _Import Excel_, coba lihat lihat laman [Error Import Excel](Error-Import-Excel). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
+Apabila anda mengalami masalah pada waktu _Impor Data Kependudukan_, coba lihat lihat laman [Error Impor Excel](Error-Import-Excel). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
 
 
 
