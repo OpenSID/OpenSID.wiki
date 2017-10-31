@@ -5,6 +5,8 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita
 
 ## Modul Peta
 
+    Siapa yang dapat melengkapi petunjuk ini?
+
 ### Menampilkan Lokasi Penduduk
 
     Siapa yang dapat melengkapi petunjuk ini?
