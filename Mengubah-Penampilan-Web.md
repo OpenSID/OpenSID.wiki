@@ -56,6 +56,15 @@ Script css ini akan secara otomatis menggantikan setting css yang sama di file _
 
 Background header juga akan secara otomatis menggunakan gambar <em>bg_header.jpg</em> (yang disimpan di folder _css/hadakewa/images_) sesuai setting di atas.
 
+## Tema Ubahan Desa
+
+Bagi yang ingin menyusun tema sendiri atau ingin mengubah tema yang ada secara besar-besaran, dapat melakukan dengan menggunakan folder desa/themes. Masukkan di folder itu semua berkas yang diperlukan untuk menampilkan modul web, termasuk css yang diinginkan.
+
+Berkas tema bisa menggunakan folder themes/default atau themes/hadakewa sebagai contoh.
+
+Aktifkan tema ubahan desa di halaman Pengaturan dengan memasukkan tema dengan prefix "desa/",
+misalnya "desa/tema_saya", di mana sub-folder desa/themes/tema-saya berisi berkas tema 'tema_saya'.
+
 ## Buat Issue Jika Perlu
 
 Jika ada kustomisasi tema yang diinginkan tetapi tidak bisa dilakukan melalui css di folder desa/css, sebaiknya anda buat issue di https://github.com/eddieridwan/OpenSID/issues untuk diterapkan oleh pegiat OpenSID. Petunjuk membuat issue ada di [[Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID]].
