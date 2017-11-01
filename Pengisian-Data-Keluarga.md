@@ -112,7 +112,7 @@ Data keluarga bisa difilter (dipilah) menurut tempat tinggal keluarga dan jenis 
 
 ### Menampilkan Keluarga dgn KK Mati/Pindah/Hilang
 
-Secara default, halaman Keluarga menampilkan Keluarga yang Kepala Keluarganya yang status dasarnya _Hidup_. Untuk menampilkan Keluarga yang Kepala Keluarganya yang status dasarnya telah diubah menjadi Mati/Pindah/Hilang, klik pilihan seperti tampak di gambar berikut.
+Secara default, halaman Keluarga menampilkan Keluarga yang status dasar Kepala Keluarganya _Hidup_. Untuk menampilkan Keluarga yang status dasar Kepala Keluarganya telah diubah menjadi Mati/Pindah/Hilang, klik pilihan seperti tampak di gambar berikut.
 
 <img width="80%" alt="keluarga-hilang-pindah-mati" src="https://user-images.githubusercontent.com/249563/32262123-00fba82c-bf27-11e7-9bd0-a6f5284dd639.png">
 
