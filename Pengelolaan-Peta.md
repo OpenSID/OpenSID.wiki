@@ -9,8 +9,29 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita
 
 ### Menampilkan Lokasi Penduduk
 
+#### Mengubah Lokasi Penduduk
+
+    Siapa yang dapat melengkapi petunjuk ini?
+
+#### Menampilkan Lokasi Semua Penduduk
+
+    Siapa yang dapat melengkapi petunjuk ini?
+
+#### Menampilkan Lokasi Penduduk Tertentu
+
     Siapa yang dapat melengkapi petunjuk ini?
 
 ### Menampilkan Lokasi Keluarga
 
+#### Mengubah Lokasi Penduduk
+
     Siapa yang dapat melengkapi petunjuk ini?
+
+#### Menampilkan Lokasi Semua Keluarga
+
+    Siapa yang dapat melengkapi petunjuk ini?
+
+#### Menampilkan Lokasi Keluarga Tertentu
+
+    Siapa yang dapat melengkapi petunjuk ini?
+
