@@ -110,6 +110,12 @@ Data keluarga bisa difilter (dipilah) menurut tempat tinggal keluarga dan jenis 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18089206/5ba402ec-6ef1-11e6-8c05-3bbc95f2d23c.jpg" width="80%">
 
+### Menampilkan Keluarga dgn KK Mati/Pindah/Hilang
+
+Secara default, halaman Keluarga menampilkan Keluarga yang Kepala Keluarganya yang status dasarnya _Hidup_. Untuk menampilkan Keluarga yang Kepala Keluarganya yang status dasarnya telah diubah menjadi Mati/Pindah/Hilang, klik pilihan seperti tampak di gambar berikut.
+
+<img width="80%" alt="keluarga-hilang-pindah-mati" src="https://user-images.githubusercontent.com/249563/32262123-00fba82c-bf27-11e7-9bd0-a6f5284dd639.png">
+
 ### Mencetak Data Keluarga
 
 Untuk mencetak daftar semua keluarga, klik tombol _Cetak_ seperti terlihat di gambar berikut.
@@ -120,9 +126,9 @@ Gambar berikut menunjukkan contoh hasil cetak.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18089203/5b725080-6ef1-11e6-93cb-fb6cf9f5dafc.jpg" width="80%">
 
-### Mengekspor Data Keluarga ke Excel
+### Mengunduh Data Keluarga ke Excel
 
-Untuk mengekspor data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di atas.
+Untuk mengunduh data semua keluarga dalam format Excel, klik tombol _Unduh_ seperti terlihat di gambar di atas.
 
 
 
