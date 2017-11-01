@@ -58,7 +58,7 @@ Background header juga akan secara otomatis menggunakan gambar <em>bg_header.jpg
 
 ## Tema Ubahan Desa
 
-Bagi yang ingin menyusun tema sendiri atau ingin mengubah tema yang ada secara besar-besaran, dapat melakukan dengan menggunakan folder desa/themes. Masukkan di folder itu semua berkas yang diperlukan untuk menampilkan modul web, termasuk css yang diinginkan.
+Bagi yang ingin menyusun tema sendiri atau ingin mengubah tema yang ada secara besar-besaran, dapat melakukan dengan menggunakan folder desa/themes. Buat sub-folder, misalnya desa/themes/tema-saya. Masukkan di sub-folder itu semua berkas yang diperlukan untuk menampilkan modul web, termasuk css yang diinginkan.
 
 Berkas tema bisa menggunakan folder themes/default atau themes/hadakewa sebagai contoh.
 
