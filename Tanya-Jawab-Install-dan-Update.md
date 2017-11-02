@@ -1,6 +1,6 @@
 ## T: Mengapa artikel statis muncul di artikel dinamis?
 
-**J:** Sejak v2.6, daftar _Artikel Terkini_ di beranda web tidak hanya menampilkan artikel dinamis, tetapi juga artikel statis (karena artikel statis baru juga penting ditonjolkan pada pengunjung). Artikel di daftar _Artikel Terkini_ diurut berdasarkan tanggal muat, yang terbaru di atas.
+**J:** Sejak versi pasca-2.5.1, daftar _Artikel Terkini_ di beranda web tidak hanya menampilkan artikel dinamis, tetapi juga artikel statis (karena artikel statis baru juga penting ditonjolkan pada pengunjung). Artikel di daftar _Artikel Terkini_ diurut berdasarkan tanggal muat, yang terbaru di atas.
 
 Masalah yang timbul biasanya jika pengguna menggunakan contoh data awal dari v2.5 atau sebelumnya, dan pengguna tidak mengosongkan database sebelum mengisi data desa. Data contoh tersebut berisi contoh artikel statis peninggalan dari SID 3.04, termasuk dengan kategori 1006, 1004 , 1003 (mewakili widget), dan 1001. Periksa tabel _artikel_ menggunakan phymyadmin. Kalau artikel-artikel ini tidak diperlukan, sebaiknya dihapus saja. 
 
