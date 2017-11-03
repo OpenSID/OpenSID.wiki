@@ -58,12 +58,16 @@ Background header juga akan secara otomatis menggunakan gambar <em>bg_header.jpg
 
 ## Tema Ubahan Desa
 
-Bagi yang ingin menyusun tema sendiri atau ingin mengubah tema yang ada secara besar-besaran, dapat melakukan dengan menggunakan folder desa/themes. Buat sub-folder, misalnya desa/themes/tema-saya. Masukkan di sub-folder itu semua berkas yang diperlukan untuk menampilkan modul web, termasuk css yang diinginkan.
+Bagi yang ingin menyusun tema sendiri atau menggunakan tema yang di-share oleh pegiat OpenSID, dapat melakukan dengan menggunakan folder desa/themes. Buat sub-folder, misalnya desa/themes/tema-saya. Masukkan di sub-folder itu semua berkas yang diperlukan untuk menampilkan modul web, termasuk css yang diinginkan.
 
-Berkas tema bisa menggunakan folder themes/default atau themes/hadakewa sebagai contoh.
+Penyusunan berkas tema bisa menggunakan folder themes/default atau themes/hadakewa sebagai contoh.
 
 Aktifkan tema ubahan desa di halaman Pengaturan dengan memasukkan tema dengan prefix "desa/",
 misalnya "desa/tema_saya", di mana sub-folder desa/themes/tema-saya berisi berkas tema 'tema_saya'.
+
+Sebagai contoh, anda dapat mengunduh tema _batudaa_ dari https://github.com/batudaa/batudaa-theme/releases, dan menyalin folder _batudaa_ di unduhan itu ke folder _desa/themes_. Di halaman Pengaturan > Setting Aplikasi, pilihan tema _desa/batudaa_ akan muncul di setting <em>web_theme</em>.
+
+Jika diperlukan anda dapat mengubah sendiri script di _desa/themes/batudaa_ sesuai kebutuhan. Perubahan yang dilakukan di folder ini tidak akan tertimpa pada waktu mengupgrade ke rilis OpenSID baru.
 
 ## Buat Issue Jika Perlu
 
