@@ -2,7 +2,7 @@
 
 Untuk rilis tertentu (terakhir rilis https://github.com/OpenSID/OpenSID/releases/tag/v1.2), OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
 
-1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis di https://github.com/OpenSID/OpenSID/releases
+1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis v1.2 di https://github.com/OpenSID/OpenSID/releases?after=v1.2.2
 1. Yakinkan tidak ada folder _xampp_ di C:/
 1. Extract file _OpenSID-[versi]-Windows.rar_ ke folder _C:/_
 1. Di folder _C:/xampp_, double-click file _xampp-control.exe_
