@@ -45,9 +45,7 @@ Untuk melihat perubahan yang dilakukan untuk rilis tertentu, ikuti langkah-langk
 
 ### Update SID CRI
 
-CRI sewaktu-waktu akan mengeluarkan SID versi baru. OpenSID akan menyerap dan menyesuaikan setiap release SID CRI.
+CRI sewaktu-waktu akan mengeluarkan SID versi baru. OpenSID akan menyerap dan menyesuaikan setiap rilis SID CRI yang kami peroleh.
 
-Pemakai OpenSID sebaiknya menunggu versi yang telah menyerap release SID CRI yang baru tersebut, karena OpenSID melakukan perubahan script SID yang agak banyak dan memerlukan pengetahuan PHP lumayan canggih untuk mengubahnya.
-
-Idealnya, perubahan yang telah dilakukan di OpenSID, juga dilakukan oleh Tim CRI di source code SID CRI. Atau SID CRI menyediakan fasilitas serupa yang ditambahkan di OpenSID. Kalau ini sampai terjadi, OpenSID tidak perlu diteruskan dan bisa dihentikan. Sementara itu, pemakai OpenSID sebaiknya selalu memakai release dari https://github.com/eddieridwan/OpenSID/releases.
+Apabila anda memiliki aplikasi SID CRI yang berisi fitur yang belum digabung ke OpenSID, silakan beritahu kami supaya kami gabungkan. Untuk itu, buat issue di https://github.com/OpenSID/OpenSID/issues dan lampirkan script SID CRI yang bersangkutan.
 
