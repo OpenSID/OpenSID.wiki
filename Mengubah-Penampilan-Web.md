@@ -3,7 +3,7 @@
 OpenSID menyediakan dua tema penampilan web:
 
 1. Tema _default_, dan
-2. Tema _hadakewa_.
+2. Tema _hadakewa_ (tema ini responsif).
 
 Setting tema yang akan digunakan dijelaskan di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi), lihat bagian <em>Setting web_theme</em>. Jika setting ini dikosongkan, yang akan ditampilkan adalah tema _default_.
 
