@@ -32,7 +32,7 @@ Berikut ini langkah-langkah untuk menampilkan peragaan statistik yang disediakan
 | statistik/15 | Data Umur |
 | statistik/16 | Data Akseptor KB |
 | statistik/17 | Data Akta Kelahiran |
-| statistik/21 | Data Klasifikasi Sosial |
+| statistik/kelas_sosial | Data Klasifikasi Sosial, berdasarkan tingkatan Keluarga Sejahtera dari BKKBN |
 
 ### Peragaan Statistik Program Bantuan
 
