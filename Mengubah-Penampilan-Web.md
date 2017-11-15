@@ -72,3 +72,11 @@ Jika diperlukan anda dapat mengubah sendiri script di _desa/themes/batudaa_ sesu
 ## Buat Issue Jika Perlu
 
 Jika ada kustomisasi tema yang diinginkan tetapi tidak bisa dilakukan melalui css di folder desa/css, sebaiknya anda buat issue di https://github.com/eddieridwan/OpenSID/issues untuk diterapkan oleh pegiat OpenSID. Petunjuk membuat issue ada di [[Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID]].
+
+## Menggunakan WordPress
+
+Selain menggunakan modul Web yang disediakan OpenSID, desa dapat juga mengembangkan web desa memakai WordPress dan menggunakan WPSID-shortcode untuk menampilkan data dari database penduduk di OpenSID. Dengan menggunakan WordPress, desa bebas menyesuaikan penampilan web desa sesuai dengan kemampuan WordPress. 
+
+Tetapi, tentunya pengguna WordPress tidak bisa langsung memanfaatkan perubahan modul web yang disediakan di rilis OpenSID baru, dan harus melalukan perubahan script menggunakan rilis WPSID-shortcode yang baru. Yaitu, desa yang menggunakan WordPress akan bergantung pada pegiat yang menyusun web desa -- atau minimal pada programmer yang mengerti pemrograman WordPress.
+
+Petunjuk penggunaan WPSID-shortcode ada di [[Integrasikan-OpenSID-dan-SID-ke-web-Wordpress]].
