@@ -1,3 +1,19 @@
+## T: Mengapa error seperti berikut pada waktu mencetak surat?
+
+<img width="777" alt="htaccess-surat" src="https://user-images.githubusercontent.com/249563/32979298-b9b43366-cca6-11e7-91a9-8d8bf2abe8da.png">
+
+**J:** Error ini terjadi pada instalasi yang mengaktifkan .htaccess untuk menghilangkan _index.php_ dari url, supaya bisa mengakses menu dengan url seperti _http://desasaya.desa.id/penduduk_. Gejalanya: semua menu berhasil diakses, kecuali menu _Cetak Surat_. Error ini disebabkan adanya folder _surat_ yang namanya sama dengan _controller/surat_ (untuk mengakses menu _Cetak Surat_) ===== DAN anda tidak menggunakan script contoh htaccess yang disediakan di berkas _htaccess.txt_.
+
+Seperti dijelaskan di panduan https://github.com/OpenSID/OpenSID/wiki/Panduan-Konfigurasi-Aplikasi, untuk menghilangkan _index.php_ gunakan script yang disediakan di _htaccess.txt_. Terutama script berikut, yang diperlukan untuk mengatasi error ini:
+
+```
+# Prevent index dirs
+RewriteCond $1 ^(surat)
+RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+```
+
+Tambahkan script di atas di berkas _.htaccess_ sebelum _rewrite rules_ utama (lihat di contoh _htaccess.txt_).
+
 ## T: Mengapa artikel statis muncul di artikel dinamis?
 
 **J:** Sejak versi pasca-2.5.1, daftar _Artikel Terkini_ di beranda web tidak hanya menampilkan artikel dinamis, tetapi juga artikel statis (karena artikel statis baru juga penting ditonjolkan pada pengunjung). Artikel di daftar _Artikel Terkini_ diurut berdasarkan tanggal muat, yang terbaru di atas.
