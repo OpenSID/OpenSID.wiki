@@ -14,7 +14,7 @@ Apabila file yang dimpor terlalu besar, pengguna akan mendapat error seperti ber
 
 > **_Data Gagal Disimpan -> Ukuran file melebihi batas 2 MB_**
 
-Batasan ukuran file yang bisa diupload dan batas waktu melakukan upload ditentukan oleh setting di file _php.ini_. Lokasi file ini bisa dilihat di control panel XAMPP.
+Batasan ukuran file yang bisa diupload dan batas waktu melakukan upload ditentukan oleh setting di file _php.ini_. Lokasi file ini bisa dilihat di control panel XAMPP (misalnya lihat https://mahabib.wordpress.com/2014/12/08/mengenal-dan-merubah-konfigurasi-php-ini/).
 
 Batas ukuran file default biasanya 2M.
 
