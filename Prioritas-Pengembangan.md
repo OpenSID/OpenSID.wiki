@@ -30,7 +30,7 @@ Pada tingkat praktis, prioritasi issue juga akan memperhatikan ketentuan berikut
     * Melengkapi contoh data awal, supaya ada contoh di setiap menu (seperti analisis, program bantuan, rumah tangga, dstnya), atau
     * Melengkapi panduan menu Persil, menu Program Bantuan atau bagian panduan lainnya, atau
     * Kalau mau gampangnya, memberi donasi saja
-4. jumlah issue yang dapat diberi prioritas dan dimasukkan ke daftar kerja di https://github.com/eddieridwan/OpenSID/projects/1 tidak boleh lebih dari 5 (lima) issue pada setiap saat
+4. Jumlah issue yang dapat diberi prioritas dan dimasukkan ke daftar kerja di https://github.com/eddieridwan/OpenSID/projects/1 tidak boleh lebih dari 5 (lima) issue pada setiap saat
 
 ## Melengkapi Issue
 
