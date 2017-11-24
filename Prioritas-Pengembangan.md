@@ -24,9 +24,13 @@ Dengan demikian, pada waktu mengevaluasi suatu issue, _Pokja_ akan mempertimbang
 
 Pada tingkat praktis, prioritasi issue juga akan memperhatikan ketentuan berikut:
 
-* selalu prioritaskan perbaikan error atau bug yang menghambat penggunaan OpenSID bagi banyak pengguna
-* selalu prioritaskan penanganan masalah yang mengancam keamanan data desa dan situs desa
-* jumlah issue yang dapat diberi prioritas dan dimasukkan ke daftar kerja di https://github.com/eddieridwan/OpenSID/projects/1 tidak boleh lebih dari 5 (lima) issue pada setiap saat
+1. Selalu prioritaskan perbaikan error atau bug yang menghambat penggunaan OpenSID bagi banyak pengguna
+2. Selalu prioritaskan penanganan masalah yang mengancam keamanan data desa dan situs desa
+3. Selalu prioritaskan pekerjaan di mana pemohon bersedia memberi imbalan pada pengembangan OpenSID, seperti:
+    * Melengkapi contoh data awal, supaya ada contoh di setiap menu (seperti analisis, program bantuan, rumah tangga, dstnya), atau
+    * Melengkapi panduan menu Persil, menu Program Bantuan atau bagian panduan lainnya, atau
+    * Kalau mau gampangnya, memberi donasi saja
+4. jumlah issue yang dapat diberi prioritas dan dimasukkan ke daftar kerja di https://github.com/eddieridwan/OpenSID/projects/1 tidak boleh lebih dari 5 (lima) issue pada setiap saat
 
 ## Melengkapi Issue
 
