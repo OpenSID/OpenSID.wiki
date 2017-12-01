@@ -8,6 +8,8 @@ Error ini bisa terjadi jika format tanggal di file Excel bukan _yyyy-mm-dd_ (sep
 
 OpenSID juga dapat mengimpor tanggal lahir yang menggunakan format _dd/mm/yyyy_ atau _dd-mm-yyyy_. Tetapi ada kalanya versi perangkat lunak Office yang digunakan menghasilkan format tanggal yang tidak kompatibel dengan plug-in Excel (versi Excel 2003) yang digunakan di OpenSID. Jika terjadi kesalahan tanggal lahir sewaktu menggunakan salah satu format ini, ubah format semua tanggal lahir menjadi _yyyy-mm-dd_.
 
+<strong>PERHATIAN. Supaya yakin format di berkas Excel memang _date_ (tanggal), ubah dulu menjadi format _general_, kemudian baru ganti menjadi _date_ kembali.</strong>
+
 ## File terlalu besar
 
 Apabila file yang dimpor terlalu besar, pengguna akan mendapat error seperti berikut:
