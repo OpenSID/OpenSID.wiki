@@ -8,7 +8,12 @@ Error ini bisa terjadi jika format tanggal di file Excel bukan _yyyy-mm-dd_ (sep
 
 OpenSID juga dapat mengimpor tanggal lahir yang menggunakan format _dd/mm/yyyy_ atau _dd-mm-yyyy_. Tetapi ada kalanya versi perangkat lunak Office yang digunakan menghasilkan format tanggal yang tidak kompatibel dengan plug-in Excel (versi Excel 2003) yang digunakan di OpenSID. Jika terjadi kesalahan tanggal lahir sewaktu menggunakan salah satu format ini, ubah format semua tanggal lahir menjadi _yyyy-mm-dd_.
 
-<strong>PERHATIAN. Supaya yakin format di berkas Excel memang _Date_ (tanggal), ubah dulu menjadi format _General_, kemudian baru ganti menjadi _Date_ kembali.</strong>
+Untuk mengubah tanggal lahir ke format _yyyy-mm-dd_, di Excel pilih format _Custom_ dan isi _Type_ dengan pola _yyyy-mm-dd_. Atau anda bisa juga melakukan copy/paste format cell dari contoh kolom tanggal lahir yang disediakan di berkas _assets/import/FormatImportExcel.xls_.
+
+<strong>PERHATIAN. Kalau impor tanggal lahir masih salah, periksa versi PHP yang digunakan. Error ini bisa terjadi pada PHP v7. Dalam hal ini, ganti ke PHP versi v5.3 ke atas ([[Panduan-Install-OpenSID]]).
+</strong>
+
+
 
 ## File terlalu besar
 
