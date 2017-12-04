@@ -23,9 +23,11 @@ Semua file template surat export yang telah diubah disimpan di server di folder 
 
 Di template surat, data SID bisa dimasukkan melalui kode khusus, seperti '_[nomor_surat]_'. Pada waktu mencetak surat, kode isian yang ada di template akan digantikan dengan data sesuai dengan kodenya. Misalnya '_[nomor_surat]_' akan diganti dengan nomor surat yang diisi pada form input surat.
 
-Daftar kode isian yang dapat dipergunakan ada di [[Kode-Isian-Template-Surat]].
-
 <img src="https://cloud.githubusercontent.com/assets/249563/17357500/7762f19a-598f-11e6-8193-9a44c6459f32.jpg" width="80%">
+
+Daftar kode isian yang dapat dipergunakan di template surat manapun ada di [[Kode-Isian-Template-Surat]]. Kode isian khusus untuk suatu format surat tertentu dapat ditampilkan dengan menekan tombol seperti terlihat di gambar berikut.
+
+<img width="80%" alt="kode-isian-surat" src="https://user-images.githubusercontent.com/249563/33538376-26c5b446-d915-11e7-8f8c-45b2ed86689c.png">
 
 ## Mengubah Logo Pada Template Surat
 Di surat desa biasanya kita mencantumkan juga logo desa. Di template surat yang sudah biasanya sudah ada gambar rumah dan untuk mengganti gambar tersebut dengan logo desa masing-masing kita tinggal klik kanan di gambar > _Change Picture_ > Pilih Logo desa > _Insert_.
