@@ -48,7 +48,7 @@ Tugas petugas data entri antara lain untuk:
 * Melakukan verifikasi data sebelum dientri.
 * Mengentri data penduduk dan desa.
 * Mengedit data yang sudah dientri (jika terjadi kesalahan data)
-* Membantu menyelesaikan data yang sama (double).
+* Membantu menyelesaikan data yang sama (dobel).
 
 ## Daftar Bacaan
 
