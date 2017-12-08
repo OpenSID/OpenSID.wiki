@@ -1,4 +1,4 @@
-### T: Lampiran surat (F-1.01 atau lainnya) kosong
+## T: Lampiran surat (F-1.01 atau lainnya) kosong
 
 <img src="https://cloud.githubusercontent.com/assets/249563/25061510/7893d43c-21fb-11e7-8b14-3e6c26ce50de.jpg" title="lampiran-kosong" width="80%">
 
@@ -12,11 +12,11 @@ Untuk memindahkan file lampiran suatu surat ke folder _desa/surat/export_, lakuk
 1. Di laman _Master Surat_, lakukan _Download_ untuk surat yang bersangkutan
 1. Kemudian langsung _Upload_ file template yang telah di-download tersebut (tanpa diubah). Sistem akan menyalin file lampiran yang diperlukan secara otomatis.
  
-### T: Data ayah/ibu/suami/istri salah pada surat
+## T: Data ayah/ibu/suami/istri salah pada surat
 
 **J:** Periksa pengisian Nomor Induk Kependudukan (NIK) untuk penduduk yang bersangkutan. SID membolehkan pengisian NIK dengan angka 0 (nol) apabila NIK seseorang tidak diketahui. Namun perlu diperhatikan, NIK 0 (yang jelas tidak unik) bisa menghasilkan data yang salah pada surat yang menampilkan data ayah/ibu/suami/istri. Untuk mencegah masalah ini, bisa menggunakan NIK-sementara berisi 16 angka (harus unik).
 
-### T: Pada waktu mencetak surat, ukuran kertas defaultnya A4. Bagaimana mengubahnya?
+## T: Pada waktu mencetak surat, ukuran kertas defaultnya A4. Bagaimana mengubahnya?
 
 **J:** Surat yang dihasilkan oleh fitur Cetak Surat adalah HTML yang tidak mempunyai setting ukuran kertasnya. Yang memberi default A4 itu adalah fitur print pada sistem operasi (Windows, Linux, dsbnya) dan ukuran kertas yang tersedia pada printer anda. Untuk mengubahnya, ganti page size pada waktu print. 
 
@@ -26,7 +26,7 @@ Untuk membuat ukuran Folio itu sebagai default, pada Windows 10 lakukan di Contr
 
 [screen shot Windows 10 advanced printer settings]
 
-### T: Pada waktu mencetak surat, bagaimana menghilangkan tulisan nama file di footer dan header?
+## T: Pada waktu mencetak surat, bagaimana menghilangkan tulisan nama file di footer dan header?
 
 **J:** Ini terjadi saat mencetak memakai fitur Cetak Surat. Tulisan di footer dan header itu adalah setting default pada print dialog untuk sistem operasi (Windows, Linux, dsbnya) dan printer yang anda pakai untuk mencetak halaman web. Untuk menghilangkan tulisan di footer dan header itu, di print dialog di bagian _Options_, pilihan _Headers and footers_ jangan dicentang. 
 
