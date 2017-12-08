@@ -1,4 +1,4 @@
-### T: Berapa ukuran maksimal foto pada galeri?
+## T: Berapa ukuran maksimal foto pada galeri?
 
 
 
