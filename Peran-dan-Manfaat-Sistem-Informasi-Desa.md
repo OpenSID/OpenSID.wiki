@@ -33,4 +33,4 @@ Berikut ini dijelaskan secara singkat beberapa manfaat SID menurut pengertian di
 * [Buku Pintar Sistem Administrasi & Informasi Desa](https://github.com/eddieridwan/OpenSID/files/946627/2.1.1.Buku.Pintar.Sistem.Administrasi.Informasi.Desa.pdf)
 , buku oleh Australian Community Development and Civil Society Strengthening Scheme (ACCESS) Tahap II, Januari 2014.
 * [KERANGKA KERJA UNTUK MENGUPAYAKAN SATU SISTEM INFORMASI
-DESA YANG TERINTEGRASI](https://lookaside.fbsbx.com/file/20170420_WP-SID_Position_Final.pdf?token=AWwOQGClX8Ot4O_UOOcy-QIXbliffE1SR1LbpR7KMWOmJkWexIuNvOnDckVIfvICMP9ytuDogSfMEIaKAjXCdOpjf58sVJkj2Squm4D3tBwZ_Fv9OULZKE1vakL7oS3UbxyHM20pacrQVmXQAS4aYRwfP2mywFnFnQcldcoJXrDpqj30kJUDcic4lsWcLf4ybW0), terbitan KOMPAK, program Kemitraan Pemerintah Australia-Indonesia, April 2017.
+DESA YANG TERINTEGRASI](https://github.com/OpenSID/OpenSID/files/1561913/20170420_WP-SID_Position_Final.pdf), terbitan KOMPAK, program Kemitraan Pemerintah Australia-Indonesia, April 2017.
