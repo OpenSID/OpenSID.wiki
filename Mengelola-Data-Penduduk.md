@@ -27,6 +27,23 @@ Data penduduk dapat diimpor secara massal melalui fitur Import Excel. Data pendu
 
 Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Import Data Penduduk](Impor-Data-Penduduk).
 
+# Data Suplemen
+
+Gunakan modul Data Suplemen untuk merekam data tambahan bagi Penduduk dan Keluarga yang:
+
+1. Tidak disediakan kolom isiannya di halaman Penduduk dan Keluarga, 
+2. Sepertinya kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa),
+3. Tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
+
+Contoh data yang mungkin cocok direkam menggunakan modul Data Suplemen:
+
+1. Mencatat keluarga yang rumahnya belum ber-listrik, 
+2. Mencatat penduduk yang merupakan calon penerima penghargaan dari Kepala Desa.
+
+Tampilkan halaman Data Suplemen melalui menu _Penduduk > Data Suplemen_, seperti terlihat di gambar berikut.
+
+[tampilkan halaman Data Suplemen]
+
 # Laporan Calon Pemilih
 
 Laporan Daftar Pemilih Tetap (DPT) pada tanggal pemungutan suara dapat ditampilkan melalui menu _Penduduk > Calon Pemilih_, seperti terlihat di gambar berikut.
