@@ -64,7 +64,7 @@ Seperti tampak pada gambar berikut:
 
 Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
 
-###Mengelola Menu Peragaan Statistik
+### Mengelola Menu Peragaan Statistik
 Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Menu peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Menu-Peragaan-Statistik]].
 
 ## Membuat Artikel Statis
