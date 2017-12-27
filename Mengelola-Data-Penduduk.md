@@ -32,7 +32,7 @@ Untuk petunjuk import data penduduk mempergunakan file Excel, lihat halaman [Imp
 Gunakan modul Data Suplemen untuk merekam data tambahan bagi Penduduk dan Keluarga yang:
 
 1. Tidak disediakan kolom isiannya di halaman Penduduk dan Keluarga, 
-2. Sepertinya kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa),
+2. Sepertinya merupakan kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa),
 3. Tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
 
 Contoh data yang mungkin cocok direkam menggunakan modul Data Suplemen:
