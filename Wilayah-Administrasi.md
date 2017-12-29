@@ -1,12 +1,4 @@
-
-
-
-## Administrasi > Penduduk > Wilayah Administrasi
-
-
-A. Langkah ketiga melakukan penginputan data Wilayah Administrasi, untuk melakukan penginputan harus mengakses link berikut;
-
-
+Gunakan modul Wilayah Administrasi untuk mengelola data Dusun, RW dan RT. Data wilayah ini digunakan untuk menentukan tempat tinggal Keluarga dan Penduduk.
 
 ![gambar1](https://cloud.githubusercontent.com/assets/20694977/17206326/bd29b446-54e1-11e6-831c-f7ad4382c45d.png)
 
