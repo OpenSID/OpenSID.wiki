@@ -46,7 +46,7 @@ Panduan untuk sub-menu Penduduk:
 * [Wilayah Administrasi](Wilayah-Administrasi)
 * Keluarga
 * Penduduk
-* Rumah Tangga
+* [Rumah Tangga](Rumah-Tangga)
 * Kelompok
 * [Data Suplemen](Data-Suplemen)
 * [Calon Pemilih](Calon-Pemilih)
