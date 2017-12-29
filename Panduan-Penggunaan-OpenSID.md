@@ -47,7 +47,7 @@ Panduan untuk sub-menu Penduduk:
 * Keluarga
 * Penduduk
 * [Rumah Tangga](Rumah-Tangga)
-* Kelompok
+* [Kelompok](Kelompok)
 * [Data Suplemen](Data-Suplemen)
 * [Calon Pemilih](Calon-Pemilih)
 
