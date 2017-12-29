@@ -43,7 +43,7 @@ Laman ini berisi informasi mengenai SID, termasuk tautan sumber informasi seputa
 Salah satu fungsi utama SID adalah untuk mengelola data penduduk desa. Petugas SID di desa perlu selalu berusaha agar data penduduk yang tersimpan dalam SID lengkap, akurat dan terkini.
 
 Panduan untuk sub-menu Penduduk:
-* Wilayah Administrasi
+* [Wilayah Administrasi](Wilayah-Administrasi)
 * Keluarga
 * Penduduk
 * Rumah Tangga
