@@ -28,12 +28,6 @@ Lakukan pengisian penduduk lepas di laman Penduduk. Untuk pergi ke laman Pendudu
 
 Petunjuk pengisian data penduduk ada di [Pengisian Data Penduduk](Pengisian-Data-Penduduk).
 
-## Pengelolaan Data Rumah Tangga
-
-Rumah Tangga bisa disebut suatu rumah utuh/besar, di dalamnya bisa terdapat 2 bahkan lebih keluarga (berdasarkan kartu keluarga). Istilah _Rumah Tangga_ terdapat di Profil Desa Kelurahan Kemendagri dan juga di BPS Nasional. Desa merekam data rumah tangga supaya bisa melaporkan status rumah tangga di desa mereka yang mungkin perlu dilakukan sewaktu-waktu.
-
-Petunjuk pengelolaan data rumah tangga ada di [Pengelolaan Data Rumah Tangga](Pengelolaan-Data-Rumah-Tangga).
-
 ## Pengelolaan Data Kelompok
 
     Siapa yang dapat membantu melengkapi panduan ini?
