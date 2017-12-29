@@ -2,10 +2,7 @@
 ## Apa dan Mengapa Rumah Tangga
 
 Rumah Tangga bisa disebut suatu rumah utuh/besar, di dalamnya bisa terdapat 2 bahkan lebih kepala keluarga
-jadi Rumah Tangga adalah yang memasak/dapur sendiri, di dalamnya bisa terdapat 2 atau lebih kepala keluarga (kartu keluarga) 
-Istilah Rumah Tangga terdapat di Profil Desa Kelurahan Kemendagri juga di BPS Nasional
-jadi SID bisa menghimpun kedua data tersebut
-
+jadi Rumah Tangga adalah yang memasak/dapur sendiri, di dalamnya bisa terdapat 2 atau lebih keluarga (berdasarkan kartu keluarga). Istilah _Rumah Tangga_ terdapat di Profil Desa Kelurahan Kemendagri dan juga di BPS Nasional. Desa merekam data rumah tangga supaya bisa melaporkan status rumah tangga di desa mereka yang mungkin perlu dilakukan sewaktu-waktu.
 
 > 1. apakah harus suatu keluarga secara keseluruhan (sebagaimana tertera di kartu keluarga) menjadi anggota suatu rumah tangga, atau bolehkan hanya sebagian  dari keluarga itu? Sepertinya harus keseluruhan, karena kalau hanya sebagian, alamat di kartu keluarga tidak lagi berlaku bagi keluarga itu -- benar?
 > 2. haruskah salah satu kepala keluarga yang menjadi kepala rumah tangga, atau bolehkah siapa saja dari anggota rumah tangga menjadi kepala rumah tangga?
