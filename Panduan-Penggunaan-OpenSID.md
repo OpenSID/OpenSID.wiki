@@ -49,7 +49,7 @@ Panduan untuk sub-menu Penduduk:
 * Rumah Tangga
 * Kelompok
 * [Data Suplemen](Data-Suplemen)
-* Calon Pemilih
+* [Calon Pemilih](Calon-Pemilih)
 
 Petunjuk pengelolaan data penduduk ada di [Panduan Mengelola Data Penduduk](Mengelola-Data-Penduduk).
 
