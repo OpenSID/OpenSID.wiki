@@ -55,7 +55,11 @@ Petunjuk pengelolaan data penduduk ada di [Panduan Mengelola Data Penduduk](Meng
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/18900332/f8403912-8572-11e6-92a8-26612f4e8c5a.jpg" width="50px"> Statistik
 
-Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke [Panduan Statistik Kependudukan](Statistik-Kependudukan).
+Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke:
+
+* [Panduan Statistik Kependudukan](Statistik-Kependudukan)
+* [Laporan Kependudukan Bulanan](Laporan-Kependudukan-Bulanan)
+* [Laporan Kelompok Rentan](Laporan-Kelompok-Rentan)
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508959/1ea8167e-b0ca-11e6-9f60-4306d899b750.png" width="50px"> Cetak Surat
 
