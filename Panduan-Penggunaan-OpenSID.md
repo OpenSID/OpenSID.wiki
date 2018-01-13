@@ -57,7 +57,7 @@ Petunjuk pengelolaan data penduduk ada di [Panduan Mengelola Data Penduduk](Meng
 
 Menu ini berisi fitur untuk menampilkan berbagai statistik kependudukan, termasuk laporan bulanan. Untuk penjelasan statistik yang tersedia, pergi ke:
 
-* [Panduan Statistik Kependudukan](Statistik-Kependudukan)
+* [Statistik Kependudukan](Statistik-Kependudukan)
 * [Laporan Kependudukan Bulanan](Laporan-Kependudukan-Bulanan)
 * [Laporan Kelompok Rentan](Laporan-Kelompok-Rentan)
 
