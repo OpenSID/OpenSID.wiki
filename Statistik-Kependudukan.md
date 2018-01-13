@@ -100,8 +100,5 @@ Saat ini ada beberapa perubahan data penduduk dan keluarga yang tidak terhitung 
 |Pindah|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi pindah. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
 |Hilang|Dihitung dari log_penduduk yang direkam setiap kali status dasar seorang penduduk diubah menjadi hilang. Jumlah dari kepala keluarga yang direkam di log_penduduk. |
 |Akhir bulan| Diambil dari jumlah penduduk dan keluarga yang direkam setiap kali pengguna login ke modul Admin dan setiap kali menjalankan laporan kependudukan bulanan|
-## Laporan Kelompok Rentan
-
-    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 
