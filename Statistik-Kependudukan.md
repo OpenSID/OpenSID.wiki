@@ -62,7 +62,7 @@ Untuk menampilkan Grafik Pie Chart gunakan tombol Pie Chart, akan menampilkan st
 
 ### Tampilkan Penduduk Pada Laporan Statistik
 
-    Laporan Statistik menampilkan tabel laporan dimana rincian statistik data penduduk dikelompokkan menjadi beberapa jenis kelompok dengan jumlah penduduk dengan rincian jenis kelamin dimasing masing kelompok.
+Laporan Statistik menampilkan tabel laporan dimana rincian statistik data penduduk dikelompokkan menjadi beberapa jenis kelompok dengan jumlah penduduk dengan rincian jenis kelamin dimasing masing kelompok.
 
 contoh untuk menampilkan Statistik Penduduk Akseptor KB Perempuan
 
@@ -70,7 +70,7 @@ contoh untuk menampilkan Statistik Penduduk Akseptor KB Perempuan
 
 ### Tampilkan Daftar Peserta Program Bantuan
 
-    untuk menampilan daftar jumlah peserta program Bantuan Desa dapat dilihat langsung dengan menekan jumlah penerima bantuan
+Untuk menampilan daftar jumlah peserta program Bantuan Desa dapat dilihat langsung dengan menekan jumlah penerima bantuan
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21139885/a5153964-c167-11e6-836f-b6f4295d7e25.jpg" width="80%">
 
