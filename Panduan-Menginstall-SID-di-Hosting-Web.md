@@ -8,6 +8,18 @@ Langkah-langkah untuk mengonlinekan SID (yaitu menginstall SID di hosting web) a
 
 Langkah-langkah di atas dijelaskan berikut ini.
 
+## Siapkan anggaran domain dan hosting
+
+Desa dapat menganggarkan biaya domain dan hosting dari dana desa. 
+Di Peraturan Menteri Desa, Daerah Tertinggal dan Transmigrasi berikut:
+
+* [Permendes No. 22 Tahun 2015 TENTANG PENETAPAN PRIORITAS PENGGUNAAN DANA DESA TAHUN 2016](https://www.google.com.au/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0ahUKEwjf8pPpk-XYAhUV6bwKHTo0DW0QFghDMAM&url=http%3A%2F%2Fwww.djpk.depkeu.go.id%2Fattach%2Fpost-peraturan-pemerintah-no-22-tahun-2015%2FPP_22_2015.pdf&usg=AOvVaw1AvJt6dzMnBJtvQGRSyHEU), 
+* [Permendes No. 22 Tahun 2016 Tentang Prioritas Penggunaan Dana Desa tahun 2017 Maju](http://kedesa.id/id_ID/repository/permen-desa-nomor-22-tahun-2016-prioritas-penggunaan-dana-desa-tahun-2017-maju/), 
+* [Peraturan Menteri Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi Nomor 4 Tahun 2017 Tentang Perubahan Atas Peraturan Menteri Desapdttrans Nomor 22 Tahun 2016 Tentang Penetapan Prioritas Penggunaan Dana Desa Tahun 2017](http://jdih.kemendesa.go.id/katalog/peraturan_menteri_desa_pembangunan_daerah_tertinggal_dan_transmigrasi_nomor_4_tahun_2017), 
+* [Peraturan Menteri Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi Nomor 19 Tahun 2017 Tentang Penetapan Prioritas Penggunaan Dana Desa Tahun 2018](http://jdih.kemendesa.go.id/katalog/peraturan_menteri_desa_pembangunan_daerah_tertinggal_dan_transmigrasi_nomor_19_tahun_2017), 
+
+desa diberi keleluasaan untuk mengembangkan SID dalam berbagai model dan biayanya dianggarkan melalui dana desa. Terpulang kepada desa itu sendiri, apakah pengembangan SID dianggap penting untuk kemajuan desa (_Sumber: https://www.facebook.com/suparman.suparman.3388_).
+ 
 ## Dapatkan nama domain
 
 Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain _desa.id_ kelola oleh Kominfo, yang diatur oleh [PERATURAN MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA
