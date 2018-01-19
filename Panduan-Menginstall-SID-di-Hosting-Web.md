@@ -10,7 +10,9 @@ Langkah-langkah di atas dijelaskan berikut ini.
 
 ## Dapatkan nama domain
 
-Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain _desa.id_ dikelola Kominfo. Untuk mendapatkan nama di _desa.id_ perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain _desa.id_ untuk desa anda, lihatlah [Panduan Mendaftar Untuk Domain desa.id](Mendaftar-Untuk-Domain-desa.id).
+Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain _desa.id_ kelola oleh Kominfo, yang diatur oleh [PERATURAN MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA
+NOMOR 5 TAHUN 2015](http://peraturan.go.id/permen/kemenkominfo-nomor-5-tahun-2015.html).
+Untuk mendapatkan nama di _desa.id_ perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain _desa.id_ untuk desa anda, lihatlah [Panduan Mendaftar Untuk Domain desa.id](Mendaftar-Untuk-Domain-desa.id).
 
 Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
 
@@ -20,7 +22,9 @@ Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memak
 
 Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa yang menumpang di domain kabupaten: http://sid.sidoarjokab.go.id/.
 
-Ada pula yang mempergunakan hosting yang disediakan oleh LSM, seperti Combine (_.web.id_). Contoh desa yang mempergunakan nama (dan hosting) pada LSM: http://karangbajo-lombokutara.sid.web.id/
+Ada pula yang mempergunakan domain yang disediakan oleh penyedia aplikasi SID, seperti _sideka.id_. Contoh desa yang menggunakan domain dari _sideka.id_: http://kemawi-somagede.sideka.id/.
+
+Komunitas OpenSID juga menyediakan domain _opensid.id_ yang dapat digunakan oleh pengguna OpenSID yang memerlukan. Untuk mendaftar mendapatkan domain _opensi.id_ silakan ke http://opensid.id. Contoh desa yang menggunakan domain dari _opensid.id_: http://wolomuku-ende.opensid.id.
 
 ## Dapatkan layanan hosting
 
