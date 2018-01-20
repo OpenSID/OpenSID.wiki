@@ -70,6 +70,7 @@ Kriteria memilih hosting, antara lain:
 1. Dukungan teknis, apakah ada layanan _chat online_, apakah ada sistem _tiket_ untuk memberi nomor layanan teknis
 1. Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
 1. Harga untuk paket layanan yang diperlukan
+1. Lokasi server. Bagi desa yang menggunakan domain _desa.id_ sebagai website resmi desa, Permenkominfo No. 5 Tahun 2015 mewajibkan desa menggunakan server yang berada di wilayah hukum Negara Kesatuan Republik Indonesia (_Bab VI Pasal 20 butir (1)_)
 
 Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara langsung:
 
