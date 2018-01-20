@@ -11,7 +11,7 @@ Pendaftaran domain .desa.id harus dari kalangan perangkat desa, pihak layanan ho
 
 Alamat email yg digunakan untuk proses pendaftaran harus PNSMail, tidak bisa yang lain. Tetapi untuk membuat PNSmail tidak harus PNS, cukup melampirkan SK Pengangkatan Perangkat Desa, nanti dibuatkan PNSMail. PNSmail ini nantinya digunakan untuk membuat akun di domain.go.id sebelum mendaftar untuk domain desa.id.
 
-Layanan pendaftaran PNSMail ada di [mail.go.id](https://mail.go.id).
+Layanan PNSMail ada di [mail.go.id](https://mail.go.id).
 
 Syarat untuk mendaftar domain desa.id ada 4, yaitu:
 
