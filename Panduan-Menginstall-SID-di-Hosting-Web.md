@@ -40,7 +40,9 @@ Komunitas OpenSID juga menyediakan domain _opensid.id_ yang dapat digunakan oleh
 
 ## Dapatkan layanan hosting
 
-Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang menumpang pada domain LSM, pada umumnya cukup membuat perjanjian dengan LSM tersebut mengenai hosting yang mereka sediakan.
+Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang memanfaatkan fasilitas hosting yang disediakan penyedia aplikasi (seperti http://sideka.id), pada umumnya cukup membuat perjanjian dengan penyedia tersebut mengenai hosting yang mereka sediakan.
+
+Bagi yang menggunakan domain _opensid.id_, Komunitas OpenSID menyediakan opsi hosting gratis. Desa yang berminat dapat mendaftar untuk hosting gratis ini di http://opensid.id.
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
@@ -55,11 +57,15 @@ Beberapa penyedia hosting yang digunakan desa:
 * rumahweb.com, mengizinkan penggunaan .htaccess
 * dll
 
+> Silakan tambahkan hosting lain yang juga digunakan desa.
+
 Kriteria memilih hosting, antara lain:
 
 1. _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
 1. Kecepatan akses, mengunduh, mengunggah
 1. Apakah menyediakan versi perangkat aplikasi (PHP, Mysql, server web, dsbnya) yang diperlukan
+1. Apakah data pengguna dibackup secara rutin, dan dapat dipulihkan dengan mudah
+1. Sejauh apa diterapkan keamanan server dari serangan hacker
 1. Apakah menyediakan _SSL_, untuk lebih mengamankan akses ke data SID
 1. Dukungan teknis, apakah ada layanan _chat online_, apakah ada sistem _tiket_ untuk memberi nomor layanan teknis
 1. Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
@@ -72,6 +78,31 @@ Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara la
 * mengirim email ke alamat dukungan teknis mereka
 
 Apabila mereka lamban mengangkat telepon, lambat membalas email, layanan _chat_ mereka jarang ada operatornya atau pengetahuan teknis petugas mereka kurang, sebaiknya penyedia hosting tersebut dihindari saja.
+
+### Keamanan data penduduk
+
+Seperti halnya semua Sistem Informasi Desa, database aplikasi OpenSID digunakan untuk menyimpan data penduduk dan data desa lainnya yang perlu dijaga keamannya. Hanya pihak-pihak yang berhak yang diperbolehkan mengakses data tersebut.
+
+Karena itu, sebelum meng-onlinekan aplikasi OpenSID mereka, desa perlu menyimak tanggung jawab mereka atas keamanan data penduduk dan langkah-langkah apa yang bisa dilakukan untuk mengurangi resiko kebobolan.
+
+Pertama-tama, kita perlu paham bahwa tidak ada satupun aplikasi online yang sepenuhnya aman dari semua serangan online, walaupun aplikasi milik negera dan lembaga komersial dengan anggaran besar dan teknologi canggih sekalipun.
+
+Meskipun resiko kebobolan selalu ada, pemasangan aplikasi online terus berjalan, karena kemudahan/pendayagunaan/manfaat yang dimungkinkan oleh aplikasi online dianggap setimpal dengan resiko yang ada.
+
+Demikian juga dengan penyediaan aplikasi SID online, termasuk OpenSID. Sudah banyak aplikasi OpenSID desa, aplikasi SID CRI (OpenSID berasal dari SID CRI) dan aplikasi SIDEKA yang sudah online, demi memperoleh manfaat adanya SID online. Bahkan banyak aplikasi SID CRI desa yang sudah bertahun-tahun online.
+
+Pada umumnya, penyedia hosting berusaha untuk mengantisipasi resiko serangan, dan menerapkan pertahanan terhadap resiko serangan tersebut (kalau tidak, hosting mereka tidak akan laku). Jika terjadi peristiwa serangan, umumnya penyedia hosting akan mempelajari serangan yang terjadi dan menutup titik lemah yang ditemukan.
+
+Resiko yang lebih tinggi umumnya berada di pihak administrator atau pengguna aplikasi itu sendiri, terutama karena lalai mengubah password atau setting aplikasi, atau lalai dalam menjaga kerahasiaan password.
+
+Langkah-langkah untuk mengurangi resiko kebobolan dan dampaknya, antara lain:
+
+- ganti semua password dan setting aplikasi default supaya lebih aman
+- ganti semua password secara rutin
+- jaga kerahasiaan semua password
+- identifikasi kelemahan aplikasi OpenSID dari segi keamanan data, dan laporkan supaya bisa diperbaiki
+- pastikan hosting yang digunakan menerapkan praktek terbaik untuk menjaga server mereka dari serangan
+- pelajari syarat & ketentuan penyedia hosting, untuk memastikan apa tanggung jawab mereka bila terjadi kebobolan data. Pilih hosting yang mempunyai skema tanggung jawab sesuai dengan profil resiko desa anda -- sejauh mana desa ingin menghindari resiko. Tentunya desa yang ingin menghindari resiko sama sekali, tidak akan mengonlinekan SID mereka.
 
 ## Arahkan nama domain ke server hosting
 
@@ -212,3 +243,4 @@ Untuk membuat website aman atau akses _HTTPS_ dengan _SSL_ silahkan ikuti tautan
 ## Daftar Bacaan
 
 * [Cara Upload Website SID Dari Localhost ke Hosting/ Cpanel](https://drive.google.com/file/d/0B7LNzEl-w45qU2s1SE5DOGdDZ3M/view), oleh Dwi Asih Wahyu Saptoto
+* [Apakah OpenSID aman?](http://www.opensid.info/index.php?id=44:apakah-opensid-aman)
