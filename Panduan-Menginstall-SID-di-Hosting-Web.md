@@ -18,7 +18,7 @@ Di Peraturan Menteri Desa, Daerah Tertinggal dan Transmigrasi berikut:
 * [Permendes Nomor 4 Tahun 2017 Tentang Perubahan Atas Peraturan Menteri Desapdttrans Nomor 22 Tahun 2016 Tentang Penetapan Prioritas Penggunaan Dana Desa Tahun 2017](http://jdih.kemendesa.go.id/katalog/peraturan_menteri_desa_pembangunan_daerah_tertinggal_dan_transmigrasi_nomor_4_tahun_2017), 
 * [Permendes Nomor 19 Tahun 2017 Tentang Penetapan Prioritas Penggunaan Dana Desa Tahun 2018](http://jdih.kemendesa.go.id/katalog/peraturan_menteri_desa_pembangunan_daerah_tertinggal_dan_transmigrasi_nomor_19_tahun_2017)
 
-desa diberi keleluasaan untuk mengembangkan SID dalam berbagai model dan biayanya dianggarkan melalui dana desa. Terpulang kepada desa itu sendiri, apakah pengembangan SID dianggap penting untuk kemajuan desa (_Sumber: [Suparman](https://www.facebook.com/suparman.suparman.3388_)).
+desa diberi keleluasaan untuk mengembangkan SID dalam berbagai model dan biayanya dianggarkan melalui dana desa. Terpulang kepada desa itu sendiri, apakah pengembangan SID dianggap penting untuk kemajuan desa (_Sumber: [Suparman](https://www.facebook.com/suparman.suparman.3388)_).
  
 ## Dapatkan nama domain
 
