@@ -22,9 +22,11 @@ desa diberi keleluasaan untuk mengembangkan SID dalam berbagai model dan biayany
  
 ## Dapatkan nama domain
 
-Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_. Domain _desa.id_ kelola oleh Kominfo, yang diatur oleh [PERATURAN MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA
+Idealnya desa mempergunakan nama domain (alamat web) _namadesa.desa.id_ untuk mengonlinekan SID. Domain _desa.id_ kelola oleh Kominfo, yang diatur oleh [PERATURAN MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA
 NOMOR 5 TAHUN 2015](http://peraturan.go.id/permen/kemenkominfo-nomor-5-tahun-2015.html).
 Untuk mendapatkan nama di _desa.id_ perlu mengikuti proses yang dijelaskan di http://desa.web.id/. Untuk informasi tambahan mengenai proses mendapatkan domain _desa.id_ untuk desa anda, lihatlah [Panduan Mendaftar Untuk Domain desa.id](Mendaftar-Untuk-Domain-desa.id).
+
+Apabila website SID akan digunakan sebagai _alamat elektronik resmi_ desa maka Permenkominfo No. 5 Tahun 2015 mewajibkan penggunaan domain _desa.id_ (_Bab III Pasal 4 Butir (1)_).
 
 Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
 
