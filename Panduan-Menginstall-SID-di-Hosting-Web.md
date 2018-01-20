@@ -91,7 +91,7 @@ Meskipun resiko kebobolan selalu ada, pemasangan aplikasi online terus berjalan,
 
 Demikian juga dengan penyediaan aplikasi SID online, termasuk OpenSID. Sudah banyak aplikasi OpenSID desa, aplikasi SID CRI (OpenSID berasal dari SID CRI) dan aplikasi SIDEKA yang sudah online, demi memperoleh manfaat adanya SID online. Bahkan banyak aplikasi SID CRI desa yang sudah bertahun-tahun online.
 
-Pada umumnya, penyedia hosting berusaha untuk mengantisipasi resiko serangan, dan menerapkan pertahanan terhadap resiko serangan tersebut (kalau tidak, hosting mereka tidak akan laku). Jika terjadi peristiwa serangan, umumnya penyedia hosting akan mempelajari serangan yang terjadi dan menutup titik lemah yang ditemukan.
+Pada umumnya, penyedia aplikasi atau hosting berusaha untuk mengantisipasi resiko serangan, dan menerapkan pertahanan terhadap resiko serangan tersebut (kalau tidak, aplikasi atau hosting mereka tidak akan laku). Jika terjadi peristiwa serangan, umumnya penyedia aplikasi atau hosting akan mempelajari serangan yang terjadi dan menutup titik lemah yang ditemukan.
 
 Resiko yang lebih tinggi umumnya berada di pihak administrator atau pengguna aplikasi itu sendiri, terutama karena lalai mengubah password atau setting aplikasi, atau lalai dalam menjaga kerahasiaan password.
 
