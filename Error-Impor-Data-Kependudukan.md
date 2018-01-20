@@ -1,5 +1,14 @@
 Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kependudukan_ dan penanganannya.
 
+## Dusun, RW, RT tidak tampil
+
+**Error yang dialami**: Setelah data penduduk diimpor (Impor Excel), ada data penduduk yang tidak menampilkan Dusun, RW dan RT; padahal di file Excel kolom Dusun, RW dan RT telah terisi dengan benar.
+
+Kemungkinan besar error ini terjadi karena pada kumpulan baris dengan No. KK sama (yaitu anggota keluarga yang sama), tidak ada anggota keluarga yang tertulis sebagai kepala keluarga. Yaitu tidak ada anggota keluarga yang mempunyai nilai '1' di kolom _Status Hubungan Dalam Keluarga_.
+
+**Solusinya**: pastikan untuk setiap keluarga (yaitu baris penduduk dengan nomor Kartu Keluarga yang sama), ada satu yang mempunyai nilai '1' di kolom _Status Hubungan Dalam Keluarga_.
+
+
 ## Tanggal lahir terimpor salah
 
 Beberapa pengguna melaporkan masalah di mana kolom _tanggal lahir_ terimpor salah, di mana banyak tanggal lahir menjadi _1 Januari 1970_ padahal yang ada di file Excel bukan itu.
