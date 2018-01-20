@@ -28,6 +28,8 @@ Untuk mendapatkan nama di _desa.id_ perlu mengikuti proses yang dijelaskan di ht
 
 Apabila website SID akan digunakan sebagai _alamat elektronik resmi_ desa maka Permenkominfo No. 5 Tahun 2015 mewajibkan penggunaan domain _desa.id_ (_Bab III Pasal 4 Butir (1)_).
 
+<img width="80%" alt="wajib-desa id" src="https://user-images.githubusercontent.com/249563/35179285-ac98de04-fdeb-11e7-9d70-f5121c38ce38.png">
+
 Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
 
 Sementara menunggu mendapatkan domain _desa.id_, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu.
@@ -72,7 +74,8 @@ Kriteria memilih hosting, antara lain:
 1. Dukungan teknis, apakah ada layanan _chat online_, apakah ada sistem _tiket_ untuk memberi nomor layanan teknis
 1. Kecepatan memberi tanggapan kalau ada masalah atau pertanyaan
 1. Harga untuk paket layanan yang diperlukan
-1. Lokasi server. Bagi desa yang menggunakan domain _desa.id_ sebagai website resmi desa, Permenkominfo No. 5 Tahun 2015 mewajibkan desa menggunakan server yang berada di wilayah hukum Negara Kesatuan Republik Indonesia (_Bab VI Pasal 20 butir (1)_)
+1. Lokasi server. Bagi desa yang menggunakan domain _desa.id_ untuk website SID, Permenkominfo No. 5 Tahun 2015 mewajibkan desa menggunakan server yang berada di wilayah hukum Negara Kesatuan Republik Indonesia (_Bab VI Pasal 20 butir (1)_) 
+<img width="80%" alt="wajib-server-nkri" src="https://user-images.githubusercontent.com/249563/35179286-accfb69a-fdeb-11e7-90aa-82d4669e879c.png">
 
 Untuk menguji tingkat ketanggapan layanan suatu penyedia hosting, coba secara langsung:
 
