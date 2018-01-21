@@ -4,10 +4,19 @@ Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kepen
 
 **Error yang dialami**: Setelah data penduduk diimpor (Impor Excel), ada data penduduk yang tidak menampilkan Dusun, RW dan RT; padahal di file Excel kolom Dusun, RW dan RT telah terisi dengan benar.
 
+<img src="https://image.prntscr.com/image/CpG7BoXiTB6YpnrfysPgMQ.jpg" width="80%">
+
 Kemungkinan besar error ini terjadi karena pada kumpulan baris dengan No. KK sama (yaitu anggota keluarga yang sama), tidak ada anggota keluarga yang tertulis sebagai kepala keluarga. Yaitu tidak ada anggota keluarga yang mempunyai nilai '1' di kolom _Status Hubungan Dalam Keluarga_.
+
+<img src="https://image.prntscr.com/image/le67DIxzTqukQFJ86wIgxA.jpg" width="80%">
 
 **Solusinya**: pastikan untuk setiap keluarga (yaitu baris penduduk dengan nomor Kartu Keluarga yang sama), ada satu yang mempunyai nilai '1' di kolom _Status Hubungan Dalam Keluarga_.
 
+<img src="https://image.prntscr.com/image/4FhUFxvZQXeOF6sT4vSlqA.jpg" width="80%">
+
+simpan dan coba lakukan impor data ulang.
+
+<img src="https://image.prntscr.com/image/VAO6yQzxQyeMZsV6hMRZ5g.jpg" width="80%">
 
 ## Tanggal lahir terimpor salah
 
@@ -44,3 +53,7 @@ Pada komputer lokal setting in bisa diubah. Setting yang perlu disesuaikan adala
 Setelah setting di atas diubah, Apache perlu direstart pada control panel XAMPP.
 
 Tetapi di server hosting, perubahan setting ini memerlukan bantuan admin, dan belum tentu disetujui, karena akan mempengaruhi pemakai lain. Dalam hal ini, ukuran file yang diupload perlu dikurangi sesuai dengan batas yang diperbolehkan.
+
+Atau anda juga bisa membagi file penduduk tersebut menjadi dua / tiga / berapapun bagian, asal tidak melebihi batas ukuran 2 M. Setelah file penduduk tersebut anda pecah menjadi beberapa bagian, ketika mengimpor data penduduk untuk yang kedua / ketiga dst, pastikan untuk tidak mencentang "hapus data penduduk sebelum impor" dengan begitu data penduduk anda akan menjadi satu dalam database aplikasi openSID
+
+<img src="https://image.prntscr.com/image/tAHSYotRTeCCALURX-2M4g.jpg" width="80%">
