@@ -40,7 +40,7 @@ Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa y
 
 Ada pula yang mempergunakan domain yang disediakan oleh penyedia aplikasi SID, seperti _sideka.id_. Contoh desa yang menggunakan domain dari _sideka.id_: http://kemawi-somagede.sideka.id/.
 
-Komunitas OpenSID juga menyediakan domain _opensid.id_ yang dapat digunakan oleh pengguna OpenSID yang memerlukan sebagai domain sementara menunggu diperolehnya domain _desa.id_. Untuk mendaftar mendapatkan domain _opensi.id_ silakan ke http://opensid.id. Contoh desa yang menggunakan domain dari _opensid.id_: http://wolomuku-ende.opensid.id.
+Komunitas OpenSID juga menyediakan domain _opensid.id_ yang dapat digunakan oleh pengguna OpenSID yang memerlukan sebagai domain sementara menunggu diperolehnya domain _desa.id_. Untuk mendaftar mendapatkan domain _opensid.id_ silakan ke http://opensid.id. Contoh desa yang menggunakan domain dari _opensid.id_: http://wolomuku-ende.opensid.id.
 
 ## Dapatkan layanan hosting
 
