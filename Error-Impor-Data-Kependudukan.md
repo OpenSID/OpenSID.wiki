@@ -41,6 +41,8 @@ Apabila file yang dimpor terlalu besar, pengguna akan mendapat error seperti ber
 
 Batasan ukuran file yang bisa diupload dan batas waktu melakukan upload ditentukan oleh setting di file _php.ini_. Lokasi file ini bisa dilihat di control panel XAMPP (misalnya lihat https://mahabib.wordpress.com/2014/12/08/mengenal-dan-merubah-konfigurasi-php-ini/).
 
+Bisa juga dilihat di menu _Pengaturan > Info Sistem_.
+
 Batas ukuran file default biasanya 2M.
 
 Pada komputer lokal setting in bisa diubah. Setting yang perlu disesuaikan adalah:
