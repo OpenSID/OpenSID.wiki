@@ -107,7 +107,8 @@ Petunjuk pengelolaan Program Bantuan ada di [Pengelolaan Program Bantuan](Pengel
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508992/4dd7e30c-b0ca-11e6-8441-c193d4125dd7.png" width="50px"> Plan
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+Petunjuk modul Plan untuk mengisi data Peta / GIS ada di [Panduan Plan / Data Peta](Plan)
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509002/5b255558-b0ca-11e6-89a6-11981c205cff.png" width="50px"> Peta
 
