@@ -1,16 +1,16 @@
-## Install di Windows menggunakan berkas .rar
+## Install di Windows menggunakan installer
 
-Untuk rilis tertentu (terakhir rilis https://github.com/OpenSID/OpenSID/releases/tag/v1.2), OpenSID menyediakan berkas .rar yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
+Untuk rilis tertentu (terakhir rilis https://github.com/OpenSID/OpenSID/releases/tag/v2.9), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
 
-1. Unduh berkas _OpenSID-[versi]-Windows.rar_ dari catatan rilis v1.2 di https://github.com/OpenSID/OpenSID/releases?after=v1.2.2
-1. Yakinkan tidak ada folder _xampp_ di C:/
-1. Extract file _OpenSID-[versi]-Windows.rar_ ke folder _C:/_
-1. Di folder _C:/xampp_, double-click file _xampp-control.exe_
-1. Di tampilan XAMPP, yakinkan _Apache_ dan _MySQL_ tampil dengan warna hijau, yang menunjukkan kedua servis itu sudah jalan
-1. Di _browser_ anda (misalnya Chrome atau Firefox), masukkan alamat _http://localhost/OpenSID/index.php/first_ untuk menampilkan modul web SID
+1. Unduh berkas <em>setup_opensid_[versi].zip</em> dari catatan rilis v2.9 di https://github.com/OpenSID/OpenSID/releases?after=v2.9
+1. Yakinkan tidak ada folder _opensid_ di C:/
+1. Ekstraksi file <em>setup_opensid_[versi].zip</em>
+1. Jalankan installer <em>setup_opensid_[versi].exe</em> ke folder _C:/_
+1. Di folder _C:/opensid_, double-click file _xampp-control.exe_
+1. Di tampilan Control Panel XAMPP, yakinkan _Apache_ dan _MySQL_ tampil dengan warna hijau, yang menunjukkan kedua servis itu sudah jalan
+1. Di _browser_ anda (misalnya Chrome atau Firefox), masukkan alamat _http://localhost/opensid/index.php/first_ untuk menampilkan modul web SID
 
 Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
-
 
 ## Langkah install mempergunakan unduhan script
 
