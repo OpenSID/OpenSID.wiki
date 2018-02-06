@@ -1,3 +1,19 @@
+## T: Bagaimana menghapus artikel bawaan OpenSID seperti di gambar berikut?
+
+[gambar artikel yang tidak bisa dihapus]
+http://opensid/index/first/artikel/87
+http://opensid/index/first/artikel/86
+http://opensid/index/first/artikel/84
+http://opensid/index/first/artikel/40
+
+**J:** Artikel-artikel tersebut adalah peninggalan contoh data awal dari SID CRI 3.04, yang memiliki <em>id_kategori</em> yang tidak ada di tabel _kategori_, sehingga tidak bisa dihapus menggunakan menu Admin Web > Artikel.
+
+Sebaiknya, sebelum mengisi data desa sebenarnya, hapus dulu data contoh menggunakan menu Database > Backup/Restore > Kosongkan DB.
+
+Cara lain adalah dengan menghapus artikel tersebut di tabel _artikel_ langsung menggunakan phpMyadmin.
+
+Di rilis v2.10, artikel-artikel tersebut akan dihapus dari contoh data awal.
+
 ## T: Mengapa error seperti berikut pada waktu mencetak surat?
 
 <img width="777" alt="htaccess-surat" src="https://user-images.githubusercontent.com/249563/32979298-b9b43366-cca6-11e7-91a9-8d8bf2abe8da.png">
