@@ -1,10 +1,10 @@
 ## T: Bagaimana menghapus artikel bawaan OpenSID seperti di gambar berikut?
 
 [gambar artikel yang tidak bisa dihapus]
-http://opensid/index/first/artikel/87
-http://opensid/index/first/artikel/86
-http://opensid/index/first/artikel/84
-http://opensid/index/first/artikel/40
+http://opensid/index/first/artikel/87<br>
+http://opensid/index/first/artikel/86<br>
+http://opensid/index/first/artikel/84<br>
+http://opensid/index/first/artikel/40<br>
 
 **J:** Artikel-artikel tersebut adalah peninggalan contoh data awal dari SID CRI 3.04, yang memiliki <em>id_kategori</em> yang tidak ada di tabel _kategori_, sehingga tidak bisa dihapus menggunakan menu Admin Web > Artikel.
 
