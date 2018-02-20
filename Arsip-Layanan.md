@@ -4,7 +4,7 @@ Setiap kali mencetak surat _Export Doc_ (lihat [Panduan Mencetak Surat](Panduan-
 
 Untuk menampilkan daftar surat yang telah dicetak, klik _Surat Keluar_ di menu di sebelah kiri.
 
-Daftar _Arsip Layanan_ berisi satu baris untuk setiap surat dengan atribut [jenis-surat][NIK-pemohon][tanggal-cetak][nomor-surat] yang unik. Jika suatu surat dicetak berkali-kali (misalnya untuk memperbaiki isian data) maka jumlah baris surat di _Surat Keluar_ tidak akan bertambah. Tetapi, apabila surat yang sama dicetak-ulang pada tanggal berbeda (misalnya esok harinya), maka pencetakan ini akan menghasilkan baris baru di daftar _Arsip Layanan_.
+Daftar _Arsip Layanan_ berisi satu baris untuk setiap surat dengan atribut [jenis-surat][NIK-pemohon][tanggal-cetak][nomor-surat] yang unik. Jika suatu surat dicetak berkali-kali (misalnya untuk memperbaiki isian data) maka jumlah baris surat di _Arsip Layanan_ tidak akan bertambah. Tetapi, apabila surat yang sama dicetak-ulang pada tanggal berbeda (misalnya esok harinya), maka pencetakan ini akan menghasilkan baris baru di daftar _Arsip Layanan_.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18461564/9adb4166-79ad-11e6-8db8-5fa818681b00.jpg" width="80%">
 
