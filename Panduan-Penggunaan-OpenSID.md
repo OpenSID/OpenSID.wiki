@@ -73,7 +73,7 @@ Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat
 
 ## Arsip Layanan
 
-Setiap kali mencetak surat _Export Doc_, surat yang dihasilkan akan direkam dalam _Arsip Surat Keluar_. Petunjuk pengelolaan _Arsip Layanan_ ada di [[Surat Keluar]].
+Setiap kali mencetak surat _Export Doc_, surat yang dihasilkan akan direkam dalam _Arsip Surat Keluar_. Petunjuk pengelolaan _Arsip Layanan_ ada di [[Arsip Layanan]].
 
 ## Master Surat
 
