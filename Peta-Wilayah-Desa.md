@@ -4,7 +4,7 @@ Pada web desa, peta wilayah desa ditampilkan di peta pada widget di sidebar.
 
 Tekan tombol ADMIN
 <img src="https://pasteboard.co/H8umbR0.jpg">
-
+<img src="https://github.com/riskydigital/OpenSID/blob/master/manual/2018-02-20_153113.jpg">
 Pilih Tab WIDGET - Peta Desa
 <img src="https://pasteboard.co/H8umqxO.jpg">
 
