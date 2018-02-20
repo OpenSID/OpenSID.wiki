@@ -18,3 +18,8 @@ Pilih tab EMBED MAP, seperti gambar di bawah ini:
 <img src="https://github.com/riskydigital/OpenSID/blob/master/manual/2018-02-20_110527.jpg">
 
 copas kode untuk mengupdate lokasi peta.
+
+<img src="https://github.com/riskydigital/OpenSID/blob/master/manual/2018-02-20_184551.jpg">
+
+
+Jangan lupa Tekan tombol SIMPAN (pojok kanan bawah)
