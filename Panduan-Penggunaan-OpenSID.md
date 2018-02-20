@@ -71,9 +71,9 @@ Panduan mencetak surat dapat dilihat di [Panduan Mencetak Surat](Panduan-Menceta
 
 Tanya jawab cetak surat ada di [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
 
-## Surat Keluar
+## Arsip Layanan
 
-Setiap kali mencetak surat _Export Doc_, surat yang dihasilkan akan direkam dalam _Arsip Surat Keluar_. Petunjuk pengelolaan _Arsip Surat Keluar_ ada di [[Surat Keluar]].
+Setiap kali mencetak surat _Export Doc_, surat yang dihasilkan akan direkam dalam _Arsip Surat Keluar_. Petunjuk pengelolaan _Arsip Layanan_ ada di [[Surat Keluar]].
 
 ## Master Surat
 
@@ -82,15 +82,29 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 * Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
 * Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export)
 
-## Surat Masuk
-
-Sub-menu _Surat Masuk_ digunakan untuk mengelola surat masuk yang diterima oleh kantor desa. Petunjuk pengelolaan surat masuk menggunakan OpenSID ada di [[Surat Masuk]].
-
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508959/1ea8167e-b0ca-11e6-9f60-4306d899b750.png" width="50px"> Sekretariat
 
-    Siapa yang akan melengkapi panduan ini?
+## Surat Keluar
 
-Petunjuk modul Sekretariat ada di [Panduan modul Sekretariat](Sekretariat).
+Tab _Surat Keluar_ digunakan untuk mengelola surat keluar non-layanan yang dikeluarkan oleh kantor desa. 
+
+    Perhatian. Fitur ini belum diterapkan.
+
+## Surat Masuk
+
+Tab _Surat Masuk_ digunakan untuk mengelola surat masuk yang diterima oleh kantor desa. Petunjuk pengelolaan surat masuk menggunakan OpenSID ada di [[Surat Masuk]].
+
+## SK KADES
+
+Tab _SK KADES_ digunakan untuk mengelola arsip SK Kepala Desa. Petunjuk pengelolaan arsip SK Kepala Desa ada di [[SK KADES]].
+
+## PERDES
+
+Tab _PERDES_ digunakan untuk mengelola arsip Peraturan Desa. Petunjuk pengelolaan arsip Peraturan Desa ada di [[PERDES]].
+
+## Inventaris Desa
+
+Tab _Inventaris Desa_ digunakan untuk mengelola inventaris barang dan kekayaan desa, termasuk mengeluarkan _Buku Inventaris dan Kekayaan Desa_ sesuai dengan Permendagri No. 47 Tahun 2016. Petunjuk pengelolaan Inventaris Desa ada di [[Inventaris Desa]].
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png" width="50px"> Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
