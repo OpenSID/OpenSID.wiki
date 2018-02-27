@@ -109,7 +109,7 @@ Tab _Inventaris Desa_ digunakan untuk mengelola inventaris barang dan kekayaan d
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png" width="50px"> Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-Petunjuk pengelolaan Analisis ada di [Pengelolaan Analisis](Pengelolaan-Analisis).
+Petunjuk pengelolaan Analisis ada di [Pengelolaan Analisis](Menu-Analisis).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508977/3baa7db6-b0ca-11e6-913f-8a7ae7352cc0.png" width="50px"> Bantuan
 
