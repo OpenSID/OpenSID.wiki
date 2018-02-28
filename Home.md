@@ -22,11 +22,12 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Panduan penggunaan OpenSID](Panduan-Penggunaan-OpenSID)
 * [Contoh website desa](Contoh-website-desa)
 
-### Pengoprekan
+### Pengembangan Aplikasi
 * [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Panduan kustomisasi OpenSID](Panduan-Kustomisasi-OpenSID)
 * [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
 * [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
+* [Proses rilis](proses-rilis)
 
 ### Pindah SID CRI ke/dari OpenSID
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
