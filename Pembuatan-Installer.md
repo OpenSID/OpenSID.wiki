@@ -19,6 +19,7 @@ Petunjuk ini menggunakan innosetup, perangkat installer yang open source.
 
 * install XAMPP ke folder opensid;
 * install OpenSID dengan contoh data awal
+* hapus folder/file di XAMPP yang tidak diperlukan untuk OpenSID (untuk mengurangi ukuran installer)
 * matikan Apache, MySQL dan control panel XAMPP
 
 ### Buat installer
