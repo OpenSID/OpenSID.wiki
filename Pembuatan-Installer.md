@@ -35,3 +35,13 @@ Sebelum dirilis, installer yang baru dibuat perlu diuji dulu.
 * jalankan installer
 * cek OpenSID jalan seperti normal
 
+Kalau ada masalah, untuk testing coba hilangkan script `Flags: runhidden` supaya bisa dilihat errornya:
+```
+[Run]
+Filename: "{app}\apache\apache_installservice.bat"; Parameters: "install";
+Filename: "{app}\mysql\mysql_installservice.bat"; Parameters: "install";
+
+[UninstallRun]
+Filename: "{app}\apache\apache_uninstallservice.bat"; Parameters: "install";
+Filename: "{app}\mysql\mysql_uninstallservice.bat"; Parameters: "install";
+```
