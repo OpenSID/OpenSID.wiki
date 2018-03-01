@@ -5,26 +5,26 @@ Petunjuk ini menjelaskan langkah-langkah pembuatan installer OpenSID untuk Windo
 * pembuatan database untuk OpenSID
 * pengisian contoh data awal 
 
-Installer ini menginstal XAMPP dan semua file ke dalam folder opensid.
+Installer ini menginstal XAMPP dan semua file ke dalam folder _opensid_.
 
-Petunjuk ini menggunakan innosetup, perangkat installer yang open source.
+Petunjuk ini menggunakan _innosetup_, perangkat installer yang open source.
 
 ### Siapkan innosetup
 
-* Unduh dan install innosetup dari http://www.jrsoftware.org/isdl.php
-* Buat folder packing-opensid. Folder ini tempat semua file aplikasi yang akan masuk ke installer.
+* Unduh dan install _innosetup_ dari http://www.jrsoftware.org/isdl.php
+* Buat folder _packing-opensid_. Folder ini tempat semua file aplikasi yang akan masuk ke installer.
 * Unduh script installer ([script-installer-opensid-2.9.zip](https://github.com/OpenSID/OpenSID/files/1689691/script-installer-opensid-2.9.zip)) dan ubah sesuai dengan versi OpenSID yang akan dibuatkan installer
 
 ### Siapkan OpenSID yang akan dimasukkan ke installer
 
-* install XAMPP ke folder opensid;
-* install OpenSID dengan contoh data awal
-* hapus folder/file di XAMPP yang tidak diperlukan untuk OpenSID (untuk mengurangi ukuran installer)
-* matikan Apache, MySQL dan control panel XAMPP
+* Install XAMPP ke folder _opensid_;
+* Install OpenSID, termasuk mengimpor contoh data awal
+* Hapus folder/file di XAMPP yang tidak diperlukan untuk OpenSID (untuk mengurangi ukuran installer)
+* Matikan Apache, MySQL dan control panel XAMPP
 
 ### Buat installer
 
-* salin seluruh folder opensid ke folder packing-opensid
+* Salin seluruh folder _opensid_ ke folder _packing-opensid_
 * Build innosetup
 
 ## Jalankan installer
