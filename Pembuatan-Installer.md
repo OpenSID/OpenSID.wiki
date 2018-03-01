@@ -1,0 +1,37 @@
+Petunjuk ini menjelaskan langkah-langkah pembuatan installer OpenSID untuk Windows. Installer ini memasang instalasi OpenSID yang siap jalan, yang sudah termasuk:
+
+* XAMPP
+* script OpenSID
+* pembuatan database untuk OpenSID
+* pengisian contoh data awal 
+
+Installer ini menginstal XAMPP dan semua file ke dalam folder opensid.
+
+Petunjuk ini menggunakan innosetup, perangkat installer yang open source.
+
+### Siapkan innosetup
+
+* Unduh dan install innosetup dari http://www.jrsoftware.org/isdl.php
+* Buat folder packing-opensid. Folder ini tempat semua file aplikasi yang akan masuk ke installer.
+* Unduh script installer ([script-installer-opensid-2.9.zip](https://github.com/OpenSID/OpenSID/files/1689691/script-installer-opensid-2.9.zip)) dan ubah sesuai dengan versi OpenSID yang akan dibuatkan installer
+
+### Siapkan OpenSID yang akan dimasukkan ke installer
+
+* install XAMPP ke folder opensid;
+* install OpenSID dengan contoh data awal
+* matikan Apache, MySQL dan control panel XAMPP
+
+### Buat installer
+
+* salin seluruh folder opensid ke folder packing-opensid
+* Build innosetup
+
+## Jalankan installer
+
+Sebelum dirilis, installer yang baru dibuat perlu diuji dulu.
+
+* uninstall XAMPP yang ada folder opensid (atau rename foldernya)
+* yakinkan tidak ada XAMPP yang jalan
+* jalankan installer
+* cek OpenSID jalan seperti normal
+
