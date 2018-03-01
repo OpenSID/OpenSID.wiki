@@ -27,7 +27,7 @@ Petunjuk ini menggunakan _innosetup_, perangkat installer yang open source.
 * Salin seluruh folder _opensid_ ke folder _packing-opensid_
 * Build innosetup
 
-## Jalankan installer
+### Jalankan installer
 
 Sebelum dirilis, installer yang baru dibuat perlu diuji dulu.
 
@@ -46,3 +46,15 @@ Filename: "{app}\mysql\mysql_installservice.bat"; Parameters: "install";
 Filename: "{app}\apache\apache_uninstallservice.bat"; Parameters: "install";
 Filename: "{app}\mysql\mysql_uninstallservice.bat"; Parameters: "install";
 ```
+## Cara lain pembuatan installer
+
+Bagi yang mempunyai cara lain lain membuat installer, tidak menggunakan _innosetup_, silakan. Tapi harap dibuat konsisten dengan hasil installer di atas, yaitu:
+
+* Berisi: 
+    * XAMPP
+    * script OpenSID
+    * pembuatan database untuk OpenSID
+    * pengisian contoh data awal 
+* Menginstall ke folder _opensid_.
+
+Harap juga menambahkan petunjuk pembuatannya di halaman ini (atau buatkan halaman wiki baru), supaya teman2 lain juga bisa membuatnya.
