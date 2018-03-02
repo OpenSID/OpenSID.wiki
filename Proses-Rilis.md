@@ -2,10 +2,14 @@ Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID.
 
 Rilis OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Perubahan yang telah rampung langsung dimasukkan ke branch master sebagai versi pra-rilis yang dapat diunduh kapan saja.
 
+Semua perubahan perlu dihentikan satu hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis.
+
     [Masih dalam penulisan. Silakan bantu]
 
 ## Pembuatan Installer
 
+Untuk setiap rilis versi resmi diusahakan adanya installer untuk Windows, supaya memudahkan pengguna pemula yang baru mulai menerapkan OpenSID. Tautan ke installer setiap rilis perlu ditambahkan pada catatan rilis di https://github.com/OpenSID/OpenSID/releases.
+
 Petunjuk pembuatan installer untuk Windows menggunakan innosetup ada di [[Pembuatan Installer]].
 
-Petunjuk pembuatan installer untuk Windows menggunakan NSIS (Nullsoft Scriptable Install System) ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]]
+Petunjuk pembuatan installer untuk Windows menggunakan NSIS (Nullsoft Scriptable Install System) ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]].
