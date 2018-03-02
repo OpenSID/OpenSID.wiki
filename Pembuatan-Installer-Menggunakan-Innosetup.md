@@ -1,4 +1,4 @@
-Petunjuk ini menjelaskan langkah-langkah pembuatan installer OpenSID untuk Windows. Installer ini memasang instalasi OpenSID yang siap jalan, yang sudah termasuk:
+Petunjuk ini menjelaskan langkah-langkah pembuatan installer OpenSID untuk Windows. Installer ini menghasilkan instalasi OpenSID yang siap jalan, yang sudah termasuk:
 
 * XAMPP
 * script OpenSID
