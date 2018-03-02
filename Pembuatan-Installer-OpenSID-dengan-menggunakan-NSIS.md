@@ -1,21 +1,28 @@
-Buat teman2 yang bingung gimana bikin installar OpenSID yang mudah diinstall dimana (khususnya bagi pengguna baru) mungkin ini bisa membantu meringankan beban anda. Awalnya saya bingung bagaimana membuat web installer dengan mengiclude xampp didalamnya, sehingga user yang tidak paham teknis nya dapat dengan mudah menginstall OpenSID di pc nya.
+Buat teman2 yang bingung bagaimana membuat installar OpenSID yang mudah diinstall (khususnya bagi pengguna baru) mungkin petunjuk ini bisa membantu meringankan beban anda. Awalnya saya bingung bagaimana membuat web installer dengan menginclude XAMPP di dalamnya, sehingga user yang tidak paham teknis nya dapat dengan mudah menginstall OpenSID di pc nya.
 Sebelum bertarung siapkan dulu alat tempurnya:
-1.NSIS (Nullsoft Scriptable Install System), ini program yang bertugas mambuat installer dari script yang akan kita buat.
-2.Untuk saat ini saya menggunakan XAMPP 3.2.2
-3.Ini contoh file nsi nya xampp 3.2.2
-4.Script yang mau dipackage.
+
+1. NSIS (Nullsoft Scriptable Install System), ini program yang bertugas mambuat installer dari script yang akan kita buat. Bisa diunduh dari https://sourceforge.net/projects/nsis/files/NSIS%203/
+2. Untuk saat ini saya menggunakan XAMPP 3.2.2
+3. Di bawah disain contoh file nsi untuk XAMPP 3.2.2
+4. Script yang mau dipackage.
 
 Oke Lanjut..
 
-1. Pertama Install dahulu xampp nya.
+1. Pertama Install dahulu XAMPP nya.
 2. Masukkan semua file opensid ke htdocs/opensid
 3. Import database contoh data awal dalam database opensid disini saya menggunakan nama databasenya opensid agar tidak perlu merubah file database.php.
 4. Setelah langkah 2 dan 3 dilakukan selanjutnya rename folder desa-contoh menjadi desa.
 5. Coba jalankan xampp dan akses website opensid anda, apabila berhasil berarti sampai step ini aman.
-6. Kalau semua lancar matikan service xampp anda.
+6. Kalau semua lancar matikan service XAMPP anda.
 7. Sekarang install nsis anda dan jalankan program nsis.
-8. Edit isi script xampp.nsi sesuai dengan kondisi xampp anda.
-`; Author: Kay Vogelgesang for ApacheFriends XAMPP win32
+8. Edit isi script xampp.nsi (disalin di bawah) sesuai dengan kondisi XAMPP anda.
+9. Load script xampp.nsi dengan menggunakan nsis anda (posisi xampp.nsi ada didalam folder xampp\src\xampp-nsi-installer\scripts).
+10. Compile dan tunggu sampai benar2 selesai.
+11. Test compiler dan jalankan, dan anda sudah bisa membawa aplikasi anda kedalam cd atau flashdisk untuk disebarkan
+
+### xampp.nsi
+```
+; Author: Kay Vogelgesang for ApacheFriends XAMPP win32
 
 ;---------------------
 ;Include Modern UI
@@ -607,9 +614,5 @@ yesIDIR:
 NoXaDir:
 ExitDel:
 SectionEnd
+```
 
-`
-9. Load script xampp.nsi dengan menggunakan nsis anda (posisi xampp.nsi ada didalam folder xampp\src\xampp-nsi-installer\scripts).
-
-10. Compile dan tunggu sampai benar2 selesai.
-11. Test compiler dan jalankan, dan anda sudah bisa membawa aplikasi anda kedalam cd atau flashdisk untuk disebarkan
