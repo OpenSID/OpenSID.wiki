@@ -6,4 +6,6 @@ Rilis OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaika
 
 ## Pembuatan Installer
 
-Petunjuk pembuatan installer untuk Windows ada di [[Pembuatan Installer]].
+Petunjuk pembuatan installer untuk Windows menggunakan innosetup ada di [[Pembuatan Installer]].
+
+Petunjuk pembuatan installer untuk Windows menggunakan NSIS ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]]
