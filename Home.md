@@ -23,9 +23,9 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Contoh website desa](Contoh-website-desa)
 
 ### Pengembangan Aplikasi
-* [Pengelolaan masalah dan permintaan perbaikan SID](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
-* [Panduan kustomisasi OpenSID](Panduan-Kustomisasi-OpenSID)
-* [Pengelolaan source code OpenSID **](Pengelolaan-Source-Code-OpenSID)
+* [Cara melaporkan masalah dan permintaan perbaikan](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
+* [Cara melakukan kustomisasi OpenSID](Panduan-Kustomisasi-OpenSID)
+* [Cara ikut mengembangkan OpenSID](Pengelolaan-Source-Code-OpenSID)
 * [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 * [Proses rilis](proses-rilis)
 
