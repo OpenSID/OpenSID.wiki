@@ -1,12 +1,19 @@
+## Siapa yang dapat membantu?
 
-... dalam penulisan....
+Siapa saja boleh membantu mengembangkan OpenSID.
 
-OpenSID menggunakan PHP dengan framework Codeigniter. Database Mysql.
+Pemahaman teknologi yang anda perlukan tergantung dari tugas yang akan anda kerjakan. Teknologi yang digunakan di OpenSID mencakup:
 
-## Repository Github
+* PHP menggunakan framework Codeigniter
+* HTML
+* CSS
+* Database Mysql
+* Javascript
 
-Menggunakan git.
-Repository di https://github.com/eddieridwan/OpenSID.
+Source code OpenSID dikelola di Github (https://github.com/OpenSID/OpenSID). Karena itu, untuk membuat kontribusi pada OpenSID, anda perlu juga menguasai:
+
+* git
+* Github
 
 ## Proses mengembangkan script OpenSID
 
