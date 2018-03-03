@@ -62,6 +62,16 @@ Modul administrasi OpenSID dapat diaskses pada http://sid.bangundesa.info/index.
 
 Silakan bergabung dengan [Forum Pengguna dan Pegiat OpenSID](https://www.facebook.com/groups/opensid) di Facebook. Group ini bersifat informal dan merupakan tempat berbagi informasi dan saling membantu menggunakan dan mengembangkan aplikasi OpenSID. Silakan mempergunakan forum itu untuk bertanya mengenai OpenSID dan untuk memberi usulan.
 
+### Hak Cipta, Syarat dan Ketentuan
+
+OpenSID dikelola dengan merujuk pada lisensi GNU General Public License Version 3 (http://www.gnu.org/licenses/gpl.html).
+
+OpenSID dikembangkan dari SID CRI sejak Mei 2016, dan bebas untuk dimanfaatkan dan dikembangkan oleh semua desa.
+
+SID CRI dibangun dan dikembangkan pada awalnya oleh COMBINE Resource Institution sejak tahun 2009. Pemegang hak cipta aslinya adalah Combine Resource Institution (http://lumbungkomunitas.net/).
+
+Apakah OpenSID dapat dikomersialkan? Jawabannya ada di sini: [[Bolehkan OpenSID Dikomersialkan?]]
+
 ### Grafik Penggunaan
 
 ![powered-by-opensid](http://bit.ly/2i8L9Wj)
