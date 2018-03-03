@@ -15,6 +15,23 @@ Source code OpenSID dikelola di Github (https://github.com/OpenSID/OpenSID). Kar
 * git
 * Github
 
+## Bagaimana caranya untuk ikut kontribusi?
+
+Sebelum membuat kontribusi pelajari dulu aplikasinya. Install OpenSID dan pelajari pengoperasiannya. Pelajari source codenya dan pahami garis besar arsitekturnya.
+
+Bergabung pada forum teknis OpenSID di https://opensid.slack.com. Kirimkan alamat email anda eddie.ridwan@gmail.com supaya diinvite ke forum itu. Perkenalkan diri anda di forum itu dan ceritakan kontribusi apa yang akan anda lakukan. 
+
+Siapkan tempat anda akan lakukan perubahan OpenSID:
+
+* Buat fork
+* Clone fork anda di instalasi OpenSID lokal anda
+* Siapkan editor yang akan anda gunakan untuk mengubah source code
+* Siapkan debugger untuk melacak terjadinya error
+
+## Apa yang bisa anda kerjakan?
+
+    Sedang dalam penulisan
+
 ## Proses mengembangkan script OpenSID
 
 [Panduan mengirimkan perubahan source code ke repository OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
