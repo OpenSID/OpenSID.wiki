@@ -9,7 +9,7 @@ Semua perubahan perlu dihentikan satu hari sebelum rilis, untuk memberi waktu kh
 ## Pembuatan Installer
 
 Untuk setiap rilis versi resmi diusahakan adanya installer untuk Windows, supaya memudahkan pengguna pemula yang baru mulai menerapkan OpenSID. Tautan ke installer setiap rilis perlu ditambahkan pada catatan rilis di https://github.com/OpenSID/OpenSID/releases.
-Untuk versi update (update pack) juga akan diterapkan dalam bentuk inataller yang akan memudahkan pengguna yang kurang paham dalam penanganan teknis OpenSID dalam melakukan proses update OpenSID
+Untuk versi update (update pack) juga akan diterapkan dalam bentuk installer yang akan memudahkan pengguna yang kurang paham dalam penanganan teknis OpenSID dalam melakukan proses update OpenSID
 
 Berikut ini diberikan dua cara untuk membuat installer OpenSID untuk Windows. Silakan pilih cara yang diinginkan.
 
