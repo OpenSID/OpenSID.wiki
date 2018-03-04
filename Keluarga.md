@@ -10,7 +10,7 @@ isi data warga
 ![](https://i.imgur.com/SashflR.jpg)
 sedikit penjelasan isian data warga >> simpan
 ![](https://i.imgur.com/OVML5m1.jpg)
-data penduduk berhasil dibuat
+data KK baru penduduk berhasil dibuat
 ![](https://i.imgur.com/GFwscUF.jpg)
 
 ## Tambah KK
