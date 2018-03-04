@@ -21,9 +21,21 @@ Kemudian isi data berdasarkan kolom dengan benar dan klik "simpan" seperti gamba
 ![mmm](https://cloud.githubusercontent.com/assets/20694977/17207839/ec2da0fc-54e8-11e6-9353-d9ccba83c225.png)
 
 ## Mengisi Data RW
-
-dalam penulisan ......
+untuk menambah data RW tekan rincian pada Dusun yang akan ditambahkan Data RW
+![](https://i.imgur.com/QYBHsHu.jpg)
+tekan tambah RW
+![](https://i.imgur.com/raRAtrJ.jpg)
+isi data RW >> Tekan simpan
+![](https://i.imgur.com/Hpw8V4J.jpg)
+hasil data RW yang sudah dimasukkan
+![](https://i.imgur.com/qYJjBLe.jpg)
 
 ## Mengisi Data RT
-
-dalam penulisan ....
+Tekan rincian untuk menambahkan data RT
+![](https://i.imgur.com/PIYdOHD.jpg)
+tekan tombol tambah RT
+![](https://i.imgur.com/AKw1SVt.jpg)
+isi data RT >> Simpan
+![](https://i.imgur.com/T1pixAi.jpg)
+hasil data RT yang sudah dimasukkan
+![](https://i.imgur.com/gDy7ij0.jpg)
