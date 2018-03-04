@@ -27,10 +27,12 @@ Klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 <img width="80%" alt="form-isian-pemerintah-desa" src="https://user-images.githubusercontent.com/249563/27306661-c99d793e-5589-11e7-9cc9-4e682b506d81.png">
 
 ## Mengubah Data Staf Desa
-    Apakah anda dapat membantu menulis petunjuk ini?
+Untuk mengubah data Staf desa tekan ubah
+![](https://i.imgur.com/tDXPH2x.jpg)
 
 ## Menghapus Staf Desa
-    Apakah anda dapat membantu menulis petunjuk ini?
+Untuk menghapus data staf desa tekan logo hapus
+![](https://i.imgur.com/kHZ7Htq.jpg)
 
 ## Setting Penandatangan Surat Default
 
