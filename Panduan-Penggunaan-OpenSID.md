@@ -130,7 +130,7 @@ Petunjuk pengelolaan Peta ada di [Panduan Pengelolaan Peta](Pengelolaan-Peta).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509017/6f087492-b0ca-11e6-8cdc-a886f70f2b5d.png" width="50px"> SMS
 
-Modul SMS yang ada di OpenSID belum sama sekali tidak diubah sejak diserap dari versi SID CRI 3.04 yg diperoleh bulan Mei 2016. Sejauh ini belum ada pegiat yang bersedia untuk melengkapi panduan penggunaan modul ini.
+Modul SMS yang ada di OpenSID sama sekali belum diubah sejak diserap dari versi SID CRI 3.04 yg diperoleh bulan Mei 2016. Sejauh ini belum ada pegiat yang bersedia untuk melengkapi panduan penggunaan modul ini.
 
 Catatan dari Isnu Suntoro (dulu anggota tim pengembang SID CRI): fitur SMS yg di SID menggunakan gammu/wammu (https://wammu.eu/smsd/), sehingga tinggal mengatur settingan database di gammu menggunakan database yg sama dgn SID.
 
