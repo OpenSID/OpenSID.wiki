@@ -44,7 +44,7 @@ Salah satu fungsi utama SID adalah untuk mengelola data penduduk desa. Petugas S
 
 Panduan untuk sub-menu Penduduk:
 * [Wilayah Administrasi](Wilayah-Administrasi)
-* [keluarga]Keluarga
+* [Keluarga]Keluarga
 * Penduduk
 * [Rumah Tangga](Rumah-Tangga)
 * [Kelompok](Kelompok)
