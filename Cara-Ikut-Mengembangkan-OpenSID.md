@@ -38,12 +38,16 @@ Programmer yang akan kontribusi dihimbau untuk mengerjakan dulu issue yang dipri
 
 Kalau programmer mempunyai usul perbaikan yang ingin mereka kerjakan, dan belum ada di daftar issue, silakan buat issuenya dulu.
 
-Kalau anda belum berstatus _collaborator_ atau _anggota team OpenSID di Github_, beritahu bahwa anda akan mengerjakan suatu issue dengan _meng-assign diri anda sendiri_ (Assignees -- assign yourself) ke issue tersebut.
+Kalau anda berstatus _collaborator_ atau _anggota team OpenSID_ di Github, beritahu bahwa anda akan mengerjakan suatu issue dengan _meng-assign diri anda sendiri_ (Assignees -- assign yourself) ke issue tersebut.
 
-Kalau anda belum berstatus _collaborator_ atau _anggota team OpenSID di Github_, beritahu bahwa anda akan mengerjakan suatu issue dengan cara berikut:
+Kalau anda belum berstatus _collaborator_ atau _anggota team OpenSID_ di Github, beritahu bahwa anda akan mengerjakan suatu issue dengan cara berikut:
 
 * tambahkan comment di issue yang bersangkutan
 * beritahu forum teknis https://opensid.slack.com, di channel #general.  
+
+## Bagaimana mengerjakan suatu issue?
+
+   Dalam penulisan
 
 ## Proses mengembangkan script OpenSID
 
