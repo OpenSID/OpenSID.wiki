@@ -30,7 +30,20 @@ Siapkan tempat anda akan lakukan perubahan OpenSID:
 
 ## Apa yang bisa anda kerjakan?
 
-    Sedang dalam penulisan
+Daftar kutu/bugs dan usulan perbaikan OpenSID ada di https://github.com/OpenSID/OpenSID/issues. Daftar ini mencakup bukan hanya tugas-tugas fungsional yang berasal dari pengguna (seperti penambahan fitur baru), tetapi juga tugas-tugas teknis (seperti upgrade ke Codeigniter v3).
+
+Issue fungsional diprioritaskan oleh POKJA Analisis Kebutuhan (lihat [[Prioritas-Pengembangan]]). Issue yang diprioritaskan terdaftar di https://github.com/OpenSID/OpenSID/projects/1.
+
+Programmer yang akan kontribusi dihimbau untuk mengerjakan dulu issue yang diprioritaskan. Tetapi tidak harus selalu begitu. Programmer boleh saja mengambil issue lain sesuai minat dan kemampuannya, untuk dikerjakan. 
+
+Kalau programmer mempunyai usul perbaikan yang ingin mereka kerjakan, dan belum ada di daftar issue, silakan buat issuenya dulu.
+
+Kalau anda belum berstatus _collaborator_ atau _anggota team OpenSID di Github_, beritahu bahwa anda akan mengerjakan suatu issue dengan _meng-assign diri anda sendiri_ (Assignees -- assign yourself) ke issue tersebut.
+
+Kalau anda belum berstatus _collaborator_ atau _anggota team OpenSID di Github_, beritahu bahwa anda akan mengerjakan suatu issue dengan cara berikut:
+
+* tambahkan comment di issue yang bersangkutan
+* beritahu forum teknis https://opensid.slack.com, di channel #general.  
 
 ## Proses mengembangkan script OpenSID
 
