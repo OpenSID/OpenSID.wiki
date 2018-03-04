@@ -47,7 +47,7 @@ Kalau anda belum berstatus _collaborator_ atau _anggota team OpenSID_ di Github,
 
 ## Bagaimana mengerjakan suatu issue?
 
-   Dalam penulisan
+    Dalam penulisan
 
 ## Proses mengembangkan script OpenSID
 
