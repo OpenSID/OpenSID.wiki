@@ -1,4 +1,4 @@
-Modul SMS memungkinkan desa mengirim SMS secara massal kepada banyak penerima atau kepada perorangan. SMS dikirim menggunakan library/layanan eksternal yang perlu diintegrasikan dulu dengan modul SMS. 
+Modul SMS memungkinkan desa mengirim SMS secara massal kepada banyak penerima atau kepada perorangan. SMS dikirim/diterima menggunakan library/layanan eksternal yang perlu diintegrasikan dulu dengan modul SMS. 
 
 Modul SMS menyediakan fasilitas untuk mengelola daftar kontak dan juga mengelola pesan yang dikirim maupun yang diterima.
 
