@@ -151,13 +151,6 @@ Di form yang tampil, isi nama domain dan klik _Add Domain_. Nama domain yang kit
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18671679/8befe736-7f77-11e6-8976-716e4b072f1d.jpg" width="80%">
 
-## Setting CPanel Lainnya
-
-    Masih perlu dilengkapi.
-
-* Pilih versi PHP. Amannya pilih versi 5.6. PHP v7 masih belum disupport penuh.
-* Yakinkan extension PHP _fileinfo_ telah di-enable.
-
 ## Onlinekan SID
 
 Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlinekan mengikuti langkah-langkah sebagai berikut:
@@ -246,6 +239,23 @@ Ganti setting akses database (nama database, _user_ database, password) sesuai d
 Dengan meng-onlinekan SID, anda meletakkan data penduduk desa pada media yang bisa diakses oleh siapa saja yang memakai internet. Anda, sebagai penjaga keamanan data warga desa, perlu menjaga agar data penduduk hanya bisa diakses oleh pengguna yang berhak.
 
 Dalam hal ini, pengguna yang bisa mengakses modul Administrasi perlu ditinjau ulang. Pengguna yang tidak perlu mengakses SID online sebaiknya dihapus saja. Untuk pengguna lainnya, yang dianggap perlu mengakses modul Administrasi SID online, ubah kode sandi mereka supaya mempergunakan pola yang lebih ketat, yang lebih sulit ditebak secara manual ataupun secara otomatis.
+
+## Periksa Setting PHP
+
+Informasi PHP yang aktif di hosting anda dapat dilihat menggunakan menu _Pengaturan > Info Sistem_. Di halaman yang tampil, periksa informasi PHP. Terutama:
+
+* yakinkan versi PHP yang digunakan adalah yang disupport OpenSID. PHP v7 belum disupport penuh.
+* yakinkan extension _fileinfo_ di-enable. _fileinfo_ diperlukan untuk memeriksa jenis file yang diunggah agar menjaga keamanan situs.
+
+<img width="80%" alt="enable-fileinfo" src="https://user-images.githubusercontent.com/249563/37030819-6db3f6e2-2190-11e8-9aef-37746b323469.png">
+
+Kalau versi PHP bukan yang disupport, ubah menggunakan CPanel yang biasanya menyediakan fasilitas untuk memilih versi PHP yang diinginkan. Gambar berikut menunjukkan contoh menu untuk memilih versi PHP.
+
+<img width="80%" alt="cpanel-pilih-php" src="https://user-images.githubusercontent.com/249563/37030817-6d7b513e-2190-11e8-9b3f-22eeafc01713.png">
+
+Kalau _fileinfo_ tidak di-enable, gunakan CPanel untuk memilih extension PHP untuk di-enable. Gambar berikut menunjukkan contoh fitur di CPanel untuk memilih extension untuk di-enable. Sekiranya hosting anda tidak menyediakan fitur setting seperti ini, hubungi admin hosting supaya _fileinfo_ di-enable.
+
+<img width="80%" alt="cpanel-php-extension" src="https://user-images.githubusercontent.com/249563/37030815-6d443460-2190-11e8-881e-b029398ae9a3.png">
 
 ### Aktifkan SSL/HTTPS
 
