@@ -130,23 +130,11 @@ Petunjuk pengelolaan Peta ada di [Panduan Pengelolaan Peta](Pengelolaan-Peta).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509017/6f087492-b0ca-11e6-8cdc-a886f70f2b5d.png" width="50px"> SMS
 
-Modul SMS yang ada di OpenSID sama sekali belum diubah sejak diserap dari versi SID CRI 3.04 yg diperoleh bulan Mei 2016. Sejauh ini belum ada pegiat yang bersedia untuk melengkapi panduan penggunaan modul ini.
+Modul SMS memungkinkan desa mengirim SMS secara massal kepada banyak penerima atau kepada perorangan. SMS dikirim/diterima menggunakan library/layanan eksternal yang perlu diintegrasikan dulu dengan modul SMS.
 
-Catatan dari Isnu Suntoro (dulu anggota tim pengembang SID CRI): fitur SMS yg di SID menggunakan gammu/wammu (https://wammu.eu/smsd/), sehingga tinggal mengatur settingan database di gammu menggunakan database yg sama dgn SID.
+Modul SMS menyediakan fasilitas untuk mengelola daftar kontak dan juga mengelola pesan yang dikirim maupun yang diterima.
 
-Kita semua masih menunggu pegiat yang bersedia menjelaskan cara mengintegrasikan layanan SMS seperti _gammu/wammu_ dengan OpenSID.
-
-## SMS
-
-Submenu ini mengelola pesan yang dikirim maupun diterima melalui SMS. Petunjuk pengunaan submenu ini ada di [[Pengelolaan Pesan SMS]].
-
-## Pengaturan SMS
-
-Petunjuk pengaturan SMS ada di [[Pengaturan SMS]].
-
-## Kontak
-
-Petunjuk mengelola daftar kontak yang akan dihubungi melalui SMS ada di [[Kontak SMS]].
+Panduan modul SMS ada di [[SMS]].
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20509021/7bd8113c-b0ca-11e6-962f-92c079df42a9.png" width="50px"> Pengguna
 
