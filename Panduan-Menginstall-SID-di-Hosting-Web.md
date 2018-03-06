@@ -151,6 +151,13 @@ Di form yang tampil, isi nama domain dan klik _Add Domain_. Nama domain yang kit
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18671679/8befe736-7f77-11e6-8976-716e4b072f1d.jpg" width="80%">
 
+## Setting CPanel Lainnya
+
+    Masih perlu dilengkapi.
+
+* Pilih versi PHP. Amannya pilih versi 5.6. PHP v7 masih belum disupport penuh.
+* Yakinkan extension PHP _fileinfo_ telah di-enable.
+
 ## Onlinekan SID
 
 Setelah mendapatkan nama domain dan layanan hosting web, SID anda dapat di-onlinekan mengikuti langkah-langkah sebagai berikut:
