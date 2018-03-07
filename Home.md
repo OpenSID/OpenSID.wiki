@@ -25,8 +25,8 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 ### Pengembangan Aplikasi
 * [Cara melaporkan masalah dan permintaan perbaikan](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
 * [Cara melakukan kustomisasi OpenSID](Panduan-Kustomisasi-OpenSID)
-* [Cara ikut mengembangkan OpenSID](Pengelolaan-Source-Code-OpenSID)
-* [Berbagi hasil oprekan anda dengan OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
+* [Cara ikut mengembangkan OpenSID](Cara-Ikut-Mengembangkan-OpenSID)
+* [Cara mengirimkan hasil koding anda ke OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 * [Proses rilis](proses-rilis)
 
 ### Pindah SID CRI ke/dari OpenSID
