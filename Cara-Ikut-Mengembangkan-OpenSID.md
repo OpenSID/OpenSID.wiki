@@ -23,10 +23,10 @@ Bergabung pada forum teknis OpenSID di https://opensid.slack.com. Kirimkan alama
 
 Siapkan tempat anda akan lakukan perubahan OpenSID:
 
-* Buat fork dari repo https://github.com/OpenSID/OpenSID
-* Clone fork anda di instalasi OpenSID lokal anda
+* Buat _fork_ dari repo https://github.com/OpenSID/OpenSID
+* _Clone fork_ anda di instalasi OpenSID lokal anda
 * Siapkan editor yang akan anda gunakan untuk mengubah source code
-* Siapkan debugger untuk melacak terjadinya error
+* Siapkan _debugger_ untuk melacak terjadinya error
 
 ## Apa yang bisa anda kerjakan?
 
@@ -50,7 +50,7 @@ Periksa issue yang akan dikerjakan. Yakinkan informasi yang dibutuhkan sudah len
 * Muat pertanyaan anda di comment di issue yang bersangkutan, dengan menambahkan mention pada pembuat issue dan anggota POKJA. 
 * Juga buat posting di https://www.facebook.com/groups/OpenSID/, meminta semua pengguna yang berkepentingan dengan issue itu untuk menjawab pertanyaan di issue.
 
-Yakinkan git anda sudah mengambil dari branch _master_ yang terkini. Buat git branch baru sebelum mengerjakan issuenya.
+Yakinkan git anda sudah mengambil dari _branch_ _master_ yang terkini. Buat git _branch_ baru sebelum mengerjakan issuenya.
 
 Ikuti praktik terbaik dalam koding anda. 
 
@@ -58,17 +58,19 @@ Lakukan testing secara saksama sebelum koding anda bisa dianggap selesai.
 
 ## Bagaimana mengirimkan script ke OpenSID?
 
-Setelah pengerjaan issue sudah rampung, branch anda bisa dikirimkan ke repository OpensID di github sebagai _pull request_.
+Setelah pengerjaan issue sudah rampung, _branch_ anda bisa dikirimkan ke repository OpensID di github sebagai _pull request_.
 
-Cara membuat pull request dijelaskan di [[Panduan-mengirimkan-perubahan-repo-OpenSID]].
+Cara membuat _pull request_ dijelaskan di [[Panduan-mengirimkan-perubahan-repo-OpenSID]].
 
 ## Bagaimana kalau anda pemula?
 
 Jika anda pemula, dianjurkan mencoba dulu membuat kustomisasi. Lihat panduan https://github.com/eddieridwan/OpenSID/wiki/Panduan-Kustomisasi-OpenSID. Di situ juga dijelaskan kemampuan apa saja yang diperlukan.
 
-Supaya upaya anda terarah, sebaiknya mencoba dengan melakukan tugas spesifik. Di daftar issue di https://github.com/eddieridwan/OpenSID/issues, cari issue yang mempunyai label 'bug' atau 'bagus sbg issue pemula'. Bisa juga mencoba issue yang berkaitan dengan perbaikan atau pembuatan widget atau surat.
-
 Dengan melakukan tugas kustomisasi seperti itu anda dapat menjajaki ilmu apa saja yang perlu anda kuasai, sekaligus mulai mempelajari arsitektur OpenSID dan source codenya.
+
+Supaya upaya anda terarah, sebaiknya mencoba dengan melakukan tugas spesifik. Di daftar issue di https://github.com/eddieridwan/OpenSID/issues, cari issue yang bersifat 'kustomisasi', yaitu issue yang berkaitan dengan perbaikan atau pembuatan widget atau surat.
+
+Selain itu, sebagai pemula, anda dapat juga memilih issue yang mempunyai label 'bug' atau 'bagus sbg issue pemula' -- karena biasanya issue tersebut lebih mudah.
 
 ### Daftar Bacaan
 
