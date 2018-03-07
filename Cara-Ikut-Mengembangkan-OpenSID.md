@@ -45,17 +45,28 @@ Kalau anda tidak mempunyai hak akses untuk meng-assign diri anda sendiri, berita
 
 ## Bagaimana mengerjakan suatu issue?
 
-    Dalam penulisan
+Periksa issue yang akan dikerjakan. Yakinkan informasi yang dibutuhkan sudah lengkap. Kalau diperlukan informasi tambahan, anda perlu membuka dialog dengan pembuat issue dan juga dengan anggota POKJA Analisis Kebutuhan:
+ 
+* Muat pertanyaan anda di comment di issue yang bersangkutan, dengan menambahkan mention pada pembuat issue dan anggota POKJA. 
+* Juga buat posting di https://www.facebook.com/groups/OpenSID/, meminta semua pengguna yang berkepentingan dengan issue itu untuk menjawab pertanyaan di issue.
 
-## Proses mengembangkan script OpenSID
+Yakinkan git anda sudah mengambil dari branch _master_ yang terkini. Buat git branch baru sebelum mengerjakan issuenya.
 
-[Panduan mengirimkan perubahan source code ke repository OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
+Ikuti praktik terbaik dalam koding anda. 
 
-## Memulai ikut mengembangkan OpenSID
+Lakukan testing secara saksama sebelum koding anda bisa dianggap selesai.
+
+## Bagaimana mengirimkan script ke OpenSID?
+
+Setelah pengerjaan issue sudah rampung, branch anda bisa dikirimkan ke repository OpensID di github sebagai _pull request_.
+
+Cara membuat pull request dijelaskan di [[Panduan-mengirimkan-perubahan-repo-OpenSID]].
+
+## Bagaimana kalau anda pemula?
 
 Jika anda pemula, dianjurkan mencoba dulu membuat kustomisasi. Lihat panduan https://github.com/eddieridwan/OpenSID/wiki/Panduan-Kustomisasi-OpenSID. Di situ juga dijelaskan kemampuan apa saja yang diperlukan.
 
-Supaya upaya anda terarah, sebaiknya mencoba dengan melakukan tugas spesifik. Di daftar issue di https://github.com/eddieridwan/OpenSID/issues, cari issue yang berkaitan dengan perbaikan atau pembuatan widget atau surat.
+Supaya upaya anda terarah, sebaiknya mencoba dengan melakukan tugas spesifik. Di daftar issue di https://github.com/eddieridwan/OpenSID/issues, cari issue yang mempunyai label 'bug' atau 'bagus sbg issue pemula'. Bisa juga mencoba issue yang berkaitan dengan perbaikan atau pembuatan widget atau surat.
 
 Dengan melakukan tugas kustomisasi seperti itu anda dapat menjajaki ilmu apa saja yang perlu anda kuasai, sekaligus mulai mempelajari arsitektur OpenSID dan source codenya.
 
