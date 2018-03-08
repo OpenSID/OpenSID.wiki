@@ -47,6 +47,17 @@ Gambar 4
 
 <img src="https://cloud.githubusercontent.com/assets/19701605/23367606/65619fb2-fd3d-11e6-9548-ee016c3ed77b.png" width="80%">
 
+## Mengubah Data Surat
+
+Untuk mengubah data surat (kode surat, judul surat), klik tombol seperti terlihat di gambar berikut. Setelah data diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
+
+[tampilan layar tombol ubah surat]
+ 
+## Menghapus Surat
+
+Surat bawaan sistem tidak bisa dihapus. Tapi surat yang ditambahkan desa dapat dihapus. Untuk menghapus surat, klik tombol seperti terlihat di gambar berikut. Setelah dikonfirmasi, surat tersebut akan terhapus.
+
+[tampilan layar tombol hapus surat]
 
 ## Menambah Surat Baru
 
@@ -75,14 +86,9 @@ Setelah disimpan, surat baru itu akan tampil di laman _Cetak Surat_, siap untuk 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18462936/fb333964-79b8-11e6-86b1-cdd0375918b0.jpg" width="80%">
 
-Penambahan surat baru juga menghasilkan unsur-unsur surat lainnya, yang semuanya disimpan bersama-sama di folder khusus untuk surat itu, di folder _desa_, yang namanya adalah _url_surat_ yang dijelaskan di atas. Unsur untuk surat dengan _url_ <em>surat_baru</em> mencakup:
+Penambahan surat baru akan menghasilkan unsur-unsur surat yang diperlukan, yang semuanya disimpan bersama-sama di folder khusus untuk surat itu, di folder _desa/surat_. Nama subfolder itu sama dengan _url_surat_ yang dijelaskan di atas. Unsur untuk suatu surat dijelaskan di [[Berbagi Surat]].
 
-1. Form isian untuk surat baru itu, misalnya <em>desa/surat/surat_baru/surat_baru.php</em>
-1. Template _Cetak_ untuk surat baru itu, misalnya <em>desa/surat/surat_baru/print_surat_baru.php</em> Jika surat _cetak langsung_ tidak diperlukan, hapus file ini. Setelah dihapus, tombol _Cetak_ tidak akan tampil di form isian untuk surat yang bersangkutan.
-1. Template _Export Doc_ untuk surat baru itu, misalnya <em>desa/surat/surat_baru/surat_baru.rtf</em>
-1. Contoh script untuk menyediakan data <em>drop-down</em> (seperti pilihan _pekerjaan_) bagi surat untuk pemohon non_warga, misalnya <em>desa/surat/surat_baru/data_form_surat_baru.php</em>
-
-Setiap unsur surat tersebut di atas berisi contoh saja, dan perlu disesuaikan dengan isi dan penampilan yang diinginkan.
+Setiap unsur surat tersebut berisi contoh saja, dan perlu disesuaikan dengan isi dan penampilan yang diinginkan.
 
 Untuk menyesuaikan template _Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak). Template yang diubah ada di folder _desa/surat/[url_surat]_ dengan nama file <em>print_[url_surat].php</em>. Untuk melakukan perubahan ini, dibutuhkan pengetahuan PHP, HTML dan CSS.
 
@@ -90,6 +96,3 @@ Untuk menyesuaikan template _Export Doc_, ikuti [Panduan Mengubah Template Surat
 
 Untuk menyesuaikan form isian surat, ubah file form isian yang ada di folder <em>desa/surat/[url_surat]</em> dengan nama file <em>[url_surat].php</em>. Untuk melakukan perubahan ini, dibutuhkan pengetahuan PHP, HTML dan CSS.
 
-## Menghapus Surat
-
-    Siapa yang dapat membantu?: Menulis petunjuk cara menghapus surat.
