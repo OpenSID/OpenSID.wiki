@@ -10,13 +10,15 @@ Cetak surat menggunakan submenu ini. Panduan mencetak surat dapat dilihat di [[P
 
 ## Tab: Arsip Layanan
 
-Setiap kali mencetak surat _Export Doc_, berkas surat yang dihasilkan akan direkam dalam _Arsip Layanan_. Untuk surat _Cetak_ langsung, log di _Arsip Layanan_ tidak merekam berkas surat yang dihasilkan.
+Setiap kali mencetak surat _Export Doc_, berkas surat yang dihasilkan akan direkam dan ditampilkan dalam _Arsip Layanan_. Untuk surat _Cetak_ langsung, log di _Arsip Layanan_ tidak merekam berkas surat yang dihasilkan. Berkas surat di _Arsip Layanan_ dapat di unduh untuk dilihat atau cetak ulang.
 
 Petunjuk pengelolaan _Arsip Layanan_ ada di [[Arsip Layanan]].
 
 ## Tab: Master Surat
 
-Gunakan submenu ini untuk mengelola jenis surat yang tersedia. 
+Gunakan submenu ini untuk mengelola jenis surat yang tersedia. Surat dapat diaktif/non-aktifkan, dibuat menjadi favorit, dll. Jenis surat yang dikelola di submenu ini mencakup jenis surat bawaan sistem, ataupun surat yang ditambah sendiri oleh desa.
+
+Petunjuk pengelolaan _Master Surat_ ada di [[Master Surat]].
 
 ## Tab: Panduan
 
