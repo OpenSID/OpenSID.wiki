@@ -16,7 +16,7 @@ Petunjuk pengelolaan _Arsip Layanan_ ada di [[Arsip Layanan]].
 
 ## Tab: Master Surat
 
-Gunakan submenu ini untuk mengelola jenis surat yang tersedia. Surat dapat diaktif/non-aktifkan, dibuat menjadi favorit, dll. Jenis surat yang dikelola di submenu ini mencakup jenis surat bawaan sistem, ataupun surat yang ditambah sendiri oleh desa.
+Gunakan submenu ini untuk mengelola jenis surat yang tersedia. Surat dapat diaktif/non-aktifkan, dibuat menjadi favorit, dll. Jenis surat yang dikelola di submenu ini mencakup jenis surat bawaan sistem, ataupun surat yang ditambah sendiri oleh desa. Pembuatan surat baru juga dapat dilakukan di submenu ini.
 
 Petunjuk pengelolaan _Master Surat_ ada di [[Master Surat]].
 
@@ -30,6 +30,10 @@ Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebut
 
 * Untuk mengubah surat dengan format _Surat Cetak_, diperlukan penguasaan programming. Ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
 * Surat dengan format _Surat Export Doc_ dapat diubah menggunakan MS Word. Ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export)
+
+## Berbagi Surat dan Menggabungkan Surat dari Desa Lain
+
+Setiap desa bisa saja membuat surat sendiri atau menyesuaikan surat bawaan sistem. Surat tambahan atau ubahan tersebut bisa dibagi dengan mudah untuk dimanfaatkan oleh desa lain. Petunjuk membagi surat dan menggabungkan surat yang dibagi ada di [[Berbagi Surat]].
 
 ## Tanya Jawab
 
