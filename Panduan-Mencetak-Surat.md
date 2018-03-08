@@ -1,9 +1,8 @@
 ## Modul Cetak Surat
 
-Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. di versi v1.11 ini ada penambahan menu pencarian cepat dan Daftar Surat Favorit
+Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. Surat yang ditandai sebagai favorit di [[Master Surat]] tampil di bagian atas, supaya lebih mudah ditemukan. 
 
 <img src="https://cloud.githubusercontent.com/assets/19701605/23361604/0a094232-fd24-11e6-8ab3-510a6377d877.png" width="80%">
-
 
 ## Pencarian Surat
 
@@ -95,13 +94,3 @@ Untuk mengaktifkan fitur cetak PDF ini, ikuti langkah berikut:
     * Copy font yang telah diunduh ke /usr/share/fonts or a subfolder
     * Di terminal jalankan
       `$ sudo fc-cache -fv`
-
-## Tanya Jawab Cetak Surat
-
-Untuk mengubah isi dan penampilan _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak).
-
-Untuk mengubah isi dan penampilan _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export Doc](Mengubah-Template-Surat-Export).
-
-Apabila desa anda memerlukan jenis surat yang belum disediakan SID, anda dapat menambah jenis surat baru dengan mengikuti [Panduan Mengelola Master Surat](Mengelola-Master-Surat).
-
-Tanya jawab cetak surat lainnya ada di laman [Tanya Jawab Cetak Surat](Tanya-Jawab-Cetak-Surat).
