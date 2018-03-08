@@ -33,9 +33,9 @@ OpenSID menganjurkan desa untuk menggunakan surat _Export Doc_, karena formatnya
 
 Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh SID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
 
-> **Perhatian**: Surat yang dihasilkan oleh _Cetak_ TIDAK akan direkam dalam arsip surat SID dan TIDAK dapat dilihat di laman [Surat Keluar](Surat-Keluar).
+> **Perhatian**: Surat yang dihasilkan oleh _Cetak_ TIDAK akan direkam dalam arsip surat SID dan TIDAK dapat dilihat di laman [[Arsip Layanan]].
 
-> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Export Doc_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak disimpan di arsip _Surat Keluar_.
+> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Export Doc_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak disimpan di [[Arsip Layanan]].
 
 ### Tombol: Export Doc
 
@@ -43,7 +43,7 @@ Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disedia
 
 Suratnya diunduh dalam format RTF, atau dalam format PDF apabila fitur _Cetak ke PDF_ diaktifkan sebagai dijelaskan berikut.
 
-Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang dapat dilihat di laman [Surat Keluar](Surat-Keluar).
+Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang dapat dilihat di laman [[Arsip Layanan]].
 
 ## Lampiran PDF
 
