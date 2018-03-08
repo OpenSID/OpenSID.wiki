@@ -23,7 +23,7 @@ Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 
 Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Export Doc_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
 
-OpenSID menganjurkan desa untuk menggunakan surat _Export Doc_, karena formatnya lebih mudah disesuaikan oleh pengguna dan salinan suratnya disimpan di arsip [Surat Keluar](Surat-Keluar). Bagi surat _Export Doc_ yang memiliki lampiran (seperti _F-2.01_), lampiran yang dihasilkan dapat diunduh dari arsip [Surat Keluar](Surat-Keluar).
+OpenSID menganjurkan desa untuk menggunakan surat _Export Doc_, karena formatnya lebih mudah disesuaikan oleh pengguna dan salinan suratnya disimpan di [[Arsip Layanan]]. Bagi surat _Export Doc_ yang memiliki lampiran (seperti _F-2.01_), lampiran yang dihasilkan dapat diunduh dari [[Arsip Layanan]].
 
 ### Manajemen Dokumen Kelengkapan Penduduk
 
