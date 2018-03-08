@@ -29,7 +29,14 @@ OpenSID menganjurkan desa untuk menggunakan surat _Export Doc_, karena formatnya
 
 ### Manajemen Dokumen Kelengkapan Penduduk
 
-    Siapa yang bisa membantu menulis panduan ini?
+Setelah penduduk pemohon surat telah dipilih di form surat, keterangan singkat penduduk tersebut ditampilkan, seperti terlihat di gambar di bawah. Di tampilan itu terlihat ada tombol untuk:
+
+* _Daftar Dokumen_, untuk menampilkan daftar dokumen kependudukan (seperti hasil scan Kartu Keluarga, Akta Kelahiran, dsbnya) untuk warga yang bersangkutan
+* _Manajemen Dokumen_, untuk navigasi ke halaman pengelolaan dokumen kependudukan untuk warga yang bersangkutan ([[Pengelolaan-Dokumen]])
+
+Gunakan fitur ini kalau ada informasi kependudukan warga yang perlu diperiksa dulu sebelum membuat surat yang dimohon.
+
+[tampilan layar tombol dokumen kependudukan]
 
 ### Tombol: Cetak
 
