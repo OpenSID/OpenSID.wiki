@@ -28,6 +28,12 @@ Untuk berbagi suatu surat, mudah saja. Lakukan:
 
 ## Menggabungkan Surat yang Dibagi
 
+Untuk menggabungkan surat yang dibagi, lakukan:
+
+1. _Extract_ berkas _.zip_, misalnya <em>surat_ket_baru.zip</em>, ke dalam subfolder di _desa/surat_.
+2. Kalau surat itu menggantikan surat sama yang sudah ada, tidak perlu lakukan apa-apa lagi.
+3. Kalau surat itu baru, lakukan <em>Database > Migrasi DB</em> supaya data surat baru itu dimasukkan ke database.
+4. Di halaman [[Master Surat]], ubah data (misalnya Kode Surat) untuk surat baru itu sesuai kebutuhan.
 
 
 
