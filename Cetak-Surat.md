@@ -22,7 +22,7 @@ Petunjuk pengelolaan _Master Surat_ ada di [[Master Surat]].
 
 ## Tab: Panduan
 
-Submenu ini berisi panduan pelayanan surat administrasi kependudukan termasuk langkah-langkah untuk mencetak surat.
+Submenu ini berisi panduan pelayanan surat administrasi kependudukan termasuk langkah-langkah untuk mencetak surat yang diminta oleh warga.
 
 ## Mengubah Surat
 
