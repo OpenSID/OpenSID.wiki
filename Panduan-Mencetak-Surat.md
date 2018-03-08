@@ -6,15 +6,17 @@ Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, kli
 
 ## Pencarian Surat
 
-    Siapa yang dapat membantu?: Menulis petunjuk cara mencari surat untuk dicetak?
+Untuk mencari surat, ketikkan judul surat di kotak pencarian seperti terlihat di gambar berikut. Dari daftar surat yang ditampilkan, klik surat yang diinginkan.
+
+[tampilan layar pencarian surat]
 
 ## Mencetak Surat
 
-Klik surat yang akan dicetak, misalnya _Surat Keterangan Pengantar_. Setelah diklik, akan ditampilkan form input untuk _Surat Keterangan Pengantar_, seperti gambar berikut.
+Klik surat yang akan dicetak, misalnya _Surat Keterangan Pengantar_. Setelah diklik, akan ditampilkan form isian untuk _Surat Keterangan Pengantar_, seperti gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg" width="80%">
 
-Isi semua isian di form input itu. Setelah selesai diisi, suratnya dapat dicetak.
+Isi semua kotak isian di form isian itu. Setelah selesai diisi, suratnya dapat dicetak.
 
 Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 
