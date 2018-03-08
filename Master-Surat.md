@@ -51,13 +51,13 @@ Gambar 4
 
 Untuk mengubah data surat (kode surat, judul surat), klik tombol seperti terlihat di gambar berikut. Setelah data diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-[tampilan layar tombol ubah surat]
+<img width="80%" alt="tombol-ubah-surat" src="https://user-images.githubusercontent.com/249563/37148828-eb2cfb7e-231f-11e8-99f4-81c212a23f7b.png">
  
 ## Menghapus Surat
 
 Surat bawaan sistem tidak bisa dihapus. Tapi surat yang ditambahkan desa dapat dihapus. Untuk menghapus surat, klik tombol seperti terlihat di gambar berikut. Setelah dikonfirmasi, surat tersebut akan terhapus.
 
-[tampilan layar tombol hapus surat]
+<img width="80%" alt="tombol-hapus-surat" src="https://user-images.githubusercontent.com/249563/37148827-eaef46e4-231f-11e8-9ec8-b22d24fda983.png">
 
 ## Menambah Surat Baru
 
