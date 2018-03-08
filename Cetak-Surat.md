@@ -5,17 +5,26 @@ Modul _Cetak Surat_ menyediakan fitur untuk mencetak surat, untuk mengelola arsi
 Setiap tab/sub-menu Cetak Surat dijelaskan berikut ini.
 
 ## Tab: Cetak Surat
-Panduan mencetak surat dapat dilihat di Panduan Mencetak Surat.
+
+Cetak surat menggunakan submenu ini. Panduan mencetak surat dapat dilihat di [[Panduan Mencetak Surat]].
 
 ## Tab: Arsip Layanan
 
+Setiap kali mencetak surat _Export Doc_, berkas surat yang dihasilkan akan direkam dalam _Arsip Layanan_. Untuk surat _Cetak_ langsung, log di _Arsip Layanan_ tidak merekam berkas surat yang dihasilkan.
+
+Petunjuk pengelolaan _Arsip Layanan_ ada di [[Arsip Layanan]].
+
 ## Tab: Master Surat
+
+Gunakan submenu ini untuk mengelola jenis surat yang tersedia. 
 
 ## Tab: Panduan
 
 ## Mengubah Surat
 
-Template/format surat _Export Doc_ dapat disesuaikan 
+Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebutuhan desa. Format surat yang disediakan OpenSID dapat diubah. Ikuti panduan berikut untuk mengubah format surat:
+* Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
+* Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export)
 
 ## Tanya Jawab
 
