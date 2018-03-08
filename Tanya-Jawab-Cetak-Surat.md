@@ -31,3 +31,11 @@ Untuk membuat ukuran Folio itu sebagai default, pada Windows 10 lakukan di Contr
 **J:** Ini terjadi saat mencetak memakai fitur Cetak Surat. Tulisan di footer dan header itu adalah setting default pada print dialog untuk sistem operasi (Windows, Linux, dsbnya) dan printer yang anda pakai untuk mencetak halaman web. Untuk menghilangkan tulisan di footer dan header itu, di print dialog di bagian _Options_, pilihan _Headers and footers_ jangan dicentang. 
 
 [screen shot Windows 10 print dialog]
+
+## T: Di [[Master Surat]], ada surat yang tidak menampilkan tombol _Unduh_ 
+
+**J:** Pada daftar surat di laman _Master Surat_, surat yang tidak menampilkan tombol _Unduh_ menandakan bahwa surat tersebut belum ada template untuk _Export Doc_. Template Export Doc untuk surat tersebut dapat dibuat dengan mengikuti langkah-langkah berikut:
+
+1. Unduh contoh template _Export Doc_ (mana saja), mengikuti langkah yang dijelaskan di [[Master Surat]].
+1. Ubah template yang sudah diunduh itu sesuai dengan kebutuhan surat baru yang belum memiliki template itu. Panduan menyunting template surat export bisa dilihat di atas.
+1. Unggah template baru itu dengan menekan tombol _Unggah_ pada surat yang belum memiliki template itu. Setelah diunggah, pencetakan selanjutnya untuk surat itu akan mempergunakan template baru itu. Tombol _Unduh_ akan tampil sekarang untuk surat itu, dan dapat dipakai untuk mengunduh template itu lagi, apabila diperlukan.
