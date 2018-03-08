@@ -33,11 +33,3 @@ Daftar kode isian yang dapat dipergunakan di template surat manapun ada di [[Kod
 Di surat desa biasanya kita mencantumkan juga logo desa. Di template surat yang sudah biasanya sudah ada gambar rumah dan untuk mengganti gambar tersebut dengan logo desa masing-masing kita tinggal klik kanan di gambar > _Change Picture_ > Pilih Logo desa > _Insert_.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/21547540/b4f141e0-ce21-11e6-8117-7eeb73f57ceb.jpg" width="80%">
-
-## Membuat Template Baru
-
-Pada daftar surat di laman _Master Surat_, surat yang tidak menampilkan tombol _Download_ menandakan bahwa surat tersebut belum disediakan template oleh SID. Anda dapat membuat template sendiri untuk surat tersebut, dengan mengikuti langkah-langkah berikut:
-
-1. Unduh contoh template (mana saja), mengikuti langkah yang dijelaskan di atas.
-1. Ubah template yang sudah diunduh itu sesuai dengan kebutuhan surat baru yang belum memiliki template itu. Panduan menyunting template surat export bisa dilihat di atas.
-1. Unggah template baru itu dengan menekan tombol _Upload_ pada surat yang belum memiliki template itu. Setelah diunggah, pencetakan selanjutnya untuk surat itu akan mempergunakan template baru itu. Tombol _Download_ akan tampil sekarang untuk surat itu, dan dapat dipakai untuk mengunduh template itu lagi, apabila diperlukan.
