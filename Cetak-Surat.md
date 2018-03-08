@@ -22,11 +22,14 @@ Petunjuk pengelolaan _Master Surat_ ada di [[Master Surat]].
 
 ## Tab: Panduan
 
+Submenu ini berisi panduan pelayanan surat administrasi kependudukan termasuk langkah-langkah untuk mencetak surat.
+
 ## Mengubah Surat
 
 Format surat yang disediakan dalam rilis OpenSID belum tentu sesuai dengan kebutuhan desa. Format surat yang disediakan OpenSID dapat diubah. Ikuti panduan berikut untuk mengubah format surat:
-* Untuk mengubah _Surat Cetak_, ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
-* Untuk mengubah _Surat Export Doc_, ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export)
+
+* Untuk mengubah surat dengan format _Surat Cetak_, diperlukan penguasaan programming. Ikuti [Panduan Mengubah Template Surat Cetak](Mengubah-Template-Surat-Cetak)
+* Surat dengan format _Surat Export Doc_ dapat diubah menggunakan MS Word. Ikuti [Panduan Mengubah Template Surat Export](Mengubah-Template-Surat-Export)
 
 ## Tanya Jawab
 
