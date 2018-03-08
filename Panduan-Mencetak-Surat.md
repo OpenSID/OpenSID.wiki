@@ -2,13 +2,13 @@
 
 Untuk mencetak surat, pergi ke halaman _Cetak Surat_, di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. Surat yang ditandai sebagai favorit di [[Master Surat]] tampil di bagian atas, supaya lebih mudah ditemukan. 
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23361604/0a094232-fd24-11e6-8ab3-510a6377d877.png" width="80%">
+<img width="80%" alt="halaman-cetak-surat" src="https://user-images.githubusercontent.com/249563/37146715-add3f004-2318-11e8-82f1-bbebaea5a310.png">
 
 ## Pencarian Surat
 
 Untuk mencari surat, ketikkan judul surat di kotak pencarian seperti terlihat di gambar berikut. Dari daftar surat yang ditampilkan, klik surat yang diinginkan.
 
-[tampilan layar pencarian surat]
+<img width="80%" alt="cari-surat" src="https://user-images.githubusercontent.com/249563/37146714-ad9206c6-2318-11e8-939e-c09761a0b698.png">
 
 ## Mencetak Surat
 
@@ -36,7 +36,7 @@ Setelah penduduk pemohon surat telah dipilih di form surat, keterangan singkat p
 
 Gunakan fitur ini kalau ada informasi kependudukan warga yang perlu diperiksa dulu sebelum membuat surat yang dimohon.
 
-[tampilan layar tombol dokumen kependudukan]
+<img width="80%" alt="surat-dokumen-kependudukan" src="https://user-images.githubusercontent.com/249563/37146716-ae13d89a-2318-11e8-94ed-7899c3495283.png">
 
 ### Tombol: Cetak
 
