@@ -50,6 +50,16 @@ Langkah untuk memasukkan gambar dalam halaman panduan:
 
 ## Pedoman Penulisan
 
+### Struktur Panduan
+
+Panduan OpenSID terdiri dari banyak halaman wiki. Masing-masing halaman diusahakan tidak terlalu panjang dan diberi judul yang memudahkan untuk dicari.
+
+Struktur panduan secara keseluruhan juga diusahakan untuk memudahkan penelusuran mengikuti rangkaian tautan. Strukturnya berpola hirarkis, di mana ada halaman menu utama yang mengarah kepada halaman utama suatu menu. Kemudian halaman menu itu mengarah ke masing-masing tab/submenu, dan seterusnya sampai semua fitur tercakup.
+
+Penjelasan lebih lanjut ada di [[Struktur Panduan]].
+
+### Penulisan Modul
+
 Cara yang sistematik untuk membuat panduan untuk suatu modul dilakukan dengan pertama-tama menuliskan judul bagian untuk setiap fungsi yang disediakan oleh modul tersebut, misalnya menambah, mengubah, menghapus, mengimpor dstnya. Dengan cara ini, kita akan ketahui mana yang sudah dijelaskan dan mana yang masih kurang.
 
 Ikuti cara penulisan teks panduan sebagai berikut:
