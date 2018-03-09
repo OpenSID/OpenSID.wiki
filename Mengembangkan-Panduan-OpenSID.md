@@ -25,3 +25,5 @@ Panduan ini sengaja dipasang pada platform yang terbuka bagi siapa saja untuk ik
 1. Mulai menyunting..
 
 Petunjuk menyunting halaman Panduan OpenSID ada di [Panduan Menyunting Panduan OpenSID](Menyunting-Panduan-OpenSID).
+
+Pedoman penulisan ada di [[Pedoman Penulisan Panduan]].
