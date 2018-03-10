@@ -13,6 +13,7 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 * [Panduan update OpenSID](Panduan-Update-OpenSID)
 * [Panduan memasang jaringan lokal](Panduan-Memasang-Jaringan-Lokal)
 * [Panduan menginstall OpenSID di hosting web](Panduan-Menginstall-SID-di-Hosting-Web)
+* [[Panduan pindah hosting]]
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
 ### Penerapan
