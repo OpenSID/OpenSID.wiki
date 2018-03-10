@@ -1,25 +1,21 @@
-Petunjuk ini menjelaskan cara membuat SMS Gateway dengan gammu dan Mysql.
+Petunjuk ini menjelaskan cara membuat SMS Gateway dengan Gammu dan Mysql.
 
- - Hallo teman-teman sekalian, kembali lagi ni saya kali ini akan membagikan sebuah artikel yang sangat menarik, kali ini saya akan membagikan bagai mana kita dapat dengan mudah mengirim dan menerima sms dengan menggunakan aplikasi gammu pada pc yang kita gunakan, kebetulan pc yang saya gunakan untuk mencoba aplikasi ini adalah sebuah laptop dengan operating system windows dan sebuah handphone nokia 2700 classic, handphone ini nantinya akan saya pegunakan sebagai media untuk pengiriman pesan singkat atau sms
+## Apa itu Gammu?
 
-baca juga Membuat SMS Gateway Dengan VB.NET Express Menggunakan AT COMMAND Pada WIndows
-Gammu apasih itu???
-Untuk penjelasan apa itu gammu silahkan anda dapat membacanya pada penjelasan dibawah ini
-Gammu is the name of the project as well as name of command line utility, which you can use to control your phone. It is written in C and built on top of libGammu. 
-Gammu command line utility provides access to wide range of phone features, however support level differs from phone to phone and you might want to check Gammu Phone Database for user experiences with various phones. Generally following features are supported: 
+Gammu adalah sebuah aplikasi yang dapat digunakan untuk mengelola berbagai fungsi pada handphone, modem dan perangkat sejenis lain nya. Fungsi-fungsi yang dapat dikelola oleh Gammu antara lain adalah fungsi nomor kontak (Phonebook) dan fungsi SMS.
 
-•	Call listing, initiating and handling
-•	SMS retrieval, backup and sending
-•	MMS retrieval
-•	Phonebook listing, export and import (also from standard formats such as vCard)
-•	Calendar and tasks listing, export and import (also from standard formats such as vCalendar or iCalendar)
-•	Retrieval of phone and network information
-•	Access to phone file system (note that some phones work also as USB storage devices and those are not accessible through Gammu)
-This project has originally forked from Gnokii and up to version 0.58 has been named MyGnokii2. Then need for better name arrived and Gammu was chosen as an acronym for Gammu All Mobile Management Utilities, without knowing that Gammu from the "Heretics of Dune" book written by Frank Herbert exists. 
-The Gammu package does not include just this binary, but as well Gammu SMS Daemon, Gammu library and Python bindings which you can use to develop own application accessing mobile phone.
+Gammu merupakan salah satu pustaka atau library opensource yang dibuat sebagai gateway atau penghubung antara handphone dengan perangkat komputer. 
+
+Pada OpenSID, Gammu digunakan sebagai SMS Gateway.
+
+Untuk penjelasan lebih lanjut, lihat:
+* https://www.istanakecilku.com/gammu-sms-gateway/
+* https://wammu.eu/gammu/
+
+## Langkah-langkah Instalasi gammu
+
 Gammu saat ini sudah memiliki versi yang lebih baru dengan seri gammu 1.36.2 yang dapat kita download pada website gammu tersebut atau kita dapat mendownload di http://wammu.eu/gammu/, pilih lah gammu dengan operating system yang sesuai dengan os yang anda miliki saat ini, namun dikarenakan saya saat ini menggunakan operating system windows maka saya sarankan anda memilih gammu yang dapat dipergunakan pada operating system windows sajah.
 
-Langkah-langkah Instalasi gammu
 Proses intalasi smsgateway gammu sangat lah mudah, tidak sesulit yang kita bayangkan anda tidak akan tersesat hanya tinggal mengikuti langkah-langkah berikut ini.
 1  anda dapat mendownload aplikasi xampp pada http://www.apachefriends.org
 2. selanjutnya silahkan anda download aplikasi gammu yang beberbentuk .zip untuk operating system  windows dan aplikasi tersebut dapat anda download pada http://wammu.eu/download/gammu/win32/.
