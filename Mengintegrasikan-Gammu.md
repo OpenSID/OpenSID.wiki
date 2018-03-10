@@ -35,6 +35,7 @@ Klik 2x pada modem yang kita pergunakan, kebetulan saat ini saya menggunakan han
 ![windows-port-setting](https://user-images.githubusercontent.com/249563/37241938-4144a516-24b5-11e8-8765-6b7351a70a92.png)
 
 
+### Edit file _gammurc_
 
 Edit file "gammurc" bagian "device" disesuaikan dengan port yang kita pergunakan disini port yang saya gunakan adalah port com11, sedangkan untuk "connection" sesuaikan dengan modem/hp yang digunakan . misalnya pada modem yang kita pergunakan memiliki tipe koneksinya adalah "at", daftar tipe connecvtion dapat dilihat pada link "http://wammu.eu/phones/". isis file gammurc adalah sebagai berikut
 
@@ -43,12 +44,11 @@ Edit file "gammurc" bagian "device" disesuaikan dengan port yang kita pergunakan
 device = com11:
 connection = at
 ```
+### Cek modem sesuai setting
 
 Selanjutnya masuk ke dalam command promt, kemudian masuk ke direktori bin yang ada pada hasil ekstrak file .zip gammu dan ketikan perintah "gammu --identify", untuk masuk ke direktori gammu anda dapat mengetikan perintah berikut ini pada cmd sesuaikan denngan nama forlder yang anda pergunakan
  
 ![gammu-identify](https://user-images.githubusercontent.com/249563/37241930-4025bda0-24b5-11e8-8105-f29a0a9b6697.png)
-
-### Cek modem sesuai setting
 
 Selanjutnya untuk melakukan pengecekan apkah modem yang pakai telah sesuai dengan setingan yang kita pergunakan maka kita dapat mengetikan perintah berikut ini pada direktori bin "gammu --identify" dan aplikasi gammu akan memberitahukan jika settingan kita benar.
 
