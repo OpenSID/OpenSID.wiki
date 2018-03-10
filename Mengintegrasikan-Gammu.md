@@ -28,28 +28,40 @@ Cari file _gammurc_ dan _smsdrc_. Copy kedua file tersebut dan masukkan kedalam 
 
  lakukan lah instalasi modem yang anda pegunakan lalu lihat port yang terdapat pada modem pada device manager, device manager dapat anda lihat dengan cara melakukan klik kanan pada Computer atau mycomputer yang ada pada menu start lalu pilih manage selanjutnya pilih "Device Manager" dan selanjutnya pilih node modem, disana kita akan melihat modem yang kita pergunakan tersebut.
  
+![windows-modem-setting](https://user-images.githubusercontent.com/249563/37241937-410dbb5a-24b5-11e8-9c98-54ed90ad0d82.png)
 
 Klik 2x pada modem yang kita pergunakan, kebetulan saat ini saya menggunakan handphone nokia 2700 classic sebagai media mengiriman sms ini. selanjutnya pilih tab modem dan kita dapat menemukan port yang kita pergunakan tersebut.
  
+![windows-port-setting](https://user-images.githubusercontent.com/249563/37241938-4144a516-24b5-11e8-8765-6b7351a70a92.png)
 
 
 
 Edit file "gammurc" bagian "device" disesuaikan dengan port yang kita pergunakan disini port yang saya gunakan adalah port com11, sedangkan untuk "connection" sesuaikan dengan modem/hp yang digunakan . misalnya pada modem yang kita pergunakan memiliki tipe koneksinya adalah "at", daftar tipe connecvtion dapat dilihat pada link "http://wammu.eu/phones/". isis file gammurc adalah sebagai berikut
+
+```
 [gammu]
 device = com11:
 connection = at
+```
+
 Selanjutnya masuk ke dalam command promt, kemudian masuk ke direktori bin yang ada pada hasil ekstrak file .zip gammu dan ketikan perintah "gammu --identify", untuk masuk ke direktori gammu anda dapat mengetikan perintah berikut ini pada cmd sesuaikan denngan nama forlder yang anda pergunakan
  
+![gammu-identify](https://user-images.githubusercontent.com/249563/37241930-4025bda0-24b5-11e8-8105-f29a0a9b6697.png)
 
 ### Cek modem sesuai setting
 
 Selanjutnya untuk melakukan pengecekan apkah modem yang pakai telah sesuai dengan setingan yang kita pergunakan maka kita dapat mengetikan perintah berikut ini pada direktori bin "gammu --identify" dan aplikasi gammu akan memberitahukan jika settingan kita benar.
+
+![gammu-identify-hasil](https://user-images.githubusercontent.com/249563/37242000-1a184398-24b6-11e8-94b4-233d6300c584.png)
+
  
 ### Buat database untuk Gammu
 
 Pada tahap selanjutnya buat database dengan menggunakan nama "sms" pada mysql dan import file database gammu yang ada dalam direktori hasil ekstrak file.zip gammu yang bernama "mysql.sql". file database tersebut berada pada direktori
 D:\Gammu-1.32.0-Windows\share\doc\gammu\examples\sql
  Selanjutnya edir file "smsdrc" pada bagian "device" dan "port" sesuaikan dengan "UI Interface" seperti pada fil gammurc, begitu juga pada bagian "connection". kita dapat sesuaikan dengan modem/hp yang digunakan seperti pada setingan yang terdapat pada gammurc. isi file smsdrc adalah sebagai berikut:
+
+```
 [gammu]
 device = com11:
 connection = at
@@ -67,18 +79,28 @@ password =
 pc = localhost
 database = sms
 driver = native_mysql
+```
+
 Pastikan kita menjalankan sevice Mysql dengan mencentang pada bagain modul svc yang terdapat pada control panel xampp
- 
+
+![service-mysql](https://user-images.githubusercontent.com/249563/37241935-40d59dba-24b5-11e8-9bb2-301a2be0bc9a.png)
+
 ### Buat service Gammu
 
 Tahap selanjutnya masuk ke command promt sebagai administrator, kemudian masuk ke dalam direktori bin hasil dari ektrakan gammu yang kita download tadi lalu ketikkan perintah "gammu-smsd -c smsdrc -i". perintah yang kita ketikan tadi bertujuan untuk membuat service gammu pada komputer yang kita pergunakan.
  
+![service-gammu](https://user-images.githubusercontent.com/249563/37241932-409dd6f0-24b5-11e8-9221-0b7fff1b6250.png)
+ 
 
 Untuk melihat service gammu tersebut terlah terinstall dengan baik, kita dapat melakukan pengecekan terlebih dahulu pada "Control Panel > Administrative Tools > service" atau kita dapat mengetikan "services" pada form yang ada pada start jika anda menggunakan windows 7.
+
+![cek-service-gammu](https://user-images.githubusercontent.com/249563/37241999-19de3338-24b6-11e8-8bac-fa2dd62f6e04.png)
  
 ### Tes pengiriman SMS
 
 Pada tahap berikutnya kita akan mencoba mengirimkan sms dengan menggunakan perintah berikut ini. sebelumnya kita masuk ke command promp. lalu masuk ke bin pada gammu dengan menggunakan command promp lalu kita ketikan perintah berikut ini "gammu --sendsms text 089732xxxxxxxx". kemudian masukkan pesan . Setelah pesan yang kita ketikkan selesai kita selanjutnya tekan "enter". kemudian tekan "Ctrl+z" dan ketikan simbol titik dua ":"  kemudian tekan "enter". kita dapat melihat contoh berikut ini.
+
+![kirim-sms](https://user-images.githubusercontent.com/249563/37241931-40647acc-24b5-11e8-89a5-268923244075.png)
  
 ### Tes pengiriman SMS melalui OpenSID
 
