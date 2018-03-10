@@ -1,4 +1,4 @@
-Petunjuk ini menjelaskan cara membuat SMS Gateway dengan Gammu dan Mysql.
+Petunjuk ini menjelaskan cara membuat SMS Gateway dengan Gammu untuk OpenSID.
 
 ## Apa itu Gammu?
 
@@ -12,18 +12,20 @@ Untuk penjelasan lebih lanjut, lihat:
 * https://www.istanakecilku.com/gammu-sms-gateway/
 * https://wammu.eu/gammu/
 
-## Langkah-langkah Instalasi gammu
+## Langkah-langkah Instalasi Gammu
 
-Gammu saat ini sudah memiliki versi yang lebih baru dengan seri gammu 1.36.2 yang dapat kita download pada website gammu tersebut atau kita dapat mendownload di http://wammu.eu/gammu/, pilih lah gammu dengan operating system yang sesuai dengan os yang anda miliki saat ini, namun dikarenakan saya saat ini menggunakan operating system windows maka saya sarankan anda memilih gammu yang dapat dipergunakan pada operating system windows sajah.
+### Unduh Gammu
 
-Proses intalasi smsgateway gammu sangat lah mudah, tidak sesulit yang kita bayangkan anda tidak akan tersesat hanya tinggal mengikuti langkah-langkah berikut ini.
-1  anda dapat mendownload aplikasi xampp pada http://www.apachefriends.org
-2. selanjutnya silahkan anda download aplikasi gammu yang beberbentuk .zip untuk operating system  windows dan aplikasi tersebut dapat anda download pada http://wammu.eu/download/gammu/win32/.
-3. ekstrak file .zip gammu tersebut pada direktori yang kita inginkan lalu masuk ke direktori
+Unduh Gammu dari http://wammu.eu/gammu/. Pilih Gammu sesuai dengan operating system (O/S) yang digunakan. Karena proses instalasi berbeda untuk setiap O/S, sebagai contoh di sini dijelaskan khusus untuk Windows.
 
-C:\Gammu-1.32.0-Windows\share\doc\gammu\examples\config
-Carilah file gammurc dan smsdrc, copy kedua file tersebut dan masukkan kedalam direktori 
-C:\Gammu-1.32.0-Windows\bin
+Unduh aplikasi Gammu yang berformat .zip dan ekstrak pada direktori yang diinginkan (katakan _gammu_).
+
+Masuk ke direktori C:\gammu\share\doc\gammu\examples\config. 
+
+Cari file _gammurc_ dan _smsdrc_. Copy kedua file tersebut dan masukkan kedalam direktori C:\gammu\bin.
+
+### Setting port modem di Windows
+
  lakukan lah instalasi modem yang anda pegunakan lalu lihat port yang terdapat pada modem pada device manager, device manager dapat anda lihat dengan cara melakukan klik kanan pada Computer atau mycomputer yang ada pada menu start lalu pilih manage selanjutnya pilih "Device Manager" dan selanjutnya pilih node modem, disana kita akan melihat modem yang kita pergunakan tersebut.
  
 
@@ -39,11 +41,11 @@ connection = at
 Selanjutnya masuk ke dalam command promt, kemudian masuk ke direktori bin yang ada pada hasil ekstrak file .zip gammu dan ketikan perintah "gammu --identify", untuk masuk ke direktori gammu anda dapat mengetikan perintah berikut ini pada cmd sesuaikan denngan nama forlder yang anda pergunakan
  
 
-
-baca juga Cara membuat script iklan tampil bergantian ala google adsense
+### Cek modem sesuai setting
 
 Selanjutnya untuk melakukan pengecekan apkah modem yang pakai telah sesuai dengan setingan yang kita pergunakan maka kita dapat mengetikan perintah berikut ini pada direktori bin "gammu --identify" dan aplikasi gammu akan memberitahukan jika settingan kita benar.
  
+### Buat database untuk Gammu
 
 Pada tahap selanjutnya buat database dengan menggunakan nama "sms" pada mysql dan import file database gammu yang ada dalam direktori hasil ekstrak file.zip gammu yang bernama "mysql.sql". file database tersebut berada pada direktori
 D:\Gammu-1.32.0-Windows\share\doc\gammu\examples\sql
@@ -67,15 +69,18 @@ database = sms
 driver = native_mysql
 Pastikan kita menjalankan sevice Mysql dengan mencentang pada bagain modul svc yang terdapat pada control panel xampp
  
+### Buat service Gammu
 
 Tahap selanjutnya masuk ke command promt sebagai administrator, kemudian masuk ke dalam direktori bin hasil dari ektrakan gammu yang kita download tadi lalu ketikkan perintah "gammu-smsd -c smsdrc -i". perintah yang kita ketikan tadi bertujuan untuk membuat service gammu pada komputer yang kita pergunakan.
  
 
 Untuk melihat service gammu tersebut terlah terinstall dengan baik, kita dapat melakukan pengecekan terlebih dahulu pada "Control Panel > Administrative Tools > service" atau kita dapat mengetikan "services" pada form yang ada pada start jika anda menggunakan windows 7.
  
+### Tes pengiriman SMS
 
 Pada tahap berikutnya kita akan mencoba mengirimkan sms dengan menggunakan perintah berikut ini. sebelumnya kita masuk ke command promp. lalu masuk ke bin pada gammu dengan menggunakan command promp lalu kita ketikan perintah berikut ini "gammu --sendsms text 089732xxxxxxxx". kemudian masukkan pesan . Setelah pesan yang kita ketikkan selesai kita selanjutnya tekan "enter". kemudian tekan "Ctrl+z" dan ketikan simbol titik dua ":"  kemudian tekan "enter". kita dapat melihat contoh berikut ini.
  
+### Tes pengiriman SMS melalui OpenSID
 
 Jika pengiriman sms tersebut berhasil, maka tahap selanjutnya kita dapat mencoba untuk mengirimkan sms melalui database mysql yang telah kita buat tadi. kita dapat mengetikan perintah berikut ini pada mysqlfront atau aplikasi fron end datatabese tersebut.
 insert into outbox (DestinationNumber, TextDecoded, CreatorID) values ‘0857696xxxxx’,’Coba sms pake Database’,’Gammu’);
