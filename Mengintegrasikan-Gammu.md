@@ -28,15 +28,15 @@ Cari file _gammurc_ dan _smsdrc_. Copy kedua file tersebut dan masukkan ke dalam
 
 Colokkan HP yang akan digunakan sebagai modem ke komputer.
 
-Lakukan instalasi modem yang digunakan, dengan meliha lihat port yang terdapat pada modem pada _Device Manager_. _Device Manager_ dapat dilihat dengan cara melakukan: 
+Lakukan instalasi modem yang digunakan. Langkah pertama adalah mencari port untuk modem. Lihat pada _Device Manager_ dengan cara melakukan: 
 * klik kanan pada Computer atau mycomputer yang ada pada menu Start, 
-* lalu pilih Manage, selanjutnya pilih _Device Manager_, dan 
-* selanjutnya pilih node modem, 
+* lalu pilih Manage, selanjutnya pilih _Device Manager_, 
+* selanjutnya pilih node Modem, 
 * di sana pilih modem yang kita pergunakan tersebut.
  
 ![windows-modem-setting](https://user-images.githubusercontent.com/249563/37241937-410dbb5a-24b5-11e8-9c98-54ed90ad0d82.png)
 
-Klik 2x pada modem yang kita pergunakan. Misalnya, di gambar di atas pilih Nokia 2700 Classic sebagai media mengiriman SMS. Selanjutnya pilih tab modem dan di situ temukan port yang akan dipergunakan.
+Klik 2x pada modem yang kita pergunakan. Misalnya, di gambar di atas pilih Nokia 2700 Classic sebagai media mengiriman SMS. Selanjutnya pilih tab Modem dan di situ temukan port yang akan dipergunakan.
  
 ![windows-port-setting](https://user-images.githubusercontent.com/249563/37241938-4144a516-24b5-11e8-8765-6b7351a70a92.png)
 
