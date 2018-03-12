@@ -51,7 +51,7 @@ connection = at
 ```
 ### Cek modem sesuai setting
 
-Selanjutnya masuk ke dalam _command prompt_. Masukkan _command_ (sesuaikan dengan folder yang digunakan) berikut:
+Selanjutnya masuk ke dalam _command prompt_. Masukkan _command_ berikut (sesuaikan dengan folder yang digunakan):
 ```
 cd C:\gammu\bin
 gammu --identify
@@ -88,9 +88,10 @@ driver = native_mysql
 
 ### Buat database untuk Gammu
 
-Pada tahap selanjutnya buat database dengan menggunakan nama "sms" pada mysql dan import file database gammu yang ada dalam direktori hasil ekstrak file.zip gammu yang bernama "mysql.sql". file database tersebut berada pada direktori
-D:\Gammu-1.32.0-Windows\share\doc\gammu\examples\sql
-Pastikan kita menjalankan sevice Mysql dengan mencentang pada bagain modul svc yang terdapat pada control panel xampp
+Siapkan database untuk Gammu dengan melakukan:
+* Buat database dengan menggunakan nama "sms" pada Mysql,
+* Import file `D:\Gammu-1.32.0-Windows\share\doc\gammu\examples\sql\mysql.sql`.
+* Pastikan telah menjalankan service Mysql dengan mencentang pada bagian modul svc yang terdapat pada Control Panel XAMPP.
 
 ![service-mysql](https://user-images.githubusercontent.com/249563/37241935-40d59dba-24b5-11e8-9bb2-301a2be0bc9a.png)
 
