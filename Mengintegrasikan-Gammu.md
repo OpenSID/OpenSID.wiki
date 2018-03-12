@@ -29,9 +29,9 @@ Cari file _gammurc_ dan _smsdrc_. Copy kedua file tersebut dan masukkan ke dalam
 Colokkan HP yang akan digunakan sebagai modem ke komputer.
 
 Lakukan instalasi modem yang digunakan. Langkah pertama adalah mencari port untuk modem. Lihat pada _Device Manager_ dengan cara melakukan: 
-* klik kanan pada Computer atau mycomputer yang ada pada menu Start, 
-* lalu pilih Manage, selanjutnya pilih _Device Manager_, 
-* selanjutnya pilih node Modem, 
+* klik kanan pada _Computer_ atau mycomputer yang ada pada menu _Start_, 
+* lalu pilih _Manage_, selanjutnya pilih _Device Manager_, 
+* selanjutnya pilih node _Modems_, 
 * di sana pilih modem yang kita pergunakan tersebut.
  
 ![windows-modem-setting](https://user-images.githubusercontent.com/249563/37241937-410dbb5a-24b5-11e8-9c98-54ed90ad0d82.png)
@@ -51,20 +51,20 @@ connection = at
 ```
 ### Cek modem sesuai setting
 
-Selanjutnya masuk ke dalam command promt, kemudian masuk ke direktori bin yang ada pada hasil ekstrak file .zip gammu dan ketikan perintah "gammu --identify", untuk masuk ke direktori gammu anda dapat mengetikan perintah berikut ini pada cmd sesuaikan denngan nama forlder yang anda pergunakan
- 
+Selanjutnya masuk ke dalam _command prompt_. Masukkan _command_ (sesuaikan dengan folder yang digunakan) berikut:
+```
+cd C:\gammu\bin
+gammu --identify
+``` 
 ![gammu-identify](https://user-images.githubusercontent.com/249563/37241930-4025bda0-24b5-11e8-8105-f29a0a9b6697.png)
-
-Selanjutnya untuk melakukan pengecekan apkah modem yang pakai telah sesuai dengan setingan yang kita pergunakan maka kita dapat mengetikan perintah berikut ini pada direktori bin "gammu --identify" dan aplikasi gammu akan memberitahukan jika settingan kita benar.
 
 ![gammu-identify-hasil](https://user-images.githubusercontent.com/249563/37242000-1a184398-24b6-11e8-94b4-233d6300c584.png)
 
+_Command_ di atas akan memberitahukan jika settingan modem telah benar.
  
-### Buat database untuk Gammu
+### Edit file _smsdrc_
 
-Pada tahap selanjutnya buat database dengan menggunakan nama "sms" pada mysql dan import file database gammu yang ada dalam direktori hasil ekstrak file.zip gammu yang bernama "mysql.sql". file database tersebut berada pada direktori
-D:\Gammu-1.32.0-Windows\share\doc\gammu\examples\sql
- Selanjutnya edir file "smsdrc" pada bagian "device" dan "port" sesuaikan dengan "UI Interface" seperti pada fil gammurc, begitu juga pada bagian "connection". kita dapat sesuaikan dengan modem/hp yang digunakan seperti pada setingan yang terdapat pada gammurc. isi file smsdrc adalah sebagai berikut:
+Selanjutnya edit file _smsdrc_ pada bagian _device_ dan _port_. Sesuaikan dengan setingan pada file _gammurc_. Begitu juga pada bagian _connection_, sesuaikan dengan setingan yang terdapat pada _gammurc_. Contoh isi file _smsdrc_ dapat dilihat di bawah:
 
 ```
 [gammu]
@@ -86,6 +86,10 @@ database = sms
 driver = native_mysql
 ```
 
+### Buat database untuk Gammu
+
+Pada tahap selanjutnya buat database dengan menggunakan nama "sms" pada mysql dan import file database gammu yang ada dalam direktori hasil ekstrak file.zip gammu yang bernama "mysql.sql". file database tersebut berada pada direktori
+D:\Gammu-1.32.0-Windows\share\doc\gammu\examples\sql
 Pastikan kita menjalankan sevice Mysql dengan mencentang pada bagain modul svc yang terdapat pada control panel xampp
 
 ![service-mysql](https://user-images.githubusercontent.com/249563/37241935-40d59dba-24b5-11e8-9bb2-301a2be0bc9a.png)
