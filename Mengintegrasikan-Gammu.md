@@ -22,22 +22,27 @@ Unduh aplikasi Gammu yang berformat .zip dan ekstrak pada direktori yang diingin
 
 Masuk ke direktori C:\gammu\share\doc\gammu\examples\config. 
 
-Cari file _gammurc_ dan _smsdrc_. Copy kedua file tersebut dan masukkan kedalam direktori C:\gammu\bin.
+Cari file _gammurc_ dan _smsdrc_. Copy kedua file tersebut dan masukkan ke dalam direktori C:\gammu\bin.
 
 ### Setting port modem di Windows
 
- lakukan lah instalasi modem yang anda pegunakan lalu lihat port yang terdapat pada modem pada device manager, device manager dapat anda lihat dengan cara melakukan klik kanan pada Computer atau mycomputer yang ada pada menu start lalu pilih manage selanjutnya pilih "Device Manager" dan selanjutnya pilih node modem, disana kita akan melihat modem yang kita pergunakan tersebut.
+Colokkan HP yang akan digunakan sebagai modem ke komputer.
+
+Lakukan instalasi modem yang digunakan, dengan meliha lihat port yang terdapat pada modem pada _Device Manager_. _Device Manager_ dapat dilihat dengan cara melakukan: 
+* klik kanan pada Computer atau mycomputer yang ada pada menu Start, 
+* lalu pilih Manage, selanjutnya pilih _Device Manager_, dan 
+* selanjutnya pilih node modem, 
+* di sana pilih modem yang kita pergunakan tersebut.
  
 ![windows-modem-setting](https://user-images.githubusercontent.com/249563/37241937-410dbb5a-24b5-11e8-9c98-54ed90ad0d82.png)
 
-Klik 2x pada modem yang kita pergunakan, kebetulan saat ini saya menggunakan handphone nokia 2700 classic sebagai media mengiriman sms ini. selanjutnya pilih tab modem dan kita dapat menemukan port yang kita pergunakan tersebut.
+Klik 2x pada modem yang kita pergunakan. Misalnya, di gambar di atas pilih Nokia 2700 Classic sebagai media mengiriman SMS. Selanjutnya pilih tab modem dan di situ temukan port yang akan dipergunakan.
  
 ![windows-port-setting](https://user-images.githubusercontent.com/249563/37241938-4144a516-24b5-11e8-8765-6b7351a70a92.png)
 
-
 ### Edit file _gammurc_
 
-Edit file "gammurc" bagian "device" disesuaikan dengan port yang kita pergunakan disini port yang saya gunakan adalah port com11, sedangkan untuk "connection" sesuaikan dengan modem/hp yang digunakan . misalnya pada modem yang kita pergunakan memiliki tipe koneksinya adalah "at", daftar tipe connecvtion dapat dilihat pada link "http://wammu.eu/phones/". isis file gammurc adalah sebagai berikut
+Edit file _gammurc_ bagian _device_ dan sesuaikan dengan port yang ditemukan sebelumnya untuk modem. Dalam contoh berikut port yang digunakan adalah port com11. Untuk setting _connection_, sesuaikan dengan modem/hp yang digunakan. Daftar tipe _connection_ dapat dilihat pada tautan http://wammu.eu/phones/. Misalnya pada contoh berikut modem yang dipergunakan memiliki tipe koneksi _at_. Contoh pengisian file _gammurc_ dapat dilihat berikut ini.
 
 ```
 [gammu]
