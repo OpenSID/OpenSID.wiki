@@ -18,7 +18,7 @@ SID CRI juga gratis. Tapi untuk memperoleh SID CRI harus melalui proses pendafta
 
 ## T: Yang mana SID resmi: OpenSID atau SID-CRI?
 
-**J:** Konsep SID _resmi_ tidak ada. Pemerintah pusat tidak mengharuskan penggunaan aplikasi SID tertentu. Desa mempunyai hak untuk menentukan sendiri aplikasi SID yang akan digunakan. Walaupun demikian, pemerintah kabupaten dapat mengarahkan dan menyediakan aplikasi SID tertentu untuk digunakan desa di wilayahnya. Ada kabupaten yang menyediakan SID CRI, ada kabupaten lainnya yang mengarahkan desa untuk menggunakan OpenSID, dan apa pula yang menggunakan aplikasi SID lainnya.
+**J:** Konsep SID _resmi_ tidak ada. Pemerintah pusat tidak mengharuskan penggunaan aplikasi SID tertentu. Desa mempunyai hak untuk menentukan sendiri aplikasi SID yang akan digunakan. Walaupun demikian, pemerintah kabupaten dapat mengarahkan dan menyediakan aplikasi SID tertentu untuk digunakan desa di wilayahnya. Ada kabupaten yang menyediakan SID CRI, ada kabupaten yang mengarahkan desa untuk menggunakan OpenSID, dan apa pula yang menggunakan aplikasi SID lainnya.
 
 ## T: Apa perbedaan fitur OpenSID dengan SID-CRI?
 
