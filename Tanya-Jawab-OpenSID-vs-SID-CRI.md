@@ -28,6 +28,9 @@ Karena memang itu prioritas OpenSID, agar betul-betul digunakan untuk memudahkan
 
 Apabila ingin melihat apalagi yang akan diterapkan, silakan lihat daftar tugas di https://github.com/eddieridwan/OpenSID/issues.
 
+    Masih dalam penulisan.
+
+
 ## T: Apa perbedaan proses pengembangan OpenSID dan SID-CRI?
 
 **J:**  
