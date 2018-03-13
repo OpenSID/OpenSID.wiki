@@ -2,7 +2,11 @@
 
 **J:** SID CRI dikembangkan dan dikelola oleh lembaga non-pemerintah, Combine Resource Institution, sejak 2009.
 
-OpenSID dikelola oleh Komunitas OpenSID, yang terdiri dari perangkat desa, pegiat desa dan pengguna OpenSID lainnya. Yang mengembangkan OpenSID adalah relawan dari Komunitas OpenSID.
+OpenSID dikelola oleh Komunitas OpenSID, yang terdiri dari perangkat desa, pegiat desa dan pengguna OpenSID lainnya. Yang mengembangkan OpenSID adalah relawan dari Komunitas OpenSID. Komunitas OpenSID bergabung di:
+
+* https://www.facebook.com/groups/OpenSID/, 
+* https://github.com/OpenSID/OpenSID, dan di 
+* https://opensid.slack.com.
 
 OpenSID awalnya dikembangkan dari versi SID CRI yang diperoleh pada bulan Mei 2016.
 
