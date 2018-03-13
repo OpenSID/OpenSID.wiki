@@ -8,7 +8,7 @@ OpenSID awalnya dikembangkan dari versi SID CRI yang diperoleh pada bulan Mei 20
 
 ## T: Apakah SID CRI dan OpenSID bebas dan gratis diperoleh dan digunakan?
 
-**J:** OpenSID bebas diperoleh dan gratis digunakan oleh desa yang membutuhkan. OpenSID dapat diunduh kapan saja oleh siapa saja, tanpa pendaftaran dan tanpa birokrasi. Source code (script) OpenSID diletakkan di platform open source di https://github.com/OpenSID dan dapat diakses oleh siapa saja.
+**J:** OpenSID bebas diperoleh dan gratis digunakan oleh desa yang membutuhkan. OpenSID dapat diunduh kapan saja oleh siapa saja, tanpa pendaftaran dan tanpa birokrasi. Source code (script) OpenSID diletakkan di platform open source di https://github.com/OpenSID/OpenSID dan dapat diakses oleh siapa saja.
 
 SID CRI juga gratis. Tapi untuk memperoleh SID CRI harus melalui proses pendaftaran dan verifikasi oleh Combine Resource Institution. Source code (script) SID CRI hanya tersedia bagi pengguna yang telah diverifikasi CRI.
 
