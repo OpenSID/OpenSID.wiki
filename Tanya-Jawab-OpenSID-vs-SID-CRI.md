@@ -1,3 +1,9 @@
+SID CRI dikembangkan dan dikelola oleh lembaga non-pemerintah, Combine Resource Instution, sejak 2009.
+
+OpenSID dikelola oleh Komunitas OpenSID, yang terdiri dari perangkat desa, pegiat desa dan pengguna OpenSID lainnya. OpenSID awalnya dikembangkan dari versi SID CRI yang diperoleh pada bulan Mei 2016.
+
+OpenSID sengaja dibuat supaya terbuka dan dapat dikembangkan bersama-sama oleh komunitas peduli SID. OpenSID bebas diperoleh dan gratis digunakan oleh desa yang membutuhkan.
+
 ## T: Apa tujuan OpenSID?
 
 **J:** Misi OpenSID adalah untuk membantu meningkatkan penyebaran SID ke sebanyak mungkin desa, melalui pendekatan teknis, di mana aplikasi SID dapat dikembangkan dengan gesit untuk memenuhi kebutuhan pengguna dan menyeleraskan dengan perkembangan teknologi.
