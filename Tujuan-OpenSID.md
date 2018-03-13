@@ -28,4 +28,19 @@ Dengan komunitas yang begitu besar, dan yang ingin ditingkatkan lagi, pengembang
 1. Memudahkan pengguna menyerap rilis baru SID, dan
 1. Membuka peluang bagi anggota komunitas SID yang memiliki keterampilan pemrograman, untuk secara aktif membuat kontribusi langsung pada pengembangan perangkat lunak SID, sehingga mempercepat pengembangan aplikasi SID.
 
-OpenSID diperlukan karena SID-CRI maupun pengembang SID lainnya saat ini belum menerapkan strategi di atas. 
+OpenSID diperlukan karena SID-CRI maupun pengembang SID lainnya saat ini belum menerapkan strategi di atas.
+ 
+## T: Jangka panjang OpenSID bagaimana?
+
+**J:** OpenSID telah memiliki komunitas pengguna dan pegiat (https://www.facebook.com/groups/OpenSID/) yang sangat aktif dan mendukung pengembangan OpenSID. Pengguna dan peminat OpenSID terus berkembang, karena memang filosofi OpenSID sebagai inisiatif terbuka dan pengembangan bersama untuk manfaat bersama selaras dengan apa yang diinginkan oleh banyak desa.
+
+Dengan demikian, diharapkan OpenSID akan berkembang terus secara berkelanjutan, didorong oleh komunitas SID yang berkepentingan. OpenSID terus dikembangkan oleh pegiat SID dan selalu terbuka untuk usulan, permintaan dan umpan balik dari semua pengguna. Versi baru OpenSID dirilis secara rutin sesuai dengan kebutuhan pengguna.
+
+## T: Siapa yang boleh menggunakan OpenSID?
+
+**J:** OpenSID awalnya dikembangkan menggunakan SID CRI, yang memiliki lisensi GNU General Public License Version 3 (http://www.gnu.org/licenses/gpl.html). Maka OpenSID demikian juga. Dengan begitu siapa saja dapat mempergunakan, mengubah dan menyebarkan OpenSID secara bebas tanpa bayaran. Bahkan tujuan OpenSID adalah untuk membantu penyebaran SID ke sebanyak mungkin desa.
+
+## T: Siapa yang boleh ikut mengembangkan OpenSID?
+
+**J:** OpenSID sengaja dikelola di Github untuk memungkinkan siapa saja untuk turut berkontribusi pada pengembangan SID. Jadi, silakan berkontribusi!
+
