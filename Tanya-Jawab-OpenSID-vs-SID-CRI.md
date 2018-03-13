@@ -17,6 +17,7 @@ OpenSID sengaja dibuat supaya terbuka dan dapat dikembangkan bersama-sama oleh k
 ## T: Yang mana SID resmi: OpenSID atau SID-CRI?
 
 **J:** 
+
     Masih dalam penulisan.
 
 ## T: Apa perbedaan fitur OpenSID dengan SID-CRI?
