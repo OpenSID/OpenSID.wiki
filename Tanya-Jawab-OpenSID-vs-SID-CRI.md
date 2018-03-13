@@ -28,14 +28,17 @@ Karena memang itu prioritas OpenSID, agar betul-betul digunakan untuk memudahkan
 
 Apabila ingin melihat apalagi yang akan diterapkan, silakan lihat daftar tugas di https://github.com/eddieridwan/OpenSID/issues.
 
-    Masih dalam penulisan.
-
-
 ## T: Apa perbedaan proses pengembangan OpenSID dan SID-CRI?
 
-**J:**  
+**J:** Pengembangan SID CRI dilakukan oleh tim IT lembaga Combine Resoruce Institution. CRI melakukan konsultasi dengan desa-desa binaan mereka sebagai masukan perubahan/perbaikan yang dilakukan. Proses pengembangannya sendiri dilakukan secara internal di CRI dan tidak terbuka untuk diketahui umum. CRI tidak mengumumkan rilis baru kepada umum, tetapi menyediakannya bagi desa-desa binaannya. Rilis terakhir yang diketahui adalah versi SID 3.10 yang dirilis awal tahun 2017. Versi SID 3.10 mungkin telah dikembangkan sejak itu, tetapi informasi itu tidak tersedia pada publik.
 
-    Masih dalam penulisan.
+Sebaliknya, proses pengembangan OpenSID terbuka untuk diikuti dan diperiksa oleh siapapun yang berkepentingan atau berminat. Usulan dan permintaan dari komunitas OpenSID terdaftar di https://github.com/OpenSID/OpenSID/issues. Daftar prioritas yang sedang dikerjakan ada di https://github.com/OpenSID/OpenSID/projects/1. Siapa saja dapat mengusulkan perbaikan ([[Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID]]). Usulan yang masuk diprioritaskan oleh Kelompok Kerja Analisis Kebutuhan ([[Prioritas-Pengembangan]]). 
+
+Pengerjaan pengembangan dilakukan oleh relawan dari Komunitas OpenSID yang menguasai koding. Siapa saja dapat ikut kontribusi.
+
+Rilis versi baru dilakukan pada tanggal 1 setiap bulan. Rilis diumumkan di https://www.facebook.com/groups/OpenSID. Semua rilis, termasuk versi terkini, selalu dapat diunduh dari https://github.com/OpenSID/OpenSID/releases.
+
+Walaupun rilis resmi dilakukan sebulan sekali, pengembangan dilakukan secara terus-menerus. Perbaikan yang telah siap dapat segera dimanfaatkan bagi yang membutuhkan dengan mengunduh versi pra-rilis ([[Unduh-script-OpenSID]]).
 
 
 
