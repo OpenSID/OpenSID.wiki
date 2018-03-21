@@ -1,4 +1,4 @@
-Pengelolaan data Profil Desa dan Keluarga (Prodeskel) telah mulai diintegrasikan ke dalam OpenSID, sebagai analisis bawaan sistem. Seperti terlihat di gambar di bawah ini, daftar analisis berisi analisis Prodeskel sebagai berikut:
+Pengelolaan data Profil Desa dan Keluarga (Prodeskel) telah mulai diintegrasikan ke dalam OpenSID, sebagai analisis bawaan sistem. Seperti terlihat di gambar di bawah, daftar analisis berisi analisis Prodeskel sebagai berikut:
 
 1. Data Anggota Keluarga (Prodeskel), untuk mengelola data anggota keluarga. Daftar pertanyaan dan pilihan jawabannya sudah disesuaikan dengan form isian Data Anggota Keluarga di Prodeskel online.
 2. Data Dasar Keluarga (Prodeskel), untuk mengelola data dasar keluarga (DDK). Daftar pertanyaan dan pilihan jawabannya sudah disesuaikan dengan kuesioner DDK di Prodeskel online.
