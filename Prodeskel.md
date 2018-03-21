@@ -37,8 +37,7 @@ Di form isian yang ditampilkan, isi setiap kolom sesuai dengan data subjek. Isi 
 
 [tampilan layar form isian data respon]
 
-
-    Siapa yang bisa melengkapi ini?
+Setelah data selesai diisi, klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 
 ## Mengimpor data Prodeskel
 
