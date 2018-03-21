@@ -15,7 +15,7 @@ Di _Daftar Analisis_, klik tombol _Rincian_ di analisis _Data Anggota Keluarga (
 
 ![tombol-rincian-dak](https://user-images.githubusercontent.com/249563/37704379-c0361766-2d4c-11e8-8e15-0e4b8531461b.png)
 
-Di halaman rincian _Data Anggota Keluarga (Prodeskel)_ klik menu INPUT DATA SENSUS/SURVEI, seperti terlihat di gambar berikut.
+Di halaman rincian _Data Anggota Keluarga (Prodeskel)_ klik menu _INPUT DATA SENSUS/SURVEI_, seperti terlihat di gambar berikut.
 
 ![menu-input-data-analisis](https://user-images.githubusercontent.com/249563/37704376-bfc17258-2d4c-11e8-8990-9fac01823b00.png)
 
