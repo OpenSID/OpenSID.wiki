@@ -23,7 +23,8 @@ Akan ditampilkan daftar semua subjek untuk analisis ini. Karena subjek _Data Ang
 
 ![daftar-subjek-analisis](https://user-images.githubusercontent.com/249563/37704374-bf3be8cc-2d4c-11e8-9282-6d6a66643d43.png)
 
-Status pengisian data setiap subjek ditampilkan di kolom _Status_. Seperti terlihat di gambar di atas, aikon [stop-icon] menunjukkan belum ada data yang diisi untuk subjek bersangkutan. Aikon [check-icon] menunjukkan sudah ada data yang diisi untuk subjek tersebut, tetapi tidak menjamin SEMUA data telah diisi.
+Status pengisian data setiap subjek ditampilkan di kolom _Status_. Seperti terlihat di gambar di atas, aikon <img src="https://user-images.githubusercontent.com/249563/37704951-84ee3cae-2d4e-11e8-88d8-985204d0a83c.png" width="30px">
+ menunjukkan belum ada data yang diisi untuk subjek bersangkutan. Aikon [check-icon] menunjukkan sudah ada data yang diisi untuk subjek tersebut, tetapi tidak menjamin SEMUA data telah diisi.
 
 Untuk mengisi dan mengubah data respon suatu subjek, klik tombol _Input Data_ untuk subjek tersebut, seperti terlihat di gambar berikut.
 
