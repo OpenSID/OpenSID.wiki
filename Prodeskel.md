@@ -3,7 +3,7 @@ Pengelolaan data Profil Desa dan Keluarga (Prodeskel) telah mulai diintegrasikan
 1. Data Anggota Keluarga (Prodeskel), untuk mengelola data anggota keluarga. Daftar pertanyaan dan pilihan jawabannya sudah disesuaikan dengan form isian Data Anggota Keluarga di Prodeskel online.
 2. Data Dasar Keluarga (Prodeskel), untuk mengelola data dasar keluarga (DDK). Daftar pertanyaan dan pilihan jawabannya sudah disesuaikan dengan kuesioner DDK di Prodeskel online.
 
-[tampilan layar Daftar Analisis menunjukkan analisis Prodeskel]
+![analisis-prodeskel](https://user-images.githubusercontent.com/249563/37704373-bf04acb8-2d4c-11e8-8946-c7f0e09834ed.png)
 
 Jadi, untuk data profil desa anggota keluarga dan DDK, desa tidak perlu lagi menggunakan aplikasi terpisah atau Excel untuk mengelola data ini secara offline. Bonusnya, desa dapat juga menggunakan fitur menu Analisis lainnya, seperti membuat laporan statistik dsbnya.
 
@@ -13,21 +13,21 @@ Sebagai contoh, berikut ini dijelaskan pengisian dan perubahan data anggota kelu
 
 Di _Daftar Analisis_, klik tombol _Rincian_ di analisis _Data Anggota Keluarga (Prodeskel)_, seperti terlihat di gambar berikut.
 
-[tampilan layar klik tombol rincian Data Anggota Keluarga (Prodeskel)]
+![tombol-rincian-dak](https://user-images.githubusercontent.com/249563/37704379-c0361766-2d4c-11e8-8e15-0e4b8531461b.png)
 
 Di halaman rincian _Data Anggota Keluarga (Prodeskel)_ klik menu INPUT DATA SENSUS/SURVEI, seperti terlihat di gambar berikut.
 
-[tampilan layar klik menu INPUT DATA SENSUS/SURVEI]
+![menu-input-data-analisis](https://user-images.githubusercontent.com/249563/37704376-bfc17258-2d4c-11e8-8990-9fac01823b00.png)
 
 Akan ditampilkan daftar semua subjek untuk analisis ini. Karena subjek _Data Anggota Keluarga (Prodeskel)_ adalah Penduduk, halaman ini menampilkan semua penduduk, seperti terlihat di gambar berikut.
 
-[tampilan layar daftar subjek]
+![daftar-subjek-analisis](https://user-images.githubusercontent.com/249563/37704374-bf3be8cc-2d4c-11e8-9282-6d6a66643d43.png)
 
 Status pengisian data setiap subjek ditampilkan di kolom _Status_. Seperti terlihat di gambar di atas, aikon [stop-icon] menunjukkan belum ada data yang diisi untuk subjek bersangkutan. Aikon [check-icon] menunjukkan sudah ada data yang diisi untuk subjek tersebut, tetapi tidak menjamin SEMUA data telah diisi.
 
 Untuk mengisi dan mengubah data respon suatu subjek, klik tombol _Input Data_ untuk subjek tersebut, seperti terlihat di gambar berikut.
 
-[tampilan layar klik tombol Input Data]
+![tombol-input-data-respon](https://user-images.githubusercontent.com/249563/37704377-bffcd8fc-2d4c-11e8-8658-be2cceeedc94.png)
 
 Di form isian yang ditampilkan, isi setiap kolom sesuai dengan data subjek. Isi sesuai dengan jenis pertanyaan, seperti terlihat di gambar berikut:
 
@@ -35,7 +35,7 @@ Di form isian yang ditampilkan, isi setiap kolom sesuai dengan data subjek. Isi 
 * Di pertanyaan dengan pilihan _drop-down_, pilih satu opsi
 * Di pertanyaan dengan pilihan _check-box_, pilih satu atau lebih opsi
 
-[tampilan layar form isian data respon]
+![form-isian-data-respon](https://user-images.githubusercontent.com/249563/37704375-bf895bfc-2d4c-11e8-960a-235874ffa9d5.png)
 
 Setelah data selesai diisi, klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 
