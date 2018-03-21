@@ -1,4 +1,4 @@
-** Persiapan Analisis 
+## Persiapan Analisis 
 
 Sebelum melakukan analisis, terlebih dahulu buat kesepakatan dengan masyarakat setempat tentang kriteria kesejahteraan berdasarkan potensi lokal agar apa yang dihasilkan sesuai dengan kondisi masyarakat desa setempat, bukan desa lain.
 
@@ -6,27 +6,11 @@ Ini perlu dilakukan karena masing-masing desa tentu memiliki perbedaan kebutuhan
 
 Analisis yang dihasilkan seperti mengisi data analisis di Prodeskel, tetapi bedanya pertanyaan dan nilainya ditentukan sendiri. Nilai per indikator ditentukan atas kesepakatan masyarakat.
 
-** Contoh Analisis
+## Contoh Analisis
 
 Modul Analisis cukup rumit, dan perlu ditekuni secara mendalam untuk mendapatkan manfaat optimal. Salah satu cara untuk mulai memahami modul ini adalah dengan mempelajari contoh.
 
 Contoh analisis menggunakan data Basis Data Terpadu 2015 dijelaskan di [[Analisis BDT 2015]].
-
-** Menambah Analisis Baru
-
-Untuk Menambahkan Analisis Baru Klik >Menu Analisis>>>Tambah Analisis Baru
-[[http://www.opensid.info/analisis/analisis_1.jpg]]
-
-Atau Import data PPLS2 berbentuk excel dengan menekan tombol Import Analisis
-[[http://www.opensid.info/analisis/analisis_2.jpg]]
-
-> Penjelasan form isian Master Analisis
-[[http://www.opensid.info/analisis/analisis_3.jpg]]
-
-Nama Analisis	:  diisi dengan nama pendataan cth : Pendataan DDK 2017
-Unit Analisis 	: Pilih Salah satu sesuai dengan kebutuhan pendataan
-Satus Analisis	: Pilih salah satunya Tidak Terkunci atau terkunci
-Bilangan Pembagi : diisi dengan angka contoh : 1
 
 *** ## Ubah Analisis
 Klik ikon “Ubah” untuk mengubah nama analisis.
