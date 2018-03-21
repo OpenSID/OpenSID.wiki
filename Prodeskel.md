@@ -29,6 +29,15 @@ Untuk mengisi dan mengubah data respon suatu subjek, klik tombol _Input Data_ un
 
 [tampilan layar klik tombol Input Data]
 
+Di form isian yang ditampilkan, isi setiap kolom sesuai dengan data subjek. Isi sesuai dengan jenis pertanyaan, seperti terlihat di gambar berikut:
+
+* Di pertanyaan dengan isian kotak, isi teks bebas
+* Di pertanyaan dengan pilihan _drop-down_, pilih satu opsi
+* Di pertanyaan dengan pilihan _check-box_, pilih satu atau lebih opsi
+
+[tampilan layar form isian data respon]
+
+
     Siapa yang bisa melengkapi ini?
 
 ## Mengimpor data Prodeskel
