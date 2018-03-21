@@ -9,6 +9,26 @@ Jadi, untuk data profil desa anggota keluarga dan DDK, desa tidak perlu lagi men
 
 ## Mengisi dan mengubah data Prodeskel
 
+Sebagai contoh, berikut ini dijelaskan pengisian dan perubahan data anggota keluarga. Pengisian dan perubahan data dasar keluarga mengikuti cara yang serupa.
+
+Di _Daftar Analisis_, klik tombol _Rincian_ di analisis _Data Anggota Keluarga (Prodeskel)_, seperti terlihat di gambar berikut.
+
+[tampilan layar klik tombol rincian Data Anggota Keluarga (Prodeskel)]
+
+Di halaman rincian _Data Anggota Keluarga (Prodeskel)_ klik menu INPUT DATA SENSUS/SURVEI, seperti terlihat di gambar berikut.
+
+[tampilan layar klik menu INPUT DATA SENSUS/SURVEI]
+
+Akan ditampilkan daftar semua subjek untuk analisis ini. Karena subjek _Data Anggota Keluarga (Prodeskel)_ adalah Penduduk, halaman ini menampilkan semua penduduk, seperti terlihat di gambar berikut.
+
+[tampilan layar daftar subjek]
+
+Status pengisian data setiap subjek ditampilkan di kolom _Status_. Seperti terlihat di gambar di atas, aikon [stop-icon] menunjukkan belum ada data yang diisi untuk subjek bersangkutan. Aikon [check-icon] menunjukkan sudah ada data yang diisi untuk subjek tersebut, tetapi tidak menjamin SEMUA data telah diisi.
+
+Untuk mengisi dan mengubah data respon suatu subjek, klik tombol _Input Data_ untuk subjek tersebut, seperti terlihat di gambar berikut.
+
+[tampilan layar klik tombol Input Data]
+
     Siapa yang bisa melengkapi ini?
 
 ## Mengimpor data Prodeskel
