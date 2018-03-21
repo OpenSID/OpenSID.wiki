@@ -100,7 +100,7 @@ Menu Analisis tempat mengelola data hasil survei sesaat, seperti Analisis Kemisk
 
 Data serapan seperti Prodeskel dikelola sebagai analisis bawaan sistem dan sama untuk semua pengguna. Data survei sekali pakai berbeda untuk setiap desa.
 
-Petunjuk pengelolaan Analisis ada di [Pengelolaan Analisis](Menu-Analisis).
+Petunjuk pengelolaan Analisis ada di [Pengelolaan Analisis](Analisis).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508977/3baa7db6-b0ca-11e6-913f-8a7ae7352cc0.png" width="50px"> Bantuan
 
