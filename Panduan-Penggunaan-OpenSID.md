@@ -96,7 +96,9 @@ Tab _PERDES_ digunakan untuk mengelola arsip Peraturan Desa. Petunjuk pengelolaa
 Tab _Inventaris Desa_ digunakan untuk mengelola inventaris barang dan kekayaan desa, termasuk mengeluarkan _Buku Inventaris dan Kekayaan Desa_ sesuai dengan Permendagri No. 47 Tahun 2016. Petunjuk pengelolaan Inventaris Desa ada di [[Inventaris Desa]].
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508969/2d640c4a-b0ca-11e6-9e92-5fa12e9c2bf9.png" width="50px"> Analisis
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Menu Analisis tempat mengelola data hasil survei sesaat, seperti Analisis Kemiskinan Partisipatif, atau tempat menyerap data yang perlu dikelola berkesinambungan, seperti Profil Desa dan Kelurahan (Prodeskel).
+
+Data serapan seperti Prodeskel dikelola sebagai analisis bawaan sistem dan sama untuk semua pengguna. Data survei sekali pakai berbeda untuk setiap desa.
 
 Petunjuk pengelolaan Analisis ada di [Pengelolaan Analisis](Menu-Analisis).
 
