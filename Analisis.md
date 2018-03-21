@@ -37,7 +37,7 @@ Daftar Analisis ini dapat difilter menurut Subjek dan Status Analisis, seperti t
 
 ## Menambah analisis baru
 
-Untuk menambahkan analisisbaaru klik _Tambah Analisis Baru_ seperti terlihat di gambar berikut.
+Untuk menambahkan analisis baru klik _Tambah Analisis Baru_ seperti terlihat di gambar berikut.
 
 [[http://www.opensid.info/analisis/analisis_1.jpg]]
 
