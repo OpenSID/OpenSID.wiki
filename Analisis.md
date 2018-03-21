@@ -35,13 +35,22 @@ Daftar Analisis ini dapat difilter menurut Subjek dan Status Analisis, seperti t
 
     Siapa yang dapat melengkapi ini?
 
-## Menambah analisis baru
+** Menambah analisis baru
 
-    Siapa yang dapat melengkapi ini?
+Untuk Menambahkan Analisis Baru Klik >Menu Analisis>>>Tambah Analisis Baru
+[[http://www.opensid.info/analisis/analisis_1.jpg]]
 
-## Mengimpor analisis
+Atau impor data spesifikasi analisis berbentuk excel dengan menekan tombol Impor Analisis
+[[http://www.opensid.info/analisis/analisis_2.jpg]]
 
-    Siapa yang dapat melengkapi ini?
+
+> Penjelasan form isian Master Analisis
+[[http://www.opensid.info/analisis/analisis_3.jpg]]
+
+Nama Analisis	:  diisi dengan nama pendataan cth : Pendataan DDK 2017
+Unit Analisis 	: Pilih Salah satu sesuai dengan kebutuhan pendataan
+Satus Analisis	: Pilih salah satunya Tidak Terkunci atau terkunci
+Bilangan Pembagi : diisi dengan angka contoh : 1
 
 ## Menghapus analisis
 
