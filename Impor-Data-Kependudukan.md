@@ -35,7 +35,7 @@ Berikut tampilan gambar proses impor data setelah anda klik "Impor Data Penduduk
 Ada desa yang melaporkan mereka memiliki data penduduk yang sudah tersedia sebelumnya di mana isian kolomnya tidak menggunakan kode, tetapi menggunakan tulisannya. Misalnya, kolom _Jenis Kelamin_ berisi tulisan 'LAKI-LAKI' atau
 'PEREMPUAN' dan bukan kode '1' atau '2'. Dalam hal ini, data tersebut dapat dikonversi menggunakan berkas di tautan berikut: http://bit.ly/ImportSID.
 
-Copas data penduduk tersebut ke dalam sheet _Data Penduduk_. Sheet _Export Data Penduduk_ akan berisi data siap impor secara otomatis. Simpan sheet _Export Data Penduduk_ ke berkas menggunakan format Excel 2003.
+Copas data penduduk tersebut ke dalam sheet _Data Penduduk_. Sheet _Export Data Penduduk_ akan, secara otomatis, berisi data menggunakan kode yang siap impor. Simpan sheet _Export Data Penduduk_ ke berkas baru menggunakan format Excel 2003, untuk diimpor menggunakan fitur _Impor Data Kependudukan_.
 
 ## Ketentuan Data
 
