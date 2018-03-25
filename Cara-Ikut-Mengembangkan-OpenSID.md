@@ -54,6 +54,10 @@ Yakinkan git anda sudah mengambil dari _branch_ _master_ yang terkini. Buat git 
 
 Ikuti praktik terbaik dalam koding anda. 
 
+Gunakan coding style standar:
+* [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
+* [PSR-2] (https://www.php-fig.org/psr/psr-2/)
+
 Lakukan testing secara saksama sebelum koding anda bisa dianggap selesai.
 
 ## Bagaimana mengirimkan script ke OpenSID?
