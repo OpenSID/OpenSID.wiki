@@ -61,7 +61,13 @@ Berikut ini contoh berkas data Prodeskel hasil unduh dan untuk digunakan mengimp
 
 ## Mengunggah data ke Prodeskel Online
 
-    Siapa yang bisa melengkapi ini?
+Untuk mengunggah data analisis DAK ke Prodeskel Online menggunakan _AP-Prodeskel_, ikuti langkah berikut:
+
+1. Unduh data Analisis DAK Profil Desa mengikuti petunjuk _Mengunduh data Prodeskel_.
+2. Ubah data hasil _Unduh_ ke format Excel yang digunakan aplikasi _AP-Prodeskel_.
+3. Unggah data tersebut ke Prodeskel Online mengikuti panduan https://github.com/OpenSID/prodeskel/wiki.
+
+<img width="1116" alt="ap-prodeskel" src="https://user-images.githubusercontent.com/249563/38119701-6abcd22e-340f-11e8-8f0e-aae8fc0acf5c.png">
 
 ## Melakukan analisis atas data Prodeskel
 
