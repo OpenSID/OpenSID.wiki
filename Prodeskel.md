@@ -42,9 +42,9 @@ Setelah data selesai diisi, klik tombol _Simpan_ untuk menyimpan data yang telah
 
 ## Mengunduh data Prodeskel
 
-Unduh data respon untuk analisis yang bersangkutan (DAK atau DDK) menggunakan tombol _Unduh_ seperti terlihat di gambar berikut. Di form yang ditampilkan, pilih apakah akan mengunduh format Excel yang berisi data yang sudah terisi sebelumnya (tombol _Form Excel + Isi Data_) atau format Excel yang hanya berisi kolom isian kosong untuk semua subjek analisis -- penduduk/keluarga (tombol _Form Excel + Isi Data_).
+Unduh data respon untuk analisis yang bersangkutan (DAK atau DDK) menggunakan tombol _Unduh_ seperti terlihat di gambar berikut. Di form yang ditampilkan, pilih apakah akan mengunduh format Excel yang berisi data yang sudah terisi sebelumnya (tombol _Form Excel + Isi Data_) atau format Excel yang hanya berisi kolom isian kosong untuk semua subjek analisis -- penduduk/keluarga (tombol _Form Excel + Kode Data_).
 
-[tampilan layar unduh data Prodeskel]
+<img width="1301" alt="unduh-data-analisis" src="https://user-images.githubusercontent.com/249563/38119518-074b63f0-340e-11e8-84ed-de121871ba83.png">
 
 Data dalam format Excel yang diunduh ini dapat dilengkapi dan diimpor kembali untuk menggantikan data respon yang ada di analisis yang bersangkutan.
 
@@ -52,9 +52,12 @@ Data dalam format Excel yang diunduh ini dapat dilengkapi dan diimpor kembali un
 
 Data isian Prodeskel (DAK atau DDK) dapat diimpor menggunakan tombol _Impor_ seperti terlihat di gambar berikut. Impor ini menggunakan format Excel yang diunduh mempergunakan fitur _Unduh_ seperti dijelaskan di bagian _Mengunduh data Prodeskel_ di atas.
 
-Sekiranya desa sudah memiliki data Prodeskel, misalnya hasil unduhan dari Prodeskel online, data tersebut perlu disalin dulu ke dalam format Excel hasil _Mengunduh data Prodeskel_ di atas.
+<img width="1301" alt="impor-data-analisis" src="https://user-images.githubusercontent.com/249563/38119517-0710bf3e-340e-11e8-931f-a0c45c4e85ba.png">
 
-[tampilan layar impor data Prodeskel]
+Sekiranya desa sudah memiliki data Prodeskel, misalnya hasil unduhan dari Prodeskel online, data tersebut perlu disalin dulu ke dalam format Excel hasil _Mengunduh data Prodeskel_ di atas. 
+
+Berikut ini contoh berkas data Prodeskel hasil unduh dan untuk digunakan mengimpor data Prodeskel: <br>
+[format-unduh-impor-prodeskel.zip](https://github.com/OpenSID/OpenSID/files/1862306/format-unduh-impor-prodeskel.zip)
 
 ## Mengunggah data ke Prodeskel Online
 
