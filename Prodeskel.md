@@ -40,18 +40,26 @@ Di form isian yang ditampilkan, isi setiap kolom sesuai dengan data subjek. Isi 
 
 Setelah data selesai diisi, klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 
-## Mengimpor data Prodeskel
-
-    Siapa yang bisa melengkapi ini?
-
 ## Mengunduh data Prodeskel
 
-    Siapa yang bisa melengkapi ini?
+Unduh data respon untuk analisis yang bersangkutan (DAK atau DDK) menggunakan tombol _Unduh_ seperti terlihat di gambar berikut. Di form yang ditampilkan, pilih apakah akan mengunduh format Excel yang berisi data yang sudah terisi sebelumnya (tombol _Form Excel + Isi Data_) atau format Excel yang hanya berisi kolom isian kosong untuk semua subjek analisis -- penduduk/keluarga (tombol _Form Excel + Isi Data_).
+
+[tampilan layar unduh data Prodeskel]
+
+Data dalam format Excel yang diunduh ini dapat dilengkapi dan diimpor kembali untuk menggantikan data respon yang ada di analisis yang bersangkutan.
+
+## Mengimpor data Prodeskel
+
+Data isian Prodeskel (DAK atau DDK) dapat diimpor menggunakan tombol _Impor_ seperti terlihat di gambar berikut. Impor ini menggunakan format Excel yang diunduh mempergunakan fitur _Unduh_ seperti dijelaskan di bagian _Mengunduh data Prodeskel_ di atas.
+
+Sekiranya desa sudah memiliki data Prodeskel, misalnya hasil unduhan dari Prodeskel online, data tersebut perlu disalin dulu ke dalam format Excel hasil _Mengunduh data Prodeskel_ di atas.
+
+[tampilan layar impor data Prodeskel]
 
 ## Mengunggah data ke Prodeskel Online
 
     Siapa yang bisa melengkapi ini?
 
-## Membuat analisis data Prodeskel
+## Melakukan analisis atas data Prodeskel
 
     Siapa yang bisa melengkapi ini?
