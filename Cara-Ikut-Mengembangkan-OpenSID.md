@@ -40,6 +40,8 @@ Kalau programmer mempunyai usul perbaikan yang ingin mereka kerjakan, dan belum 
 
 Sebelum mengerjakan issue, yakinkan issue pilihan anda belum dikerjakan programmer lain. Lihat di comment di issue yang bersangkutan. Juga cek _pull request_ di https://github.com/OpenSID/OpenSID/pulls. Yakinkan belum ada _pull request_ untuk issue tersebut.
 
+Biasanya, satu issue dikerjakan oleh satu programmer saja, supaya pengaturannya tidak menjadi rumit.
+
 Setelah anda memilih issue untuk dikerjakan, beritahu bahwa anda akan mengerjakan suatu issue dengan cara berikut:
 
 * tambahkan comment di issue yang bersangkutan
