@@ -38,7 +38,9 @@ Programmer yang akan kontribusi dihimbau untuk mengerjakan dulu issue yang dipri
 
 Kalau programmer mempunyai usul perbaikan yang ingin mereka kerjakan, dan belum ada di daftar issue, silakan buat issuenya dulu.
 
-Kalau anda tidak mempunyai hak akses untuk meng-assign diri anda sendiri, beritahu bahwa anda akan mengerjakan suatu issue dengan cara berikut:
+Sebelum mengerjakan issue, yakinkan issue pilihan anda belum dikerjakan programmer lain. Lihat di comment di issue yang bersangkutan. Juga cek _pull request_ di https://github.com/OpenSID/OpenSID/pulls. Yakinkan belum ada _pull request_ untuk issue tersebut.
+
+Setelah anda memilih issue untuk dikerjakan, beritahu bahwa anda akan mengerjakan suatu issue dengan cara berikut:
 
 * tambahkan comment di issue yang bersangkutan
 * beritahu forum teknis https://opensid.slack.com, di channel #general.  
