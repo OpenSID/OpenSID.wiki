@@ -55,9 +55,9 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://sid.bangundesa.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini.
+Demo aplikasi OpenSID dapat dilihat di http://demo.opensid.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini.
 
-Modul administrasi OpenSID dapat diaskses pada http://sid.bangundesa.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
+Modul administrasi OpenSID dapat diaskses pada http://demo.opensid.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
 
 ### Forum
 
