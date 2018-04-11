@@ -107,6 +107,7 @@ Langkah-langkah untuk mengurangi resiko kebobolan dan dampaknya, antara lain:
 - ganti semua password secara rutin
 - jaga kerahasiaan semua password
 - identifikasi kelemahan aplikasi OpenSID dari segi keamanan data, dan laporkan supaya bisa diperbaiki
+- selalu update ke versi OpenSID yang terkini, karena versi terkini berusaha menutup celah keamanan yang diketahui
 - pastikan hosting yang digunakan menerapkan praktek terbaik untuk menjaga server mereka dari serangan
 - pelajari syarat & ketentuan penyedia hosting, untuk memastikan apa tanggung jawab mereka bila terjadi kebobolan data. Pilih hosting yang mempunyai skema tanggung jawab sesuai dengan profil resiko desa anda -- sejauh mana desa ingin menghindari resiko. Tentunya desa yang ingin menghindari resiko sama sekali, tidak akan mengonlinekan SID mereka.
 
