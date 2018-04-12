@@ -1,7 +1,7 @@
 ## T: Bagaimana kalau situs kami kena hack, di mana waktu dibuka yang tampil gambar seperti berikut:
 ![kena-hack](https://user-images.githubusercontent.com/249563/38660854-1fe2f266-3e72-11e8-90a7-a768284a7c47.jpg)
 
-**J:** Penebasan situs seperti ini umumnya disebabkan adanya _hacker_ (penebas) yang berhasil mengunggah script _backdoor_ ke situs anda dan kemudian menggunakan script _backdoor_ itu untuk melakukan perusakan, misalnya untuk mengubah berkas _index.php_ supaya menampilkan gambar yang anda laporkan.
+**J:** Penebasan situs seperti ini umumnya disebabkan adanya _hacker_ (penebas) yang berhasil mengunggah script _backdoor_ ke situs anda dan kemudian menggunakan script _backdoor_ itu untuk melakukan perusakan, misalnya untuk mengubah berkas _index.php_ supaya menampilkan gambar seperti di atas.
 
 Kalau sekadar perusakan tampilan situs seperti ini, anda beruntung, karena database tidak diserang. Dan memang, serangan seperti ini sering dimaksudkan untuk mengagetkan pemilik situs dan mengingatkan mereka situs mereka tidak aman.
 
@@ -16,3 +16,5 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 7. Jalankan menu Database > Migrasi DB. Fungsi ini akan memeriksa setiap subfolder di folder _desa_ dan meyakinkan ada berkas _index.html_ untuk menutup pengunjung situs langsung melihat subfolder tersebut.
 
 > **Perhatian**. Kalau script _backdoor_ tidak terhapus, penyerang akan bisa menggunakan lagi untuk mengulang serangan. Cara di atas berasumsi aplikasi OpenSID diinstall menggunakan cPanel tersendiri (langsung di folder <em>public_html</em>. Jika aplikasi OpenSID dipasang di subfolder di dalam folder <em>public_html</em>, penanganan akan berbeda, karena celah keamanan bisa ada di aplikasi lain yang juga ada di <em>public_html</em>.
+
+> **Perhatian**. Cara di atas tidak menggunakan _scanner backdoor_ seperti yang bisa diunduh dari http://www.nubihaxor.com/2017/11/download-shell-backdoor-scanner-terbaru.html. Alat bantu seperti itu memang bermanfaat untuk mencari script _backdoor_. Tapi untuk menggunakan alat bantu seperti ini, anda sebaiknya meminta bantuan dari pegiat yang mengerti.
