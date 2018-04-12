@@ -2,3 +2,15 @@
 ![kena-hack](https://user-images.githubusercontent.com/249563/38660854-1fe2f266-3e72-11e8-90a7-a768284a7c47.jpg)
 
 **J:** Penebasan situs seperti ini umumnya disebabkan adanya _hacker_ (penebas) yang berhasil mengunggah script _backdoor_ ke situs anda dan kemudian menggunakan script _backdoor_ itu untuk melakukan perusakan, misalnya untuk mengubah berkas _index.php_ supaya menampilkan gambar yang anda laporkan.
+
+Kalau sekadar perusakan tampilan situs seperti ini, anda beruntung, karena database tidak diserang. Dan memang, serangan seperti ini sering dimaksudkan untuk mengagetkan pemilik situs dan mengingatkan mereka situs mereka tidak aman.
+
+Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
+
+1. Amankan folder _desa_, dengan cara _compress_ folder desa (buatkan file .zip) dan unduh ke komputer lokal (offline). Folder _desa_ berisi arsip surat, dokumen dan berkas lainnya yang telah diunggah, dan semua berkas ubahan desa.
+2. Hapus semua berkas di folder <em>public_html</em>. Ini dilakukan untuk menjamin script _backdoor_ yang mungkin ada telah terhapus.
+3. Install ulang rilis OpenSID terkini. Selalu update ke versi terkini, yang umumnya lebih aman, karena celah keamanan yang diketahui biasanya telah ditutup.
+4. Di komputer lokal, _ekstrak_ folder _desa_. Teliti setiap berkas di setiap folder. Hapus setiap berkas yang seharusnya tidak ada di folder yang bersangkutan, karena berkas tersebut mungkin berisi script _backdoor_. Fungsi setiap folder dijelaskan di berkas <em>baca-ini.txt</em>.
+5. Unggah folder _desa_ kembali ke folder <em>public_html</em> di cPanel.
+6. Ganti SEMUA password pengguna menggunakan kata sandi yang sukar ditebak.
+7. Jalankan menu Database > Migrasi DB. Fungsi ini akan memeriksa setiap subfolder di folder _desa_ dan meyakinkan ada berkas _index.html_ untuk menutup pengunjung situs langsung melihat subfolder tersebut.
