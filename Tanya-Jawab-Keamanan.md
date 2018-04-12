@@ -16,6 +16,7 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 5. Unggah folder _desa_ kembali ke folder <em>public_html</em> di cPanel.
 6. Jalankan menu Database > Migrasi DB. Fungsi ini akan memeriksa setiap subfolder di folder _desa_ dan meyakinkan ada berkas _index.html_ untuk menutup pengunjung situs langsung melihat isi subfolder tersebut.
 7. Ganti SEMUA password pengguna menggunakan kata sandi yang sukar ditebak. Jangan lupa melakukan ini secara rutin.
+8. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
 
 > **Perhatian**. Kalau script _backdoor_ tidak terhapus, penyerang akan bisa menggunakan lagi untuk mengulang serangan. Cara di atas berasumsi aplikasi OpenSID diinstall menggunakan cPanel tersendiri (langsung di folder <em>public_html</em>. Jika aplikasi OpenSID dipasang di subfolder di dalam folder <em>public_html</em>, penanganan akan berbeda, karena celah keamanan bisa ada di aplikasi lain yang juga ada di <em>public_html</em>.
 
