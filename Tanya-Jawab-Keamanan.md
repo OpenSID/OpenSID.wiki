@@ -7,7 +7,7 @@ Kalau sekadar perusakan tampilan situs seperti ini, anda beruntung, karena datab
 
 Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 
-1. Amankan folder _desa_, dengan cara _compress_ folder desa (buatkan file .zip) dan unduh ke komputer lokal (offline). Folder _desa_ berisi arsip surat, dokumen dan berkas lainnya yang telah diunggah, dan semua berkas ubahan desa.
+1. Amankan folder _desa_, dengan cara _compress_ folder _desa_ (buatkan file .zip) dan unduh ke komputer lokal (offline). Folder _desa_ berisi arsip surat, dokumen dan berkas lainnya yang telah diunggah, dan semua berkas ubahan desa. Walaupun script _backdoor_ banyak ditemukan di folder _desa_, folder itu tetap perlu diamankan, karena berisi data desa. Di langkah (4) di bawah, dijelaskan bahwa folder _desa_ tersebut perlu dibersihkan.
 2. Hapus semua berkas di folder <em>public_html</em>. Ini dilakukan untuk menjamin script _backdoor_ yang mungkin ada telah terhapus.
 3. Install ulang rilis OpenSID terkini. Selalu update ke versi terkini, yang umumnya lebih aman, karena celah keamanan yang diketahui biasanya telah ditutup.
 4. Di komputer lokal, _ekstrak_ folder _desa_. Teliti setiap berkas di setiap subfolder. Periksa setiap berkas yang seharusnya tidak ada di folder yang bersangkutan, karena berkas tersebut mungkin berisi script _backdoor_. Fungsi setiap folder dijelaskan di berkas <em>baca-ini.txt</em>. Kalau ditemukan berkas yang mungkin berisi script _backdoor_:
@@ -19,6 +19,8 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 8. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
 
 > **Perhatian**. Kalau script _backdoor_ tidak terhapus, penyerang akan bisa menggunakan lagi untuk mengulang serangan. 
+
+> **Perhatian**. Apabila anda merasa ragu2 atau tidak percaya diri melakukan langkah (4) di atas, anda dapat meminta bantuan pegiat OpenSID yang mengerti. Coba tanyakan di forum https://www.facebook.com/groups/OpenSID/.
 
 > **Perhatian**. Cara di atas berasumsi aplikasi OpenSID diinstall menggunakan cPanel tersendiri (langsung di folder <em>public_html</em>. Jika aplikasi OpenSID dipasang di subfolder di dalam folder <em>public_html</em>, penanganan akan berbeda, karena celah keamanan bisa ada di aplikasi lain yang juga ada di <em>public_html</em>.
 
