@@ -7,7 +7,7 @@ Kalau sekadar perusakan tampilan situs seperti ini, anda beruntung, karena datab
 
 Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 
-1. Amankan folder _desa_, dengan cara _compress_ folder _desa_ (buatkan file .zip) dan unduh ke komputer lokal (offline). Folder _desa_ berisi arsip surat, dokumen dan berkas lainnya yang telah diunggah, dan semua berkas ubahan desa. Walaupun script _backdoor_ banyak ditemukan di folder _desa_, folder itu tetap perlu diamankan, karena berisi data desa. Di langkah (4) di bawah, dijelaskan bahwa folder _desa_ tersebut perlu dibersihkan.
+1. Amankan folder _desa_, dengan cara _compress_ folder _desa_ (buatkan file .zip) dan unduh ke komputer lokal (offline). Folder _desa_ berisi arsip surat, dokumen dan berkas lainnya yang telah diunggah, dan semua berkas ubahan desa. Walaupun script _backdoor_ banyak ditemukan di folder _desa_, folder itu tetap perlu diamankan, karena berisi data desa. Di langkah (4) di bawah, dijelaskan bahwa folder _desa_ tersebut perlu dibersihkan. Seperti database OpenSID, folder _desa_ perlu dibackup secara rutin.
 2. Hapus semua berkas di folder <em>public_html</em>. Ini dilakukan untuk menjamin script _backdoor_ yang mungkin ada telah terhapus.
 3. Install ulang rilis OpenSID terkini. Selalu update ke versi terkini, yang umumnya lebih aman, karena celah keamanan yang diketahui biasanya telah ditutup.
 4. Di komputer lokal, _ekstrak_ folder _desa_. Teliti setiap berkas di setiap subfolder. Periksa setiap berkas yang seharusnya tidak ada di folder yang bersangkutan, karena berkas tersebut mungkin berisi script _backdoor_. Fungsi setiap folder dijelaskan di berkas <em>baca-ini.txt</em>. Kalau ditemukan berkas yang mungkin berisi script _backdoor_:
