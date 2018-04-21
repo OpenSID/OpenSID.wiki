@@ -1,8 +1,8 @@
 ## Install di Windows menggunakan installer
 
-Untuk rilis tertentu (terakhir rilis https://github.com/OpenSID/OpenSID/releases/tag/v2.9), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
+Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
 
-1. Unduh berkas <em>setup_opensid_[versi].zip</em> dari catatan rilis v2.9 di https://github.com/OpenSID/OpenSID/releases/tag/v2.9
+1. Unduh berkas installer melalui tautan di catatan rilis di https://github.com/OpenSID/OpenSID/releases
 1. Yakinkan tidak ada folder _opensid_ di C:/
 1. Ekstraksi file <em>setup_opensid_[versi].zip</em>
 1. Jalankan installer <em>setup_opensid_[versi].exe</em> ke folder _C:/_
@@ -27,7 +27,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 ### 1. Siapkan server
 
 Perangkat lunak yang diperlukan:
-* PHP 5.x, minimal 5.3
+* PHP 5.x, minimal 5.3.7
 
     > PERHATIAN: Saat ini, OpenSID tidak support PHP v7
 
