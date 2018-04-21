@@ -32,6 +32,6 @@ Data BDT yang tidak ada di database penduduk diabaikan dan dilaporkan.
 
 Proses impor data BDT akan memakan waktu beberapa menit, tergantung dari jumlah data dan kapasitas perangkat komputer yang digunakan.
 
-**Asumsi:
+### Asumsi:
 1. menggunakan analisis BDT seperti yg digunakan di Bima, dan 
-2. data BDT dari TNP2K mengikuti format yg diperoleh Bima (satu sheet).**
+2. data BDT dari TNP2K mengikuti format yg diperoleh Bima (satu sheet).
