@@ -54,6 +54,8 @@ Periksa issue yang akan dikerjakan. Yakinkan informasi yang dibutuhkan sudah len
 * Muat pertanyaan anda di comment di issue yang bersangkutan, dengan menambahkan mention pada pembuat issue dan anggota POKJA. 
 * Juga buat posting di https://www.facebook.com/groups/OpenSID/, meminta semua pengguna yang berkepentingan dengan issue itu untuk menjawab pertanyaan di issue.
 
+Issue yang berdampak pada semua pengguna, misalnya mengubah informasi yang ditampilkan pada suatu menu atau laporan, biasanya perlu disepakati dulu oleh POKJA Analisis Kebutuhan sebelum dikerjakan.
+
 Yakinkan git anda sudah mengambil dari _branch_ _master_ yang terkini. Buat git _branch_ baru sebelum mengerjakan issuenya.
 
 Ikuti praktik terbaik dalam koding anda. 
