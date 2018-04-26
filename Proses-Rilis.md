@@ -4,6 +4,10 @@ Rilis OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaika
 
 Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
+## Testing
+
+Testing perlu melibatkan sebanyak mungkin pengguna. Selalu usahakan memuat versi pra-rilis terkini di situs demo, dan ajak semua anggota komunitas OpenSID di https://www.facebook.com/groups/OpenSID/ untuk ikut mengujicoba dan melaporkan masalah yang ditemukan.
+
     [Masih dalam penulisan. Silakan bantu]
 
 ## Pembuatan Installer
