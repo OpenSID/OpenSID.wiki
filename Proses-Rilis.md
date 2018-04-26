@@ -2,7 +2,7 @@ Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID.
 
 Rilis OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Perubahan yang telah rampung langsung dimasukkan ke branch master sebagai versi pra-rilis yang dapat diunduh kapan saja.
 
-Semua perubahan perlu dihentikan satu hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis.
+Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
     [Masih dalam penulisan. Silakan bantu]
 
