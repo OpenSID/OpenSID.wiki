@@ -5,7 +5,17 @@ OpenSID adalah Sistem Informasi Desa (SID) yang sengaja dirancang supaya terbuka
 
 Untuk melihat perbedaan antara OpenSID dan SID-CRI, sila klik [Tanya-Jawab OpenSID vs SID-CRI](Tanya-Jawab-OpenSID-vs-SID-CRI).
 
+### Format Panduan ini
+
+Panduan ini berbentuk _wiki_, terdiri dari halaman-halaman yang dihubungkan melalui tautan di teks halaman.
+
 Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID](Petunjuk-Memakai-Panduan-OpenSID).
+
+Panduan _wiki_ ini bersifat dinamis, bisa diubah dan dilengkapi kapan saja oleh pegiat OpenSID berdasarkan masukan dari Komunitas OpenSID. 
+
+Panduan dan tutorial OpenSID lainnya dapat juga ditemukan di Internet, walaupun belum tentu selengkap panduan ini atau berisi informasi terkini. Tutorial berbentuk video tersedia di http://opensid.info dan juga dapat ditemukan di [YouTube](https://www.youtube.com/results?search_query=opensid+desa).
+
+Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: http://bit.ly/panduan-opensid-pdf.
 
 ### Install dan Update
 
