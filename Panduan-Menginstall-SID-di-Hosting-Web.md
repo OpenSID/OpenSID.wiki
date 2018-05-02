@@ -59,6 +59,7 @@ Beberapa penyedia hosting yang digunakan desa:
 * hoststres.com, menyediakan ssl
 * [Happy Agung](https://www.facebook.com/agung.adi.5623) (Free SSL untuk akses HTTPS)
 * rumahweb.com, mengizinkan penggunaan .htaccess
+* domainesia.com (Pilih paket super agar bisa menggunakan SSH, git, composer dll)
 * dll
 
 > Silakan tambahkan hosting lain yang juga digunakan desa.
