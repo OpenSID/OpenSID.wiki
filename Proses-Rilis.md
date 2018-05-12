@@ -10,6 +10,17 @@ Testing perlu melibatkan sebanyak mungkin pengguna. Selalu usahakan memuat versi
 
     [Masih dalam penulisan. Silakan bantu]
 
+## Lengkapi Contoh Data Awal
+
+Contoh data awal perlu dilengkapi untuk membantu menjelaskan perbaikan atau fitur baru yang ditambahkan di rilis.
+
+Cara untuk melengkapi data contoh awal:
+
+1. Restore data contoh awal menggunakan menu _Database > Backup/Restore_
+2. Kalau ada perubahan yg dilakukan melalui migrasi, jalankan _Database > Migrasi DB_
+3. Ubah/tambah data yang diperlukan
+4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
+
 ## Pembuatan Installer
 
 Untuk setiap rilis versi resmi diusahakan adanya installer untuk Windows, supaya memudahkan pengguna pemula yang baru mulai menerapkan OpenSID. Tautan ke installer setiap rilis perlu ditambahkan pada catatan rilis di https://github.com/OpenSID/OpenSID/releases.
@@ -19,3 +30,9 @@ Berikut ini diberikan dua cara untuk membuat installer OpenSID untuk Windows. Si
 
 * Petunjuk pembuatan installer untuk Windows menggunakan innosetup ada di [[Pembuatan Installer Menggunakan Innosetup]].
 * Petunjuk pembuatan installer untuk Windows menggunakan NSIS (Nullsoft Scriptable Install System) ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]].
+
+## Lengkapi Panduan
+
+Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/OpenSID/wiki) sesuai dengan perubahan atau penambahan fitur yang dilakukan di rilis.
+
+Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
