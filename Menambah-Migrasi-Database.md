@@ -1,4 +1,6 @@
-Kalau perubahan yang dilakukan memerlukan perubahan database, perubahan tersebut perlu dimasukkan ke dalam script migrasi di berkas `donjo-app/models/database_model.php`.
+Kalau perubahan yang dilakukan memerlukan perubahan database, perubahan tersebut perlu dimasukkan ke dalam script migrasi di berkas `donjo-app/models/database_model.php`. Sesudah dimasukkan ke berkas ini, perubahan database itu bisa dilakukan melalui menu _Database > Migrasi DB_.
+
+Langkah-langkah menambah script migrasi database dijelaskan berikut ini.
 
 Cari setting variabel `$versionMigrate`. Cek apakah sudah ada migrasi ke versi berikutnya. Kalau belum ada, tambahkan, seperti terlihat di gambar berikut.
 
