@@ -65,6 +65,8 @@ Gunakan coding style standar:
 * [PSR-2](https://www.php-fig.org/psr/psr-2/)
 * [Codeigniter PHP Style Guide](https://www.codeigniter.com/user_guide/general/styleguide.html)
 
+Kalau issue yang dikerjakan memerlukan perubahan database, buatkan migrasi database seperti dijelaskan di [[Menambah Migrasi Database]].
+
 Lakukan testing secara saksama sebelum koding anda bisa dianggap selesai.
 
 ## Bagaimana mengirimkan script ke OpenSID?
