@@ -4,6 +4,20 @@ Rilis OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaika
 
 Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
+Langkah-langkah membuat rilis:
+
+1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan
+1. Lengkapi contoh data awal
+1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade menggunakan menu _Database > Migrasi DB_
+1. Lengkapi catatan rilis di file `catatan_rilis_[versi].txt`
+1. Ubah nomor versi di `opensid_helper.php`
+1. Commit semua perubahan ke branch `master`
+1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, menggunakan tag _vxx.yy_, di mana _xx_ adalah dua digit terakhir tahun, dan _yy_ adalah nomor bulan (contoh _v18.06_ untuk rilis bulan Juni 2018)
+1. Publish rilis
+1. Update situs demo http://demo.opensid.info dengan rilis baru
+1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
+1. Lengkapi panduan
+
 ## Testing
 
 Testing perlu melibatkan sebanyak mungkin pengguna. Selalu usahakan memuat versi pra-rilis terkini di situs demo, dan ajak semua anggota komunitas OpenSID di https://www.facebook.com/groups/OpenSID/ untuk ikut mengujicoba dan melaporkan masalah yang ditemukan.
