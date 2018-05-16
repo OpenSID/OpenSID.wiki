@@ -28,7 +28,7 @@ Testing perlu melibatkan sebanyak mungkin pengguna. Selalu usahakan memuat versi
 
 Contoh data awal perlu dilengkapi untuk membantu menjelaskan perbaikan atau fitur baru yang ditambahkan di rilis.
 
-Cara untuk melengkapi data contoh awal:
+Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secara langsung):
 
 1. Restore data contoh awal menggunakan menu _Database > Backup/Restore_
 2. Kalau ada perubahan yg dilakukan melalui migrasi, jalankan _Database > Migrasi DB_
