@@ -32,7 +32,7 @@ Cara untuk melengkapi data contoh awal:
 
 1. Restore data contoh awal menggunakan menu _Database > Backup/Restore_
 2. Kalau ada perubahan yg dilakukan melalui migrasi, jalankan _Database > Migrasi DB_
-3. Ubah/tambah data yang diperlukan
+3. Ubah/tambah data yang diperlukan melalui fitur aplikasi biasa
 4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
 
 ## Pembuatan Installer
