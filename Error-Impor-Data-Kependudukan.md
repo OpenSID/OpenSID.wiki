@@ -6,6 +6,8 @@ Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kepen
 
 Hal ini bisa terjadi apabila ada data dengan NIK yang sama. Baris-baris itu akan menghasilkan satu penduduk untuk NIK itu, dengan data yang diisi dari baris terakhir yang mempunyai NIK tersebut. Yaitu, impor penduduk akan menimpa data penduduk dengan NIK yang sama, kalau ada.
 
+> Perhatian. Untuk mengimpor penduduk yang belum memiliki NIK, isi dengan NIK bernilai 0 (nol). NIK nol menunjukkan penduduk tersebut belum memiliki NIK resmi.
+
 ## Dusun, RW, RT tidak tampil
 
 **Error yang dialami**: Setelah data penduduk diimpor (Impor Excel), ada data penduduk yang tidak menampilkan Dusun, RW dan RT; padahal di file Excel kolom Dusun, RW dan RT telah terisi dengan benar.
