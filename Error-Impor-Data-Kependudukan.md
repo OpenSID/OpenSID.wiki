@@ -1,5 +1,11 @@
 Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kependudukan_ dan penanganannya.
 
+## Jumlah data yang diimpor tidak sesuai dengan jumlah penduduk di halaman Penduduk
+
+**Error yang dialami**: Pada waktu impor, jumlah data yang dilaporkan lebih dari jumlah data yang tampil di halaman Penduduk.
+
+Hal ini bisa terjadi apabila ada data dengan NIK yang sama. Baris-baris itu akan menghasilkan satu penduduk untuk NIK itu, dengan data yang diisi dari baris terakhir dengan NIK tersebut.
+
 ## Dusun, RW, RT tidak tampil
 
 **Error yang dialami**: Setelah data penduduk diimpor (Impor Excel), ada data penduduk yang tidak menampilkan Dusun, RW dan RT; padahal di file Excel kolom Dusun, RW dan RT telah terisi dengan benar.
