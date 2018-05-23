@@ -4,7 +4,7 @@ Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kepen
 
 **Error yang dialami**: Pada waktu impor, jumlah data yang dilaporkan lebih dari jumlah data yang tampil di halaman Penduduk.
 
-Hal ini bisa terjadi apabila ada data dengan NIK yang sama. Baris-baris itu akan menghasilkan satu penduduk untuk NIK itu, dengan data yang diisi dari baris terakhir dengan NIK tersebut.
+Hal ini bisa terjadi apabila ada data dengan NIK yang sama. Baris-baris itu akan menghasilkan satu penduduk untuk NIK itu, dengan data yang diisi dari baris terakhir yang mempunyai NIK tersebut.
 
 ## Dusun, RW, RT tidak tampil
 
