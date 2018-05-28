@@ -79,6 +79,8 @@ Setelah contoh data awal selesai diimport, anda dapat mengakses modul Admin di h
 
 ### 7. Dapatkan Google API Key dan masukkan ke SID
 
+> Perhatian. Di versi v18.06 (Juni 2018), semua peta menggunakan OpenStreetMap, dan Google API key tidak diperlukan lagi.
+
 SID menyediakan berbagai fitur yang memakai fasilitas peta dari Google Maps. Untuk mempergunakan fasilitas Google tersebut, Google mengharuskan pemakai memiliki Google API Key.
 
 Sebagai contoh, widget _Lokasi Kantor Desa_ di sidebar modul web tidak akan menampilkan peta apabila Google API Key belum terpasang.
