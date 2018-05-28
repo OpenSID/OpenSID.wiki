@@ -9,9 +9,11 @@ Pada tampilan login, isikan username dan password administrator SID. Pada instal
 * Username: admin
 * Password: sid304
 
-Sebaiknya demi keamanan data SID, password ini segera diganti.
+Kalau login salah lebih dari 3 (tiga) kali, untuk keamanan form login akan terkunci untuk beberapa menit.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17802150/26c203fe-6621-11e6-803e-ef48729c537b.jpg" width="80%">
+Sebaiknya demi keamanan data SID, password default/awal di atas segera diganti.
+
+<img width="80%" alt="login-admin" src="https://user-images.githubusercontent.com/249563/40609022-c46d4db0-62b0-11e8-848a-21056390966a.png">
 
 Setelah login, modul Administrasi akan ditampilkan, seperti terlihat di gambar berikut.
 
