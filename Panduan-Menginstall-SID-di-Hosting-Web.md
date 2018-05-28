@@ -46,7 +46,7 @@ Komunitas OpenSID juga menyediakan domain _opensid.id_ yang dapat digunakan oleh
 
 Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang memanfaatkan fasilitas hosting yang disediakan penyedia aplikasi (seperti http://sideka.id), pada umumnya cukup membuat perjanjian dengan penyedia tersebut mengenai hosting yang mereka sediakan.
 
-Bagi yang menggunakan domain _opensid.id_, Komunitas OpenSID menyediakan opsi hosting gratis. Desa yang berminat dapat mendaftar untuk hosting gratis ini di http://opensid.id.
+Bagi yang menggunakan domain _opensid.id_, Komunitas OpenSID menyediakan opsi hosting yang diberi diskon khusus, yang harganya juga termasuk donasi kepada OpenSID. Desa yang berminat dapat mendaftar untuk hosting gratis ini di http://opensid.id.
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
