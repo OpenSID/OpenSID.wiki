@@ -27,8 +27,16 @@ Klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
 <img width="80%" alt="form-isian-pemerintah-desa" src="https://user-images.githubusercontent.com/249563/27306661-c99d793e-5589-11e7-9cc9-4e682b506d81.png">
 
 ## Mengubah Data Staf Desa
-Untuk mengubah data Staf desa tekan ubah
+Untuk mengubah data Staf desa tekan tombol _Ubah_ seperti terlihat di gambar berikut. Di form yang ditampilkan, ubah data seperlunya. Klik tombol _Simpan_ untuk menyimpan perubahan yang telah dilakukan.
+
 ![](https://i.imgur.com/tDXPH2x.jpg)
+
+## Mengaktif/non-aktifkan Staf Desa
+Untuk mengaktif/non-aktifkan staf desa, buka form untuk mengubah data staf desa seperti dijelaskan di atas. Di form isian itu klik tombol _Aktif_ atau _Tidak Aktif_ seperti terlihat di gambar berikut. Klik _Simpan_ untuk menyimpan perubahan yang dilakukan.
+
+Staf yang tidak aktif tidak akan tampil di _Widget Aparatur Desa_ (lihat penjelasan di bagian bawah halaman ini).
+
+<img width="80%" alt="aktifkan-staf-desa" src="https://user-images.githubusercontent.com/249563/40608544-224d92f2-62af-11e8-96f4-35c1d4922bf5.png">
 
 ## Menghapus Staf Desa
 Untuk menghapus data staf desa tekan logo hapus
