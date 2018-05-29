@@ -1,7 +1,49 @@
 Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata bekas penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. 
 
-Untuk pergi ke laman _Log Penduduk_, klik Penduduk > Penduduk > Log Penduduk.
+Untuk pergi ke laman _Log Penduduk_, klik _Penduduk > Penduduk > Log Penduduk_, seperti ditunjukkan di gambar berikut.
 
-[screen shot laman Log Penduduk]
+[tampilan navigasi ke Log Penduduk]
 
+Tombol itu akan menampilkan halaman seperti terlihat di gambar berikut.
 
+[screen shot laman Log Penduduk dengan contoh penduduk mati, hilang dan pindah]
+
+## Mengubah status dasar penduduk
+
+Status dasar penduduk diubah di halaman _Penduduk > Penduduk_ seperti dijelaskan di [[Pengisian Data Penduduk]]. Setiap penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah akan muncul di Log Penduduk, seperti bisa dilihat di gambar di atas.
+
+Kalau pengguna keliru mengubah status dasar seorang penduduk, status dasarnya dapat dikembalikan ke status Hidup (normal) dengan menekan tombol untuk penduduk yang bersangkutan seperti ditunjukkan di gambar berikut.
+
+[tampilan layar tombol kembalikan status dasar]
+
+## Mengubah data log penduduk
+
+Untuk mengubah data untuk suatu penduduk, klik tombol seperti terlihat di gambar berikut.
+
+[tampilan layar tombol ubah log penduduk]
+
+Di form yang ditampilkan, ganti tanggal peristiwa dan/atau catatan peristiwa. Klik Simpan untuk menyimpan perubahan itu.
+
+[tampilan layar mengubah data log penduduk]
+
+## Mencari penduduk
+
+Untuk mencari penduduk di Log Penduduk berdasarkan nama, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik Cari. Penduduk yang namanya berisi kata yang dicari akan ditampilkan.
+
+[tampilan layar mencari penduduk]
+
+## Memilah log penduduk
+
+Log Penduduk bisa dipilah berdasarkan status dasar, jenis kelamin, agama dan dusun/rw/rt. Untuk memilah log penduduk, pilih pemilah yang diinginkan. Gambar berikut memperlihatkan pilihan status dasar yang dapat digunakan untuk memilah Log Penduduk. Penduduk dengan status yang dipilih akan ditampilkan.
+
+[tampilan layar memilah log penduduk]
+
+## Mengurut log penduduk
+
+[tampilan layar mengurut log penduduk]
+
+## Mencetak laporan log penduduk
+
+[tampilan layar mencetak laporan]
+
+## Mengunduh laporan log penduduk
