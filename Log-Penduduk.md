@@ -40,10 +40,20 @@ Log Penduduk bisa dipilah berdasarkan status dasar, jenis kelamin, agama dan dus
 
 ## Mengurut log penduduk
 
+Urutan Log Penduduk dapat diubah dengan menekan judul kolom yang ada simbol "sort", seperti terlihat di gambar berikut. Misalnya, untuk mengurut berdasarkan umur, klik judul kolom _Umur_. Klik satu kali untuk urutan ke atas dan sekali lagi untuk mengurut menurun.
+
 [tampilan layar mengurut log penduduk]
 
 ## Mencetak laporan log penduduk
 
-[tampilan layar mencetak laporan]
+Untuk mencetak daftar Log Penduduk, klik tombol _Cetak_ seperti terlihat di gambar berikut.
+
+[tampilan layar tombol cetak dan unduh laporan]
+
+Gambar berikut menunjukkan contoh hasil cetak.
+
+[tampilan layar hasil cetak laporan]
 
 ## Mengunduh laporan log penduduk
+
+Untuk mengunduh data semua log penduduk dalam format Excel, klik tombol _Unduh_ seperti terlihat di gambar di atas.
