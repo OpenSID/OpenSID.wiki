@@ -40,6 +40,17 @@ Berikut contoh gambarnya:
 
 ![gambar3](https://cloud.githubusercontent.com/assets/20592788/18204140/afa19388-714d-11e6-8064-e49c7e9f06d9.png)
 
+### Lokasi Kantor Desa
+
+Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
+
+<img src="https://cloud.githubusercontent.com/assets/20512335/20085409/aa320dc6-a5a3-11e6-8b3f-b9ace7ee1168.jpg" width="80%">
+
+### Wilayah Desa
+
+Tombol _Wilayah Desa_ digunakan untuk membuat atau mengubah batas-batas wilayah desa yang ditampilkan di widget _Wilayah Desa_ di modul Web. Petunjuk mengubah peta _Wilayah Desa_ ada di [[Widget Wilayah Desa]].
+
+[tampilan tombol Wilayah Desa]
 
 ## Pemerintah Desa
 
@@ -57,20 +68,3 @@ Gambar 2.
 
 
 
-
-
-
-
-Untuk mengganti logo desa, pilih file logo yang akan dipakai dengan menekan tombol _Choose File_ (atau _Browse_).
-
-File logo harus dalam format .jpg atau .png, dengan dimensi 100 x 100 pixel.
-
-Setelah dipilih, klik tombol _Simpan_ untuk menyimpan perubahan.
-
-[screen shot ganti logo]
-
-# Lokasi Kantor Desa
-
-Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
-
-<img src="https://cloud.githubusercontent.com/assets/20512335/20085409/aa320dc6-a5a3-11e6-8b3f-b9ace7ee1168.jpg" width="80%">
