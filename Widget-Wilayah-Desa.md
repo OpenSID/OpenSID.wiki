@@ -14,7 +14,11 @@ Untuk mengubah peta batas wilayah desa, klik tombol _Wilayah Desa_, seperti ditu
 
 ### Menghapus batas wilayah yang ada
 
-Di form yang ditampilkan, batas wilayah yang ada dapat dihapus mengikuti langkah-langkah di gambar berikut.
+Di form yang ditampilkan, batas wilayah yang ada dapat dihapus mengikuti langkah-langkah berikut:
+
+1. Klik aikon seperti ditunjukkan di gambar berikut untuk mengaktifkan modus _removal_
+1. Klik wilayah yang akan dihapus.
+1. Klik aikon _removal_ sekali lagi untuk keluar dari modus _removal_.
 
 [tampilan langkah menghapus batas]
 
