@@ -50,7 +50,7 @@ Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta L
 
 Tombol _Wilayah Desa_ digunakan untuk membuat atau mengubah batas-batas wilayah desa yang ditampilkan di widget _Wilayah Desa_ di modul Web. Petunjuk mengubah peta _Wilayah Desa_ ada di [[Widget Wilayah Desa]].
 
-[tampilan tombol Wilayah Desa]
+<img width="1254" alt="pengaturan-wilayah-desa" src="https://user-images.githubusercontent.com/249563/40632812-45d396c0-632e-11e8-9c5e-5ec516c7dbc4.png">
 
 ## Pemerintah Desa
 
