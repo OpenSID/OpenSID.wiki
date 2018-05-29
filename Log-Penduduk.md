@@ -4,7 +4,7 @@ Untuk pergi ke laman _Log Penduduk_, klik _Penduduk > Penduduk > Log Penduduk_, 
 
 [tampilan navigasi ke Log Penduduk]
 
-Tombol itu akan menampilkan halaman seperti terlihat di gambar berikut.
+Tombol itu akan menampilkan halaman seperti terlihat di gambar berikut. Kolom _Umur_ di Log Penduduk menunjukkan umur yang bersangkutan pada waktu terjadinya peristiwa, bukan umur pada saat datanya ditampilkan.
 
 [screen shot laman Log Penduduk dengan contoh penduduk mati, hilang dan pindah]
 
