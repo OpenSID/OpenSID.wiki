@@ -126,9 +126,9 @@ Gambar berikut menunjukkan contoh hasil cetak.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18119049/3357ac2c-6f8b-11e6-9460-3e6c3c315382.jpg" width="80%">
 
-## Mengekspor Data Penduduk ke Excel
+## Mengunduh Data Penduduk ke Excel
 
-Untuk mengekspor data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di atas.
+Untuk mengunduh data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di atas.
 
 
 
