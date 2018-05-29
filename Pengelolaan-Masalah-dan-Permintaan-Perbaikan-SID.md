@@ -50,7 +50,7 @@ Prinsip prioritasi yang menjadi pegangan _Pokja Analisis Kebutuhan_ diuraikan di
 
 Untuk membuat suatu issue lebih tinggi kemungkinannya dipilih, lakukan hal-hal berikut:
 
-1. Tulis issuenya sejelas mungkin. Edit issuenya supaya berisi hanya satu fitur. Issue yang berisi berbagai permintaan akan dianggap terlalu rumit dan cenderung dihindari oleh pegiat.
+1. Tulis issuenya sejelas mungkin. Judul issue perlu menjelaskan masalah secara ringkas. Edit issuenya supaya berisi hanya satu fitur. Issue yang berisi berbagai permintaan akan dianggap terlalu rumit dan cenderung dihindari oleh pegiat.
 1. Jelaskan secara detail aturan-aturan yang berlaku untuk fitur yang diinginkan. Ingat programmer yang mengerjakan issue umumnya bukan perangkat desa sehingga anda perlu menjelaskan segala rinci -- jangan berasumsi programmer 'harusnya sudah mengerti'.
 1. Lampirkan gambar konsep apa yang diinginkan (misalnya tata letak laporan). Lebih banyak detail maka akan lebih mudah untuk pegiat menerapkan usulan anda.
 1. Ceritakan mengapa issue itu penting bagi desa anda dan desa lainnya. Pegiat biasanya memilih issue yang akan bermanfaat bagi banyak desa.
