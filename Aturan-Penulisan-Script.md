@@ -1,6 +1,6 @@
 Semua penambahan atau perubahan pada script PHP pada OpenSID harus mengikuti aturan yang diuraikan berikut ini.
 
-Ikuti aturan seperti dijelaskan di daftar tautan berikut. Di mana ada perbedaan gunakan aturan sesuai urutan, kecuali ditentukan di bagian _Contoh dan Penjelasan_. Yaitu, aturan di bagian _Contoh dan Penjelasan_ selalu diutamakan.
+Ikuti aturan seperti dijelaskan di daftar tautan berikut. Di mana ada perbedaan gunakan aturan sesuai urutan tautan, kecuali ditentukan di bagian _Contoh dan Penjelasan_. Yaitu, aturan di bagian _Contoh dan Penjelasan_ selalu diutamakan.
 
 1. [Codeigniter PHP Style Guide](https://www.codeigniter.com/user_guide/general/styleguide.html)
 2. [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
