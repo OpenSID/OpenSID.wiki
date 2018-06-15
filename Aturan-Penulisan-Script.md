@@ -10,4 +10,15 @@ Khusus untuk views, ikuti [aturan penulisan script untuk views](http://platesphp
 
 ## Contoh dan Penjelasan 
 
+### Penamaan method 
+
+Nama method harus seluruhnya terdiri dari huruf kecil dan menunjukkan fungsinya secara jelas, sebaiknya menggunakan kata kerja. Kalau berisi beberapa kata, hubungkan menggunakan _underscore_ (_). 
+
+Contoh:
+
+`function get_log_status_dasar()`
+
+
+### Penamaan variabel
+
 
