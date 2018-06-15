@@ -60,7 +60,7 @@ Yakinkan git anda sudah mengambil dari _branch_ _master_ yang terkini. Buat git 
 
 Ikuti praktik terbaik dalam koding anda. 
 
-Turuti aturan penulisan script yang diuraikan di [[Aturan Penulisan Script]]
+Turuti aturan penulisan script yang diuraikan di [[Aturan Penulisan Script]].
 
 Kalau issue yang dikerjakan memerlukan perubahan database, buatkan migrasi database seperti dijelaskan di [[Menambah Migrasi Database]].
 
