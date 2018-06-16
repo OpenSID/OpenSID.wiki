@@ -23,4 +23,8 @@ Contoh:
 
 ### Penamaan variabel
 
+Nama variabel harus seluruhnya terdiri dari huruf kecil dan menunjukkan fungsinya secara jelas. Kalau berisi beberapa kata, hubungkan menggunakan _underscore_ (_). 
 
+Contoh:
+
+`penolong_kelahiran`
