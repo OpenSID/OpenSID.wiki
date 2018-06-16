@@ -14,9 +14,11 @@ Khusus untuk views, ikuti [aturan penulisan script untuk views](http://platesphp
 
 Nama method harus seluruhnya terdiri dari huruf kecil dan menunjukkan fungsinya secara jelas, sebaiknya menggunakan kata kerja. Kalau berisi beberapa kata, hubungkan menggunakan _underscore_ (_). 
 
+Jangan gunakan prefix _underscore_(_), termasuk jangan membubuhi _underscore_ sebelum nama method yang bersifat _private_. Melainkan selalu gunakan deklarasi _private_ atau _public_ pada setiap method.
+
 Contoh:
 
-`function get_log_status_dasar()`
+`public function get_log_status_dasar()`
 
 
 ### Penamaan variabel
