@@ -28,3 +28,25 @@ Nama variabel harus seluruhnya terdiri dari huruf kecil dan menunjukkan fungsiny
 Contoh:
 
 `penolong_kelahiran`
+
+### Penggunaan kurung kurawal
+
+Mengikuti Codeigniter PHP Style Guide, kurung kurawal untuk fungsi dan struktur kontrol diletakkan di baris tersendiri, seperti contoh berikut:
+```
+function foo($bar)
+{
+        // ...
+}
+
+foreach ($arr as $key => $val)
+{
+        // ...
+}
+
+if ($foo == $bar)
+{
+        // ...
+}
+else
+{
+```
