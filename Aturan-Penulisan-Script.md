@@ -52,3 +52,8 @@ else
         // ...
 }
 ```
+## Aturan UX
+
+### Tautan ke situs eksternal
+
+Tautan ke URL eksternal (di luar aplikasi OpenSID) sebaiknya membuka tab browser baru (gunakan `target='_blank'`) dan tidak menggantikan/menutup halaman berisi tautan tersebut.
