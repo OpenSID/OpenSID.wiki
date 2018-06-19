@@ -57,3 +57,11 @@ else
 ### Tautan ke situs eksternal
 
 Tautan ke URL eksternal (di luar aplikasi OpenSID) sebaiknya membuka tab browser baru (gunakan `target='_blank'`) dan tidak menggantikan/menutup halaman berisi tautan tersebut.
+
+### Judul tombol form isian
+
+Gunakan judul tombol di form isian sebagai berikut, dan letakkan semuanya di bagian bawah form:
+
+* "Kembali" untuk tombol keluar dari form isian tanpa menyimpan data
+* "Batal" untuk tombol mengembalikan perubahan isian data menjadi seperti semula
+* "Simpan" untuk tombol menyimpan perubahan isian data
