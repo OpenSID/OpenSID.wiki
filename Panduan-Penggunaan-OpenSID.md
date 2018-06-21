@@ -111,7 +111,8 @@ Program bantuan yang dikelola desa, seperti bantuan pada kelompok masyarakat ter
 Petunjuk pengelolaan Program Bantuan ada di [Pengelolaan Program Bantuan](Pengelolaan-Program-Bantuan).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508991/4d9d046c-b0ca-11e6-9be6-a9043b8b2734.png" width="50px"> Persil
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+
+Petunjuk modul Persil ada di [Panduan Persil](Persil).
 
 # <img src="https://cloud.githubusercontent.com/assets/249563/20508992/4dd7e30c-b0ca-11e6-8441-c193d4125dd7.png" width="50px"> Plan
 
