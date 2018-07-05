@@ -1,3 +1,10 @@
+## T: Bagaimana caranya mengatasi error seperti berikut di log file?
+![strict-error](https://user-images.githubusercontent.com/249563/42353326-1fe2f76a-8103-11e8-81c3-5a6fe9d333da.jpg)
+
+**J: ** Masalah di setting mysql/mariadb. Cari file my.ini atau my.cnf dan hapus setting sql-mode "STRICT_TRANS_TABLES" . Lihat https://stackoverflow.com/questions/15438840/mysql-error-1364-field-doesnt-have-a-default-values ....
+
+Atau bisa juga di phpmyadmin: tab "More" -> "Variables" -> cari sql mode, dan hapus.
+
 ## T: Bagaimana menghapus artikel bawaan OpenSID yang di gambar berikut?
 
 ![artikel-kategori-salah](https://user-images.githubusercontent.com/249563/35851512-d99598a8-0b5a-11e8-886c-2f5a2e4a631f.jpg)
