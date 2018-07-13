@@ -25,6 +25,8 @@ src="https://www.youtube.com/embed/tgbNymZ7vqY">
 ```
 Penggunaan tag seperti itu secara default dinon-aktifkan di penampilan Web, karena alasan keamanan. Tag seperti `<iframe>` hanya bisa aktif untuk artikel yang dibuat oleh _pengguna terpecaya_. Pengguna yang dipercaya dalam hal ini ditentukan melalui setting di berkas `desa/config/config.php`. Lihat gambar berikut berisi contoh setting _user_admin_ untuk membuat pengguna dengan _id_ 1 (biasanya _admin_) menjadi _pengguna terpecaya_ yang dapat membuat artikel yang menampilkan video atau fitur lainnya yang mempunyai resiko keamanan.
 
+Setting ini sengaja harus dilakukan melalui berkas (yaitu hanya dapat dilakukan oleh petugas yang mempunyai akses pada cPanel atau sistem operasi), untuk mengurangi resiko dimanipulasi oleh penyerang web.
+
 <img width="1298" alt="setting-user-admin" src="https://user-images.githubusercontent.com/249563/42673578-78f299d0-86af-11e8-9c65-e2a8e297bf0a.png">
 
 
