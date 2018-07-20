@@ -69,6 +69,11 @@ Untuk mengunggah data analisis DAK ke Prodeskel Online menggunakan _AP-Prodeskel
 
 <img width="1116" alt="ap-prodeskel" src="https://user-images.githubusercontent.com/249563/38119701-6abcd22e-340f-11e8-8f0e-aae8fc0acf5c.png">
 
+## File ".tmp is not readable"
+![tmp_not_readable](https://github.com/rhezaaw/siput/blob/master/5.jpg?raw=true)
+
+Ketika meng-import data analisis dan terjadi error "the file name ..tmp is not readable" maka file hasil unduhan DDK perlu dibuka menggunakan Excel dan kemudian di-'save as' dalam format .xls format 2003. File dengan format Excel 2003 tersebut yg diimport.
+
 ## Melakukan analisis atas data Prodeskel
 
     Siapa yang bisa melengkapi ini?
