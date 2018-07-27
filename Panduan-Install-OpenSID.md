@@ -1,14 +1,20 @@
 ## Install di Windows menggunakan installer
 
-Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. Langkah yang perlu diikuti adalah sebagai berikut:
+Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
+
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk v18.07, petunjuk untuk installer [OpenSID-18.07-VC9-installer.exe](https://drive.google.com/file/d/15BB0fAenMnSf8NigFeT8_LI7UpvQY4au/view) adalah sebagai berikut:
 
 1. Unduh berkas installer melalui tautan di catatan rilis di https://github.com/OpenSID/OpenSID/releases
-1. Yakinkan tidak ada folder _opensid_ di C:/
-1. Ekstraksi file <em>setup_opensid_[versi].zip</em>
-1. Jalankan installer <em>setup_opensid_[versi].exe</em> ke folder _C:/_
-1. Di folder _C:/opensid_, double-click file _xampp-control.exe_
-1. Di tampilan Control Panel XAMPP, yakinkan _Apache_ dan _MySQL_ tampil dengan warna hijau, yang menunjukkan kedua servis itu sudah jalan
-1. Di _browser_ anda (misalnya Chrome atau Firefox), masukkan alamat _http://localhost/opensid/index.php/first_ untuk menampilkan modul web SID
+1. Ekstraksi file <em>[installer].zip</em>
+1. Jalankan installer <em>[installer].exe</em>
+
+Informasi tambahan :
+1. Web portal akses ke http://localhost
+2. Akses halaman administrator web portal http://localhost/wp-admin
+3. Akses OpenSID http://localhost/opensid
+4. Username : admin | Password : sid304 (digunakan di Web Portal dan OpenSID).
+5. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
+
 
 Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
 
