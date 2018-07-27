@@ -5,7 +5,6 @@ Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/
 Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk v18.07, petunjuk untuk installer [OpenSID-18.07-VC9-installer.exe](https://drive.google.com/file/d/15BB0fAenMnSf8NigFeT8_LI7UpvQY4au/view) adalah sebagai berikut:
 
 1. Unduh berkas installer melalui tautan di catatan rilis di https://github.com/OpenSID/OpenSID/releases
-1. Ekstraksi file <em>[installer].zip</em>
 1. Jalankan installer <em>[installer].exe</em>
 
 Informasi tambahan :
@@ -14,7 +13,6 @@ Informasi tambahan :
 3. Akses OpenSID http://localhost/opensid
 4. Username : admin | Password : sid304 (digunakan di Web Portal dan OpenSID).
 5. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
-
 
 Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
 
