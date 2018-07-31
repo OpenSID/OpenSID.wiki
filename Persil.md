@@ -3,3 +3,9 @@ Persil adalah catatan tanah mulai dari persil dan kohir dan objeknya...keseluruh
 *Data Persil => merupakan data tanah milik masyarakat desa/nagari baik itu Milik pribadi, milik perorangan peruntukan kaum, dan Milik Kaum/suku (diminang ada tanah kaum) - dan ini di buat pada Jenis Persil. dan untuk peruntukan di isi dengan : 1. Pertanian (Sawah, Ladang, kebun,Dll), 2. Non Pertanian (Perumahan, Kantor, Dll)
 
     Siapa yang dapat melengkapi ini?
+
+## Menambah Persil
+
+Untuk memasukkan data persil dengan pemilik luar desa, gunakan menu tambah data manual.
+
+<img width="1242" alt="persil-non-warga" src="https://user-images.githubusercontent.com/249563/43460656-95d9f098-9514-11e8-8024-9b8ad9c192d3.png">
