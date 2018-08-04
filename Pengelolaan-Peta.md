@@ -11,6 +11,8 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita
 
 #### Mengubah Lokasi Penduduk
 
+<img width="1359" alt="lokasi-penduduk" src="https://user-images.githubusercontent.com/249563/43673688-60b4c6ec-980a-11e8-8abe-598d30c2d973.png">
+
     Siapa yang dapat melengkapi petunjuk ini?
 
 #### Menampilkan Lokasi Semua Penduduk
