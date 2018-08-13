@@ -117,4 +117,11 @@ Gunakan judul tombol di form isian sebagai berikut, dan letakkan semuanya di bag
 
 * "Kembali" untuk tombol keluar dari form isian tanpa menyimpan data
 * "Batal" untuk tombol mengembalikan perubahan isian data menjadi seperti semula
-* "Simpan" untuk tombol menyimpan perubahan isian data
+* "Simpan" untuk tombol menyimpan pengisian/perubahan isian data
+
+### Judul tombol form modal
+
+Gunakan judul tombol di form modal sebagai berikut, dan letakkan semuanya di bagian bawah form:
+
+* "Tutup" menutup form modal tanpa melakukan perubahan
+* "Simpan" untuk tombol menyimpan pengisian/perubahan isian data. Tombol ini juga menutup form.
