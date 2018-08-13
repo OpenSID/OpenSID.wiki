@@ -1,7 +1,8 @@
 ## T: Bagaimana caranya mengatasi error seperti berikut di log file?
 ![strict-error](https://user-images.githubusercontent.com/249563/42353326-1fe2f76a-8103-11e8-81c3-5a6fe9d333da.jpg)
-
-**J: ** Masalah di setting mysql/mariadb. Cari file my.ini atau my.cnf dan hapus setting sql-mode "STRICT_TRANS_TABLES" . Lihat https://stackoverflow.com/questions/15438840/mysql-error-1364-field-doesnt-have-a-default-values ....
+Atau tampil error seperti berikut:
+![strict-mode](https://user-images.githubusercontent.com/249563/44009797-9df18c82-9ef1-11e8-8522-33c37aab68f8.jpg)
+**J: ** Error seperti ini bisa diabaikan dengan mengubah setting mysql/mariadb. Cari file my.ini atau my.cnf dan hapus setting sql-mode "STRICT_TRANS_TABLES" . Lihat https://stackoverflow.com/questions/15438840/mysql-error-1364-field-doesnt-have-a-default-values ....
 
 Atau bisa juga di phpmyadmin: tab "More" -> "Variables" -> cari sql mode, dan hapus.
 
