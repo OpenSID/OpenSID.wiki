@@ -46,6 +46,7 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 
 ### Lain-Lain
 * [Penggunaan untuk Kelurahan](Penggunaan-Untuk-Kelurahan)
+* [[Sejarah SID]]
 
 ### Membantu Mengembangkan OpenSID
 OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu. Banyak cara anda dapat membantu, termasuk:
