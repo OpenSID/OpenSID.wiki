@@ -26,6 +26,9 @@ Berikut ini adalah ringkasan langkah-langkah untuk membuat pull request, yang di
 
 ## Daftar Bacaan
 
+1. Apa itu github? : https://youtu.be/cM-zpc8LUk0
+2. Belajar GIT - version control system: https://youtu.be/R4BCPryXw80
+3. Tutorial belajar git: https://www.petanikode.com/tutorial/git
 1. https://git-scm.com/book/id/v1, Belajar Git berbahasa Indonesia
 2. https://codesaya.com/git/, Tutorial Git dan Github berbahasa Indonesia
 3. https://bertzzie.com/filter/category/git, Tutorial Git berbahasa Indonesia
