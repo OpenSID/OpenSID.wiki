@@ -1,5 +1,15 @@
 Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kependudukan_ dan penanganannya.
 
+## Berkas impor tidak bisa dibaca
+
+**Error yang dialami**: Pada waktu impor, ditemukan error seperti di gambar berikut.
+
+<img width="80%" alt="impor-not-readable" src="https://user-images.githubusercontent.com/249563/44266006-443fce00-a26c-11e8-90b3-d26dbbe6d32c.png">
+
+Masalah ini terjadi saat mengimpor berkas yg dihasilkan oleh _Pengaturan > Database > Ekspor Database_, karena formatnya tidak persis seperti berkas Excel. 
+
+Untuk mengatasinya, buka berkas yg bermasalah menggunakan Microsoft Excel dan _Save As..._ dalam format Excel 2003 (.xls). 
+
 ## Jumlah data yang diimpor tidak sesuai dengan jumlah penduduk di halaman Penduduk
 
 **Error yang dialami**: Pada waktu impor, jumlah data yang dilaporkan lebih dari jumlah data yang tampil di halaman Penduduk.
