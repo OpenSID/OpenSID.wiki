@@ -7,5 +7,5 @@ https://convertico.com/favicon/
 ## convert imagefile
 ![convert imagefile](https://i.imgur.com/z7YlRYD.gif)
 
-##letakkan favicon.ico ke desa/logo
+## letakkan favicon.ico ke desa/logo
 ![](https://i.imgur.com/nTCdnzs.gif)
