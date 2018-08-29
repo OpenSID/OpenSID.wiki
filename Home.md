@@ -40,11 +40,8 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 * [Cara mengirimkan hasil koding anda ke OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 * [Proses rilis](proses-rilis)
 
-### Pindah SID CRI ke/dari OpenSID
-* [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
-* [Panduan pindah dari OpenSID ke SID CRI](Panduan-Pindah-Dari-OpenSID-ke-SID-CRI)
-
 ### Lain-Lain
+* [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
 * [Penggunaan untuk Kelurahan](Penggunaan-Untuk-Kelurahan)
 * [[Sejarah SID]]
 
