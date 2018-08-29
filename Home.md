@@ -30,8 +30,11 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 * [Peran dan manfaat sistem informasi desa](Peran-dan-Manfaat-Sistem-Informasi-Desa)
 * [Proses penerapan sistem informasi desa](Proses-Penerapan-Sistem-Informasi-Desa)
 * [Daftar tugas petugas sistem informasi desa](Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
-* [Panduan penggunaan OpenSID](Panduan-Penggunaan-OpenSID)
 * [Contoh website desa](Contoh-website-desa)
+
+### Penggunaan
+* [Panduan penggunaan OpenSID (versi sebelum v18.09)](Panduan-Penggunaan-OpenSID)
+* [Panduan penggunaan OpenSID (versi v18.09+)](Panduan-Penggunaan-OpenSID-baru)
 
 ### Pengembangan Aplikasi
 * [Cara melaporkan masalah dan permintaan perbaikan](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
