@@ -57,13 +57,9 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 1. Beri kontribusi script, share hasil oprekan anda
 1. Ikut kembangkan aplikasi OpenSID yang sengaja dipasang di platform open source https://github.com/OpenSID/OpenSID supaya bisa dikembangkan ramai-ramai.
 
-
-
-> ** Dalam penulisan
-
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://demo.opensid.info. Kami usahakan agar versi yang terlihat di demo itu sesuai dengan status release terakhir repository ini.
+Demo aplikasi OpenSID dapat dilihat di http://demo.opensid.info. Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
 
 Modul administrasi OpenSID dapat diaskses pada http://demo.opensid.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
 
