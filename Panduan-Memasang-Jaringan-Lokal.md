@@ -76,17 +76,34 @@ Di server SID, tambahkan alamat server SID di file _hosts_. File ini ada di:
 
 * Windows 7, 10: <br> `C:\Windows\System32\Drivers\etc`
 
-**Perhatian**: di Windows, file _hosts_ tidak bisa diubah langsung di folder `C:\Windows\System32\Drivers\etc`. Copy file _hosts_ dan salin dulu ke folder lain yang bisa di-edit pengguna, misalnya folder _Downloads_. Edit file _hosts_ di situ dan sesudah di ubah, copy/paste kembali ke folder `C:\Windows\System32\Drivers\etc`.
+**Perhatian**: Gunakan Editor seperti Notepad++ untuk mengedit file ini. Buka Editor sebagai Administrator lalu buka `C:\Windows\System32\Drivers\etc\hosts`. Atau jika belum punya Notepad++ di Windows, file _hosts_ tidak bisa diubah langsung di folder `C:\Windows\System32\Drivers\etc`. Copy file _hosts_ dan salin dulu ke folder lain yang bisa di-edit pengguna, misalnya folder _Downloads_. Edit file _hosts_ di situ dan sesudah di ubah, copy/paste kembali ke folder `C:\Windows\System32\Drivers\etc`.
 
 Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP address server SID dengan nama server, mengikuti contoh sebagai berikut. Pakai IP address untuk server SID sebagaimana telah ditentukan di langkah 3 di atas:
 
 ```
-##
-# Host Database
-# localhost is used to configure the loopback interface
-##
-#...
-192.168.1.5         opensid.server
+# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#
+# For example:
+#
+#      102.54.94.97     rhino.acme.com          # source server
+#       38.25.63.10     x.acme.com              # x client host
+
+# localhost name resolution is handled within DNS itself.
+#	::1             localhost
+	127.0.0.1       localhost
+	127.0.0.1       opensid.server
+     
 ```
 
 Setelah file _hosts_ di-save, server SID dapat di akses dengan nama baru tersebut, dengan memasukkan alamat server SID di web browser (misalnya Chrome, Firefox, dsbnya) sebagai berikut:
