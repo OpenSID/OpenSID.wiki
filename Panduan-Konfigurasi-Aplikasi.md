@@ -55,6 +55,8 @@ Di halaman _Setting Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ 
 |sebutan_kecamatan|Masukkan setting ini untuk mengubah sebutan kecamatan yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _distrik_ apabila ingin menampilkan kata _distrik_ untuk menggantikan _kecamatan_ di aplikasi|kecamatan|
 |sebutan_kecamatan_singkat|Masukkan setting ini untuk mengubah sebutan kecamatan singkat yang akan ditampilkan di laman aplikasi maupun di surat. Misalnya, masukkan _dis._ apabila ingin menampilkan kata _dis._ untuk menggantikan _kec._ di aplikasi|kec.|
 |sebutan_singkatan_kadus|Masukkan setting ini untuk mengubah sebutan kepala dusun yang akan ditampilkan di lembar disposisi pada halaman _Surat Masuk_|kawil|
+|sumbar_gambar_slider|Pilih setting untuk menentukan gambar yang akan ditampilkan di slider besar di modul Web|Gambar utama artikel terbaru|
+|timezone|Pilih zona waktu sesuai dengan lokasi desa|Asia/Jakarta|
 |web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema _hadakewa_ yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
 |website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 
