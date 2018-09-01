@@ -1,3 +1,7 @@
+## T: Setelah update ke v18.09, ada tampilan form surat terlihat tidak rapi, tidak seperti tampilan form surat lain
+
+**J:** Error ini disebabkan di folder _desa/surat_ ada subfolder untuk surat bermasalah tersebut yang masih menggunakan format form lama (sebelum v18.09). Untuk mengatasi masalah ini, perbaiki form surat tersebut supaya mengikuti format yang digunakan di v18.09. Ikuti contoh form surat bawaan sistem di folder _surat_.
+
 ## T: Lampiran surat (F-1.01 atau lainnya) kosong
 
 <img src="https://cloud.githubusercontent.com/assets/249563/25061510/7893d43c-21fb-11e7-8b14-3e6c26ce50de.jpg" title="lampiran-kosong" width="80%">
