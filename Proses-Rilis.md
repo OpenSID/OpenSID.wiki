@@ -34,6 +34,7 @@ Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secar
 2. Kalau ada perubahan yg dilakukan melalui migrasi, jalankan _Database > Migrasi DB_
 3. Ubah/tambah data yang diperlukan melalui fitur aplikasi biasa
 4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
+5. Ubah nama berkas data contoh menggunakan tanggal waktu melakukan backup.
 
 ## Pembuatan Installer
 
