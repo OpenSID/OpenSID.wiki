@@ -1,7 +1,7 @@
 Menjelaskan menu di sidebar kiri, header dan unsur umum lainnya
 
 Header
-apa saja isinya. 
+apa saja isinya.
 
 Pengguna yg login
 Klik untuk logout atau mengubah profil pengguna.
@@ -25,3 +25,5 @@ Klik untuk mengaktifkan menu dan menampilkan halaman terkait.
 Menu yg aktif ditampilkan berwarna.
 
 Halaman modul
+
+[[Struktur Halaman Modul]]
