@@ -1,4 +1,4 @@
-Modul Administrasi berisi fitur untuk 
+Komponen Administrasi berisi fitur untuk 
 
 * layanan administrasi desa 
 * pengelolaan konten website desa 
