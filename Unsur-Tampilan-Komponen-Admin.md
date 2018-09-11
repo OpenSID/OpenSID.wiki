@@ -24,6 +24,8 @@ Klik untuk mengaktifkan menu dan menampilkan halaman terkait.
 
 Menu yg aktif ditampilkan berwarna.
 
+[[Daftar Modul Komponen Administrasi]]
+
 Halaman modul
 
 [[Struktur Halaman Modul]]
