@@ -1,25 +1,48 @@
+## Persiapan
+
 Asumsi sudah install dan contoh data awal sudah dapat ditampilkan.
 
 Pelajari dulu menggunakan contoh data awal.
 
-Kalau sudah siap untuk memasukkan data desa sebenarnya, ikuti [panduan menyiapkan data desa].
-
 Untuk mempelajari fitur OpenSID ikuti panduan ini dulu.
 
-OpenSID terdiri dari:
+Kalau sudah siap untuk memasukkan data desa sebenarnya, ikuti [panduan menyiapkan data desa](Menyiapkan-Data-Desa).
 
-### modul Web
-menampilkan website desa. Akses melalui http://host-saya/index.php/first
-[gambar modul Web]
+## Komponen OpenSID
 
-[Panduan menggunakan modul Web]
+OpenSID terdiri dari dua komponen:
 
-### modul Administrasi
-yang bisa diakses melalui http://host-saya/index.php/siteman. Modul Administrasi berisi fitur untuk
-    * layanan administrasi desa
-    * pengelolaan konten website desa
-Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses modul Administrasi
+* Komponen Web
+* Komponen Administrasi
+
+### Komponen Web
+menampilkan website desa. 
+
+Yang menggunakan Komponen Web (website desa) adalah:
+
+* publik yang mengakses melalui internet untuk mendapatkan informasi tentang desa
+* warga yang mengakses melalui internet untuk mendapatkan informasi desa dan layanan mandiri
+
+Akses melalui http://host-saya/index.php/first
+
+[gambar komponen Web]
+
+[Panduan menggunakan Komponen Web]
+
+### Komponen Administrasi
+Komponen Administrasi digunakan oleh perangkat desa untuk
+
+* mendukung layanan administrasi desa
+* mengelola konten website desa
+
+Bisa diakses melalui http://host-saya/index.php/siteman. 
+
+Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses komponen Administrasi
+
 [tampilan tema default]
+
 [tampilan tema hadakewa]
 
-[Panduan menggunakan modul Administrasi](Panduan-Modul-Administrasi)
+[gambar komponen Administrasi]
+
+[Panduan menggunakan komponen Administrasi](Panduan-Komponen-Administrasi)
