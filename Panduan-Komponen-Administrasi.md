@@ -3,7 +3,7 @@ Komponen Administrasi berisi fitur untuk
 * layanan administrasi desa 
 * pengelolaan konten website desa 
 
-Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses modul Administrasi 
+Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses Komponen Administrasi 
 
 [tampilan tema default] 
 
@@ -13,12 +13,12 @@ Halaman login
 Admin default
 Ubah password pengguna admin
 
-Modul Administrasi secara umum
+Komponen Administrasi secara umum
 
 [tampilan halaman admin]
 
-[[Unsur Tampilan Modul Admin]]
+[[Unsur Tampilan Komponen Administrasi]]
 
 [[Struktur Halaman Modul]]
 
-[[Menu Utama]]
+[[Daftar Modul Komponen Administrasi]]
