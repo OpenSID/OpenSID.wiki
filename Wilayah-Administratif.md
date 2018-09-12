@@ -8,7 +8,7 @@ Struktur wilayah yang digunakan OpenSID adalah sebagai berikut:
 
 Data wilayah ini akan terisi secara otomatis pada waktu mengimpor data penduduk menggunakan fitur di modul [[Database]].
 
-Modul Wilayah Administratif_ ini bisa digunakan untuk mengubah data wilayah atau untuk menambahnya satu per satu.
+Modul _Wilayah Administratif_ ini bisa digunakan untuk mengubah data wilayah atau untuk menambahnya satu per satu.
 
 [gambar wilayah administratif]
 
