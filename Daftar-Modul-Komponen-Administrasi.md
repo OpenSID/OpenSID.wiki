@@ -30,11 +30,15 @@ Menu ini mengelompokkan modul terkait data kependudukan. Terdiri dari:
 
 ## Statistik
 
+Menu ini mengelompokkan modul terkait penampilan dan pelaporan data statistik penduduk desa. Terdiri dari:
+
 * _Statistik Kependudukan_, untuk menampilkan berbagai laporan statistik kependudukan. Panduannya ada di [[Statistik Kependudukan]].
 * _Laporan Bulanan_, untuk menampilkan laporan perubahan jumlah penduduk per bulan. Panduannya ada di [[Laporan Bulanan]].
 * _Laporan Kelompok Rentan_, untuk menampilkan laporan warga yang dianggap rentan. Panduannya ada di [[Laporan Kelompok Rentan]].
 
 ## Layanan Surat
+
+Menu ini mengelompokkan modul terkait layanan surat pada warga. Terdiri dari:
 
 * _Pengaturan Surat_, untuk mengatur daftar surat yang akan digunakan untuk layanan cetak surat. Panduannya ada di [[Pengaturan Surat]].
 * _Cetak Surat_, di mana perangkat desa dapat membuat surat sesuai permintaan warga. Panduannya ada di [[Cetak Surat]].
@@ -43,22 +47,24 @@ Menu ini mengelompokkan modul terkait data kependudukan. Terdiri dari:
 
 ## Sekretariat
 
-* _Surat Masuk_. Panduannya ada di [[Surat Masuk]].
-* _SK Kades_. Panduannya ada di [[SK Kades]].
-* _Perdes_. Panduannya ada di [[Perdes]].
-* _Inventaris_. Panduannya ada di [[Inventaris]].
+Menu ini mengelompokkan modul yang merupakan bagian dari sekretariat kantor desa. Terdiri dari:
+
+* _Surat Masuk_, untuk mengelola surat masuk yang diterima kantor desa. Panduannya ada di [[Surat Masuk]].
+* _SK Kades_, untuk mengelola Surat Keputusan Kepala Desa yang telah diterbitkan. Panduannya ada di [[SK Kades]].
+* _Perdes_, untuk mengelola Peraturan Desa yang telah diterbitkan. Panduannya ada di [[Perdes]].
+* _Inventaris_, untuk mengelola Inventaris Desa sesuai PERMENDAGRI NO 4 THN 2007. Panduannya ada di [[Inventaris]].
 
 ## Analisis
 
-Panduannya ada di [[Analisis]].
+Modul Analisis digunakan untuk mengelola data survei dan himpunan data lainnya yang bersifat rumit dan bervariasi. Panduannya ada di [[Analisis]].
 
 ## Bantuan
 
-Panduannya ada di [[Bantuan]].
+Modul Bantuan digunakan untuk mengelola program bantuan dari desa sendiri dan juga untuk mengelola peserta program bantuan dari instansi luar. Panduannya ada di [[Bantuan]].
 
 ## Pertanahan
 
-Panduannya ada di [[Pertanahan]].
+Modul Pertanahan digunakan untuk mengelola kepemilikan dan pendayagunaan tanah di wilayah desa. Panduannya ada di [[Pertanahan]].
 
 ## Pemetaan
 
