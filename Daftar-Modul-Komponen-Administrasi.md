@@ -68,36 +68,44 @@ Modul Pertanahan digunakan untuk mengelola kepemilikan dan pendayagunaan tanah d
 
 ## Pemetaan
 
-* _Peta_. Panduannya ada di [[Peta]].
-* _Pengaturan Peta_. Panduannya ada di [[Pengaturan Peta]].
+Menu ini mengelompokkan modul untuk menampilkan dan mengatur peta data desa, sebagai berikut"
+
+* _Peta_, untuk menampilkan berbagai unsur desa di peta. Panduannya ada di [[Peta]].
+* _Pengaturan Peta_, untuk mengatur berbagai unsur desa untuk ditampilkan di peta. Panduannya ada di [[Pengaturan Peta]].
 
 ## SMS
 
-Panduannya ada di [[SMS]].
+Modul SMS digunakan untuk mengelola daftar kontak dan pengiriman SMS kepada daftar kontak. Panduannya ada di [[SMS]].
 
 ## Pengaturan
 
-* _Modul_. Panduannya ada di [[Modul]].
-* _Aplikasi_. Panduannya ada di [[Aplikasi]].
-* _Pengguna_. Panduannya ada di [[Pengguna]].
-* _Database_. Panduannya ada di [[Database]].
+Menu ini mengelompokkan modul yang mengatur berbagai aspek aplikasi OpenSID. Terdiri dari:
+
+* _Modul_, untuk mengatur modul OpenSID yang diaktikan. Panduannya ada di [[Modul]].
+* _Aplikasi_, untuk menyesuaikan berbagai fitur OpenSID menurut kebutuhan desa. Panduannya ada di [[Aplikasi]].
+* _Pengguna_, untuk mengelola daftar pengguna yang dapat mengakses Komponen Administrasi. Panduannya ada di [[Pengguna]].
+* _Database_, yang berisi berbagai fitur untuk mengatur data yang tersimpan di database OpenSID. Panduannya ada di [[Database]].
 * _Info Sistem_, menampilkan informasi teknis mengenai server tempat OpenSID dijalankan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
 
 ## Admin Web
 
-* _Artikel_. Panduannya ada di [[Artikel]].
-* _Widget_. Panduannya ada di [[Widget]].
-* _Menu_. Panduannya ada di [[Menu]].
-* _Komentar_. Panduannya ada di [[Komentar]].
-* _Galeri_. Panduannya ada di [[Galeri]].
-* _Dokumen_. Panduannya ada di [[Dokumen]].
-* _Media Sosial_. Panduannya ada di [[Media Sosial]].
-* _Slider_. Panduannya ada di [[Slider]].
+Menu ini mengelompokkan modul terkait mengatur unsur Komponen Web termasuk mengelola materi yang ditampilkan. Terdiri dari:
+
+* _Artikel_, untuk mengelola artikel berita atau lainnya yang ditampilkan di Web. Panduannya ada di [[Artikel]].
+* _Widget_, untuk mengelola widget yang ditampilkan di panel widget di Web. Panduannya ada di [[Widget]].
+* _Menu_, untuk mengelola menu statis maupun menu dinamis (kategori artikel) yang ditampilkan di Web. Panduannya ada di [[Menu]].
+* _Komentar_, untuk mengelola komentar yang ditulis oleh pengunjung pada artikel Web. Panduannya ada di [[Komentar]].
+* _Galeri_, untuk mengelola album gambar yang ditampilkan di Web. Panduannya ada di [[Galeri]].
+* _Dokumen_, untuk mengelola dokumen yang potensial ditampilkan di Web. Panduannya ada di [[Dokumen]].
+* _Media Sosial_, untuk mengelola penampilan tautan di widget media sosial. Panduannya ada di [[Media Sosial]].
+* _Slider_, untuk mengatur gambar yang ditampilkan pada slider di Web. Panduannya ada di [[Slider]].
 
 ## Layanan Mandiri
 
-* _Laporan Masuk_. Panduannya ada di [[Laporan Masuk]].
-* _Pendaftar Layanan Mandiri_. Panduannya ada di [[Pendaftar Layanan Mandiri]].
+Menu ini mengelompokkan modul terkait fitur Layanan Mandiri yang dapat diakses warga di Komponen Web. Terdiri dari:
+
+* _Laporan Masuk_, untuk mengelola pesan yang dikirim oleh warga melalui Layanan Mandiri. Panduannya ada di [[Laporan Masuk]].
+* _Pendaftar Layanan Mandiri_, untuk mengelola penduduk yang terdaftar sebagai pengguna Layanan Mandiri. Panduannya ada di [[Pendaftar Layanan Mandiri]].
 
 
 
