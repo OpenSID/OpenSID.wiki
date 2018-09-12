@@ -1,26 +1,95 @@
-Halaman ini memberi penjelasan ringkas setiap modul di menu utama (sidebar), beserta tautan ke halaman rinci.
+Halaman ini memberi penjelasan ringkas setiap modul di menu utama (_sidebar_), beserta tautan ke halaman petunjuk masing-masing modul.
 
 [gambar menu]
 
-Ringkasan setiap menu sesuai urutan.
-
 ## Home
 
-Ada dua submenu:
+Menu ini mengumpulkan fitur umum mengenai OpenSID. Ada dua submenu:
 
-* SID, menampilkan dashboard dan penjelasan sistem informasi desa dan OpenSID secara garis besar
-* Donasi, mengajak pengguna untuk memberi donasi pada Komunitas OpenSID
+* _SID_, menampilkan dashboard beserta penjelasan sistem informasi desa dan OpenSID secara garis besar
+* _Donasi_, mengajak pengguna untuk memberi donasi pada Komunitas OpenSID dan menjelaskan cara mengirim donasi.
 
 ## Info Desa
 
-Mengelompokkan modul keterangan dasar desa. 
+Menu ini mengelompokkan modul terkait keterangan dasar desa. Terdiri dari:
 
-Submenu:
-* Identitas Desa, untuk merekam data mengenai desa itu sendiri. Panduannya ada di [[Identitas Desa]].
-* Wilayah Administratif, untuk merekam data wilayah dusun, RW dan RT yang ada di desa. Panduannya ada di [[Wilayah Administratif]]
-* Pemerintahan Desa, untuk mencatat data mengenai Kepala Desa dan semua perangkat desa. Panduannya ada di [[Pemerintahan Desa]]
+* _Identitas Desa_, untuk merekam data mengenai desa itu sendiri. Panduannya ada di [[Identitas Desa]].
+* _Wilayah Administratif_, untuk merekam data wilayah dusun, RW dan RT yang ada di desa. Panduannya ada di [[Wilayah Administratif]]
+* _Pemerintahan Desa_, untuk mencatat data mengenai Kepala Desa dan semua perangkat desa. Panduannya ada di [[Pemerintahan Desa]]
 
 ## Kependudukan
+
+* _Penduduk_. Panduannya ada di [[Penduduk]].
+* _Keluarga_. Panduannya ada di [[Keluarga]].
+* _Rumah Tangga_. Panduannya ada di [[Rumah Tangga]].
+* _Kelompok_. Panduannya ada di [[Kelompok]].
+* _Data Suplemen_. Panduannya ada di [[Data Suplemen]].
+* _Calon Pemilih_. Panduannya ada di [[Calon Pemilih]].
+
+## Statistik
+
+* _Statistik Kependudukan_. Panduannya ada di [[Statistik Kependudukan]].
+* _Laporan Bulanan_. Panduannya ada di [[Laporan Bulanan]].
+* _Laporan Kelompok Rentan_. Panduannya ada di [[Laporan Kelompok Rentan]].
+
+## Layanan Surat
+
+* _Pengaturan Surat_. Panduannya ada di [[Pengaturan Surat]].
+* _Cetak Surat_. Panduannya ada di [[Cetak Surat]].
+* _Arsip Layanan_. Panduannya ada di [[Arsip Layanan]].
+* _Panduan_, berisi penjelasan singkat pengelolaan layanan surat bagi warga.
+
+## Sekretariat
+
+* _Surat Masuk_. Panduannya ada di [[Surat Masuk]].
+* _SK Kades_. Panduannya ada di [[SK Kades]].
+* _Perdes_. Panduannya ada di [[Perdes]].
+* _Inventaris_. Panduannya ada di [[Inventaris]].
+
+## Analisis
+
+Panduannya ada di [[Analisis]].
+
+## Bantuan
+
+Panduannya ada di [[Bantuan]].
+
+## Pertanahan
+
+Panduannya ada di [[Pertanahan]].
+
+## Pemetaan
+
+* _Peta_. Panduannya ada di [[Peta]].
+* _Pengaturan Peta_. Panduannya ada di [[Pengaturan Peta]].
+
+## SMS
+
+Panduannya ada di [[SMS]].
+
+## Pengaturan
+
+* _Modul_. Panduannya ada di [[Modul]].
+* _Aplikasi_. Panduannya ada di [[Aplikasi]].
+* _Pengguna_. Panduannya ada di [[Pengguna]].
+* _Database_. Panduannya ada di [[Database]].
+* _Info Sistem_, menampilkan informasi teknis mengenai server tempat OpenSID dijalankan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
+
+## Admin Web
+
+* _Artikel_. Panduannya ada di [[Artikel]].
+* _Widget_. Panduannya ada di [[Widget]].
+* _Menu_. Panduannya ada di [[Menu]].
+* _Komentar_. Panduannya ada di [[Komentar]].
+* _Galeri_. Panduannya ada di [[Galeri]].
+* _Dokumen_. Panduannya ada di [[Dokumen]].
+* _Media Sosial_. Panduannya ada di [[Media Sosial]].
+* _Slider_. Panduannya ada di [[Slider]].
+
+## Layanan Mandiri
+
+* _Laporan Masuk_. Panduannya ada di [[Laporan Masuk]].
+* _Pendaftar Layanan Mandiri_. Panduannya ada di [[Pendaftar Layanan Mandiri]].
 
     dan seterusnya
 
