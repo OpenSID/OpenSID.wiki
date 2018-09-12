@@ -10,6 +10,8 @@ Data wilayah ini akan terisi secara otomatis pada waktu mengimpor data penduduk 
 
 Modul _Wilayah Administratif_ ini bisa digunakan untuk mengubah data wilayah atau untuk menambahnya satu per satu.
 
+Sebutan untuk wilayah dusun dapat diubah di modul Pengaturan [[Aplikasi]] sesuai dengan sebutan yang digunakan di desa Anda. 
+
 [gambar wilayah administratif]
 
 ## Mengisi Data Dusun
