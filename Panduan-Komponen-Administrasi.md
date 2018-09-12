@@ -1,11 +1,13 @@
-Komponen Administrasi berisi fitur untuk 
+Komponen Administrasi digunakan oleh perangkat desa untuk
 
-* layanan administrasi desa 
-* pengelolaan konten website desa 
+* mendukung layanan administrasi desa
+* mengelola konten website desa
 
-Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses Komponen Administrasi 
+Bisa diakses melalui http://host-saya/index.php/siteman. 
 
-[tampilan tema default] 
+Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses komponen Administrasi
+
+[tampilan tema default]
 
 [tampilan tema hadakewa]
 
@@ -15,10 +17,8 @@ Ubah password pengguna admin
 
 Komponen Administrasi secara umum
 
-[tampilan halaman admin]
+[gambar komponen Administrasi]
 
 [[Unsur Tampilan Komponen Administrasi]]
-
-[[Struktur Halaman Modul]]
 
 [[Daftar Modul Komponen Administrasi]]
