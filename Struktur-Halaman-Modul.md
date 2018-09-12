@@ -16,8 +16,21 @@ Pilih baris tabel --> Aksi Data Terpilih
 Kolom tombol Aksi
 Versi Pilih Aksi dropdown (Penduduk)
 
+Tombol standar:
+* ubah
+* hapus
+
 mengurut kolom
 
 Paginasi
 memilih jumlah baris per halaman
 navigasi halaman paginasi
+
+Petunjuk form isian (untuk tambah dan ubah)
+
+[gambar contoh form isian]
+
+Penjelasan unsur form isian.
+
+* batal
+* simpan
