@@ -1,6 +1,6 @@
 Halaman ini memberi penjelasan ringkas setiap modul di menu utama (_sidebar_), beserta tautan ke halaman petunjuk masing-masing modul.
 
-[gambar menu]
+![menu-utama](https://user-images.githubusercontent.com/249563/45403826-66ccd780-b6b0-11e8-9327-593d2328169b.jpg)
 
 ## Home
 
