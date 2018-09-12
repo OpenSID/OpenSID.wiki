@@ -68,7 +68,7 @@ Modul Pertanahan digunakan untuk mengelola kepemilikan dan pendayagunaan tanah d
 
 ## Pemetaan
 
-Menu ini mengelompokkan modul untuk menampilkan dan mengatur peta data desa, sebagai berikut"
+Menu ini mengelompokkan modul untuk menampilkan dan mengatur peta data desa, sebagai berikut:
 
 * _Peta_, untuk menampilkan berbagai unsur desa di peta. Panduannya ada di [[Peta]].
 * _Pengaturan Peta_, untuk mengatur berbagai unsur desa untuk ditampilkan di peta. Panduannya ada di [[Pengaturan Peta]].
