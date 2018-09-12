@@ -14,29 +14,31 @@ Menu ini mengumpulkan fitur umum mengenai OpenSID. Ada dua submenu:
 Menu ini mengelompokkan modul terkait keterangan dasar desa. Terdiri dari:
 
 * _Identitas Desa_, untuk merekam data mengenai desa itu sendiri. Panduannya ada di [[Identitas Desa]].
-* _Wilayah Administratif_, untuk merekam data wilayah dusun, RW dan RT yang ada di desa. Panduannya ada di [[Wilayah Administratif]]
-* _Pemerintahan Desa_, untuk mencatat data mengenai Kepala Desa dan semua perangkat desa. Panduannya ada di [[Pemerintahan Desa]]
+* _Wilayah Administratif_, untuk merekam data wilayah dusun, RW dan RT yang ada di desa. Panduannya ada di [[Wilayah Administratif]].
+* _Pemerintahan Desa_, untuk mencatat data mengenai Kepala Desa dan semua perangkat desa. Panduannya ada di [[Pemerintahan Desa]].
 
 ## Kependudukan
 
-* _Penduduk_. Panduannya ada di [[Penduduk]].
-* _Keluarga_. Panduannya ada di [[Keluarga]].
-* _Rumah Tangga_. Panduannya ada di [[Rumah Tangga]].
-* _Kelompok_. Panduannya ada di [[Kelompok]].
-* _Data Suplemen_. Panduannya ada di [[Data Suplemen]].
-* _Calon Pemilih_. Panduannya ada di [[Calon Pemilih]].
+Menu ini mengelompokkan modul terkait data kependudukan. Terdiri dari:
+
+* _Penduduk_, untuk mengelola data penduduk desa. Panduannya ada di [[Penduduk]].
+* _Keluarga_, untuk mengelola data keluarga, yang anggotanya adalah penduduk desa. Panduannya ada di [[Keluarga]].
+* _Rumah Tangga_, untuk mengelola data pengelompokkan warga ke dalam Rumah Tangga sesuai kebutuhan pelaporan pada berbagai instansi. Panduannya ada di [[Rumah Tangga]].
+* _Kelompok_, untuk mengelola data pengelompokkan warga ke dalam Kelompok kegiatan tertentu, sesuai pelaporan pada berbagai instansi. Panduannya ada di [[Kelompok]].
+* _Data Suplemen_, untuk mengelola data tambahan sebagai atribut penduduk atau keluarga. Panduannya ada di [[Data Suplemen]].
+* _Calon Pemilih_, untuk menampilkan daftar calon pemilih pada suatu tanggal pemilihan. Panduannya ada di [[Calon Pemilih]].
 
 ## Statistik
 
-* _Statistik Kependudukan_. Panduannya ada di [[Statistik Kependudukan]].
-* _Laporan Bulanan_. Panduannya ada di [[Laporan Bulanan]].
-* _Laporan Kelompok Rentan_. Panduannya ada di [[Laporan Kelompok Rentan]].
+* _Statistik Kependudukan_, untuk menampilkan berbagai laporan statistik kependudukan. Panduannya ada di [[Statistik Kependudukan]].
+* _Laporan Bulanan_, untuk menampilkan laporan perubahan jumlah penduduk per bulan. Panduannya ada di [[Laporan Bulanan]].
+* _Laporan Kelompok Rentan_, untuk menampilkan laporan warga yang dianggap rentan. Panduannya ada di [[Laporan Kelompok Rentan]].
 
 ## Layanan Surat
 
-* _Pengaturan Surat_. Panduannya ada di [[Pengaturan Surat]].
-* _Cetak Surat_. Panduannya ada di [[Cetak Surat]].
-* _Arsip Layanan_. Panduannya ada di [[Arsip Layanan]].
+* _Pengaturan Surat_, untuk mengatur daftar surat yang akan digunakan untuk layanan cetak surat. Panduannya ada di [[Pengaturan Surat]].
+* _Cetak Surat_, di mana perangkat desa dapat membuat surat sesuai permintaan warga. Panduannya ada di [[Cetak Surat]].
+* _Arsip Layanan_, untuk mengelola arsip surat yang telah dicetak. Panduannya ada di [[Arsip Layanan]].
 * _Panduan_, berisi penjelasan singkat pengelolaan layanan surat bagi warga.
 
 ## Sekretariat
@@ -91,7 +93,6 @@ Panduannya ada di [[SMS]].
 * _Laporan Masuk_. Panduannya ada di [[Laporan Masuk]].
 * _Pendaftar Layanan Mandiri_. Panduannya ada di [[Pendaftar Layanan Mandiri]].
 
-    dan seterusnya
 
 
 
