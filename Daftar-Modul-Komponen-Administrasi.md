@@ -4,7 +4,7 @@ Halaman ini memberi penjelasan ringkas setiap modul di menu utama (_sidebar_), b
 
 ## Home
 
-Menu ini mengumpulkan fitur umum mengenai OpenSID. Ada dua submenu:
+Menu ini mengumpulkan penjelasan umum mengenai OpenSID. Ada dua submenu:
 
 * _SID_, menampilkan dashboard beserta penjelasan sistem informasi desa dan OpenSID secara garis besar
 * _Donasi_, mengajak pengguna untuk memberi donasi pada Komunitas OpenSID dan menjelaskan cara mengirim donasi.
