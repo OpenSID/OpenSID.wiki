@@ -19,6 +19,8 @@ Versi Pilih Aksi dropdown (Penduduk)
 Tombol standar:
 * ubah
 * hapus
+* cetak
+* unduh
 
 mengurut kolom
 
