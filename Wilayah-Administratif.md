@@ -28,7 +28,7 @@ Pada form yang ditampilkan, isi data yang diperlukan dan klik tombol _Simpan_ un
 
 Untuk menambah data RW tekan rincian pada Dusun yang akan ditambahkan data RW. 
 
-Kalau desa Anda tidak memiliki RW, tidak perlu mengisi data RW. _RW kosong_ yang disediakan, dengan tampilan '-' dapat digunakan untuk menambah RT.
+Kalau desa Anda tidak memiliki RW, tidak perlu menambah data RW. _RW kosong_ yang disediakan, dengan tampilan '-', dapat digunakan untuk menambah RT.
 
 ![tambah-rw](https://user-images.githubusercontent.com/249563/45416226-875a5900-b6d3-11e8-9d83-2e367afd9193.jpg)
 
