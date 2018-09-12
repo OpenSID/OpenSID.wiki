@@ -1,4 +1,4 @@
-Struktur Halaman Modul
+Halaman ini menjelaskan fitur yang umum ditemukan pada setiap halaman modul. Dijelaskan di sini supaya tidak perlu diulang pada panduan masing-masing modul.
 
 tampilan-layar halaman modul menunjukkan unsur umum
 
