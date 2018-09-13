@@ -21,7 +21,7 @@ Cara menyimpan/memperbarui data Persil adalah dengan mengisikan formulir yang te
 
 - Kolom Data Pemilik (Tuliskan NIK atau Nama Pemilik Persil. Sistem akan memberikan pilihan sesuai dengan data yang tersimpan di SID)
 
--Kolom Nomor Persil (Nomor Persil wajib diisi)
+- Kolom Nomor Persil (Nomor Persil wajib diisi)
 
 - Kolom Keterangan Surat (Pilih sesuai dengan jenis surat persil)
 
