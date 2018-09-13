@@ -19,20 +19,15 @@ Penginputan data persil bisa menggunakan/ berdasarkan data PBB (Pajak Bumi Bangu
 
 Cara menyimpan/memperbarui data Persil adalah dengan mengisikan formulir yang terdapat dari menu Tulis Data Persil Baru:
 
-Kolom Data Pemilik
-Tuliskan NIK atau Nama Pemilik Persil. Sistem akan memberikan pilihan sesuai dengan data yang tersimpan di SID
+- Kolom Data Pemilik (Tuliskan NIK atau Nama Pemilik Persil. Sistem akan memberikan pilihan sesuai dengan data yang tersimpan di SID)
 
-Kolom Nomor Persil
-Nomor Persil wajib diisi
+-Kolom Nomor Persil (Nomor Persil wajib diisi)
 
-Kolom Keterangan Surat
-Pilih sesuai dengan jenis surat persil
+- Kolom Keterangan Surat (Pilih sesuai dengan jenis surat persil)
 
-Kolom Luas Tanah
-Isikan dengan menggunakan angka saja. Bila data luasan tidak bulat, gunakan tanda titik(.) untuk menggantikan data koma pada nilai desimal. Nilai luasan dalam satuan meter persegi (m2)
+- Kolom Luas Tanah (Isikan dengan menggunakan angka saja. Bila data luasan tidak bulat, gunakan tanda titik(.) untuk menggantikan data koma pada nilai desimal. Nilai luasan dalam satuan meter persegi (m2))
 
-Kolom Nomor SPPT PBB
-Isikan sesuai dengan data nomor SPPT PBB atas persil tersebut
+- Kolom Nomor SPPT PBB (Isikan sesuai dengan data nomor SPPT PBB atas persil tersebut)
 
 
 
