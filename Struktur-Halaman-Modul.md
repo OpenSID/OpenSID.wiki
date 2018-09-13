@@ -72,13 +72,13 @@ Ada beberapa _Tombol Aksi_ yang umum ditemukan. Tombol tersebut terlihat di gamb
 
 Pada baris judul kolom _Tabel Data_ sering terlihat judul yang berbentuk tautan. Kolom semacam itu menunjukkan bahwa data di _Tabel Data_ dapat diurut menggunakan data kolom tersebut. Klik judul tersebut untuk mengurut data kolom tersebut dari kecil ke besar. Klik sekali lagi untuk mengurut data kolom itu dari besar ke kecil.
 
-Pada contoh di atas, terlihat bahwa _Tabel Data_ Keluarga dapat diurut berdasarkan kolom 'Nomor KK' dan nama 'Kepala Keluarga'.
+Pada contoh _Tabel Data_ di atas, terlihat bahwa _Tabel Data_ Keluarga dapat diurut berdasarkan kolom 'Nomor KK' dan nama 'Kepala Keluarga'.
 
 ### Tautan Data
 
 Di _Tabel Data_ juga sering ditemukan adanya data yang tampil sebagai tautan. Apabila diklik, akan menyebabkan navigasi ke halaman terkait data tersebut.
 
-Di contoh di atas, tautan data di kolom 'Nomor KK' akan menampilkan Contoh Kartu Keluarga, sedangkan tautan data di kolom 'Jumlah Anggota' akan menampilkan Daftar Anggota Keluarga.
+Pada contoh _Tabel Data_ di atas, tautan data di kolom 'Nomor KK' akan menampilkan Contoh Kartu Keluarga, sedangkan tautan data di kolom 'Jumlah Anggota' akan menampilkan Daftar Anggota Keluarga.
 
 ## Panel Paginasi
 
