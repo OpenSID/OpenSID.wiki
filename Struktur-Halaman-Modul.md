@@ -9,7 +9,7 @@ Halaman Modul terdiri dari beberapa bagian, sebagai berikut:
 * _Tabel Data_
 * _Panel Paginasi_, di bawah _Tabel Data_
 
-Masing-masing bagian dijelaskan berikut ini.
+Masing-masing bagian dijelaskan berikut ini, dengan memperhatikan gambar di atas.
 
 ## Header
 
