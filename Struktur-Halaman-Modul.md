@@ -58,22 +58,36 @@ Di pinggir kiri _Tabel Data_ sering terlihat kotak yang bisa dicentang pada seti
 
 ### Tombol Aksi
 
-Kolom tombol Aksi
-Versi Pilih Aksi dropdown (Penduduk)
+Contoh kumpulan _Tombol Aksi_ dapat dilihat di gambar di bawah. Di contoh itu terlihat ada lima _Tombol Aksi_ pada setiap baris data. Apabila diklik, aksi tersebut akan dilakukan pada baris data yang bersangkutan.
 
-Tombol standar:
-* ubah
-* hapus
-* rincian
+[gambar tombol aksi memperlihatkan tombol umum]
+
+Ada beberapa _Tombol Aksi_ yang umum ditemukan. Tombol tersebut terlihat di gambar di atas, dan dijelaskan berikut ini:
+
+* Tombol _Ubah_, yang umumnya akan menampilkan form isian untuk mengubah data pada baris yang bersangkutan
+* Tombol _Hapus_, untuk menghapus data yang bersangkutan
+* Tombol _Rincian_, untuk navigasi ke halaman yang menampilkan rincian dari data yang bersangkutan. Pada contoh di gambar di atas, tombol _Rincian_ akan menampilkan Daftar Anggota Keluarga untuk baris keluarga yang diklik.
 
 ### Mengurut Kolom
-mengurut kolom
+
+Pada baris judul kolom _Tabel Data_ sering terlihat judul yang berbentuk tautan. Kolom semacam itu menunjukkan bahwa data di _Tabel Data_ dapat diurut menggunakan data kolom tersebut. Klik judul tersebut untuk mengurut data kolom tersebut dari kecil ke besar. Klik sekali lagi untuk mengurut data kolom itu dari besar ke kecil.
+
+Pada contoh di atas, terlihat bahwa _Tabel Data_ Keluarga dapat diurut berdasarkan kolom 'Nomor KK' dan nama 'Kepala Keluarga'.
 
 ### Tautan Data
 
+Di _Tabel Data_ juga sering ditemukan adanya data yang tampil sebagai tautan. Apabila diklik, akan menyebabkan navigasi ke halaman terkait data tersebut.
+
+Di contoh di atas, tautan data di kolom 'Nomor KK' akan menampilkan Contoh Kartu Keluarga, sedangkan tautan data di kolom 'Jumlah Anggota' akan menampilkan Daftar Anggota Keluarga.
+
 ## Panel Paginasi
 
-memilih jumlah baris per halaman
-navigasi halaman paginasi
+Pada modul yang memiliki banyak data, umumnya tidak semua data ditampilkan sekaligus. Pembagian data ke dalam kelompok tampilan disebut _Paginasi_. _Panel Paginasi_ berisi fitur untuk manipulasi pembagian data tersebut. Lihat contoh _Panel Paginasi_ di bawah.
+
+[gambar panel paginasi menjelaskan unsur]
+
+Pada contoh di atas, terlihat satu halaman maksimum menampilkan 100 baris data. Jumlah ini bisa diubah dengan memilih jumlah _baris-per-halaman_ lain yang tersedia. Pada contoh di atas, pilihan lain yang tersedia adalah 50 atau 200 _baris-per-halaman_.
+
+Kalau jumlah data melebihi jumlah baris-per-halaman, navigasi ke halaman data tertentu dapat dilakukan menggunakan tombol _navigasi halaman paginasi_. Klik tombol _Awal_, _Akhir_ atau nomor halaman untuk menampilkan data untuk _halaman paginasi_ tersebut.
 
 
