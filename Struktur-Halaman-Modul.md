@@ -86,8 +86,10 @@ Pada modul yang memiliki banyak data, umumnya tidak semua data ditampilkan sekal
 
 [gambar panel paginasi menjelaskan unsur]
 
-Pada contoh di atas, terlihat satu halaman maksimum menampilkan 100 baris data. Jumlah ini bisa diubah dengan memilih jumlah _baris-per-halaman_ lain yang tersedia. Pada contoh di atas, pilihan lain yang tersedia adalah 50 atau 200 _baris-per-halaman_.
+Pada contoh di atas, terlihat satu halaman maksimum menampilkan 50 baris data. Jumlah ini bisa diubah dengan memilih jumlah _baris-per-halaman_ lain yang tersedia. Pada contoh di atas, pilihan lain yang tersedia adalah 100 atau 200 _baris-per-halaman_.
 
 Kalau jumlah data melebihi jumlah baris-per-halaman, navigasi ke halaman data tertentu dapat dilakukan menggunakan tombol _navigasi halaman paginasi_. Klik tombol _Awal_, _Akhir_ atau nomor halaman untuk menampilkan data untuk _halaman paginasi_ tersebut.
+
+Pada contoh di atas, terlihat jumlah data (97) melebih baris-per-halaman (50). Karena itu, di _navigasi halaman paginasi_ terlihat ada tombol navigasi ke halaman 1 dan halaman 2.
 
 
