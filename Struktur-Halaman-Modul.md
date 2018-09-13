@@ -1,6 +1,6 @@
 Halaman ini menjelaskan fitur yang umum ditemukan pada setiap halaman modul. Dijelaskan di sini supaya tidak perlu diulang pada panduan masing-masing modul.
 
-[tampilan-layar halaman modul menunjukkan unsur umum]
+![unsur-halaman-modul](https://user-images.githubusercontent.com/249563/45463987-86bcd380-b762-11e8-88b1-ba6601b3e36a.jpg)
 
 Halaman Modul terdiri dari beberapa bagian, sebagai berikut:
 
@@ -60,7 +60,7 @@ Di pinggir kiri _Tabel Data_ sering terlihat kotak yang bisa dicentang pada seti
 
 Contoh kumpulan _Tombol Aksi_ dapat dilihat di gambar di bawah. Di contoh itu terlihat ada lima _Tombol Aksi_ pada setiap baris data. Apabila diklik, aksi tersebut akan dilakukan pada baris data yang bersangkutan.
 
-[gambar tombol aksi memperlihatkan tombol umum]
+![tombol-aksi-umum](https://user-images.githubusercontent.com/249563/45463986-86bcd380-b762-11e8-93e1-e9146ff7b982.jpg)
 
 Ada beberapa _Tombol Aksi_ yang umum ditemukan. Tombol tersebut terlihat di gambar di atas, dan dijelaskan berikut ini:
 
@@ -84,7 +84,7 @@ Di contoh di atas, tautan data di kolom 'Nomor KK' akan menampilkan Contoh Kartu
 
 Pada modul yang memiliki banyak data, umumnya tidak semua data ditampilkan sekaligus. Pembagian data ke dalam kelompok tampilan disebut _Paginasi_. _Panel Paginasi_ berisi fitur untuk manipulasi pembagian data tersebut. Lihat contoh _Panel Paginasi_ di bawah.
 
-[gambar panel paginasi menjelaskan unsur]
+![panel-paginasi](https://user-images.githubusercontent.com/249563/45463985-86243d00-b762-11e8-80ec-04797c535a82.jpg)
 
 Pada contoh di atas, terlihat satu halaman maksimum menampilkan 50 baris data. Jumlah ini bisa diubah dengan memilih jumlah _baris-per-halaman_ lain yang tersedia. Pada contoh di atas, pilihan lain yang tersedia adalah 100 atau 200 _baris-per-halaman_.
 
