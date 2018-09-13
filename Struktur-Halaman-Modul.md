@@ -6,7 +6,7 @@ Halaman Modul terdiri dari beberapa bagian, sebagai berikut:
 
 * Header, di bagian atas halaman
 * Panel Proses Data Tabel, yang ada di atas _Tabel Data_
-* Tabel Data
+* _Tabel Data_
 * _Panel Paginasi_, di bawah _Tabel Data_
 
 Masing-masing bagian dijelaskan berikut ini.
@@ -21,17 +21,17 @@ Bagian Header berisi:
 ## Panel Proses Data Tabel
 
 Panel ini berisi:
-* Panel Tombol
-* Panel Penyaring
-* Kotak Pencarian
+* _Panel Tombol_
+* _Panel Penyaring_
+* _Kotak Pencarian_
 
 ### Panel Tombol
 
-Panel Tombol berisi sekumpulan tombol yang melakukan proses tertentu terkait data yang ditampilkan di _Tabel Data_. Perhatikan Panel Tombol di gambar di atas. Tombol-tombol berikut umum ditemukan di banyak modul:
+_Panel Tombol_ berisi sekumpulan tombol yang melakukan proses tertentu terkait data yang ditampilkan di _Tabel Data_. Perhatikan Panel Tombol di gambar di atas. Tombol-tombol berikut umum ditemukan di banyak modul:
 
-* Cetak, untuk menampilkan laporan terkait _Tabel Data_. Laporan yang ditampilkan dapat dicetak apabila perlu.
-* Unduh, untuk mengunduh laporan terkait _Tabel Data_ dalam format Excel.
-* Aksi Data Terpilih; klik tombol ini untuk memilih aksi yang dapat dilakukan pada baris data yang dipilih pada _Tabel Data_.
+* _Cetak_, untuk menampilkan laporan terkait _Tabel Data_. Laporan yang ditampilkan dapat dicetak apabila perlu.
+* _Unduh_, untuk mengunduh laporan terkait _Tabel Data_ dalam format Excel.
+* _Aksi Data Terpilih_; klik tombol ini untuk memilih aksi yang dapat dilakukan pada baris data yang dipilih pada _Tabel Data_.
 
 ### Panel Penyaring
 
@@ -41,12 +41,20 @@ Di gambar di atas, terlihat ada empat tombol penyaring, di mana dua unsur data t
 
 ### Kotak Pencarian
 
-
+Isi teks di _Kotak Pencarian_ dan klik tombol _Cari_ untuk menampilkan data di _Tabel Data_ yang berisi teks tersebut. Kolom data yang dicari berbeda-beda untuk setiap _Tabel Data_, tetapi umumnya mencari di kolom data yang berisi teks, seperti kolom nama, judul atau isi.
 
 ## Tabel Data
 
-### Pilih Data
-Pilih baris tabel --> Aksi Data Terpilih
+_Tabel Data_ umumnya merupakan bagian utama dari halaman suatu modul. Beberapa unsur _Tabel Data_ berikut dijelaskan lebih rinci di bawah:
+
+* Kolom _Pilih Data_
+* _Tombol Aksi_
+* Mengurut kolom
+* Tautan data
+
+### Kolom Pilih Data
+
+Di pinggir kiri _Tabel Data_ sering terlihat kotak yang bisa dicentang pada setiap baris. Data yang dicentang adalah data terpilih yang kemudian dapat diproses oleh aksi yang dipilih pada tombol _Aksi Data Terpilih_ pada _Panel Proses Data Tabel_ (lihat penjelasan di atas).
 
 ### Tombol Aksi
 
@@ -60,6 +68,8 @@ Tombol standar:
 
 ### Mengurut Kolom
 mengurut kolom
+
+### Tautan Data
 
 ## Panel Paginasi
 
