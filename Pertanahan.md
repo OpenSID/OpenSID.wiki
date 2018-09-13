@@ -9,9 +9,9 @@ Persil adalah catatan tanah mulai dari persil dan kohir dan objeknya...keseluruh
 *Data Persil => merupakan data tanah milik masyarakat desa/nagari baik itu Milik pribadi, milik perorangan peruntukan kaum, dan Milik Kaum/suku (diminang (Sumatera Barat) ada tanah kaum, tanah ulayat Kaum, dan Tanah Ulayat Nagari) - dan ini di buat pada Jenis Persil. dan untuk peruntukan di isi dengan : 1. Pertanian (Sawah, Ladang, kebun,Dll), 2. Non Pertanian (Perumahan, Kantor, Dll)
 
 
-
-**MENU PENDATAAN PERSIL**
 ***
+**MENU PENDATAAN PERSIL**
+
 **1. Tambah Data  Persil Baru**
 
 "Digunakan Untuk menginput data persil baru bagi warga/masyarakat dalam Desa/Nagari (warga yang telah ada di database desa)".
@@ -30,19 +30,15 @@ Cara menyimpan/memperbarui data Persil adalah dengan mengisikan formulir yang te
 - Kolom Nomor SPPT PBB (Isikan sesuai dengan data nomor SPPT PBB atas persil tersebut)
 
 
-
-
 **2.  Tambah Data Manual**
 
 "Digunakan untuk menginput data persil bagi warga/masyarakat di luar desa (warga yang tidak berdomisili di luar
 desa/nagari)"
 
 
-
 **3.  Daftar Persil**
 
 "Untuk melihat, mencetak, ataupun mengunduh data persil yang telah selesai di input."
-
 
 
 **4.  Import Data Persil**
@@ -52,8 +48,9 @@ desa/nagari)"
 
 
 
-**JENIS PERSIL**
 ***
+
+**JENIS PERSIL**
 
 Jenis persil disesuaikan menurut desa/nagari masing-masing.
 Contoh Jenis Persil : 
@@ -67,14 +64,18 @@ Caranya :
 - Klik Tambah Jenis Persil
 - Input Data sesuai formulir yang ada
 
-**PERUNTUKAN PERSIL**
+
 ***
+
+**PERUNTUKAN PERSIL**
 
 untuk peruntukan di isi dengan :
  1. Pertanian (Sawah, Ladang, kebun,Dll),
  2. Non Pertanian (Perumahan, Kantor, Dll)
 
-
+Caranya : 
+- Klik Tambah Peruntukan Persil
+- Input Data sesuai formulir yang ada
 
 
 
