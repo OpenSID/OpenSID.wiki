@@ -18,6 +18,8 @@ Persil adalah catatan tanah mulai dari persil dan kohir dan objeknya...keseluruh
 "Digunakan Untuk menginput data persil baru bagi warga/masyarakat dalam Desa/Nagari (warga yang telah ada di database desa)".
 Penginputan data persil bisa menggunakan/ berdasarkan data PBB (Pajak Bumi Bangunan) yang ada di desa/nagari dan kita ambil data tersebut sesuai kebutuhan pendataan persil di openSID.
 
+![tambah data persil](https://user-images.githubusercontent.com/32125282/45529849-afe86d00-b811-11e8-97a7-274d9caa1566.png)
+
 Cara menyimpan/memperbarui data Persil adalah dengan mengisikan formulir yang terdapat dari menu Tulis Data Persil Baru:
 
 - Kolom Data Pemilik (Tuliskan NIK atau Nama Pemilik Persil. Sistem akan memberikan pilihan sesuai dengan data yang tersimpan di SID)
