@@ -47,7 +47,13 @@ URL tersebut juga dapat diakses melalui tautan atau tombol di tampilan website d
 
 [tampilan tema hadakewa]
 
-Gambar berikut menunjukkan tampilan halaman muka Komponen Administrasi.
+URL tersebut akan menampilkan halaman login seperti terlihat di gambar berikut.
+
+[gambar login]
+
+Isi username dan password anda dan klik tombol _Login_. Username administrator awal adalah 'admin' dengan password default 'sid304'.
+
+Setelah login, halaman muka Komponen Administrasi akan ditampilkan, seperti terlihat di gambar berikut.
 
 [gambar komponen Administrasi]
 
