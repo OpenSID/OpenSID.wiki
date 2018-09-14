@@ -1,12 +1,10 @@
 ## Persiapan
 
-Asumsi sudah install dan contoh data awal sudah dapat ditampilkan.
+Panduan ini berasumsi OpenSID sudah di-instal di komputer lokal dengan URL http://localhost/OpenSID, dan contoh data awal sudah diimpor. Kalau OpenSID terinstal di lokasi atau server lain, sesuaikan URL dengan lokasi tempat OpenSID terinstal. Misalnya, jika terinstal di hosting dengan domain _desaku.desa.id_, maka gunakan URL http://desaku.desa.id.
 
-Pelajari dulu menggunakan contoh data awal.
+Setelah menginstal OpenSID ([[Panduan Install OpenSID]]), dan sebelum memasukkan data desa sebenarnya, pelajari dulu penggunaan OpenSID memakai contoh data awal. Untuk mempelajari fitur OpenSID ikuti panduan ini.
 
-Untuk mempelajari fitur OpenSID ikuti panduan ini dulu.
-
-Kalau sudah siap untuk memasukkan data desa sebenarnya, ikuti [panduan menyiapkan data desa](Menyiapkan-Data-Desa).
+Kalau sudah siap untuk memasukkan data desa sebenarnya, ikuti [panduan menyiapkan data desa](Menyiapkan-Data-Desa) untuk menyiapkan data desa dan merencanakan penerapan OpenSID untuk mendukung layanan dan administrasi desa.
 
 ## Komponen OpenSID
 
@@ -16,33 +14,41 @@ OpenSID terdiri dari dua komponen:
 * Komponen Administrasi
 
 ### Komponen Web
-menampilkan website desa. 
+
+Komponen Web menampilkan website desa, untuk publikasi informasi desa kepada publik dan tempat warga dapat mengakses layanan desa melalui internet.
 
 Yang menggunakan Komponen Web (website desa) adalah:
 
 * publik yang mengakses melalui internet untuk mendapatkan informasi tentang desa
 * warga yang mengakses melalui internet untuk mendapatkan informasi desa dan layanan mandiri
 
-Akses melalui http://host-saya/index.php/first
+Website desa diakses melalui URL http://localhost/OpenSID/index.php/first.
+
+Gambar berikut menunjukkan penampilan website menggunakan tema _default_.
 
 [gambar komponen Web]
 
-[Panduan menggunakan Komponen Web]
+Petunjuk menggunakan website desa ada di [[Panduan Komponen Web]].
 
 ### Komponen Administrasi
-Komponen Administrasi digunakan oleh perangkat desa untuk
 
+Komponen Administrasi digunakan oleh perangkat desa untuk:
+
+* mengelola data desa
 * mendukung layanan administrasi desa
+* memberi layanan pada warga 
 * mengelola konten website desa
 
-Bisa diakses melalui http://host-saya/index.php/siteman. 
+Komponen Administrasi bisa diakses melalui http://localhost/OpenSID/index.php/siteman. 
 
-Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses komponen Administrasi
+URL tersebut juga dapat diakses melalui tautan atau tombol di tampilan website desa, seperti terlihat di gambar2 berikut.
 
 [tampilan tema default]
 
 [tampilan tema hadakewa]
 
+Gambar berikut menunjukkan tampilan halaman muka Komponen Administrasi.
+
 [gambar komponen Administrasi]
 
-[Panduan menggunakan komponen Administrasi](Panduan-Komponen-Administrasi)
+Panduan menggunakan Komponen Administrasi ada di [[Panduan Komponen Administrasi]].
