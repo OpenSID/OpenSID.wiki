@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/32125282/45529452-7ca4de80-b80f-11e8-897f-1d510fded6ae.jpg
+
 
 Berdasarkan PERMENDAGRI NO 2 TAHUN 2017 tentang STANDAR PELAYANAN MINIMAL DESA Bab III pasal 2 huruf b *Penyediaan  Data  dan  informasi  kependudukan  dan "pertanahan".Jadi berdasarkan PERMENDAGRI tersebut setiap Desa/Nagari diwajibkan untuk menyediakan data/informasi tentang pertanahan yang ada di desa/nagari.
 
@@ -8,6 +8,7 @@ Persil adalah catatan tanah mulai dari persil dan kohir dan objeknya...keseluruh
 
 *Data Persil => merupakan data tanah milik masyarakat desa/nagari baik itu Milik pribadi, milik perorangan peruntukan kaum, dan Milik Kaum/suku (diminang (Sumatera Barat) ada tanah kaum, tanah ulayat Kaum, dan Tanah Ulayat Nagari) - dan ini di buat pada Jenis Persil. dan untuk peruntukan di isi dengan : 1. Pertanian (Sawah, Ladang, kebun,Dll), 2. Non Pertanian (Perumahan, Kantor, Dll)
 
+![pertanahan](https://user-images.githubusercontent.com/32125282/45529579-356b1d80-b810-11e8-9cc5-10a5d85f9312.jpg)
 
 ***
 **MENU PENDATAAN PERSIL**
