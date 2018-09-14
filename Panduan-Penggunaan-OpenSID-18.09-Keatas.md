@@ -26,7 +26,7 @@ Website desa diakses melalui URL http://localhost/OpenSID/index.php/first.
 
 Gambar berikut menunjukkan penampilan website menggunakan tema _default_.
 
-[gambar komponen Web]
+![komponen-web](https://user-images.githubusercontent.com/249563/45572506-8b49cf00-b8bd-11e8-9726-088da7db27ee.jpg)
 
 Petunjuk menggunakan website desa ada di [[Panduan Komponen Web]].
 
@@ -39,22 +39,22 @@ Komponen Administrasi digunakan oleh perangkat desa untuk:
 * memberi layanan pada warga 
 * mengelola konten website desa
 
-Komponen Administrasi bisa diakses melalui http://localhost/OpenSID/index.php/siteman. 
+Komponen Administrasi bisa diakses melalui URL http://localhost/OpenSID/index.php/siteman. 
 
-URL tersebut juga dapat diakses melalui tautan atau tombol di tampilan website desa, seperti terlihat di gambar2 berikut.
+URL tersebut juga dapat diakses melalui tautan atau tombol di tampilan website desa, seperti terlihat di gambar-gambar berikut.
 
-[tampilan tema default]
+![tema-default-ke-admin](https://user-images.githubusercontent.com/249563/45572507-8be26580-b8bd-11e8-82be-f91a84d01357.jpg)
 
-[tampilan tema hadakewa]
+![tema-hadakewa-ke-admin](https://user-images.githubusercontent.com/249563/45572509-8be26580-b8bd-11e8-83bc-45a6b4108289.jpg)
 
 URL tersebut akan menampilkan halaman login seperti terlihat di gambar berikut.
 
-[gambar login]
+![form-login](https://user-images.githubusercontent.com/249563/45572503-8ab13880-b8bd-11e8-8f48-02793960edcf.jpg)
 
 Isi username dan password anda dan klik tombol _Login_. Username administrator awal adalah 'admin' dengan password default 'sid304'.
 
 Setelah login, halaman muka Komponen Administrasi akan ditampilkan, seperti terlihat di gambar berikut.
 
-[gambar komponen Administrasi]
+![komponen-administrasi](https://user-images.githubusercontent.com/249563/45572505-8b49cf00-b8bd-11e8-9d82-6493ee85fb77.jpg)
 
 Panduan menggunakan Komponen Administrasi ada di [[Panduan Komponen Administrasi]].
