@@ -42,18 +42,23 @@ desa/nagari)"
 **3.  Daftar Persil**
 
 "Untuk melihat, mencetak, ataupun mengunduh data persil yang telah selesai di input."
+![daftar persil](https://user-images.githubusercontent.com/32125282/45530086-0efab180-b813-11e8-8d2e-a6e549adaf0c.png)
+
 
 
 **4.  Import Data Persil**
 
-"Digunakan untuk meng import data persil yang sebelumnya telah dibuat dalam format exel (format data persi.xls) untuk mempercepat penginputan secara otamatis"
+"Digunakan untuk meng import data persil yang sebelumnya telah dibuat dalam format exel (format data persi.xls) untuk mempercepat penginputan secara otamatis".
 
+![import data](https://user-images.githubusercontent.com/32125282/45530334-4e75cd80-b814-11e8-92e6-ccae2391e662.png)
 
 
 
 ***
 
 **JENIS PERSIL**
+
+![tambah jenis persil](https://user-images.githubusercontent.com/32125282/45530539-5aae5a80-b815-11e8-8b53-9279d6e6cd72.png)
 
 Jenis persil disesuaikan menurut desa/nagari masing-masing.
 Contoh Jenis Persil : 
@@ -72,6 +77,8 @@ Caranya :
 
 **PERUNTUKAN PERSIL**
 
+![peruntukan persil](https://user-images.githubusercontent.com/32125282/45530649-ff309c80-b815-11e8-8343-60ab449ead81.png)
+
 untuk peruntukan di isi dengan :
  1. Pertanian (Sawah, Ladang, kebun,Dll),
  2. Non Pertanian (Perumahan, Kantor, Dll)
@@ -79,7 +86,3 @@ untuk peruntukan di isi dengan :
 Caranya : 
 - Klik Tambah Peruntukan Persil
 - Input Data sesuai formulir yang ada
-
-
-
-(sedang dalam proses melengkapi panduan)
