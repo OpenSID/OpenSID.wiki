@@ -11,7 +11,7 @@ Masing-masing bentuk dijelaskan berikut ini.
 
 Form Isian Biasa menggantikan tampilan halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
 
-[gambar contoh form isian]
+![form-isian-biasa](https://user-images.githubusercontent.com/249563/45581805-3cba2600-b8f9-11e8-92a2-0f513ec33f03.jpg)
 
 Unsur Form Isian Biasa dijelaskan berikut ini:
 
@@ -24,7 +24,7 @@ Unsur Form Isian Biasa dijelaskan berikut ini:
 
 Form Isian Ajax ditampilkan sebagai form _modal_ di atas halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
 
-[gambar contoh form ajax]
+![form-isian-ajax](https://user-images.githubusercontent.com/249563/45581804-3cba2600-b8f9-11e8-9a22-87b07d97be69.jpg)
 
 Unsur Form Isian Ajax dijelaskan berikut ini:
 
