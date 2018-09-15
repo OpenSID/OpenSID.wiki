@@ -1,25 +1,13 @@
-# Home SID
+# Info Desa
 
 ## Identitas Desa
 
 
-Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik SID Home, kemudian langkah kedua adalah klik Identitas Desa;
+Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik Info Desa, kemudian langkah kedua adalah klik Identitas Desa;
 
+![Indetitas Desa](https://user-images.githubusercontent.com/35319600/45582491-459bff00-b8db-11e8-92cd-f622fd4caeb6.jpg)
 
-![home sid](https://cloud.githubusercontent.com/assets/20592788/17802949/ddff692c-6625-11e6-8291-ab2a1be9cd79.png)
-
-
-
-
-Setelah membuka laman link tersebut akan muncul tampilan gambar seperti berikut;
-
-
-![go](https://cloud.githubusercontent.com/assets/20592788/17803452/17528486-6629-11e6-8a32-edff816069c0.png)
-
-
-Didalam tampilan gambar ini, menjelaskan tentang tata cara pengisian kolom Identitas Desa.
-
-
+tampilan gambar Form Isian Identitas Dsa,
 
 ### Logo/lambang Desa
 
@@ -27,24 +15,28 @@ Berikutnya cara pengisian Logo Desa:
 
 Pengisian logo desa penting untuk di isi, karena dalam tampilan laman Web, akan muncul tampilan logo tersebut, selain itu fungsi dari logo desa ini adalah untuk menunjukkan identitas dari sebuah desa itu sendiri.
 
-Langkah pertama yang harus dilakukan, menyiapkan logo desa, kemudian klik laman  http://resizepic.com/. fungsi dari laman tersebut adalah untuk mengubah ukuran photo/logo agar sesuai dengan kolom, untuk ukuran pasnya harus berukuran 100 x 100
+Langkah pertama yang harus dilakukan, menyiapkan logo desa dengan ukuran gambar (100 x 100)
+
+berikut cara membuat ukuran gambar 100 x 100 menggunakan Editor Ms Paint
+![MsPaint](https://user-images.githubusercontent.com/35319600/45582813-b98cd600-b8e0-11e8-99ea-6fcbae986a3d.png)
+
+atau menggunakan editor gambar online, klik laman  http://resizepic.com/. 
 
 Berikut gambar cara pengisian:
 
-
 ![gambar 2](https://cloud.githubusercontent.com/assets/20592788/18192389/6d50e214-7106-11e6-9889-4fcf2f4e5874.png)
 
-Setalah proses pertama dalam penentuan ukuran photo, kemudian dilanjutkan dengan memasukan photo kedalam kolom yang sudah disedian dalam pengisian logo desa, silahkan klik chose file, dan pilih photo yang sudah di edit dalam resizepic, kemudian dilanjutkan klik simpan.
+Setelah proses pertama dalam penentuan ukuran photo, kemudian dilanjutkan dengan memasukkan photo kedalam kolom yang sudah disedian dalam pengisian logo desa, silahkan klik browse, dan pilih photo yang sudah di edit, kemudian dilanjutkan klik simpan.
 
 Berikut contoh gambarnya:
 
-![gambar3](https://cloud.githubusercontent.com/assets/20592788/18204140/afa19388-714d-11e6-8064-e49c7e9f06d9.png)
+![ubah logo](https://user-images.githubusercontent.com/35319600/45582925-c8748800-b8e2-11e8-96dc-448abc6730bf.png)
 
 ### Lokasi Kantor Desa
 
 Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/20085409/aa320dc6-a5a3-11e6-8b3f-b9ace7ee1168.jpg" width="80%">
+![kantor desa](https://user-images.githubusercontent.com/35319600/45583022-6f0d5880-b8e4-11e8-887e-4a825e214320.png)
 
 ### Wilayah Desa
 
