@@ -11,26 +11,8 @@ tampilan gambar Form Isian Identitas Dsa,
 
 ### Logo/lambang Desa
 
-Berikutnya cara pengisian Logo Desa:
-
 Pengisian logo desa penting untuk di isi, karena dalam tampilan laman Web, akan muncul tampilan logo tersebut, selain itu fungsi dari logo desa ini adalah untuk menunjukkan identitas dari sebuah desa itu sendiri.
-
-Langkah pertama yang harus dilakukan, menyiapkan logo desa dengan ukuran gambar (100 x 100)
-
-berikut cara membuat ukuran gambar 100 x 100 menggunakan Editor Ms Paint
-![MsPaint](https://user-images.githubusercontent.com/35319600/45582813-b98cd600-b8e0-11e8-99ea-6fcbae986a3d.png)
-
-atau menggunakan editor gambar online, klik laman  http://resizepic.com/. 
-
-Berikut gambar cara pengisian:
-
-![gambar 2](https://cloud.githubusercontent.com/assets/20592788/18192389/6d50e214-7106-11e6-9889-4fcf2f4e5874.png)
-
-Setelah proses pertama dalam penentuan ukuran photo, kemudian dilanjutkan dengan memasukkan photo kedalam kolom yang sudah disedian dalam pengisian logo desa, silahkan klik browse, dan pilih photo yang sudah di edit, kemudian dilanjutkan klik simpan.
-
-Berikut contoh gambarnya:
-
-![ubah logo](https://user-images.githubusercontent.com/35319600/45582925-c8748800-b8e2-11e8-96dc-448abc6730bf.png)
+Ikuti Petunjuk di [Ubah Logo Desa](https://github.com/OpenSID/OpenSID/wiki/Editing-Logo-Desa) Untuk Mengubah Logo Desa
 
 ### Lokasi Kantor Desa
 
