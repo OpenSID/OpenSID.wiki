@@ -7,7 +7,7 @@ Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik Info
 
 ![Indetitas Desa](https://user-images.githubusercontent.com/35319600/45582491-459bff00-b8db-11e8-92cd-f622fd4caeb6.jpg)
 
-tampilan gambar Form Isian Identitas Dsa,
+tampilan gambar Form Isian Identitas Desa,
 
 ### Logo/lambang Desa
 
