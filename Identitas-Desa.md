@@ -14,11 +14,14 @@ tampilan gambar Form Isian Identitas Dsa,
 Pengisian logo desa penting untuk di isi, karena dalam tampilan laman Web, akan muncul tampilan logo tersebut, selain itu fungsi dari logo desa ini adalah untuk menunjukkan identitas dari sebuah desa itu sendiri.
 Ikuti Petunjuk di [Ubah Logo Desa](https://github.com/OpenSID/OpenSID/wiki/Editing-Logo-Desa) Untuk Mengubah Logo Desa
 
+![logo desa](https://user-images.githubusercontent.com/35319600/45583238-661e8600-b8e8-11e8-86dd-01f948a4459f.png)
+Tampilan Logo Desa Opensid
+
 ### Lokasi Kantor Desa
 
 Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. Ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa) untuk mengubah lokasi kantor desa di peta.
 
-![kantor desa](https://user-images.githubusercontent.com/35319600/45583022-6f0d5880-b8e4-11e8-887e-4a825e214320.png)
+![lokasi kantor desa](https://user-images.githubusercontent.com/35319600/45583292-56537180-b8e9-11e8-9f80-7239b60fc690.png)
 
 ### Wilayah Desa
 
