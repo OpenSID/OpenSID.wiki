@@ -64,7 +64,7 @@ Contoh kumpulan _Tombol Aksi_ dapat dilihat di gambar di bawah. Di contoh itu te
 
 Ada beberapa _Tombol Aksi_ yang umum ditemukan. Tombol tersebut terlihat di gambar di atas, dan dijelaskan berikut ini:
 
-* Tombol _Ubah_, yang umumnya akan menampilkan form isian untuk mengubah data pada baris yang bersangkutan
+* Tombol _Ubah_, yang umumnya akan menampilkan form isian untuk mengubah data pada baris yang bersangkutan. Penjelasan fitur umum form isian ada di [[Struktur Form Isian]]
 * Tombol _Hapus_, untuk menghapus data yang bersangkutan
 * Tombol _Rincian_, untuk navigasi ke halaman yang menampilkan rincian dari data yang bersangkutan. Pada contoh di gambar di atas, tombol _Rincian_ akan menampilkan Daftar Anggota Keluarga untuk baris keluarga yang diklik.
 

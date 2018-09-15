@@ -1,24 +1,61 @@
-Komponen Administrasi digunakan oleh perangkat desa untuk
+_Komponen Administrasi_ digunakan oleh perangkat desa untuk
 
 * mendukung layanan administrasi desa
 * mengelola konten website desa
 
-Bisa diakses melalui http://host-saya/index.php/siteman. 
+Cara untuk mengakses _Komponen Administrasi_ dijelaskan di [[Panduan-Penggunaan-OpenSID-18.09-Keatas]].
 
-Di tampilan Web biasanya juga ada tombol atau tautan untuk mengakses komponen Administrasi
+## Unsur Tampilan Komponen Administrasi
 
-[tampilan tema default]
+Unsur umum di tampilan _Komponen Administrasi_ dapat dilihat di gambar berikut.
 
-[tampilan tema hadakewa]
+[gambar unsur tampilan komponen administrasi]
 
-Halaman login
-Admin default
-Ubah password pengguna admin
+Penjelasan setiap unsur diberikan berikut ini.
 
-Komponen Administrasi secara umum
+### Header
 
-[gambar komponen Administrasi]
+Bagian header, di bagian atas tampilan layar, berisi unsur-unsur berikut:
 
-[[Unsur Tampilan Komponen Administrasi]]
+* _Toggle Sidebar_
+* _Panel Pengguna_
 
-[[Daftar Modul Komponen Administrasi]]
+_Toggle Sidebar_ digunakan untuk mengembangkan/mengempiskan _sidebar_ yang berisi _Menu Utama_. Klik _Toggle Sidebar_ untuk mengembangkan/mengempiskan _sidebar_.
+
+_Panel Pengguna_ menampilkan foto dan nama pengguna aktif. Klik panel ini untuk menampilkan informasi lebih rinci mengenai pengguna. Seperti terlihat di gambar di atas, di panel informasi itu juga dua tombol sebagai berikut:
+
+* Tombol _Profil_ akan menampilkan form isian untuk mengubah foto, nama atau password pengguna, seperti terlihat di gambar di bawah. Setelah mengubah data di form itu, klik tombol _Simpan_ untuk menyimpan perubahan data.
+
+* Tombol _Keluar_, yang jika diklik akan menyebabkan pengguna meninggalkan Komponen Administrasi. Setelah keluar, pengguna harus login lagi untuk masuk ke _Komponen Administrasi_.
+
+[gambar form isian pengguna]
+
+### Menu Utama (atau Menu Navigasi)
+
+Sidebar, di sebelah kiri tampilan, berisi _Menu Utama_ _Komponen Administrasi_. Setiap modul yang disediakan oleh _Komponen Administrasi_ dapat diakses melalui menu tersebut.
+
+Seperti terlihat di gambar pertama di atas, menu atau modul yang aktif ditampilkan berwarna.
+
+Menu yang memiliki tanda siku dapat diklik untuk menampilkan atau menyembunyikan modul pada menu tersebut.
+
+Menu yang tidak memiliki tanda siku adalah modul yang akan ditampilkan apabila diklik. Sebagai contoh, di gambar di atas, halaman _Tentang SID_ akan ditampilkan jika modul _SID_ diklik di _Menu Utama_.
+
+Desa anda belum tentu memerlukan atau belum tentu siap menggunakan setiap modul yang disediakan. Untuk menyederhanakan _Menu Utama_, menu dan modul yang belum diperlukan dapat di-nonaktifkan/disembunyikan. Mengaktifkan/nonaktifkan menu atau modul dapat dilakukan di modul _Pengaturan > Modul_ (petunjuknya ada di [[Modul]]).
+
+Judul menu/modul dapat juga diubah sesuai keinginan desa pada modul _Pengaturan > Modul_ tersebut.
+
+## Daftar Modul Komponen Administrasi
+
+Navigasi ke modul yang tersedia di Komponen Administrasi dilakukan melalui menu utama di sidebar di sebelah kiri tampilan.
+
+Daftar setiap menu dan modul yang tersedia diberikan di [[Daftar Modul Komponen Administrasi]]. Halaman wiki tersebut juga berisi tautan ke petunjuk penggunaan masing-masing modul.
+
+### Halaman Modul Data
+
+Gambar pertama di atas memperlihatkan gambar halaman _Dashboard_. Umumnya halaman modul lainnya menampilkan tabel data terkait modul yang bersangkutan. Sebagai contoh, gambar berikut menunjukkan tampilan halaman modul Keluarga.
+
+[gambar halaman Keluarga]
+
+Penjelasan unsur umum pada halaman modul data seperti itu ada di [[Struktur Halaman Modul]].
+
+
