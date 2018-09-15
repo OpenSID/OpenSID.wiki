@@ -1,4 +1,4 @@
-Setelah tombol Tambah Data atau Ubah Data diklik di halaman modul data ([[Struktur Halaman Modul]]), akan ditampilkan form isian di mana data yang bersangkutan dapat diisi atau diubah.
+Setelah tombol Tambah Data atau Ubah Data diklik di halaman modul data (lihat [[Struktur Halaman Modul]]), sistem akan menampilkan form isian di mana data yang bersangkutan dapat diisi atau diubah.
 
 Ada dua bentuk form isian:
 
