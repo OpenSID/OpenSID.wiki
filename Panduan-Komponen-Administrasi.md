@@ -9,7 +9,7 @@ Cara untuk mengakses _Komponen Administrasi_ dijelaskan di [[Panduan-Penggunaan-
 
 Unsur umum di tampilan _Komponen Administrasi_ dapat dilihat di gambar berikut.
 
-[gambar unsur tampilan komponen administrasi]
+![unsur-komponen-administrasi](https://user-images.githubusercontent.com/249563/45581850-f5806500-b8f9-11e8-8159-f9a1e47d26d4.jpg)
 
 Penjelasan setiap unsur diberikan berikut ini.
 
@@ -28,7 +28,7 @@ _Panel Pengguna_ menampilkan foto dan nama pengguna aktif. Klik panel ini untuk 
 
 * Tombol _Keluar_, yang jika diklik akan menyebabkan pengguna meninggalkan Komponen Administrasi. Setelah keluar, pengguna harus login lagi untuk masuk ke _Komponen Administrasi_.
 
-[gambar form isian pengguna]
+![form-isian-pengguna](https://user-images.githubusercontent.com/249563/45581806-3e83e980-b8f9-11e8-921c-0a0cffb479db.jpg)
 
 ### Menu Utama (atau Menu Navigasi)
 
@@ -54,7 +54,7 @@ Daftar setiap menu dan modul yang tersedia diberikan di [[Daftar Modul Komponen 
 
 Gambar pertama di atas memperlihatkan gambar halaman _Dashboard_. Umumnya halaman modul lainnya menampilkan tabel data terkait modul yang bersangkutan. Sebagai contoh, gambar berikut menunjukkan tampilan halaman modul Keluarga.
 
-[gambar halaman Keluarga]
+![halaman-modul-data](https://user-images.githubusercontent.com/249563/45581849-f44f3800-b8f9-11e8-9236-975928eb578a.jpg)
 
 Penjelasan unsur umum pada halaman modul data seperti itu ada di [[Struktur Halaman Modul]].
 
