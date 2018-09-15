@@ -1,6 +1,6 @@
 Halaman ini menjelaskan fitur yang umum ditemukan pada setiap halaman modul. Dijelaskan di sini supaya tidak perlu diulang pada panduan masing-masing modul.
 
-![unsur-halaman-modul](https://user-images.githubusercontent.com/249563/45463987-86bcd380-b762-11e8-88b1-ba6601b3e36a.jpg)
+![unsur-halaman-modul](https://user-images.githubusercontent.com/249563/45582155-6752b180-b8ee-11e8-90ed-7a1151d53e47.jpg)
 
 Halaman Modul terdiri dari beberapa bagian, sebagai berikut:
 
