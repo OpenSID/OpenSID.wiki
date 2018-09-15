@@ -55,7 +55,7 @@ _Penandatangan default_ akan terpilih secara otomatis di form surat.
 
 ## Widget Aparatur Desa
 
-_Widget Aparatur Desa_ adalah widget yang ditampilkan di modul web untuk menunjukkan foto staf desa kepada publik (lihat [Pengelolaan Widget](Pengelolaan-Widget)).
+_Widget Aparatur Desa_ adalah widget yang ditampilkan di modul web untuk menunjukkan foto staf desa kepada publik (lihat [Pengelolaan Widget](https://github.com/OpenSID/OpenSID/wiki/Widget).
 
 Foto yang ditampilkan adalah foto yang diunggah untuk masing-masing staf desa di halaman _Pemerintah Desa_ seperti dijelaskan di atas. Jika belum ada foto yang diunggah, _Widget Aparatur Desa_ akan tampil kosong.
 
