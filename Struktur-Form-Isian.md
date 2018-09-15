@@ -1,10 +1,33 @@
-Petunjuk form isian (untuk tambah dan ubah)
+Setelah tombol Tambah Data atau Ubah Data diklik di halaman modul data ([[Struktur Halaman Modul]]), akan ditampilkan form isian di mana data yang bersangkutan dapat diisi atau diubah.
+
+Ada dua bentuk form isian:
+
+* Form Isian Biasa
+* Form Isian Ajax
+
+Masing-masing bentuk dijelaskan berikut ini.
+
+## Form Isian Biasa
+
+Form Isian Biasa menggantikan tampilan halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
 
 [gambar contoh form isian]
 
+Unsur Form Isian Biasa dijelaskan berikut ini:
+
+* di bagian atas sering ditemukan tombol untuk kembali ke halaman daftar data terkait. Dalam contoh di gambar di atas, tombol itu akan navigasi ke halaman Daftar Staf Pemerintahan Desa
+* kolom isian data adalah tempat mengisi atau mengubah data. Seperti terlihat di contoh di atas, kolom isian bisa terdiri dari satu atau lebih bagian.
+* tombol _Batal_, di bagian bawah kiri, yang akan mengembalikan data ke bentuk semula sebelum dilakukan perubahan.
+* tombol _Simpan_, di bagian bawah kanan, yang akan menyimpan perubahan data. Sesudah diklik, sistem akan navigasi ke halaman daftar data dari mana form isian ini dibuka. Pada contoh di gambar di atas, sesudah tombol _Simpan_ diklik, sistem akan menampilkan halaman Daftar Staf Pemerintahan Desa.
+
+## Form Isian Ajax
+
+Form Isian Ajax ditampilkan sebagai form _modal_ di atas halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
+
 [gambar contoh form ajax]
 
-Penjelasan unsur form isian.
+Unsur Form Isian Ajax dijelaskan berikut ini:
 
-* batal
-* simpan
+* kolom isian data adalah tempat mengisi atau mengubah data.
+* tombol _Simpan_, di bagian bawah kanan, yang akan menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
+* tombol _Tutup_, di bagian bawah di sebelah kiri tombol _Simpan_, yang akan menutup form isian tanpa menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
