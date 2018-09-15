@@ -1,7 +1,4 @@
-# Info Desa
-
 ## Identitas Desa
-
 
 Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik Info Desa, kemudian langkah kedua adalah klik Identitas Desa;
 
