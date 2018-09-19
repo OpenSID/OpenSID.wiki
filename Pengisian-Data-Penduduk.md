@@ -39,7 +39,7 @@ Pengertian kolom _KTP el_ dan _Status Rekam_, adalah sebagai berikut:
 
 Kolom _Wajib KTP_ tujuannya untuk memudahkan operator mengetahui warga mana saja yg sudah wajib KTP atau belum. Kolom ini tidak diisi manual, tetapi diisi secara otomatis oleh OpenSID berdasarkan umur dan status kawin masing2 penduduk.
 
-Seorang penduduk bisa saja _Wajib KTP_ tetapi _KTP el_ dan _Status Rekam_nya belum terisi atau isinya berbeda. Ini menunjukkan Disdukcapil perlu diberitahu dan data terbaru diperoleh dari mereka untuk warga tersebut. 
+Seorang penduduk bisa saja _Wajib KTP_ tetapi _KTP el_ dan _Status Rekam_ nya belum terisi atau isinya berbeda. Ini menunjukkan Disdukcapil perlu diberitahu dan data terbaru diperoleh dari mereka untuk warga tersebut. 
 
 ### Simpan Data
 
