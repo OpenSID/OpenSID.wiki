@@ -63,13 +63,14 @@ Untuk mengubah isi suatu widget, klik tombol seperti terlihat di gambar berikut.
 
 Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18909959/69d0a44c-85a8-11e6-91ef-4dd79349adfa.jpg" width="80%">
+![](https://user-images.githubusercontent.com/35319600/45583977-aa645300-b8f5-11e8-8414-edb8c3da48e6.jpg)
+contoh widget dinamis peta google
 
 ### Mengubah Widget Statis
 
 Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yang bersangkutan. Widgetnya disimpan di folder _desa/widget_. Apabila nama file scriptnya berubah, perubahan itu perlu dilakukan juga di form berikut. Klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18909960/69d18d8a-85a8-11e6-8a8c-3d2d4a3b9367.jpg" width="80%">
+![widget statis](https://user-images.githubusercontent.com/35319600/45913554-d8e6ae80-be5e-11e8-8fc6-7d6d0aa4c0c8.jpg)
 
 ### Mengubah Widget Sistem
 
@@ -87,31 +88,29 @@ Perhatikan bahwa semua widget sistem jenis statis, yaitu ada script php-nya. Apa
 
 Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di dialog yang ditampilkan, klik _Ya_ untuk konfirmasi widget akan dihapus. Widget sistem tidak bisa dihapus.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904527/fd5862d0-8590-11e6-983a-3f993bc23f95.jpg" width="80%">
+![hapus widget](https://user-images.githubusercontent.com/35319600/45913588-8c4fa300-be5f-11e8-8a71-7198c5468000.jpg)
 
 Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi. Widget sistem tidak akan terhapus.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18905186/8d972c84-8594-11e6-8acc-201bcdb47e0d.jpg" width="80%">
+![hapus widget pilihan](https://user-images.githubusercontent.com/35319600/45913613-fbc59280-be5f-11e8-936a-5d9e38038abb.jpg)
 
 ## Mencari Widget
 
 Untuk mencari widget berdasarkan judul dan isinya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Widget yang judul atau isinya berisi kata yang dicari akan ditampilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18905187/8d981734-8594-11e6-9f86-076f0d5b45e5.jpg" width="80%">
+![pencarian](https://user-images.githubusercontent.com/35319600/45913655-c3728400-be60-11e8-86b6-b5155ea3db9c.jpg)
 
 ## Memilah Widget
 
 Daftar widget bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar widget, pilih status yang diinginkan seperti terlihat di gambar berikut. Widget dengan status yang dipilih akan ditampilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18905185/8d948fc4-8594-11e6-8a1b-11c71cddb38b.jpg" width="80%">
-
+![status widget](https://user-images.githubusercontent.com/35319600/45913673-354acd80-be61-11e8-96d5-aa66e6ee8439.jpg)
 ## Pengaturan Widget
 
 Bagi widget sistem yang dapat diubah settingnya oleh pengguna, kolom _Aksi_ di halaman Widget menampilkan tombol _Admin_ yang bila di-klik akan membuka halaman pengaturan widget yang bersangkutan.
 
-<img width="80%" alt="tombol-setting-widget" src="https://user-images.githubusercontent.com/249563/27818638-d7b9cb5c-60d9-11e7-8b54-2e24bc94a8ab.png">
+![pengaturan widget](https://user-images.githubusercontent.com/35319600/45913686-98d4fb00-be61-11e8-9139-3b2778052abc.jpg)
 
-<p>&nbsp;</p>
+
 
 Sebagai contoh, pada widget _Media Sosial_, tombol _Admin_ akan membuka halaman pengaturan tautan untuk masing-masing jenis media sosial yang akan tampil di widget _Media Sosial_.
 
