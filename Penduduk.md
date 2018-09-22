@@ -7,7 +7,7 @@ Pengisian data Penduduk dapat dilakukan dengan 3 cara yaitu :
 
 * [Memasukkan Data Penduduk Satu Per Satu Secara Manual Berdasarkan Kartu Keluarga / Surat Pindah Datang](https://github.com/OpenSID/OpenSID/wiki/Tambah-Penduduk-Baru)
 * Memasukkan Data Penduduk dari Data yang di himpun Desa (Buku Induk penduduk)
-* Memasukkan Data Penduduk dari Dispenduk Capil
+* [Memasukkan Data Penduduk dari Dispenduk Capil](https://github.com/OpenSID/OpenSID/wiki/Impor-Data-Penduduk-Dispendukcapil)
 
 Setelah data penduduk telah terisi berikut Penjelasan Fungsi dari menu Penduduk
 
