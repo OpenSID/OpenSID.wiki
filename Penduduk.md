@@ -10,6 +10,39 @@ Pengisian data Penduduk dapat dilakukan dengan 3 cara yaitu :
 * [Memasukkan Data Penduduk dari Dispenduk Capil](https://github.com/OpenSID/OpenSID/wiki/Impor-Data-Penduduk-Dispendukcapil)
 
 Setelah data penduduk telah terisi berikut Penjelasan Fungsi dari menu Penduduk
+* Lihat Detail Biodata Penduduk
+* Ubah Biodata Penduduk
+* Cari Lokasi Tempat Tinggal
+* Ubah Status Dasar
+* Pindah Penduduk Dalam Desa
+* Upload Dokumen Penduduk
+* Cetak Biodata Penduduk
+* Sortir Data Penduduk
+* Log Penduduk
+* Pencarian Spesifik
+* Cetak dan Unduh
+
+## Lihat Detail Penduduk
+
+fungsi  pada menu ini akan menampilkan biodata penduduk yang dipilih, cetak biodata dan dokumen penduduk yang tersimpan 
+
+![detail](https://user-images.githubusercontent.com/35319600/45923502-86ff6080-bf12-11e8-8baf-9fec9a770ca6.jpg)
+
+![biodata](https://user-images.githubusercontent.com/35319600/45923615-02621180-bf15-11e8-9aa1-f4229c492e7b.jpg)
+
+## Ubah Biodata Penduduk
+
+Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar berikut.
+
+![ubah biodata](https://user-images.githubusercontent.com/35319600/45923642-d1cea780-bf15-11e8-93d7-ac82c013d222.jpg)
+
+## Cari Lokasi Tempat Tinggal
+
+fungsi menu ini akan menampilkan peta penduduk tersebut tinggal
+
+![lokasi](https://user-images.githubusercontent.com/35319600/45923697-13138700-bf17-11e8-911e-c2146b83c0fe.jpg)
+
+![peta](https://user-images.githubusercontent.com/35319600/45923719-ba90b980-bf17-11e8-93b5-8080e952db84.jpg)
 
 ## Pindah Penduduk Ke Wilayah Lain Dalam Desa
 
@@ -19,15 +52,6 @@ Untuk mengganti alamat penduduk yang pindah ke tempat lain di desa, tekan tombol
 
 Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat baru penduduk itu.
 
-## Ubah Biodata Penduduk
-
-Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar berikut.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18115404/be8b02c2-6f71-11e6-9753-efb6224ccd83.jpg" width="80%">
-
-Setelah biodata diubah, klik tombol _Simpan_ untuk menyimpan perubahan itu.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18116056/2ca73834-6f77-11e6-8556-9115e69a2a35.jpg" width="80%">
 
 ## Ubah Status Dasar Penduduk
 
