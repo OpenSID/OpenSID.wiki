@@ -17,10 +17,14 @@ Setelah data penduduk telah terisi berikut Penjelasan Fungsi dari menu Penduduk
 * Pindah Penduduk Dalam Desa
 * Upload Dokumen Penduduk
 * Cetak Biodata Penduduk
+* Memilah Data Penduduk
 * Sortir Data Penduduk
-* Log Penduduk
+* Pencarian
 * Pencarian Spesifik
 * Cetak dan Unduh
+* Log Penduduk
+
+![sekilas](https://user-images.githubusercontent.com/35319600/45923469-40f5cd00-bf11-11e8-9e6b-bbf922910443.jpg)
 
 ## Lihat Detail Penduduk
 
@@ -30,11 +34,15 @@ fungsi  pada menu ini akan menampilkan biodata penduduk yang dipilih, cetak biod
 
 ![biodata](https://user-images.githubusercontent.com/35319600/45923615-02621180-bf15-11e8-9aa1-f4229c492e7b.jpg)
 
+![manajemen dokumen](https://user-images.githubusercontent.com/35319600/45923749-a7321e00-bf18-11e8-99e5-7b13a2a4a144.jpg)
+
 ## Ubah Biodata Penduduk
 
 Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar berikut.
 
 ![ubah biodata](https://user-images.githubusercontent.com/35319600/45923642-d1cea780-bf15-11e8-93d7-ac82c013d222.jpg)
+
+![edit data](https://user-images.githubusercontent.com/35319600/45923785-70a8d300-bf19-11e8-8eb4-dde250b2c807.jpg)
 
 ## Cari Lokasi Tempat Tinggal
 
@@ -44,26 +52,81 @@ fungsi menu ini akan menampilkan peta penduduk tersebut tinggal
 
 ![peta](https://user-images.githubusercontent.com/35319600/45923719-ba90b980-bf17-11e8-93b5-8080e952db84.jpg)
 
-## Pindah Penduduk Ke Wilayah Lain Dalam Desa
-
-Untuk mengganti alamat penduduk yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18115401/be84c40c-6f71-11e6-84bb-169ab7e62cab.jpg" width="80%">
-
-Isi Dusun, RW dan RT. Klik tombol _Pindah_ untuk menyimpan alamat baru penduduk itu.
-
-
 ## Ubah Status Dasar Penduduk
 
 _Status dasar_ penduduk menunjukkan apakah seorang masih warga desa, atau sudah pindah, meninggal atau dinyatakan hilang.
 
 Untuk mengubah status dasar seorang penduduk, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18115855/6bfcf5a2-6f75-11e6-86a0-f1efa9561ebc.jpg" width="80%">
+![status](https://user-images.githubusercontent.com/35319600/45923831-c7fb7300-bf1a-11e8-88aa-4526c5216e2b.jpg)
 
 Setelah status dasarnya diubah dan mengisi _Catatan Peristiwa_, klik tombol _Simpan_ untuk menyimpan perubahan itu.
+![status dasar](https://user-images.githubusercontent.com/35319600/45923864-959e4580-bf1b-11e8-8704-00b7349b6170.jpg)
 
 Status _Hidup_ menunjukkan penduduk tersebut masih warga desa. Penduduk yang status dasarnya diubah menjadi _Mati_, _Hilang_ atau _Pindah_ tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata mantan penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. Panduan fitur ini dapat dilihat di [Log Penduduk](Log-Penduduk).
+
+## Pindah Penduduk Ke Wilayah Lain Dalam Desa
+
+Untuk mengganti alamat penduduk yang pindah ke tempat lain di desa, tekan tombol seperti terlihat di gambar berikut.
+
+![pindah penduduk](https://user-images.githubusercontent.com/35319600/45923923-1873d000-bf1d-11e8-9e13-611a852fa132.jpg)
+
+Isi Dusun, RW dan RT. Klik tombol _Simapn_ untuk menyimpan alamat baru penduduk itu.
+![ubah alamat](https://user-images.githubusercontent.com/35319600/45923947-92a45480-bf1d-11e8-94f8-664c040a8828.jpg)
+
+_catatan : Hanya Penduduk Lepas (Tidak terikat dalam KK) yang dapat dipindah pada menu ini, untuk pindah alamat satu Keluarga silakan lihat di menu [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga)_
+
+## Upload Dokumen Penduduk
+fungsi fitur upload Dokumen Penduduk menyimpan dokumen (berupa scan) penduduk  di Opensid yang akan memudahkan penduduk ketika kehilangan dokumen kependudukan karena desa memiliki arsip tersebut,
+
+untuk meng upload dokumen penduduk, tekan tombol seperti yang terlihat pada gambar berikut.
+
+![upload dokumen](https://user-images.githubusercontent.com/35319600/45923999-e2cfe680-bf1e-11e8-950e-65deacab2b87.jpg)
+
+![manajemen dokumen](https://user-images.githubusercontent.com/35319600/45923749-a7321e00-bf18-11e8-99e5-7b13a2a4a144.jpg)
+
+## Cetak Biodata Penduduk
+
+untuk mencetak biodata penduduk, tekan tombol seperti yang terlihat pada gambar berikut,
+
+![cetak](https://user-images.githubusercontent.com/35319600/45924088-e6fd0380-bf20-11e8-81c9-a1e068eca340.jpg)
+
+![cetak biodata](https://user-images.githubusercontent.com/35319600/45924110-95a14400-bf21-11e8-874a-750d19e75fd8.jpg)
+
+## Memilah Data Penduduk
+
+Data penduduk bisa difilter (dipilah) menurut status, tempat tinggal dan jenis kelamin penduduk. Pilih status, Dusun, RW, RT dan jenis kelamin dan data penduduk akan langsung dipilah untuk menampilkan penduduk sesuai dengan pilihannya.
+
+![pilah](https://user-images.githubusercontent.com/35319600/45924194-f5005380-bf23-11e8-91dc-7d2c468fd758.jpg)
+
+## Sortir Data Penduduk
+
+Fungsi Sortir (mengurutkan) penduduk sesuai urutan, pada opensid dapat mengurutkan NIK, Nama, No KK, dan Umur.
+
+![sortir](https://user-images.githubusercontent.com/35319600/45924213-7821a980-bf24-11e8-846b-6269ed121989.jpg)
+
+## Pencarian
+
+Data penduduk bisa dicari mempergunakan bagian dari nama penduduk, dapat menggunakan Nama Penduduk ataupun bisa juga menggunakan NIK Penduduk, untuk mencari penduduk lihat pada gambar berikut.
+
+![pencarian](https://user-images.githubusercontent.com/35319600/45924275-71943180-bf26-11e8-9d90-cd0327bdf2a9.jpg)
+
+
+
+Terdapat fungsi lain pada menu Penduduk selain fungsi fungsi yang tersebut diatas yaitu : 
+
+* Cetak 
+* Unduh
+* Pencarian Spesifik
+* Log Penduduk
+
+yang terdapat pada menu _Pilih Aksi Lainnya_
+
+
+## Pencarian Spesifik
+
+Fungsi Pencarian digunakan untuk mencari penduduk secara lebih spesifik, untuk mencari penduduk lihat pada gambar berikut.
+
 
 ## Hapus Penduduk
 
@@ -81,35 +144,6 @@ Untuk jelasnya, lihat gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18115854/6bfad0b0-6f75-11e6-9b5c-6b76f23b8739.jpg">
 
-## Tampilkan Biodata Penduduk
-
-Klik tombol seperti terlihat di gambar berikut untuk menampilkan biodata seorang penduduk.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18115403/be87e63c-6f71-11e6-8a56-cbfc5d1da667.jpg" width="80%">
-
-Biodata penduduk yang ditampilkan itu dapat di Edit atau di Cetak.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18119051/336010b0-6f8b-11e6-865d-83cbf3c075e2.jpg" width="80%">
-
-## Manajemen Dokumen Kelengkapan Penduduk
-
-SID menyediakan fitur untuk melampirkan dokumen pada berkas seorang penduduk, seperti hasil scan Kartu Keluarga, KTP, kartu/surat peserta bantuan atau surat keterangan dari instansi lain. Pelampiran dokumen ini dapat membantu kantor desa mengetahui kelengkapan dokumen yang dimiliki warga, pada saat warga mengakses layanan dari kantor desa.
-
-Klik tombol _Manajemen Dokumen_ untuk mengakses laman _Manajemen Dokumen Kelengkapan Penduduk_ seperti terlihat di gambar berikut. Petunjuk manajemen dokumen kelengkapan penduduk ada di [Manajemen Dokumen Kelengkapan Penduduk](Manajemen Dokumen Kelengkapan Penduduk).
-
-[tampilan layar tombol Manajemen Dokumen]
-
-## Mencari Data Penduduk
-
-Data penduduk bisa dicari mempergunakan bagian dari nama penduduk. Masukkan nama yang dicari di kotak isian Cari seperti terlihat di gambar berikut. Klik tombol Cari untuk menampilkan penduduk yang namanya berisi nama yang dicari.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18119052/33609cba-6f8b-11e6-81c6-c1320d5db972.jpg" width="80%">
-
-## Memilah Data Penduduk
-
-Data penduduk bisa difilter (dipilah) menurut status, tempat tinggal dan jenis kelamin penduduk. Pilih status, Dusun, RW, RT dan jenis kelamin dan data penduduk akan langsung dipilah untuk menampilkan penduduk sesuai dengan pilihannya.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/18119048/33578d82-6f8b-11e6-90a9-76ba6bba53aa.jpg" width="80%">
 
 ## Pencarian Data Penduduk Spesifik
 
