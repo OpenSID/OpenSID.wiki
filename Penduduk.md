@@ -20,9 +20,13 @@ Setelah data penduduk telah terisi berikut Penjelasan Fungsi dari menu Penduduk
 * Memilah Data Penduduk
 * Sortir Data Penduduk
 * Pencarian
+* Hapus Penduduk
+
+Pilih Aksi Lainnya
+* Cetak 
+* Unduh
 * Pencarian Spesifik
-* Cetak dan Unduh
-* Log Penduduk
+*Log Penduduk
 
 ![sekilas](https://user-images.githubusercontent.com/35319600/45923469-40f5cd00-bf11-11e8-9e6b-bbf922910443.jpg)
 
@@ -169,3 +173,13 @@ Untuk melakukan pencarian spesifik, klik tombol _Pencarian Spesifik_. Isi kriter
 Untuk membersihkan kriteria yang telah diisi, klik tombol _Bersihkan_. Setelah dibersihkan, semua penduduk akan ditampilkan kembali.
 
 # Log Penduduk
+
+Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di halaman Penduduk karena memang sudah bukan warga desa. Tetapi biodata bekas penduduk tersebut tidak hilang, dan bisa dilihat di Log Penduduk.
+
+Untuk pergi ke halaman Log Penduduk, klik Kependudukan > Penduduk > Pilih Aksi Lain > Log Penduduk, seperti ditunjukkan di gambar berikut.
+
+![log penduduk](https://user-images.githubusercontent.com/35319600/45924463-01d47580-bf2b-11e8-9d89-c8bf56027389.jpg)
+
+![tampilan log](https://user-images.githubusercontent.com/35319600/45924704-e9fff000-bf30-11e8-96fb-46652200c366.jpg)
+
+pembahasan Log penduduk Selengkapnya disa dibaca di [Log Penduduk](https://github.com/OpenSID/OpenSID/wiki/Log-Penduduk)
