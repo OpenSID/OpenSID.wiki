@@ -19,7 +19,6 @@ Tabel berikut menjelaskan beberapa kolom isian di form ini.
 |Alamat|Alamat jalan atau perumahan. Contoh: 'Jl Melati Raya No. 6', 'Bintaro Jaya Blok C No. 5'|
 |Lokasi Tempat Tinggal|Fungsi ini digunakan untuk menampilkan lokasi tempat tinggal pada Peta Desa |
 |NIK|Nomor Induk Kependudukan. Apabila tidak diketahui, NIK dapat diisi dengan angka 0 (nol). Namun perlu diperhatikan, NIK 0 (yang jelas tidak unik) bisa menghasilkan data yang salah pada surat yang menampilkan data ayah/ibu/suami/istri. Untuk mencegah masalah ini, bisa menggunakan NIK-sementara berisi 16 angka (harus unik). |
-|No KK|Bagi penduduk Datang biasanya belum memiliki No KK karena belum Mengajukan permohonan pembuatan KK bisa diisi dengan angka 0 (nol) sambil menunggu KK yang bersangkutan dicetak Dispenduk |
 |No. Akta Nikah (Buku Nikah)/Perkawinan|Bagi warga muslim, isikan No. Akta Nikah. Bagi warga non-muslim, isikan No. Akta Perkawinan|
 |Akseptor KB|Pilih cara KB/alat kontrasepsi yang digunakan. Kolom isian ini hanya berlaku bagi penduduk dengan status kawin|
 
