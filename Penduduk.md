@@ -111,28 +111,11 @@ Data penduduk bisa dicari mempergunakan bagian dari nama penduduk, dapat menggun
 
 ![pencarian](https://user-images.githubusercontent.com/35319600/45924275-71943180-bf26-11e8-9d90-cd0327bdf2a9.jpg)
 
-
-
-Terdapat fungsi lain pada menu Penduduk selain fungsi fungsi yang tersebut diatas yaitu : 
-
-* Cetak 
-* Unduh
-* Pencarian Spesifik
-* Log Penduduk
-
-yang terdapat pada menu _Pilih Aksi Lainnya_
-
-
-## Pencarian Spesifik
-
-Fungsi Pencarian digunakan untuk mencari penduduk secara lebih spesifik, untuk mencari penduduk lihat pada gambar berikut.
-
-
 ## Hapus Penduduk
 
 Untuk menghapus seorang penduduk, klik tombol pada baris penduduk tersebut seperti terlihat di gambar berikut. Klik _Ya_ untuk konfirmasi penduduk itu akan dihapus.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18115853/6bf773ac-6f75-11e6-90f8-f1e28a207ea9.jpg" width="80%">
+![hapus](https://user-images.githubusercontent.com/35319600/45924556-5ed12b00-bf2d-11e8-9259-b66da1292802.jpg)
 
 Apabila ada beberapa penduduk yang akan dihapus, bisa dilakukan sekaligus, mengikuti langkah berikut:
 
@@ -142,24 +125,26 @@ Apabila ada beberapa penduduk yang akan dihapus, bisa dilakukan sekaligus, mengi
 
 Untuk jelasnya, lihat gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18115854/6bfad0b0-6f75-11e6-9b5c-6b76f23b8739.jpg">
+![hapus banyak](https://user-images.githubusercontent.com/35319600/45924547-216c9d80-bf2d-11e8-966f-9d2216f91c11.jpg)
 
+## Pilih Aksi Lainnya
 
-## Pencarian Data Penduduk Spesifik
+Terdapat fungsi lain pada menu Penduduk selain fungsi fungsi yang tersebut diatas yaitu : 
 
-Adakalanya diperlukan pencarian penduduk berdasarkan kriteria berbagai kombinasi biodata penduduk, misalnya umur, jenis kelamin, pekerjaan, status perkawinan, dsbnya. Pencarian spesifik seperti ini dibutuhkan, misalnya, untuk mencari penduduk yang akan dijadikan sasaran suatu program pemerintah.
+* Cetak 
+* Unduh
+* Pencarian Spesifik
+* Log Penduduk
 
-Untuk melakukan pencarian spesifik, klik tombol _Pencarian Spesifik_. Isi kriteria yang dicari dan klik _Search_. Penduduk yang memenuhi kriteria tersebut akan ditampilkan.
+fungsi - fungsi tersebut terdapat pada menu _Pilih Aksi Lainnya_
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18120231/26bbeea0-6f91-11e6-8288-55cb1b35d9e5.jpg" width="80%">
-
-Untuk membersihkan kriteria yang telah diisi, klik tombol _Bersihkan_. Setelah dibersihkan, semua penduduk akan ditampilkan kembali.
+![aksi lain](https://user-images.githubusercontent.com/35319600/45924407-9f2eaa00-bf29-11e8-87d1-8071f4af6529.jpg)
 
 ## Mencetak Data Penduduk
 
 Untuk mencetak daftar semua penduduk, klik tombol _Cetak_ seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18119050/3357d8d2-6f8b-11e6-8ca8-e6c6d59cecfd.jpg" width="80%">
+![cetak](https://user-images.githubusercontent.com/35319600/45924422-f7fe4280-bf29-11e8-8f50-252db4d40aad.jpg)
 
 Gambar berikut menunjukkan contoh hasil cetak.
 
@@ -167,9 +152,20 @@ Gambar berikut menunjukkan contoh hasil cetak.
 
 ## Mengunduh Data Penduduk ke Excel
 
-Untuk mengunduh data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di atas.
+Untuk mengunduh data semua keluarga dalam format Excel, klik tombol _Excel_ seperti terlihat di gambar di bawah.
 
+![unduh](https://user-images.githubusercontent.com/35319600/45924433-43b0ec00-bf2a-11e8-8f4e-601fc84bc2ec.jpg)
 
+## Pencarian Data Penduduk Spesifik
 
+Adakalanya diperlukan pencarian penduduk berdasarkan kriteria berbagai kombinasi biodata penduduk, misalnya umur, jenis kelamin, pekerjaan, status perkawinan, dsbnya. Pencarian spesifik seperti ini dibutuhkan, misalnya, untuk mencari penduduk yang akan dijadikan sasaran suatu program pemerintah.
 
+Untuk melakukan pencarian spesifik, klik tombol _Pencarian Spesifik_. Isi kriteria yang dicari dan klik _Search_. Penduduk yang memenuhi kriteria tersebut akan ditampilkan.
 
+![pencarian spesifik](https://user-images.githubusercontent.com/35319600/45924464-01d47580-bf2b-11e8-9b4f-11a33dc688fa.jpg)
+
+![form pencarian spesifik](https://user-images.githubusercontent.com/35319600/45924515-3694fc80-bf2c-11e8-8412-6836c9739b40.jpg)
+
+Untuk membersihkan kriteria yang telah diisi, klik tombol _Bersihkan_. Setelah dibersihkan, semua penduduk akan ditampilkan kembali.
+
+# Log Penduduk
