@@ -125,3 +125,6 @@ Gunakan judul tombol di form modal sebagai berikut, dan letakkan semuanya di bag
 
 * "Tutup" menutup form modal tanpa melakukan perubahan
 * "Simpan" untuk tombol menyimpan pengisian/perubahan isian data. Tombol ini juga menutup form.
+
+### Penggunaan Style dari class CSS
+Sebaiknya jangan menggabungkan style ke dalam kode, usahakan penggunaan style menggunakan class yang mengarah ke file css
