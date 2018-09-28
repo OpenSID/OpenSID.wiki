@@ -40,13 +40,9 @@ Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa y
 
 Ada pula yang mempergunakan domain yang disediakan oleh penyedia aplikasi SID, seperti _sideka.id_. Contoh desa yang menggunakan domain dari _sideka.id_: http://kemawi-somagede.sideka.id/.
 
-Komunitas OpenSID juga menyediakan domain _opensid.id_ yang dapat digunakan oleh pengguna OpenSID yang memerlukan sebagai domain sementara menunggu diperolehnya domain _desa.id_. Untuk mendaftar mendapatkan domain _opensid.id_ silakan ke http://opensid.id. Contoh desa yang menggunakan domain dari _opensid.id_: http://wolomuku-ende.opensid.id.
-
 ## Dapatkan layanan hosting
 
 Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang memanfaatkan fasilitas hosting yang disediakan penyedia aplikasi (seperti http://sideka.id), pada umumnya cukup membuat perjanjian dengan penyedia tersebut mengenai hosting yang mereka sediakan.
-
-Bagi yang menggunakan domain _opensid.id_, Komunitas OpenSID menyediakan opsi hosting yang diberi diskon khusus, yang harganya juga termasuk donasi kepada OpenSID. Desa yang berminat dapat mendaftar untuk hosting gratis ini di http://opensid.id.
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
