@@ -1,6 +1,4 @@
-
-
-Berdasarkan PERMENDAGRI NO 2 TAHUN 2017 tentang STANDAR PELAYANAN MINIMAL DESA Bab III pasal 2 huruf b *Penyediaan  Data  dan  informasi  kependudukan  dan "pertanahan".Jadi berdasarkan PERMENDAGRI tersebut setiap Desa/Nagari diwajibkan untuk menyediakan data/informasi tentang pertanahan yang ada di desa/nagari.
+Berdasarkan PERMENDAGRI NO 2 TAHUN 2017 tentang STANDAR PELAYANAN MINIMAL DESA Bab III pasal 2 huruf b *Penyediaan  Data  dan  informasi  kependudukan  dan "pertanahan". Jadi berdasarkan PERMENDAGRI tersebut setiap Desa/Nagari diwajibkan untuk menyediakan data/informasi tentang pertanahan yang ada di desa/nagari.
 
 Berikut sedikit penjelasan tentang data pertanahan :
  
