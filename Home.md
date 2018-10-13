@@ -51,6 +51,7 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 ### Membantu Mengembangkan OpenSID
 OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas peduli SID. Siapa saja boleh membantu. Banyak cara anda dapat membantu, termasuk:
 
+1. Beri donasi untuk mendukung pengembangan OpenSID (cara membuat donasi ada di http://opensid.info/donasi.html)
 1. Bantu sebarkan info keberadaan OpenSID -- share pada medsos anda
 1. Terapkan OpenSID pada desa dampingan anda. Undang desa lain untuk mengunjungi desa anda dan ikut belajar dari hasil OpenSID anda
 1. Buat tulisan yang menceritakan keberhasilan desa anda menerapkan dan memanfaatkan OpenSID dan sebarkan cerita itu
