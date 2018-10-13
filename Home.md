@@ -59,7 +59,7 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 1. Ikut membantu menjawab pertanyaan di forum Facebook https://www.facebook.com/groups/OpenSID/
 1. Bantu menulis panduan OpenSID. Lihat caranya di [Mengembangkan Panduan OpenSID](Mengembangkan-Panduan-OpenSID)
 1. Beri kontribusi script, share hasil oprekan anda
-1. Ikut kembangkan aplikasi OpenSID yang sengaja dipasang di platform open source https://github.com/OpenSID/OpenSID supaya bisa dikembangkan ramai-ramai.
+1. Ikut kembangkan aplikasi OpenSID yang sengaja dipasang di platform open source https://github.com/OpenSID/OpenSID supaya bisa dikembangkan ramai-ramai. Caranya dijelaskan di [[Cara-Ikut-Mengembangkan-OpenSID]].
 
 ### Demo
 
