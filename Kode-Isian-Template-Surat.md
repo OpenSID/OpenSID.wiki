@@ -4,6 +4,7 @@ Berikut ini terdaftar semua kode isian yang dapat dipergunakan di template surat
 
 | Kode isian | Keterangan |
 |------------|------------|
+| [bulan_romawi] | Bulan dalam angka Romawi |
 | [judul_surat] | Judul surat seperti tertulis di tabel _Master Surat_ |
 | [kode_surat] | Kode surat seperti tertulis di tabel _Master Surat_ |
 | [tahun] | Tahun surat di-download |
