@@ -38,7 +38,8 @@ Perangkat lunak yang diperlukan:
 Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
 * Apache
 * Mysql 5.x
-* php-gd (pengguna linux)
+
+    > Untuk pengguna linux, install: php-gd
 
 Umumnya, untuk memudahkan, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan.
 
