@@ -24,6 +24,8 @@ Halaman tersebut menampilkan petunjuk pengisian data penduduk pada file BIP yang
 
 > **Format semua cell tanggal, seperti tanggal lahir, di berkas Excel BIP perlu diubah menjadi dd/mm/yyyy (misalnya 23/07/1964). Apabila dibiarkan dalam format dd/mm/yy (misalnya 23/07/64), tanggal tersebut tidak akan terimpor dengan benar.**
 
+![format tanggal lahir](https://user-images.githubusercontent.com/35319600/47168507-4802d600-d32b-11e8-99cc-725a0fb6611d.png)
+
 ## Proses Impor
 
 Setelah berkas selesai disiapkan, klik tombol _Choose File_ untuk memilih berkas BIP yang akan diimport.
