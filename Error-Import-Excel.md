@@ -46,6 +46,8 @@ OpenSID juga dapat mengimpor tanggal lahir yang menggunakan format _dd/mm/yyyy_ 
 
 Untuk mengubah tanggal lahir ke format _yyyy-mm-dd_, di Excel pilih format _Custom_ dan isi _Type_ dengan pola _yyyy-mm-dd_. Atau anda bisa juga melakukan copy/paste format cell dari contoh kolom tanggal lahir yang disediakan di berkas _assets/import/FormatImportExcel.xls_.
 
+![format tanggal lahir](https://user-images.githubusercontent.com/35319600/47168507-4802d600-d32b-11e8-99cc-725a0fb6611d.png)
+
 <strong>PERHATIAN. Kalau impor tanggal lahir masih salah, periksa versi PHP yang digunakan. Error ini bisa terjadi pada PHP v7. Dalam hal ini, ganti ke PHP versi v5.3 ke atas ([[Panduan-Install-OpenSID]]).
 </strong>
 
