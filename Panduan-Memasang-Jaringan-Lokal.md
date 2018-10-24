@@ -162,3 +162,8 @@ Ubah file _hosts_ dengan menambahkan baris yang menghubungkan IP server SID deng
 Setelah file _hosts_ di-save, server SID dapat di akses melalui jaringan lokal, dengan memasukkan alamat server SID di web browser (misalnya Chrome, Firefox, dsbnya) sebagai berikut:
 
 `http://opensid.server`
+
+## Daftar Bacaan
+
+1. https://rendertimes.wordpress.com/2016/11/22/agar-localhost-xampp-dapat-di-akses-di-komputer-lain/
+2. http://hendar0418.blogspot.com/2017/01/cara-mengakses-xampp-dari-komputer-lain.html
