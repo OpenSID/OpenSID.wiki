@@ -1,7 +1,6 @@
 Apabila anda ingin melaporkan masalah atau permintaan perbaikan OpenSID, silakan membuat _issue_ di https://github.com/eddieridwan/OpenSID/issues.
 
-    Pelaporan masalah dan permintaan perbaikan yang dilakukan melalui posting di forum Facebook
-    https://www.facebook.com/groups/OpenSID/ mudah tenggelam dan terlupakan.
+Pelaporan masalah dan permintaan perbaikan yang dilakukan melalui posting di forum Facebook (https://www.facebook.com/groups/OpenSID) mudah tenggelam dan terlupakan.
 
 Pegiat OpenSID akan melakukan pengembangan OpenSID dengan mengacu pada tugas-tugas yang terdaftar di https://github.com/eddieridwan/OpenSID/issues dan yang telah diprioritaskan di https://github.com/eddieridwan/OpenSID/projects/1. Pegiat akan memilih tugas untuk dikerjakan sesuai prioritas, minat dan waktu masing-masing pegiat.
 
