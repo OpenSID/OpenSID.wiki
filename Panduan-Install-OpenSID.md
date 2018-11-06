@@ -32,11 +32,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 
 Perangkat lunak yang diperlukan:
 * PHP 5.x, minimal 5.3.7
-
-    > PERHATIAN: Saat ini, OpenSID tidak support PHP v7
-
-Supaya konsisten dengan kebanyakan instalasi SID, dianjurkan memakai:
-* Apache
+* Apache 2.x
 * Mysql 5.x
 
     > Untuk pengguna linux, install: php-gd
