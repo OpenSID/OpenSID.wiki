@@ -120,6 +120,8 @@ Setiap langkah dijelaskan lebih lanjut di bawah ini.
 1. Pengumuman peluncuran web desa
 1. Mengadakan acara peluncuruan web desa
 
+## Artikel terkait
+- [Daftar Tugas Petugas Sistem Informasi Desa](./Daftar-Tugas-Petugas-Sistem-Informasi-Desa)
 
 ## Daftar Bacaan
 
