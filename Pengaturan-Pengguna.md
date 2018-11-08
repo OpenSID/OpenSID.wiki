@@ -43,3 +43,6 @@ Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SI
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 Pengamanan online, anjuran pola kode sandi, perubahan dsbnya
+
+#### Artikel terkait
+- [Tanya Jawab Pengaturan Pengguna](https://github.com/OpenSID/OpenSID/wiki/Tanya-Jawab-Pengaturan-Pengguna)
