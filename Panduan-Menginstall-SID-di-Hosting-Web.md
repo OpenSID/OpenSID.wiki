@@ -46,19 +46,27 @@ Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. De
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
-Beberapa penyedia hosting yang digunakan desa:
+Beberapa penyedia hosting telah menyatakan kesediaan mereka untuk memberi donasi kepada Komunitas OpenSID sebesar 10% dari pesanan hosting yang mereka terima dari pengguna OpenSID. Penyedia hosting tersebut adalah:
+
+1. [Happy Agung](https://www.facebook.com/agung.adi.5623)
+2. [Nugroho Dwis SugihartoNugroho](https://www.facebook.com/nugroho.sugiharto)
+
+Beberapa penyedia hosting lainnya yang digunakan desa:
 
 * dapurhosting.com
 * idhostinger.com
 * indoreg.co.id
 * cangkirhost.net, menyediakan ssl
 * hoststres.com, menyediakan ssl
-* [Happy Agung](https://www.facebook.com/agung.adi.5623) (Free SSL untuk akses HTTPS)
 * rumahweb.com, mengizinkan penggunaan .htaccess
 * domainesia.com (Pilih paket super agar bisa menggunakan SSH, git, composer dll)
 * dll
 
 > Silakan tambahkan hosting lain yang juga digunakan desa.
+
+    Perhatian. OpenSID tidak memberikan rekomendasi hosting. Desa perlu melakukan evaluasi sendiri hosting mana 
+    yang cocok untuk kebutuhan masing-masing desa. Berikut ini diuraikan beberapa kriteria yang dapat digunakan untuk 
+    memilih hosting yang tepat.
 
 Kriteria memilih hosting, antara lain:
 
