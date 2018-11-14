@@ -9,6 +9,7 @@ Berikut ini terdaftar semua kode isian yang dapat dipergunakan di template surat
 | [kode_surat] | Kode surat seperti tertulis di tabel _Master Surat_ |
 | [tahun] | Tahun surat di-download |
 | [tgl_surat] | Tanggal surat, yaitu tanggal surat di-download |
+| [tgl_surat_hijri] | Tanggal surat dalam penanggalan Hijri |
 
 ### Data Konfigurasi Aplikasi
 
