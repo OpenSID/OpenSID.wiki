@@ -14,6 +14,13 @@ File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan di
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17590076/c84796de-600a-11e6-9247-18c43d7bcec8.jpg" width="80%">
 
+## UPDATE Versi OPENSID 18.12 
+
+Impor Data Kependudukan dapat mengimpor data berisi kode tulisan, tanpa perlu mengubah mengikuti daftar kode isian,
+contoh isian data penduduk seperti 'ISTRI', 'SLTP / SEDERAJAT' , 'KAWIN' , 'KARYAWAN SWASTA' sudah tidak perlu lagi di rubah menjadi kode angka, yang perlu disesuaikan cukup format kolom tabel data penduduk excelnya saja.
+
+![updatedatapenduduk](https://user-images.githubusercontent.com/35319600/49488846-ff6f8f80-f87a-11e8-8c96-7fef707f4993.jpg)
+
 Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Browse" untuk memilih file Excel yang telah anda siapkan untuk diimport.
 
 ![pilih berkas](https://user-images.githubusercontent.com/35319600/45915121-caf25700-be79-11e8-8e96-0ba2017dc3d4.jpg)
