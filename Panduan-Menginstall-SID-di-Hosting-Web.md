@@ -30,7 +30,7 @@ Apabila website SID akan digunakan sebagai _alamat elektronik resmi_ desa maka P
 
 <img width="80%" alt="wajib-desa id" src="https://user-images.githubusercontent.com/249563/35179285-ac98de04-fdeb-11e7-9d70-f5121c38ce38.png">
 
-Contoh desa yang mempergunakan domain _desa.id_: http://purwasaba-banjarnegara.desa.id/.
+Contoh desa yang mempergunakan domain _desa.id_: http://sered-banjarnegara.desa.id/.
 
 Sementara menunggu mendapatkan domain _desa.id_, atau juga sebagai alternatif, banyak pula desa yang memakai domain lain dulu.
 
