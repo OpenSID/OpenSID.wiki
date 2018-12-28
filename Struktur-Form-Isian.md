@@ -3,7 +3,7 @@ Setelah tombol Tambah Data atau Ubah Data diklik di halaman modul data (lihat [[
 Ada dua bentuk form isian:
 
 * Form Isian Biasa
-* Form Isian Ajax
+* Form Isian Modal
 
 Masing-masing bentuk dijelaskan berikut ini.
 
@@ -20,13 +20,13 @@ Unsur Form Isian Biasa dijelaskan berikut ini:
 * tombol _Batal_, di bagian bawah kiri, yang akan mengembalikan data ke bentuk semula sebelum dilakukan perubahan.
 * tombol _Simpan_, di bagian bawah kanan, yang akan menyimpan perubahan data. Sesudah diklik, sistem akan navigasi ke halaman daftar data dari mana form isian ini dibuka. Pada contoh di gambar di atas, sesudah tombol _Simpan_ diklik, sistem akan menampilkan halaman Daftar Staf Pemerintahan Desa.
 
-## Form Isian Ajax
+## Form Isian Modal
 
-Form Isian Ajax ditampilkan sebagai form _modal_ di atas halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
+Form Isian Modal ditampilkan sebagai form _modal_ di atas halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
 
 ![form-isian-ajax](https://user-images.githubusercontent.com/249563/45581804-3cba2600-b8f9-11e8-9a22-87b07d97be69.jpg)
 
-Unsur Form Isian Ajax dijelaskan berikut ini:
+Unsur Form Isian Modal dijelaskan berikut ini:
 
 * kolom isian data adalah tempat mengisi atau mengubah data.
 * tombol _Simpan_, di bagian bawah kanan, yang akan menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
