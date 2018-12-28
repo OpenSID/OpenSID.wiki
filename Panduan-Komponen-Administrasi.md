@@ -22,7 +22,7 @@ Bagian header, di bagian atas tampilan layar, berisi unsur-unsur berikut:
 
 _Toggle Sidebar_ digunakan untuk mengembangkan/mengempiskan _sidebar_ yang berisi _Menu Utama_. Klik _Toggle Sidebar_ untuk mengembangkan/mengempiskan _sidebar_.
 
-_Panel Pengguna_ menampilkan foto dan nama pengguna aktif. Klik panel ini untuk menampilkan informasi lebih rinci mengenai pengguna. Seperti terlihat di gambar di atas, di panel informasi itu juga dua tombol sebagai berikut:
+_Panel Pengguna_ menampilkan foto dan nama pengguna aktif. Klik panel ini untuk menampilkan informasi lebih rinci mengenai pengguna. Seperti terlihat di gambar di atas, di panel informasi itu juga ada dua tombol sebagai berikut:
 
 * Tombol _Profil_ akan menampilkan form isian untuk mengubah foto, nama atau password pengguna, seperti terlihat di gambar di bawah. Setelah mengubah data di form itu, klik tombol _Simpan_ untuk menyimpan perubahan data.
 
