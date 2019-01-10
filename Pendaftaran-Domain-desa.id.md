@@ -21,9 +21,9 @@ Adapun syarat pendaftaran email mail.go.id dan domain desa.id secara garis besar
 
 1. SK Pengangkatan Kades,
 2. SK Kades tentang Pengangkatan Perangkat Desa, 
-3. Surat Kuasa kepada Perangkat Desa, dan 
-4. Surat Permohonan dari Kades/Sekdes
-5. KTP Perangkat desa yang mendaftar.
+3. Surat Kuasa kepada Perangkat Desa [Contoh Surat Kuasa](https://drive.google.com/file/d/1JsRL7WBgwO-mJvophwK31efLRl58Q3dQ/view?usp=sharing)
+4. Surat Permohonan dari Kades/Sekdes [Surat Permohonan Pendaftaran Domain](https://drive.google.com/file/d/1uzHCKLjEOkdZ84lVN7P30z5sXLj84Mn3/view?usp=sharing)
+5. KTP Perangkat desa yang mendaftar. 
 
 
 
