@@ -13,7 +13,7 @@ Langkah-langkah Pendafataran domain desa.id yaitu:
 2. Membuat email mail.go.id di https://layanan.kominfo.go.id/bpm/services
 3. Verifikasi akun mail.go.id di https://layanan.kominfo.go.id/account/user/verification
 4. Membuat permohonan domain desa.id di https://layanan.kominfo.go.id/bpm/services
-5. Konfirmasi akun domain desa.id
+5. Konfirmasi akun domain desa.id https://layanan.kominfo.go.id/bpm/todo
 6. Mengubah nameserver domain desa.id sesuai dengan hosting yang digunakan.
 7. Selesai
 
@@ -24,4 +24,6 @@ Adapun syarat pendaftaran email mail.go.id dan domain desa.id secara garis besar
 3. Surat Kuasa kepada Perangkat Desa, dan 
 4. Surat Permohonan dari Kades/Sekdes
 5. KTP Perangkat desa yang mendaftar.
+
+
 
