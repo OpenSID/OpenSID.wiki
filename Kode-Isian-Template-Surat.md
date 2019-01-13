@@ -100,6 +100,7 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 | [keterangan] | Data isian Keterangan |
 | [mulai_berlaku] | Tanggal surat mulai berlaku |
 | [nama_pamong] | Nama staf desa yang menandatangani surat |
+| [nomor_surat | Nomor Surat |
 | [nomor_surat, 99] | Nomor Surat, dimana 99 merupakan angka (1-99) sebagai penentu jumlah digit nomor surat dimaksud |
 |                   | Contoh : [nomor_surat, 3], maka akan tampil 009 (jika nomor suratnya 9)
 | [pamong_nip] | NIP staf desa yang menandatangani surat |
