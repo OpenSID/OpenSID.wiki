@@ -4,6 +4,7 @@ Berikut ini terdaftar semua kode isian yang dapat dipergunakan di template surat
 
 | Kode isian | Keterangan |
 |------------|------------|
+| [nomor_surat, 99] | Nomor Surat, dimana 99 merupakan angka (1-99) sebagai penentu jumlah digit nomor surat dimaksud |
 | [bulan_romawi] | Bulan dalam angka Romawi |
 | [judul_surat] | Judul surat seperti tertulis di tabel _Master Surat_ |
 | [kode_surat] | Kode surat seperti tertulis di tabel _Master Surat_ |
