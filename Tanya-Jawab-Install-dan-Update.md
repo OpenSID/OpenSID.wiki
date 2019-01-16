@@ -1,3 +1,16 @@
+## T: Mengapa foto perangkat desa, gambar artikel atau gambar galeri tidak bisa disimpan?
+**J: ** Semua foto unggahan disimpan di folder desa. Untuk itu semua sub-folder desa harus lengkap dan harus mempunyai _permission_ 755 atau minimal 751. Untuk melacak masalah ini, lakukan:
+
+1. Periksa semua subfolder desa lengkap. Lihat panduan [[Folder-Desa]]
+2. Periksa permission untuk folder desa dan setiap subfoldernya adalah 755 atau minimal 751
+
+Kalau subfolder desa sudah lengkap dan yakin permissionnya sudah betul, tapi masih mengalami masalah, silakan tanyakan di forum https://www.facebook.com/groups/OpenSID/.
+
+Untuk mengubah permission suatu folder, bisa menggunakan menu File Manager di cPanel, seperti terlihat di gambar berikut.
+
+![ubah-permission](https://user-images.githubusercontent.com/249563/51230648-dc291b80-19b4-11e9-93a4-334a2bd1df17.jpg)
+
+
 ## T: Bagaimana caranya mengatasi error seperti berikut di log file?
 ![strict-error](https://user-images.githubusercontent.com/249563/42353326-1fe2f76a-8103-11e8-81c3-5a6fe9d333da.jpg)
 Atau tampil error seperti berikut:
