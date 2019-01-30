@@ -57,6 +57,9 @@ else
         // ...
 }
 ```
+### Komentar script
+
+Pada script yang rumit atau ada kekhususan, tuliskan komentar untuk membantu maintenance nantinya.
 
 ### Khusus untuk ```views```, ikuti aturan berikut:
 
