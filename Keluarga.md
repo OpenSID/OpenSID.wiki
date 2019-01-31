@@ -44,3 +44,29 @@ fungsi saring KK digunakan untuk mengetahui Kepala Keluarga KK di alamat tertent
 ## Urutan KK
 untuk mengurutkan KK dari yang terbesar / dari yang terkecil
 ![pilah kk](https://user-images.githubusercontent.com/35319600/52052116-23540680-2588-11e9-833d-ab77d0af841a.png)
+
+## Cari Kepala Keluarga Penduduk
+di menu keluarga terdapat menu pencarian data penduduk yang berstatus kepala keluarga pada kk, 
+![cari](https://user-images.githubusercontent.com/35319600/52053677-9a8b9980-258c-11e9-9afb-db95c7fd1a7c.png)
+
+## Rincian Anggota Keluarga
+untuk melihat data anggota keluarga
+![rincian kk](https://user-images.githubusercontent.com/35319600/52052545-5fd43200-2589-11e9-8713-b06ffaa50cbd.png)
+didalam menu rincian Anggota Keluarga Terdapat beberapa fungsi - fungsi yaitu :
+- Tambah Anggota Keluarga > digunakan untuk menambah anggota keluarga dari data penduduk
+- Hapus Data Terpilih > digunakan untuk menghapus data yang dipilih
+- Kartu Keluarga > tampilan KK dalam format Kartu keluarga
+- Ubah Biodata Penduduk > digunakan untuk mengubah biodata Penduduk
+- Pecah KK > digunakan untuk memecah / melepas penduduk dari KK lama
+- Ubah status Hubungan Keluarga > untuk mengubah status hubungan keluarga dalam KK
+
+![rincian kk](https://user-images.githubusercontent.com/35319600/52053239-66fc3f80-258b-11e9-8902-3b160f99071d.png)
+
+## Kartu Keluarga
+pada menu kartu keluarga ditampilkan mengikuti format kartu keluarga
+didalam menu kartu keluarga terdapat fungsi fungsi yaitu :
+- Tambah Anggota > digunakan untuk menambah anggota keluarga baru yang belum masuk database
+- cetak > untuk mencetak Kartu Keluarga
+- unduh > untuk mengunduh Kartu Keluarga dalam format word (.rtf)
+- Daftar Anggota Keluarga > melihat rincian anggota keluarga
+![kartu keluarga](https://user-images.githubusercontent.com/35319600/52054464-2dc5ce80-258f-11e9-81e1-42b6ca60917d.png)
