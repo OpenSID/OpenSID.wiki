@@ -1,17 +1,15 @@
 Menu Keluarga digunakan untuk mengelola data keluarga, Tambah KK Baru, Tambah KK, Cetak KK, Status KK, Penyaringan data penduduk menurut alamat / jenis kelamin, dan Cari Penduduk
-![](https://i.imgur.com/l9O5QkK.jpg)
+![keluarga](https://user-images.githubusercontent.com/35319600/52048243-7bd1d680-257d-11e9-87d3-93dbb01992c1.png)
 
 ## Tambah KK Baru
 Tambah KK Baru berfungsi Untuk (Kepala) Keluarga Penduduk yang belum masuk pada database desa / penduduk Pindah datang dari luar desa, maka perlu dibuatkan KK baru, 
-![](https://i.imgur.com/s9734q0.jpg)
-pilih alamat KK baru
-![](https://i.imgur.com/iUUm6ve.jpg)
-isi data warga
-![](https://i.imgur.com/SashflR.jpg)
-sedikit penjelasan isian data warga >> simpan
-![](https://i.imgur.com/OVML5m1.jpg)
+![tambah keluarga](https://user-images.githubusercontent.com/35319600/52048472-0d414880-257e-11e9-97d9-c470ff6ba4ae.png)
+Isi alamat KK baru
+![alamat keluarga](https://user-images.githubusercontent.com/35319600/52048638-79bc4780-257e-11e9-8836-1b507b5173e2.png)
+isi data Kepala Keluarga KK Baru
+![biodata kepala keluarga](https://user-images.githubusercontent.com/35319600/52049043-5e9e0780-257f-11e9-888e-fa25d271fbb8.png)
 data KK baru penduduk berhasil dibuat
-![](https://i.imgur.com/GFwscUF.jpg)
+![keluarga baru](https://user-images.githubusercontent.com/35319600/52049356-29de8000-2580-11e9-92b9-5e838fd3ca7a.png)
 
 ## Tambah KK
 fungsi Tambah KK digunakan pada penduduk yang sudah terekam dalam database desa dan belum memiliki Nomor KK dikarenakan penduduk yang mengajukan Pecah KK dengan KK Keluarga lama (membentuk rumah tangga baru (nikah / bercerai ))
