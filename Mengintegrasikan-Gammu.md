@@ -143,3 +143,70 @@ Untuk mengirim SMS, aplikasi OpenSID akan memasukkan data ke tabel _outbox_. Mis
 
 Dengan memasukkan data ke tabel tersebut, SMS akan otomatis terkirim ke nomor tujuan. Hasil pengiriman dapat dicek pada tabel _senditems_. 
 
+## Cara Integrasi Gammu pada OpenSID
+
+Unduh Gammu Versi 1.28.90 https://s.id/gammu (struktur database yang sudah di _customize_), kemudian ekstrak pada direktori desa yang ada di OpenSID.
+
+![](https://user-images.githubusercontent.com/46939846/52827706-90bf7580-30f8-11e9-953d-60ea6b000950.png)
+
+_Import_ database `mysql.sql` yang tersedia di _folder_ "gammu" kemudian timpa ke database OpenSID yang sudah dimiliki sebelumnya.
+
+![](https://user-images.githubusercontent.com/46939846/52827710-91f0a280-30f8-11e9-8837-77592ff96c52.png)
+
+Edit file `gammurc` dan file `smsdrc` yang ada di folder gammu, sesuaikan dengan _Port Modem_ yang telah terpasang. Tidak lupa sesuaikan juga koneksi database pada baris bagian bawah.
+
+![](https://user-images.githubusercontent.com/46939846/52827709-91580c00-30f8-11e9-8136-8c19a6ee2fb0.png)
+
+Setelah proses di atas dilakukan dengan benar, buka `Command Prompt` bisa dengan cara ketik "cmd" melalui _start menu_.
+
+![](https://user-images.githubusercontent.com/46939846/52827711-91f0a280-30f8-11e9-8780-ca644f10292e.png)
+
+Ketikkan perintah di bawah ini pada htdocs\opensid\desa\gammu>
+
+* // untuk cek koneksi dengan modem/HP apakah bekerja dengan baik
+`gammu –identify`
+* // untuk install service gammu
+`gammu-smsd -c smsdrc -i`
+* // untuk menjalankan service gammu
+`gammu-smsd -c smsdrc -s`
+* // untuk stop service gammu
+`gammu-smsd -c smsdrc -k`
+* // untuk uninstall service gammu
+`gammu-smsd -c smsdrc -u`
+
+Pilih perintah di atas sesuai dengan kebutuhan, misal hanya cek koneksi, _install service_, dan menjalankan _service_.
+
+![](https://user-images.githubusercontent.com/46939846/52827712-91f0a280-30f8-11e9-952a-2bdace09b8c9.png)
+
+![](https://user-images.githubusercontent.com/46939846/52827715-92893900-30f8-11e9-93b0-0a1ff641271a.png)
+
+Pastikan _service gammu_ sudah berjalan, bisa cek di `task manager`
+
+![](https://user-images.githubusercontent.com/46939846/52827718-92893900-30f8-11e9-974d-68b2926b765f.png)
+
+Selesai, SMS sudah bisa digunakan untuk kirim dan terima pesan melalui halaman Admin OpenSID.
+
+### 1. Tulis Pesan Baru
+
+![](https://user-images.githubusercontent.com/46939846/52827721-93ba6600-30f8-11e9-9551-d13ab2005bae.png)
+
+### 2. Proses kirim pesan ke Menu `Pesan Tertunda` dan jika sukses akan pindah ke menu `Pesan Terkirim`
+
+![](https://user-images.githubusercontent.com/46939846/52827723-9452fc80-30f8-11e9-8328-5198c95b5c68.png)
+
+### 3. Pesan Masuk
+
+![](https://user-images.githubusercontent.com/46939846/52827724-94eb9300-30f8-11e9-8abd-e1b0609bd19b.png)
+
+### 4. Contoh Tampilan SMS diterima dan dikirim yang ada di Handphone.
+
+![](https://user-images.githubusercontent.com/46939846/52827726-94eb9300-30f8-11e9-8214-4cf33fbe969e.png)
+
+
+### Catatan:
+Apabila gagal dalam menjalankan _service_ gammu, biasanya terjadi pada windows 10. Salah satu caranya adalah klik kanan program `gammu-smsd` yang ada di folder gammu pilih `properties`.
+
+Cara tersebut dilakukan supaya _service_ gammu berjalan sebagai Administrator.
+
+![](https://user-images.githubusercontent.com/46939846/52827719-9321cf80-30f8-11e9-8b5d-f5d7eb347c8d.png)
+
