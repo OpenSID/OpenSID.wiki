@@ -17,7 +17,7 @@ Informasi tambahan :
 Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
 
 ## Langkah install mempergunakan unduhan script
-
+[Cek Video Tutorialnya disini](https://www.youtube.com/watch?v=C1pizsiMofk&list=PLrjg2CGJwZnA8tf9T60hSqh7ypB0xB9OT&index=6)
 Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
 
 1. Siapkan server
