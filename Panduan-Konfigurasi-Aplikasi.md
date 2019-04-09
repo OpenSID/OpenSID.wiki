@@ -87,6 +87,8 @@ Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hada
 <span>&nbsp;</span><br>
 Jika setting <em>web_theme</em> dikosongkan atau dihapus, tema yang diaktifkan adalah tema _default_ yang tersimpan di folder _desa/css/default_.
 
+Di dalam OpenSID diperkenankan untuk menambah/membuat sendiri web_theme, dengan mengikuti ketentuan yang ada tentunya, kemudian meletakkan folder web_theme tersebut didalam folder _desa/themes/_ kemudian jangan lupa untuk melakukan _Migrasi Database_ terlebih dahulu. Karena salah satu fungsi _Migrasi Database_ adalah berfungsi untuk mendeteksi tema yang ditambahkan supaya bisa tampil di pilihan Pengaturan>Aplikasi.
+
 ## Menghapus index.php dari URL OpenSID
 
 Di folder root (biasanya _htdocs_) disediakan berkas _htaccess.txt_. Jika server SID mengizinkan penggunaan _.htaccess_, ubah nama file _htaccess.txt_ menjadi _.htaccess_ untuk menghilangkan _index.php_ dari URL OpenSID. Setelah itu, misalnya, modul Web yang biasanya diakses menggunakan URL  _http://localhost/index.php/first_ sekarang bisa diakses dengan URL _http://localhost/first_. 
