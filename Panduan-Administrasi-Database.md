@@ -64,9 +64,10 @@ Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh 
 
 ## Migrasi DB
 
-Fitur ini melakukan migrasi database SID ke struktur database OpenSID terkini. Jalankan migrasi setelah melakukan upgrade ke versi OpenSID baru, apabila catatan rilis tersebut menyatakan adanya perubahan struktur database. Catatan setiap rilis disediakan pada setiap rilis di https://github.com/eddieridwan/OpenSID/releases.
+Fitur ini melakukan migrasi database SID ke struktur database OpenSID terkini. Jalankan migrasi setelah melakukan upgrade ke versi OpenSID baru, apabila catatan rilis tersebut menyatakan adanya perubahan struktur database. Catatan setiap rilis disediakan pada setiap rilis di https://github.com/OpenSID/OpenSID/releases.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg" width="80%">
 
 
 Fitur ini juga dapat digunakan untuk membantu pengguna SID CRI (3.04, 3.10) memindahkan database mereka ke format OpenSID, tanpa kehilangan data. Petunjuk pindah dari SID CRI ada di [Panduan Pindah Dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID).
+Migrasi Database (Migrasi DB) ini juga berfungsi untuk mendeteksi adanya web_theme baru yang ditambahkan di dalam folder _/desa/themes_ agar nantinya bisa tampil di pilihan Pengaturan>Aplikasi. Selain itu, fitur _Migrasi DB_ juga diperlukan untuk mendeteksi surat ubahan desa yang ditambahkan ke folder _desa/surat_ supaya bisa muncul di Layanan Surat.
