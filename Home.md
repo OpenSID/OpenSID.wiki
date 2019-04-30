@@ -13,7 +13,7 @@ Petunjuk cara memakai panduan ini ada di sini: [Petunjuk Memakai Panduan OpenSID
 
 Panduan _wiki_ ini bersifat dinamis, bisa diubah dan dilengkapi kapan saja oleh pegiat OpenSID berdasarkan masukan dari Komunitas OpenSID. 
 
-Panduan dan tutorial OpenSID lainnya dapat juga ditemukan di Internet, walaupun belum tentu selengkap panduan ini atau berisi informasi terkini. Tutorial berbentuk video tersedia di http://opensid.info dan juga dapat ditemukan di [YouTube](https://www.youtube.com/results?search_query=opensid+desa).
+Panduan dan tutorial OpenSID lainnya dapat juga ditemukan di Internet, walaupun belum tentu selengkap panduan ini atau berisi informasi terkini. Tutorial berbentuk video tersedia di http://opendesa.id dan juga dapat ditemukan di [YouTube](https://www.youtube.com/channel/UCvZuSYtrWYuE8otM4SsdT0Q).
 
 Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: http://bit.ly/panduan-opensid-pdf.
 
@@ -63,9 +63,11 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://demo.opensid.info. Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
+Demo aplikasi OpenSID dapat dilihat di http://demo.opensid.my.id Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
 
-Modul administrasi OpenSID dapat diaskses pada http://demo.opensid.info/index.php/siteman. Masukkan Username = admin dan Password = sid304.
+Untuk demo versi beta, yang berisi perubahan terakhir sebelum dirilis, bisa dilihat di http://beta.opensid.my.id/
+
+Modul administrasi OpenSID dapat diaskses pada http://demo.opensid.my.id/index.php/siteman. Masukkan Username = admin dan Password = sid304.
 
 ### Forum
 
