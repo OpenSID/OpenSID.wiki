@@ -8,7 +8,7 @@ Langkah-langkah membuat rilis:
 
 1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan
 1. Ubah nomor versi di `opensid_helper.php`
-1. Ubah nama file `catatan_rilis_[versi-1]_pasca.txt`. Lengkapi catatan rilis di file tersebut.
+1. Ubah nama file `catatan_rilis_[versi-1]_pasca.txt` menjadi `catatan_rilis_[versi].txt`. Lengkapi catatan rilis di file tersebut.
 1. Lengkapi contoh data awal menggunakan langkah berikut:
     1. Restore database ke contoh data awal untuk [versi-1].
     1. Jalankan _Database > Migrasi DB_.
