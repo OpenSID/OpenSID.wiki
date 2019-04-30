@@ -14,6 +14,8 @@ Langkah-langkah membuat rilis:
     1. Restore database ke contoh data awal untuk [versi-1].
     1. Jalankan _Database > Migrasi DB_.
     1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi]. 
+    1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
+    1. Hapus file contoh data awal untuk [versi-1].
 1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade menggunakan menu _Database > Migrasi DB_
 1. Commit semua perubahan ke branch `master`
 1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, menggunakan tag _vxx.yy_, di mana _xx_ adalah dua digit terakhir tahun, dan _yy_ adalah nomor bulan (contoh _v18.06_ untuk rilis bulan Juni 2018)
