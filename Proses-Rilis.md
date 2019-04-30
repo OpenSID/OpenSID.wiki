@@ -8,13 +8,16 @@ Langkah-langkah membuat rilis:
 
 1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan
 1. Ubah nomor versi di `opensid_helper.php`
-1. Ubah nama file `catatan_rilis_[versi-1]_pasca.txt'. Lengkapi catatan rilis di file tersebut.
-1. Lengkapi contoh data awal
+1. Ubah nama file `catatan_rilis_[versi-1]_pasca.txt`. Lengkapi catatan rilis di file tersebut.
+1. Lengkapi contoh data awal menggunakan langkah berikut:
+    1. Restore database ke contoh data awal untuk [versi-1].
+    1. Jalankan _Database > Migrasi DB_.
+    1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi]. 
 1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade menggunakan menu _Database > Migrasi DB_
 1. Commit semua perubahan ke branch `master`
 1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, menggunakan tag _vxx.yy_, di mana _xx_ adalah dua digit terakhir tahun, dan _yy_ adalah nomor bulan (contoh _v18.06_ untuk rilis bulan Juni 2018)
 1. Publish rilis
-1. Update situs demo http://demo.opensid.info dengan rilis baru
+1. Update situs demo http://demo.opensid.my.id dengan rilis baru
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
 1. Lengkapi panduan
 
