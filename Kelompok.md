@@ -1,10 +1,10 @@
 ## Apa dan Mengapa Kelompok
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+   Kelompok adalah sekumpulan manusia yang merupakan kesatuan dan memiliki identitas, dimana identitas tersebut dapat berupa adat istiadat dan sistem norma yang mengatur pola interaksi masyarakat manusia yang hidup di dalam masyarakat sendiri, kelompok terbagi menjadi beberapa golongan misalnya kelompok profesi, kelompok aliran, kelompok bermain dan sebagainya. Setiap kelompok juga memiliki karakteristik sendiri-sendiri. Dalam pemerintahan Desa, Kelompok ini bisa terdiri dari berbagai jenis, seperti kelompok ternak, kelompok dasawisma atau kelompok lain yang sesuai dengan keperluan didesa.
 
 ## Modul Kelompok
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+    Modul kelompok adalah modul yang mencatat kelompok-kelompok yang ada di Desa. Pada modul ini, terbagi menjadi Kategori Kelompok, Jenis Kelompok dan Nama-nama anggota kelompok.
 
 ## Mengelola Kategori Kelompok
 
