@@ -1,3 +1,10 @@
+## T: Mengapa di edit artikel, layar kosong ditampilkan pada waktu menyisipkan media?
+
+** J: **Periksa setting PHP sudah lengkap seperti terlihat di gambar berikut. Library Reponsive Filemanager yg digunakan untuk mengunggah media memerlukan setting `mbstring` dicentang.
+
+![setting-php](https://user-images.githubusercontent.com/249563/58090124-a8882780-7c1a-11e9-94aa-6517f566d6a0.jpg)
+
+
 ## T: Mengapa foto perangkat desa, gambar artikel atau gambar galeri tidak bisa disimpan?
 **J: ** Semua foto unggahan disimpan di folder desa. Untuk itu semua sub-folder desa harus lengkap dan harus mempunyai _permission_ 755 atau minimal 751. Untuk melacak masalah ini, lakukan:
 
