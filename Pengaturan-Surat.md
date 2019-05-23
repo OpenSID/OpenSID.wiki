@@ -1,4 +1,4 @@
-## Tabel Master Surat
+## Pengaturan Surat
 
 Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Pergi ke laman _Master Surat_, dengan men-klik _Cetak Surat > Master Surat_.
 
