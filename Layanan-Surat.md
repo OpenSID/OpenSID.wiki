@@ -8,7 +8,7 @@ Setiap tab/sub-menu Layanan Surat dijelaskan berikut ini.
 
 Gunakan submenu ini untuk mengelola jenis surat yang tersedia. Surat dapat diaktif/non-aktifkan, dibuat menjadi favorit, dll. Jenis surat yang dikelola di submenu ini mencakup jenis surat bawaan sistem, ataupun surat yang ditambah sendiri oleh desa. Submenu ini juga menyediakan fitur untuk membuat surat baru, untuk situasi di mana desa memerlukan surat yang belum disediakan OpenSID.
 
-Petunjuk pengelolaan _Pengaturan Surat_ ada di [[Master Surat]].
+Petunjuk pengelolaan _Pengaturan Surat_ ada di [[Pengaturan Surat]].
 
 ## Tab: Cetak Surat
 
