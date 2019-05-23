@@ -10,15 +10,18 @@ Contoh data yang mungkin cocok direkam menggunakan modul Data Suplemen:
 
 Tampilkan halaman Data Suplemen melalui menu Penduduk > Data Suplemen, seperti terlihat di gambar berikut.
 
-[tampilkan halaman Data Suplemen]
+![Data Suplemen](https://user-images.githubusercontent.com/33612251/58250236-849c2180-7d93-11e9-8b75-a8b20029eedb.png)
 
 ## Menampilkan Daftar Data Suplemen
+Untuk menampilkan daftar suplemen, dibagian aksi, tekan tombol rincian data.
 
-    Siapa yang dapat membantu menulis ini?
+![](https://user-images.githubusercontent.com/33612251/58250552-389dac80-7d94-11e9-9757-6674e544d618.png)
+
 
 ## Tambah Data Suplemen Baru
 
-    Siapa yang dapat membantu menulis ini?
+    Untuk menambah data suplemen baru, tekan tombol tambah suplemen baru. Di jendela baru yang muncul, ketikkan sesuai gambar dibawah ini:
+![](https://user-images.githubusercontent.com/33612251/58251069-66372580-7d95-11e9-8358-c1b39f0e929d.png)
 
 ## Ubah Data Suplemen
 
