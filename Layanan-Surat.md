@@ -1,8 +1,14 @@
-Salah satu fungsi SID yang sangat membantu kantor desa adalah kemampuannya untuk mencetak berbagai surat administrasi kependudukan yang biasa disiapkan oleh kantor desa. Data untuk setiap surat diambil secara langsung dari database penduduk.
+Salah satu fungsi OpenSID yang sangat membantu kantor desa adalah kemampuannya untuk mencetak berbagai surat administrasi kependudukan yang biasa disiapkan oleh kantor desa. Data untuk setiap surat diambil secara langsung dari database penduduk.
 
-Modul _Cetak Surat_ menyediakan fitur untuk mencetak surat, untuk mengelola arsip layanan, untuk mengelola jenis surat yang disediakan dan untuk mengubah format surat sesuai kebutuhan desa.
+Modul _Layanan Surat_ menyediakan fitur untuk pengaturan surat, mencetak surat, untuk mengelola arsip layanan, untuk mengelola jenis surat yang disediakan dan untuk mengubah format surat sesuai kebutuhan desa.
 
-Setiap tab/sub-menu Cetak Surat dijelaskan berikut ini.
+Setiap tab/sub-menu Layanan Surat dijelaskan berikut ini.
+
+## Tab: Pengaturan Surat
+
+Gunakan submenu ini untuk mengelola jenis surat yang tersedia. Surat dapat diaktif/non-aktifkan, dibuat menjadi favorit, dll. Jenis surat yang dikelola di submenu ini mencakup jenis surat bawaan sistem, ataupun surat yang ditambah sendiri oleh desa. Submenu ini juga menyediakan fitur untuk membuat surat baru, untuk situasi di mana desa memerlukan surat yang belum disediakan OpenSID.
+
+Petunjuk pengelolaan _Pengaturan Surat_ ada di [[Master Surat]].
 
 ## Tab: Cetak Surat
 
@@ -13,12 +19,6 @@ Cetak surat menggunakan submenu ini. Panduan mencetak surat dapat dilihat di [[P
 Setiap kali mencetak surat _Export Doc_, berkas surat yang dihasilkan akan direkam dan ditampilkan dalam _Arsip Layanan_. Berkas surat di _Arsip Layanan_ dapat di unduh untuk dilihat atau cetak ulang. Untuk surat _Cetak_ langsung, log di _Arsip Layanan_ tidak merekam berkas surat yang dihasilkan. 
 
 Petunjuk pengelolaan _Arsip Layanan_ ada di [[Arsip Layanan]].
-
-## Tab: Master Surat
-
-Gunakan submenu ini untuk mengelola jenis surat yang tersedia. Surat dapat diaktif/non-aktifkan, dibuat menjadi favorit, dll. Jenis surat yang dikelola di submenu ini mencakup jenis surat bawaan sistem, ataupun surat yang ditambah sendiri oleh desa. Submenu ini juga menyediakan fitur untuk membuat surat baru, untuk situasi di mana desa memerlukan surat yang belum disediakan OpenSID.
-
-Petunjuk pengelolaan _Master Surat_ ada di [[Master Surat]].
 
 ## Tab: Panduan
 
