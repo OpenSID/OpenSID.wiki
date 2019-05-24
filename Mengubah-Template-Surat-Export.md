@@ -33,3 +33,6 @@ Daftar kode isian yang dapat dipergunakan di template surat manapun ada di [[Kod
 Di surat desa biasanya kita mencantumkan juga logo desa. Di template surat yang sudah biasanya sudah ada gambar rumah dan untuk mengganti gambar tersebut dengan logo desa masing-masing kita tinggal klik kanan di gambar > _Change Picture_ > Pilih Logo desa > _Insert_.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/21547540/b4f141e0-ce21-11e6-8117-7eeb73f57ceb.jpg" width="80%">
+Untuk Lebih jelasnya seperti di video dibawah ini:
+
+[https://www.youtube.com/watch?v=Xy5DwlIeiLw&t=651s](https://www.youtube.com/watch?v=Xy5DwlIeiLw&t=651s)
