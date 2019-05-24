@@ -1,63 +1,54 @@
 ## Pengaturan Surat
 
-Daftar surat yang disediakan oleh SID dapat dilihat di laman _Master Surat_. Pergi ke laman _Master Surat_, dengan men-klik _Cetak Surat > Master Surat_.
+Daftar surat yang disediakan oleh OpenSID dapat dilihat di laman _Pengaturan Surat_. Pergi ke laman _Pengaturan Surat_, dengan men-klik _Layanan Surat > Pengaturan Surat_.
 
-Surat berlatar-belakang kuning adalah jenis surat _sistem_ yang disediakan oleh rilis OpenSID. Surat jenis sistem tidak bisa dihapus. Jenis surat yang dibuat pengguna tampil dengan latar belakang putih.
+Surat berlatar-belakang putih adalah jenis surat _sistem_ yang disediakan oleh rilis OpenSID. Surat jenis sistem tidak bisa dihapus. Jenis surat yang dibuat pengguna tampil dengan latar belakang oranye, dan bisa dihapus.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/24392055/3cc66db6-13cd-11e7-8ca5-a032937719f4.jpg" title="master-surat" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58298705-ffeee900-7e0e-11e9-9d93-e75524f66deb.png" title="pengaturan-surat" width="80%">
 
 ## Menandai Surat Favorit
 
 Supaya Manajemen Surat lebih efisien ada fasilitas di dalam OpenSID yang digunakan untuk menandai beberapa daftar surat menjadi surat favorit berdasarkan intensitas penggunaan daftar surat tersebut.
 
-<img src="http://imagizer.imageshack.us/a/img922/313/vwG4WI.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58298847-9e7b4a00-7e0f-11e9-88d4-ff8f6365a81e.png" width="80%">
 
-Untuk menjadikan surat favorit pergi ke laman _Master Surat_. Kemudian akan muncul daftar pilihan surat yang dan pilih surat yang ingin dijadikan surat favorit kemudian Klik pada icon Bintang.
+Untuk menjadikan surat favorit pergi ke laman _Pengaturan Surat_. Kemudian akan muncul daftar pilihan surat yang dan pilih surat yang ingin dijadikan surat favorit kemudian Klik pada icon Bintang.
 
-<img src="http://imagizer.imageshack.us/a/img923/9800/UwiuJl.png" width="80%">
-
-Kemudian akan muncul notifikasi "Ubah Surat Keterangan Pengantar dalam daftar surat Favorit?" kemudian pilih "ya".
-<img src="http://imagizer.imageshack.us/a/img921/6353/j1SMk1.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58299097-8b1cae80-7e10-11e9-93ed-136f4fae8147.png" width="80%">
 
 Untuk hasilnya ada pada tab _Cetak Surat_.
-<img src="http://imagizer.imageshack.us/a/img922/4575/GqKeYg.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58299186-e5b60a80-7e10-11e9-98f3-5a89b1597d27.png" width="80%">
 
 ## Aktif/non-aktifkan Surat
-Untuk mengaktifkan/non-aktifkan Surat, pergi ke halaman _Cetak Surat > Master Surat_,
+Untuk mengaktifkan/non-aktifkan Surat, pergi ke halaman _Layanan Surat > Pengaturan Surat_,
 
-Gambar 1.
+<img src="https://user-images.githubusercontent.com/33612251/58299317-6ffe6e80-7e11-11e9-900c-ca9ba5bf79b6.png" width="80%">
 
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367604/65094556-fd3d-11e6-9009-58981cd96e93.png" width="80%">
-
-akan tampil gambar berikut
-
-Gambar 2
-
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367607/656c7bb2-fd3d-11e6-8202-6ff755c4fef3.png" width="80%">
-
-klik Ya tunggu beberapa saat, icon gembok akan terkunci
-
-Gambar 3
-
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367605/655062a6-fd3d-11e6-8c6a-e06a6c045ecc.png" width="80%">
+Tunggu beberapa saat, ikon gembok akan menjadi terkunci dan ikon bintang disebelahnya akan menghilang.
+<img src="https://user-images.githubusercontent.com/33612251/58299375-96bca500-7e11-11e9-852d-21da6ad35178.png" width="80%">
 
 Kita cek efek dari non-aktif surat
 
-Gambar 4
-
-<img src="https://cloud.githubusercontent.com/assets/19701605/23367606/65619fb2-fd3d-11e6-9548-ee016c3ed77b.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58299560-24989000-7e12-11e9-90d5-aac856308278.png" width="80%">
 
 ## Mengubah Data Surat
 
 Untuk mengubah data surat (kode surat, judul surat), klik tombol seperti terlihat di gambar berikut. Setelah data diubah, klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-<img width="80%" alt="tombol-ubah-surat" src="https://user-images.githubusercontent.com/249563/37148828-eb2cfb7e-231f-11e8-99f4-81c212a23f7b.png">
- 
+<img width="80%" alt="tombol-ubah-surat" src="https://user-images.githubusercontent.com/33612251/58299768-c8823b80-7e12-11e9-8fad-c150909ea856.png">
+
+Tombol batal dan simpan untuk perubahan surat:
+![](https://user-images.githubusercontent.com/33612251/58299836-fb2c3400-7e12-11e9-9d97-3f09f85b8e63.png) 
+
 ## Menghapus Surat
 
 Surat bawaan sistem tidak bisa dihapus. Tapi surat yang ditambahkan desa dapat dihapus. Untuk menghapus surat, klik tombol seperti terlihat di gambar berikut. Setelah dikonfirmasi, surat tersebut akan terhapus.
 
-<img width="80%" alt="tombol-hapus-surat" src="https://user-images.githubusercontent.com/249563/37148827-eaef46e4-231f-11e8-9ec8-b22d24fda983.png">
+<img width="80%" alt="tombol-hapus-surat" src="https://user-images.githubusercontent.com/33612251/58299936-52ca9f80-7e13-11e9-95db-091380b7acea.png">
+
+Konfirmasi penghapusan surat:
+
+![](https://user-images.githubusercontent.com/33612251/58300142-10559280-7e14-11e9-80ae-9dc6b03ef22b.png)
 
 ## Menambah Surat Baru
 
