@@ -1,10 +1,16 @@
 ## Surat Cetak
 
-Pada laman Cetak Surat di modul Administrasi, disediakan tombol _Cetak_ untuk menampilkan suatu surat, misalnya Surat Keterangan, siap untuk dicetak.
+Pada laman Cetak Surat di modul Administrasi, disediakan tombol _Cetak_ untuk menampilkan suatu surat, misalnya Surat Keterangan, siap untuk dicetak. 
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18460067/16794dd4-79a1-11e6-8c7c-3cdb22cc922a.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58300826-c02bff80-7e16-11e9-8e01-ba17b33a2841.png" width="80%">
 
-Isi dan penampilan surat itu ditentukan oleh template yang disediakan oleh SID untuk surat tersebut. Template yang disediakan SID untuk surat cetak berupa script PHP yang tersimpan di file dengan awalan <em>print_</em>
+
+Perlu diingat, tombol _**Cetak**_ baru akan terlihat jika pada _menu_ pengaturan_ >> _aplikasi _>> _tombol_cetak_surat_, pilihannya adalah **ya**.
+
+<img src="https://user-images.githubusercontent.com/33612251/58300983-56602580-7e17-11e9-9ad3-dce8024a476b.png" width="80%">
+
+
+Isi dan penampilan surat itu ditentukan oleh template yang disediakan oleh OpenSID untuk surat tersebut. Template yang disediakan OpenSID untuk surat cetak berupa script PHP yang tersimpan di file dengan awalan <em>print_</em>
 di folder surat yang bersangkutan, yaitu file <em>surat/[nama_surat]/print_[nama_surat].php</em>. Sebagai contoh, script untuk menampilkan Surat Keterangan adalah file <em>surat/surat_ket_pengantar/print_surat_ket_pengantar.php</em>.
 
 <img width="80%" alt="contoh-template-cetak-langsung" src="https://user-images.githubusercontent.com/249563/30898552-38f6c0b6-a39f-11e7-8845-6be9e55c2993.png">
