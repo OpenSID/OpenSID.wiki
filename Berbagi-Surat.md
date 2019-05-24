@@ -2,7 +2,7 @@ Setiap desa bisa saja membuat surat sendiri atau menyesuaikan surat bawaan siste
 
 ## Unsur Surat
 
-Setiap jenis surat memiliki berbagai berkas yang semuanya tersimpan di satu subfolder yang namanya sama dengan _URL_ surat tersebut seperti terlihat di [[Master Surat]].
+Setiap jenis surat memiliki berbagai berkas yang semuanya tersimpan di satu subfolder yang namanya sama dengan _URL_ surat tersebut seperti terlihat di [[Pengaturan Surat]].
 
 Sebagai contoh, semua unsur Surat Keterangan Pengantar ada di subfolder <em>surat/surat_ket_pengantar</em>. Jika surat tersebut sudah disesuaikan untuk kebutuhan desa, semua unsur surat tersebut ada di subfolder <em>desa/surat/surat_ket_pengantar</em>. Semua unsur surat yang dibuat desa atau diubah desa akan tersimpan di folder _desa/surat_.
 
@@ -33,7 +33,7 @@ Untuk menggabungkan surat yang dibagi, lakukan:
 1. _Extract_ berkas _.zip_, misalnya <em>surat_ket_baru.zip</em>, ke dalam subfolder di _desa/surat_.
 2. Kalau surat itu menggantikan surat sama yang sudah ada, tidak perlu lakukan apa-apa lagi.
 3. Kalau surat itu baru, lakukan <em>Database > Migrasi DB</em> supaya data surat baru itu dimasukkan ke database.
-4. Di halaman [[Master Surat]], ubah data (misalnya Kode Surat) untuk surat baru itu sesuai kebutuhan.
+4. Di halaman [[Pengaturan Surat]], ubah data (misalnya Kode Surat) untuk surat baru itu sesuai kebutuhan.
 
 
 
