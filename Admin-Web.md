@@ -28,8 +28,12 @@ Untuk membuat artikel baru, caranya dengan memilih kategori artikel, kemudian kl
 
 Maka form artikel baru akan terbuka:
 
-![](https://user-images.githubusercontent.com/33612251/58371716-4eeb6a00-7f46-11e9-8202-c68be280ee50.png)
+![image](https://user-images.githubusercontent.com/33612251/58375560-5af81b80-7f88-11e9-9f6a-c33bb5dd2906.png)
 
+1. Judul Artikel : tempat memasukkan judul artikel
+2. Toolbar Artikel  : Untuk melakukan modifikasi isi artikel, seperti menambahkan tabel, menamhkan gambar secara langsung di dalam artikel, dll.
+3. Isi Artikel : tempat memasukkan isi artikel.
+4. Unggah Gambar :
 
 ### Widget
 ### Menu
