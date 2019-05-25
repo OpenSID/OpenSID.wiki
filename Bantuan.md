@@ -44,6 +44,7 @@ Modul **Bantuan** merupakan program atau jenis bantuan yang dikelola desa, seper
    <img src="https://user-images.githubusercontent.com/33612251/58368080-7d535000-7f1a-11e9-8c61-54c6057a5be4.png" width="80%">
 
    Di dialog konfirmasi yang muncul, klik tombol hapus.
+
    <img src="https://user-images.githubusercontent.com/33612251/58368097-a8d63a80-7f1a-11e9-808a-c9040c953360.png" width="80%">
 
 ## Menampilkan Rincian Program Bantuan
@@ -52,6 +53,7 @@ Modul **Bantuan** merupakan program atau jenis bantuan yang dikelola desa, seper
    <img src="https://user-images.githubusercontent.com/33612251/58368105-d3c08e80-7f1a-11e9-87d0-d6814755035f.png" width="80%">
 
    Maka akan muncul halaman detail dari program bantuan yang dipilih tadi seperti pada gambar dibawah ini:
+
    <img src="https://user-images.githubusercontent.com/33612251/58368154-8abd0a00-7f1b-11e9-98cc-f556e55b4d5f.png" width="80%">
     
 
@@ -72,11 +74,12 @@ Untuk mengubah data peserta program bantuan, klik tombol seperti terlihat di gam
 <img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368307-d07ad200-7f1d-11e9-9fc5-ae88270ed6b5.png">
 
 Di form yang muncul, isi seperti dibawah ini:
+
 <img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368342-36675980-7f1e-11e9-8222-5624723024ee.png">
 
 ## Menghapus Peserta Program Bantuan
 
-    <img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368353-72022380-7f1e-11e9-9021-46b0f3e98a40.png">
+<img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368353-72022380-7f1e-11e9-9021-46b0f3e98a40.png">
 
 Di form yang muncul, klik seperti digambar dibawah ini untuk konfirmasi penghapusan:
 
@@ -84,7 +87,7 @@ Di form yang muncul, klik seperti digambar dibawah ini untuk konfirmasi penghapu
 
 ## Menampilkan Program Yang Pernah Diikuti Peserta
 
-    <img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368385-f9e82d80-7f1e-11e9-8963-15c2452126d8.png">
+<img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368385-f9e82d80-7f1e-11e9-8963-15c2452126d8.png">
 
 Maka akan muncul form yang berisikan daftar program yang pernah diikuti seperti dibawah ini:
 
@@ -92,4 +95,4 @@ Maka akan muncul form yang berisikan daftar program yang pernah diikuti seperti 
 
 ## Menampilkan Statistik Program Bantuan
 
-Petunjuk menampilkan statistik program bantuan ada di [Statistik kependudukan](Statistik-Kependudukan) dan di [Menu peragaan statistik](Menu-Peragaan-Statistik).
+Petunjuk menampilkan statistik program bantuan ada di [Statistik kependudukan](Statistik-Kependudukan) dan di [Peragaan Menu statistik](Peragaan-Menu-Statistik).
