@@ -1,31 +1,31 @@
 ## Modul Cetak Surat
 
-Untuk mencetak surat, pergi ke halaman _Cetak Surat_. Di modul Administrasi, klik _Cetak Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh SID. Surat yang ditandai sebagai favorit di [[Master Surat]] tampil di bagian atas, supaya lebih mudah ditemukan. 
+Untuk mencetak surat, pergi ke halaman _Cetak Surat_. Di modul Administrasi, klik _Layanan Surat > Cetak Surat_. Akan tampak halaman seperti gambar berikut. Halaman ini menunjukkan semua jenis surat yang disediakan oleh OpenSID. Surat yang ditandai sebagai favorit di [[Pengaturan Surat]] tampil di bagian atas, supaya lebih mudah ditemukan. 
 
-<img width="80%" alt="halaman-cetak-surat" src="https://user-images.githubusercontent.com/249563/37146715-add3f004-2318-11e8-82f1-bbebaea5a310.png">
+<img width="80%" alt="halaman-cetak-surat" src="https://user-images.githubusercontent.com/33612251/58370109-3de62d00-7f35-11e9-8ebe-fa4ee840340e.png">
 
 ## Pencarian Surat
 
 Untuk mencari surat, ketikkan judul surat di kotak pencarian seperti terlihat di gambar berikut. Dari daftar surat yang ditampilkan, klik surat yang diinginkan.
 
-<img width="80%" alt="cari-surat" src="https://user-images.githubusercontent.com/249563/37146714-ad9206c6-2318-11e8-939e-c09761a0b698.png">
+<img width="80%" alt="cari-surat" src="https://user-images.githubusercontent.com/33612251/58370129-8aca0380-7f35-11e9-9727-fc537958dd20.png">
 
 ## Mencetak Surat
 
 Klik surat yang akan dicetak, misalnya _Surat Keterangan Pengantar_. Setelah diklik, akan ditampilkan form isian untuk _Surat Keterangan Pengantar_, seperti gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18459626/bb7e8578-799d-11e6-8f9e-1e810ce0da1c.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58370195-36735380-7f36-11e9-842e-262562f0676b.png" width="80%">
 
 Isi semua kotak isian di form isian itu. Setelah selesai diisi, suratnya dapat dicetak.
 
 Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 
 * melalui tombol _Cetak_
-* melalui tombol _Export Doc_
+* melalui tombol _Export Dok_
 
-Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Export Doc_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
+Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Export Dok_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
 
-OpenSID menganjurkan desa untuk menggunakan surat _Export Doc_, karena formatnya lebih mudah disesuaikan oleh pengguna dan salinan suratnya disimpan di [[Arsip Layanan]]. Bagi surat _Export Doc_ yang memiliki lampiran (seperti _F-2.01_), lampiran yang dihasilkan dapat diunduh dari [[Arsip Layanan]].
+OpenSID menganjurkan desa untuk menggunakan surat _Export Dok_, karena formatnya lebih mudah disesuaikan oleh pengguna . Bagi surat _Export Doc_ yang memiliki lampiran (seperti _F-2.01_), lampiran yang dihasilkan dapat diunduh dari [[Arsip Layanan]].
 
 ### Manajemen Dokumen Kelengkapan Penduduk
 
@@ -36,37 +36,37 @@ Setelah penduduk pemohon surat telah dipilih di form surat, keterangan singkat p
 
 Gunakan fitur ini kalau ada informasi kependudukan warga yang perlu diperiksa dulu sebelum membuat surat yang dimohon.
 
-<img width="80%" alt="surat-dokumen-kependudukan" src="https://user-images.githubusercontent.com/249563/37146716-ae13d89a-2318-11e8-94ed-7899c3495283.png">
+<img width="80%" alt="surat-dokumen-kependudukan" src="https://user-images.githubusercontent.com/33612251/58370245-dd57ef80-7f36-11e9-9927-1da17ac09087.png">
 
 ### Tombol: Cetak
 
-Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh SID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
+Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan oleh OpenSID di folder _donjo-app/views/surat/print_. Misalnya, _Surat Keterangan Pengantar_ akan ditampilkan mempergunakan template <em>donjo-app/views/surat/print_surat_ket_pengantar.php</em>.
 
-> **Perhatian**: Surat yang dihasilkan oleh _Cetak_ TIDAK akan direkam dalam arsip surat SID dan TIDAK dapat dilihat di laman [[Arsip Layanan]].
+> **Perhatian**: Surat yang dihasilkan oleh _Cetak_ hanya akan direkam di [[Arsip Layanan]] namun tidak bisa untuk dicetak ulang.
 
-> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Export Doc_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak disimpan di [[Arsip Layanan]].
+> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Export Dok_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak bisa di cetak ulang.
 
-### Tombol: Export Doc
+### Tombol: Export Dok
 
-Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh SID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
+Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh OpenSID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
 
 Suratnya diunduh dalam format RTF, atau dalam format PDF apabila fitur _Cetak ke PDF_ diaktifkan sebagai dijelaskan berikut.
 
-Surat yang dihasilkan oleh _Export Doc_ akan direkam dalam arsip surat SID, yang dapat dilihat di laman [[Arsip Layanan]].
+Surat yang dihasilkan oleh _Export Dok_ akan direkam dalam arsip surat OpenSID, yang dapat dilihat di laman [[Arsip Layanan]].
 
 ## Lampiran PDF
 
-Pada tabel [[Master Surat]], terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Doc_.
+Pada tabel [[Pengaturan Surat]], terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Dok_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21637022/2b40967a-d2b9-11e6-908b-d35331b3c707.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58370342-e5645f00-7f37-11e9-94a6-12359ab4a715.png" width="80%">
 
 Setelah mencetak surat yang bersangkutan menggunakan _Export Doc_, lampiran yang dihasilkan dapat diunduh pada tabel _Surat Keluar_ dengan menekan tombol _Lampiran_ seperti terlihat pada gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21637023/2bc1fad0-d2b9-11e6-9b39-fb9788c973e4.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58370308-7c7ce700-7f37-11e9-9519-2b7a24ee484c.png" width="80%">
 
 Berikut ini adalah contoh formulir lampiran PDF yang dihasilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21637258/3ab7dc34-d2ba-11e6-8359-c4e2396bea9d.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58370349-0c229580-7f38-11e9-9f2f-22f8521883a7.png" width="80%">
 
 ## Mengaktifkan Fitur Cetak ke PDF
 
