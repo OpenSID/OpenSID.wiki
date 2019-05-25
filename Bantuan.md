@@ -84,7 +84,11 @@ Di form yang muncul, klik seperti digambar dibawah ini untuk konfirmasi penghapu
 
 ## Menampilkan Program Yang Pernah Diikuti Peserta
 
-    Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+    <img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368385-f9e82d80-7f1e-11e9-8963-15c2452126d8.png">
+
+Maka akan muncul form yang berisikan daftar program yang pernah diikuti seperti dibawah ini:
+
+<img width="80%" alt="ubah-data-peserta" src="https://user-images.githubusercontent.com/33612251/58368398-2734db80-7f1f-11e9-9cd5-ad180eae53b5.png">
 
 ## Menampilkan Statistik Program Bantuan
 
