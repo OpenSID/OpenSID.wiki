@@ -4,52 +4,51 @@ Seperti tampak di gambar berikut, _menu statis_ adalah menu yang ditampilkan di 
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20339584/1a24f144-ac42-11e6-84e6-d92c26cb2469.jpg" width="80%">
 
+Contoh menu statis di Tema Batudaa
+
+<img src="https://user-images.githubusercontent.com/33612251/58381336-a218f780-7fee-11e9-9d83-7875efa68537.png" width="80%">
+
 ### Panduan Mengubah Menu Statis
 Untuk pergi ke halaman _Menu Statis_, di modul Administrasi, klik _Admin Web > Menu_. Akan tampak halaman seperti gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277676/4f9c0dec-577b-11e6-979a-7c046c1fae98.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58381385-118ee700-7fef-11e9-900f-84d0d88c99b8.png">
 
-Selanjutnya pilih Menu Statis seperti tampak pada gambar berikut.
-
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277729/c4b661e4-577c-11e6-9a01-8413657be4ea.png" width="80%">
+Selanjutnya pilih Menu Statis seperti tampak pada gambar diatas.
 
 ### Menambahkan Menu Baru
-Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih link yang akan terhubung dengan menu tersebut seperti gambar berikut. (ket: menu tidak bisa lebih dari 5)
+Untuk menambahkan menu baru, klik tambah menu baru lalu isi nama menu dan pilih jenis link yang akan digunakan seperti gambar berikut. 
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277788/5cd585ee-577e-11e6-829f-4504232cbaa0.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58381550-bc53d500-7ff0-11e9-8b78-0a963cc9756c.png" width="80%">
+
+Klik tombol simpan untuk menyimpan menu yang baru dibuat
+
+Berikut ini menu yang baru dibuat.
+
+<img src="https://user-images.githubusercontent.com/33612251/58381598-32f0d280-7ff1-11e9-9256-096321db5c33.png" width="80%">
 
 ### Menampilkan sub menu
 
-Untuk menampilkan sub menu dari suatu menu utama, klik tombol _Rincian_ pada menu itu, seperti tampak di gambar berikut.
+Untuk menampilkan sub menu dari suatu menu utama, klik tombol _sub menu_ pada menu itu, seperti tampak di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20339158/aaf5b878-ac3f-11e6-99bf-a4a5ec08be43.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58381620-895e1100-7ff1-11e9-99cf-80dcc4a4d3be.png" width="80%">
 
-### Menambah sub menu, mengubah data, hapus data dan menon-aktifkan menu
-- Untuk menambah sub menu, klik tanda **+** pada menu yang sudah dibuat.
+### Menambah sub menu, mengubah data, hapus data dan menon-aktifkan submenu atau menu
+- Untuk menambah sub menu, klik tombol **tambah sub menu** 
 - Untuk mengubah data, klik tanda pensil pada menu.
 - Untuk hapus data, klik tanda tong sampah pada menu.
 - Untuk menon-aktifkan, klik tanda gembok pada menu.
 Tampak seperti gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/17277883/8e177ea8-5780-11e6-9c40-14b69c5ab676.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58381647-fffb0e80-7ff1-11e9-92f5-5e79b205520a.png" width="80%">
 
+Contoh menambah sub menu dari artikel statis.
+Klik tombol tambah sub menu baru:
 
-Untuk menambah sub menu pada "menu statis" seperti tampak pada gambar di bawah.
+<img src="https://user-images.githubusercontent.com/28327817/29054775-6c8e364c-7c22-11e7-975f-becd9abaff0e.png" width="80%"> 
 
+Pada pop up form yang muncul, ketika jenis link dipilih artikel statis, maka di link hanya akan muncul artikel statis seperti gambar di bawah ini.
 
-<img src="https://user-images.githubusercontent.com/28327817/29054743-30465f02-7c22-11e7-94fc-7202d749be01.png" width="80%">
-
-
-Ketika di ketikan "keyword judul artikel" link yang akan di tuju, tampak seperti gambar di bawah.
-
-
-<img src="https://user-images.githubusercontent.com/28327817/29054775-6c8e364c-7c22-11e7-975f-becd9abaff0e.png" width="80%">
-
-
-Maka "saran judul artikel" yang akan muncul hanya artikel yang berada di halaman statis seperti gambar di bawah ini.
-
-
-<img src="https://user-images.githubusercontent.com/28327817/29054833-be769f9e-7c22-11e7-9cbc-b9bd8f5be714.png" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58381713-253c4c80-7ff3-11e9-9434-92c1a002b0e3.png" width="80%">
 
 ### Mengubah urutan menu
 
@@ -60,12 +59,12 @@ Seperti tampak pada gambar berikut:
 * Untuk menaikkan menu pada urutan, klik tanda panah ke atas.
 * Untuk menurunkan menu pada urutan, klik tanda panah ke bawah.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20339157/aad11f04-ac3f-11e6-9d62-0b5765153388.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58381746-86642000-7ff3-11e9-8eb5-90074f9b3f7c.png" width="80%">
 
-Proses untuk mengubah urutan sub menu sama seperti yang dijelaskan di atas.
+Proses untuk mengubah urutan menu atau sub menu sama seperti yang dijelaskan di atas.
 
 ### Mengelola Menu Peragaan Statistik
-Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Menu peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Menu-Peragaan-Statistik]].
+Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Menu peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Peragaan-Menu-Statistik]].
 
 ## Membuat Artikel Statis
 Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
