@@ -14,10 +14,10 @@ Untuk mengakses Admin Web, silahkan klik menu _Admin Web_. Sub menu yang ada di 
 
 
 ## [[Artikel]]
-## Widget
-## Menu
-## Komentar
-## Galeri
-## Dokumen
-## Media Sosial
-## Slider
+## [[Widget]]
+## [[Menu]]
+## [[Komentar]]
+## [[Galeri]]
+## [[Dokumen]]
+## [[Media Sosial]]
+## [[Slider]]
