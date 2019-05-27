@@ -63,26 +63,4 @@ Seperti tampak pada gambar berikut:
 
 Proses untuk mengubah urutan menu atau sub menu sama seperti yang dijelaskan di atas.
 
-### Mengelola Menu Peragaan Statistik
-Pada menu statis, website desa sering menyediakan pilihan menu untuk menampilkan peragaan statistik. Menu peragaan statistik mempunyai link khusus. Panduan mengelola menu peragaan statistik dapat dilihat di [[Peragaan-Menu-Statistik]].
-
-## Membuat Artikel Statis
-Untuk pergi ke halaman _Artikel Statis_, di halaman home_desa, klik _Admin Web > Artikel_. Akan tampak halaman seperti gambar berikut.
-
-<img src="https://cloud.githubusercontent.com/assets/20512335/17278220/679546f2-578a-11e6-9d7f-e99d1934d210.png" width="80%">
-
-Selanjutnya, untuk membuat artikel statis klik _Halaman Statis > klik Tambahkan Artikel Statis Baru, seperti pada gambar berikut.
-
-<img src="https://cloud.githubusercontent.com/assets/20512335/17278295/66bbdb68-578c-11e6-92dd-d24c41ac951b.png" width="80%">
-
-
-Setelah form artikel statis terbuka, isi judul artikel, isi artikel dan klik simpan. Tampak seperti gambar berikut.
-
-<img src="https://cloud.githubusercontent.com/assets/20512335/17278324/4242598c-578d-11e6-888f-a4f5584dd376.png" width="80%">
-
-Untuk keterangan lebih lanjut penulisan artikel, silakan lihat [Menulis Artikel](Menulis-Artikel).
-
-## Aksi Lain Pada Artikel
-
-Di kolom _Aksi_ pada daftar artikel terlihat berbagai tombol untuk mengubah, menghapus dan aksi lain pada artikel. Keterangan aksi yang tersedia bagi artikel dijelaskan di panduan [[Menu Dinamis]].
 
