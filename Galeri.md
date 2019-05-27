@@ -2,13 +2,13 @@ _Galeri_ adalah fitur untuk menampilkan gambar di Modul Web yang disusun ke dala
 
 Pengelolaan _galeri_ dijelaskan berikut ini.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194839/06652780-711b-11e6-8b6a-b002e7e9e45a.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58406505-50c74180-809c-11e9-8ab2-bcab2c92770d.png" width="80%">
 
 # Tabel Galeri
 
 Pengelolaan _galeri_ dilakukan di laman Galeri. Untuk pergi ke laman Galeri, klik Admin Web > Galeri.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194840/0668f41e-711b-11e6-8e95-dcc4859121f7.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58406604-8c620b80-809c-11e9-94c9-823136bdff34.png" width="80%">
 
 # Album
 
@@ -16,27 +16,27 @@ Pengelolaan _galeri_ dilakukan di laman Galeri. Untuk pergi ke laman Galeri, kli
 
 Untuk menambah album baru, klik tombol _Tambah Album Baru_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194841/0669c3da-711b-11e6-94bb-3df2bae08693.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58406658-af8cbb00-809c-11e9-8385-565ea9e1f128.png" width="80%">
 
 Di form yang ditampilkan, isi Nama Album dan unggah gambar yang akan dipergunakan sebagai _cover_ untuk album tersebut. Gambar _cover_ ini akan ditampilkan sebagai gambar album di Arsip Galeri di Modul Web. Klik _Simpan_ untuk menyimpan data album baru itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194838/0662d5e8-711b-11e6-841f-b503587e7908.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58406824-0e523480-809d-11e9-8a7d-8b2bb52edb69.png" width="80%">
 
 ## Ubah Data Album
 
 Untuk mengubah data suatu album, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194837/06610c4a-711b-11e6-9f88-884a8d72f7f9.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58406917-422d5a00-809d-11e9-9248-26a812f3c0cb.png" width="80%">
 
 Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dipergunakan sebagai _cover_ untuk album tersebut. Klik _Simpan_ untuk menyimpan perubahan itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194831/06324c20-711b-11e6-9c05-1a399211cc54.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58407170-c253bf80-809d-11e9-9610-3c4c7d0ebbc7.png" width="80%">
 
 ## Aktifkan/Non-aktifkan Album
 
 Untuk mengaktifkan atau non-aktifkan album, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194835/0636ae50-711b-11e6-9843-40b4ce7adf5a.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58407255-ef07d700-809d-11e9-94e7-89d7f2c0df5a.png" width="80%">
 
 Album aktif akan tampil di Arsip Galeri di Modul Web, sedangkan album non-aktif tidak akan tampil.
 
@@ -44,11 +44,11 @@ Album aktif akan tampil di Arsip Galeri di Modul Web, sedangkan album non-aktif 
 
 Untuk menghapus suatu album, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194836/065b4abc-711b-11e6-82d5-45deefd856e9.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58407288-08a91e80-809e-11e9-98d5-019d4a794258.png" width="80%">
 
 Beberapa album dapat dihapus sekaligus, dengan mencentang album yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18194833/06346f6e-711b-11e6-940a-7d25ce857158.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/33612251/58407381-3a21ea00-809e-11e9-951a-997c56cad1f3.png" width="80%">
 
 ## Cari Album
 
