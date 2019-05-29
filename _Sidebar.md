@@ -23,7 +23,7 @@ Panduan OpenSID
 * [Migrasi DB](Panduan-Administrasi-Database)
 
 Admin Web<br>
-* Artikel
+* [[Artikel]]
 * [Widget](Pengelolaan-Widget)
 * Menu
     * [Menu Statis](Menu-Statis)
