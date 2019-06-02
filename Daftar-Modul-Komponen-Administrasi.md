@@ -50,6 +50,7 @@ Menu ini mengelompokkan modul terkait layanan surat pada warga. Terdiri dari:
 Menu ini mengelompokkan modul yang merupakan bagian dari sekretariat kantor desa. Terdiri dari:
 
 * _Surat Masuk_, untuk mengelola surat masuk yang diterima kantor desa. Panduannya ada di [[Surat Masuk]].
+* _Surat Keluar_, untuk mengelola surat keluaryang diterima kantor desa. Panduannya ada di [[Surat Keluar]].
 * _SK Kades_, untuk mengelola Surat Keputusan Kepala Desa yang telah diterbitkan. Panduannya ada di [[SK Kades]].
 * _Perdes_, untuk mengelola Peraturan Desa yang telah diterbitkan. Panduannya ada di [[Perdes]].
 * _Inventaris_, untuk mengelola Inventaris Desa sesuai Permendagri No. 4 Tahun 2007 tentang Pedoman Pengelolaan Kekayaan
