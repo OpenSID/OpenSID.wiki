@@ -5,8 +5,10 @@ Laporan Daftar Pemilih Tetap (DPT) pada tanggal pemungutan suara dapat ditampilk
 Di halaman _Calon Pemilih_, tanggal pemilihan bisa dipilih seperti ditunjukkan di gambar di bawah.
 
 <img width="80%" alt="daftar-calon-pemilih" src="https://user-images.githubusercontent.com/33612251/58256264-473e9080-7da1-11e9-8ee3-aa2417f637b4.png">
+
 Untuk mengetahui jumlah pemilihan, sesuai dengan tanggal pemilihan yang dimaksud, bisa dengan melihatnya pada jendela bagaian bawah seperti gambar berikut:
-![](https://user-images.githubusercontent.com/33612251/58256400-88cf3b80-7da1-11e9-917a-bb39e37837e0.png)
+
+<img width="80%" src="https://user-images.githubusercontent.com/33612251/58256400-88cf3b80-7da1-11e9-917a-bb39e37837e0.png">
 
 ## Cetak Daftar Calon Pemilih
 
