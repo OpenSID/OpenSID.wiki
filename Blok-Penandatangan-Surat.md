@@ -1,6 +1,6 @@
 ### Template surat
 
-Kode isian [penandatangan] di template surat RTF akan diganti dengan  blok penandatangan sesuai dengan pilihan di form surat.
+Untuk menampilkan blok penandatangan di surat _Ekspor Dok_, gunakan kode isian [penandatangan] di template surat RTF. Kode isian [penandatangan] di template surat RTF akan diganti dengan  blok penandatangan sesuai dengan pilihan di form surat.
 
 ![kode-isian-penandatangan](https://user-images.githubusercontent.com/249563/59564810-a3689d80-904b-11e9-8ba5-631d9398a97d.jpg)
 
