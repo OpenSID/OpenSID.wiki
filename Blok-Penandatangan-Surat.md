@@ -24,6 +24,7 @@ Kalau yang dipilih pada _Tertanda Atas Nama_ adalah _u.b._, blok penandatangan y
 
 Kalau yang dipilih pada _Tertanda Atas Nama_ adalah _a.n._, blok penandatangan yang ditampilkan di hasil cetak surat akan seperti gambar berikut.
 
+![a-n-penandatangan](https://user-images.githubusercontent.com/249563/59565762-a23d6d80-9057-11e9-8891-d1a09dae9186.jpg)
 
 ### Setting Aplikasi
 
