@@ -104,7 +104,7 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 | [nomor_surat, 99] | Nomor Surat, dimana 99 merupakan angka (1-99) sebagai penentu jumlah digit nomor surat dimaksud |
 |                   | Contoh : [nomor_surat, 3], maka akan tampil 009 (jika nomor suratnya 9)
 | [pamong_nip] | NIP staf desa yang menandatangani surat |
-| [penandatangan] | Blok penandatangan surat, termasuk a.n, u.b. dan pamong yang menandatangani surat |
+| [penandatangan] | Blok penandatangan surat, termasuk a.n, u.b. dan pamong yang menandatangani surat. Untuk keterangan lebih lanjut, lihat [[Blok Penandatangan Surat]] |
 | [tgl_akhir] | Tanggal keberlakuan surat berakhir |
 
 Selain kode isian umum di atas, juga disediakan kode isian khusus untuk setiap jenis surat. Kode isian ini dijelaskan di [[Kode-Isian-Form-Surat]].
