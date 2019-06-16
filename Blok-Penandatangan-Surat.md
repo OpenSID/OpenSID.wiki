@@ -14,15 +14,20 @@ Penandatangan u.b. yang ditampilkan adalah Staf Pemerintah Desa yang dipilih seb
 
 ### Hasil cetak
 
-Apabila pilihan _Tertanda Atas Nama_ dikosongkan (tidak memilih a.n atau u.b), yang akan tercetak adalah Staf Pemerintah Desa yang diisi di form surat.
+Apabila pilihan _Tertanda Atas Nama_ dikosongkan (tidak memilih _a.n._ atau _u.b._), yang akan tercetak adalah Staf Pemerintah Desa yang diisi di form surat seperti contoh di gambar berikut.
 
 ![tandatangan-default](https://user-images.githubusercontent.com/249563/59564776-2ccba000-904b-11e9-8df2-f80680de6a67.jpg)
 
-Kalau yang dipilih pada _Tertanda Atas Nama_ adalah u.b, blok penandatangan yang ditampilkan di hasil cetak surat akan seperti gambar berikut.
+Kalau yang dipilih pada _Tertanda Atas Nama_ adalah _u.b._, blok penandatangan yang ditampilkan di hasil cetak surat akan seperti gambar berikut.
 
 ![atas-nama-3](https://user-images.githubusercontent.com/249563/59564749-d5c5cb00-904a-11e9-830d-2404b1c6524d.jpg)
 
+Kalau yang dipilih pada _Tertanda Atas Nama_ adalah _a.n._, blok penandatangan yang ditampilkan di hasil cetak surat akan seperti gambar berikut.
+
+
 ### Setting Aplikasi
+
+Jabatan yang ditampilkan untuk _a.n._ adalah yang diisi di _Pengaturan > Aplikasi_ untuk setting _sebutan_pimpinan_desa_.
 
 ![atas-nama-1](https://user-images.githubusercontent.com/249563/59564746-c6468200-904a-11e9-9394-65dddea4a86d.jpg)
 
