@@ -1,3 +1,9 @@
+_Layanan Mandiri_ memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga) dan mengirimkan laporan kepada kantor desa melalui web desa.
+
+Petunjuk penggunaan _Layanan Mandiri_ oleh pengunjung web ada di [[Layanan Mandiri]].
+
+Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Laman berikut ini memberi petunjuk pemakaian fitur ini.
+
 ## Widget Layanan Mandiri
 
 Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ di website desa. Setelah masuk ke Layanan Mandiri, warga dapat memeriksa data kependudukan mereka dan melaporkan perubahan data jika perlu.
@@ -5,8 +11,21 @@ Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ 
 <img width="80%" alt="widget-layanan-mandiri" src="https://user-images.githubusercontent.com/249563/27315198-93f6bd9a-55bb-11e7-862c-09da7b63d78d.png">
 
 ## Mendaftar 
+Warga desa datang atau menguhubungi operator desa untuk mendapat PIN Layanan Mandiri
 
-    Apakah anda dapat membantu menulis petunjuk ini?
+## Menambah Pengguna Layanan Mandiri
+
+Pengguna Layanan Mandiri di kelola di laman _Layanan Mandiri_. Untuk pergi ke laman ini, klik <em>Layanan Mandiri</em>. 
+
+Untuk menambahkan penduduk menjadi pengguna _Layanan Mandiri_, klik Pendaftar Layanan Mandiri, kemudian klik Hasilkan  PIN, seperti terlihat di gambar berikut.
+
+<img width="80%" alt="widget-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59657500-1c423380-91cb-11e9-8e57-beeaaf5268e6.jpg">
+
+Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN awal. Klik _Simpan_ untuk menyimpan data pengguna baru itu. PIN yang diisi adalah PIN awal. Pada waktu pengguna login pertama kali ke widget _Layanan Mandiri_ di modul web, pengguna akan diminta untuk membuat PIN baru
+
+<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59657501-1d736080-91cb-11e9-81a1-9b5f1cba785c.jpg">
+
+<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59656543-23b40d80-91c8-11e9-861b-f9da52a9b5c4.png">
 
 ## Masuk 
 
