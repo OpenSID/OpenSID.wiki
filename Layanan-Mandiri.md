@@ -31,11 +31,10 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 
 ## Masuk 
 
-    <img width="80%" alt="widget-Hasilkan PIN"src=
+<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
 
 ## Tampilkan Data Profil
-
-    https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg
+<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
 
 ## Tampilkan Data Bantuan Yang Diterima
 
@@ -44,8 +43,7 @@ Untuk menampilkan data program bantuan yang diterima warga, klik tombol _Bantuan
 <img width="80%" alt="daftar-bantuan-layanan-mandiri" src="https://user-images.githubusercontent.com/249563/27315197-93f235ea-55bb-11e7-9d7b-ae342e835e26.png">
 
 ## Kirimkan Laporan Perubahan Data
-
-    https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg
+<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg">
 
 ## Keluar
 
