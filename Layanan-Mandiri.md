@@ -11,6 +11,7 @@ Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ 
 <img width="80%" alt="widget-layanan-mandiri" src="https://user-images.githubusercontent.com/249563/27315198-93f6bd9a-55bb-11e7-862c-09da7b63d78d.png">
 
 ## Mendaftar 
+
 Warga desa datang atau menguhubungi operator desa untuk mendapat PIN Layanan Mandiri
 
 ## Menambah Pengguna Layanan Mandiri
@@ -27,14 +28,14 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59657884-3e888100-91cc-11e9-9d8d-e3957d20c604.jpg">
 
-<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
+<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
 
 ## Masuk 
 
-<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
+<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
 
 ## Tampilkan Data Profil
-<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
+<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
 
 ## Tampilkan Data Bantuan Yang Diterima
 
@@ -43,7 +44,10 @@ Untuk menampilkan data program bantuan yang diterima warga, klik tombol _Bantuan
 <img width="80%" alt="daftar-bantuan-layanan-mandiri" src="https://user-images.githubusercontent.com/249563/27315197-93f235ea-55bb-11e7-9d7b-ae342e835e26.png">
 
 ## Kirimkan Laporan Perubahan Data
-<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg">
+
+Untuk mengirimkan Laporan Perubahan Data, klik tombol _Lapor_ seperti terlihat di gambar berikut. 
+
+<img width="80%" alt="widget-Lapor" src="https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg">
 
 ## Keluar
 
