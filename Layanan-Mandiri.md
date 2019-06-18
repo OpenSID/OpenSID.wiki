@@ -58,4 +58,4 @@ Untuk mengirimkan Laporan Perubahan Data, klik tombol _Lapor_ seperti terlihat d
 
 ## Keluar
 
-    Apakah anda dapat membantu menulis petunjuk ini?
+    https://user-images.githubusercontent.com/51182125/59702687-73272780-9222-11e9-9e39-963922164873.jpg
