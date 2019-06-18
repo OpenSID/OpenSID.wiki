@@ -27,6 +27,7 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59657884-3e888100-91cc-11e9-9d8d-e3957d20c604.jpg">
 
+Harap diingat kode PIN hanya bisa dilihat sekali setelah itu hanya bisa direset.
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
 
 ## Masuk 
