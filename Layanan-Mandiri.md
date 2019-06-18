@@ -35,6 +35,9 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
 
 ## Tampilkan Data Profil
+
+Untuk menampilkan data Profil warga, klik tombol _Profil_ seperti terlihat di gambar berikut. Warga juga dapat mencetak kartu keluarga atau cetak biodata. 
+
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
 
 ## Tampilkan Data Bantuan Yang Diterima
