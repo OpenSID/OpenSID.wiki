@@ -27,13 +27,11 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59657884-3e888100-91cc-11e9-9d8d-e3957d20c604.jpg">
 
-Harap diingat kode PIN hanya bisa dilihat sekali setelah itu hanya bisa direset.
-<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
+<img width="80%" alt="widget-Hasilkan PIN"src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
 
 ## Masuk 
-<img width="80%" alt="widget-Layanan mandiri Web" src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
 
-<img width="80%" alt="widget-Layanan mandiri Web" src="https://user-images.githubusercontent.com/51182125/59663098-7d243880-91d8-11e9-97de-2ab6ff773e4b.jpg">
+    <img width="80%" alt="widget-Hasilkan PIN"src=
 
 ## Tampilkan Data Profil
 
@@ -47,7 +45,7 @@ Untuk menampilkan data program bantuan yang diterima warga, klik tombol _Bantuan
 
 ## Kirimkan Laporan Perubahan Data
 
-    Apakah anda dapat membantu menulis petunjuk ini?
+    https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg
 
 ## Keluar
 
