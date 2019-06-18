@@ -40,6 +40,10 @@ Untuk menampilkan data Profil warga, klik tombol _Profil_ seperti terlihat di ga
 
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
 
+https://user-images.githubusercontent.com/51182125/59701866-b7b1c380-9220-11e9-9154-fa34c0b5683a.jpg
+
+https://user-images.githubusercontent.com/51182125/59701868-b84a5a00-9220-11e9-8900-3cab2a9a9c50.jpg
+
 ## Tampilkan Data Bantuan Yang Diterima
 
 Untuk menampilkan data program bantuan yang diterima warga, klik tombol _Bantuan_ seperti terlihat di gambar berikut. Bantuan yang ditampilkan terbatas pada program bantuan dengan sasaran penduduk/perorangan. 
