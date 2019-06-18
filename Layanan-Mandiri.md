@@ -35,7 +35,7 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 
 ## Tampilkan Data Profil
 
-    Apakah anda dapat membantu menulis petunjuk ini?
+    https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg
 
 ## Tampilkan Data Bantuan Yang Diterima
 
