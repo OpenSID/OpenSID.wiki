@@ -20,17 +20,24 @@ Pengguna Layanan Mandiri di kelola di laman _Layanan Mandiri_. Untuk pergi ke la
 
 Untuk menambahkan penduduk menjadi pengguna _Layanan Mandiri_, klik Pendaftar Layanan Mandiri, kemudian klik Hasilkan  PIN, seperti terlihat di gambar berikut.
 
-<img width="80%" alt="widget-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59657500-1c423380-91cb-11e9-8e57-beeaaf5268e6.jpg">
+<img width="80%" alt="widget-pendaftar-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59657500-1c423380-91cb-11e9-8e57-beeaaf5268e6.jpg">
 
 Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN awal. Klik _Simpan_ untuk menyimpan data pengguna baru itu. PIN yang diisi adalah PIN awal. Pada waktu pengguna login pertama kali ke widget _Layanan Mandiri_ di modul web, pengguna akan diminta untuk membuat PIN baru
 
-<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59657501-1d736080-91cb-11e9-81a1-9b5f1cba785c.jpg">
+<img width="80%" alt="widget-Hasilkan-PIN-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59657501-1d736080-91cb-11e9-81a1-9b5f1cba785c.jpg">
 
-<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59657884-3e888100-91cc-11e9-9d8d-e3957d20c604.jpg">
+<img width="80%" alt="widget-Hasilkan-PIN-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59657884-3e888100-91cc-11e9-9d8d-e3957d20c604.jpg">
 
-<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
+
+Harap diingat Kode PIN hanya bisa dilihat sekali saja, selanjutnya hanya bisa direset.
+
+
+<img width="80%" alt="widget-Hasilkan-PIN-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
 
 ## Masuk 
+
+Untuk masuk _Layanan Mandiri_, silahkan masukan NIK dan Kode PIN yang telah didapat dari Operator Desa.
+
 
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
 
@@ -38,11 +45,15 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 
 Untuk menampilkan data Profil warga, klik tombol _Profil_ seperti terlihat di gambar berikut. Warga juga dapat mencetak kartu keluarga atau cetak biodata. 
 
-<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
+<img width="80%" alt="widget-Data-Profil-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59663123-8a412780-91d8-11e9-8ec9-8a5d11f5b50e.jpg">
 
-https://user-images.githubusercontent.com/51182125/59701866-b7b1c380-9220-11e9-9154-fa34c0b5683a.jpg
+Hasil Cetak Kartu Keluarga
 
-https://user-images.githubusercontent.com/51182125/59701868-b84a5a00-9220-11e9-8900-3cab2a9a9c50.jpg
+<img width="80%" alt="widget-Data-Profil-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59701866-b7b1c380-9220-11e9-9154-fa34c0b5683a.jpg">
+
+Hasil Cetak Biodata
+
+<img width="80%" alt="widget-Data-Profil-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59701868-b84a5a00-9220-11e9-8900-3cab2a9a9c50.jpg">
 
 ## Tampilkan Data Bantuan Yang Diterima
 
@@ -54,8 +65,8 @@ Untuk menampilkan data program bantuan yang diterima warga, klik tombol _Bantuan
 
 Untuk mengirimkan Laporan Perubahan Data, klik tombol _Lapor_ seperti terlihat di gambar berikut. 
 
-<img width="80%" alt="widget-Lapor" src="https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg">
+<img width="80%" alt="widget-layanan-mandiri-Lapor" src="https://user-images.githubusercontent.com/51182125/59663087-7695c100-91d8-11e9-8e5f-ac28dd373027.jpg">
 
 ## Keluar
 
-    https://user-images.githubusercontent.com/51182125/59702687-73272780-9222-11e9-9e39-963922164873.jpg
+ <img width="80%" alt="widget-keluar-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59702687-73272780-9222-11e9-9e39-963922164873.jpg">
