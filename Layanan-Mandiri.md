@@ -30,7 +30,9 @@ Di form yang ditampilkan, pilih penduduk yang akan diberikan akses dan isi PIN a
 <img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
 
 ## Masuk 
-<img width="80%" alt="widget-Hasilkan PIN" src="https://user-images.githubusercontent.com/51182125/59663098-7d243880-91d8-11e9-97de-2ab6ff773e4b.jpg">
+<img width="80%" alt="widget-Layanan mandiri Web" src="https://user-images.githubusercontent.com/51182125/59663796-fbcda580-91d9-11e9-88ed-1eced3250d9f.jpg">
+
+<img width="80%" alt="widget-Layanan mandiri Web" src="https://user-images.githubusercontent.com/51182125/59663098-7d243880-91d8-11e9-97de-2ab6ff773e4b.jpg">
 
 ## Tampilkan Data Profil
 
