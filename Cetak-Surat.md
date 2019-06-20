@@ -21,11 +21,11 @@ Isi semua kotak isian di form isian itu. Setelah selesai diisi, suratnya dapat d
 Seperti terlihat di gambar di atas, ada dua cara mencetak surat:
 
 * melalui tombol _Cetak_
-* melalui tombol _Export Dok_
+* melalui tombol _Ekspor Dok_
 
-Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Export Dok_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
+Karena isi dan penampilan surat mungkin berbeda antara yang dihasilkan tombol _Cetak_ dengan yang dihasilkan _Ekspor Dok_, desa perlu menentukan versi mana yang akan dipakai oleh desa secara konsisten.
 
-OpenSID menganjurkan desa untuk menggunakan surat _Export Dok_, karena formatnya lebih mudah disesuaikan oleh pengguna . Bagi surat _Export Doc_ yang memiliki lampiran (seperti _F-2.01_), lampiran yang dihasilkan dapat diunduh dari [[Arsip Layanan]].
+OpenSID menganjurkan desa untuk menggunakan surat _Ekspor Dok_, karena formatnya lebih mudah disesuaikan oleh pengguna . Bagi surat _Ekspor Doc_ yang memiliki lampiran (seperti _F-2.01_), lampiran yang dihasilkan dapat diunduh dari [[Arsip Layanan]].
 
 ### Manajemen Dokumen Kelengkapan Penduduk
 
@@ -44,23 +44,23 @@ Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan
 
 > **Perhatian**: Surat yang dihasilkan oleh _Cetak_ hanya akan direkam di [[Arsip Layanan]] namun tidak bisa untuk dicetak ulang.
 
-> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Export Dok_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak bisa di cetak ulang.
+> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Ekspor Dok_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak bisa di cetak ulang. Fitur _Cetak_ langsung akan dihapus dari rilis resmi mulai versi v2001, yaitu pada rilis tgl 1 Januari 2020. Dengan demikian, apabila anda masih menggunakan fitur _Cetak_ langsung, anda perlu segera memindahkan surat anda ke _Ekspor Dok_.
 
-### Tombol: Export Dok
+### Tombol: Ekspor Dok
 
-Tombol _Export Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh OpenSID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
+Tombol _Ekspor Doc_ akan mengunduh surat mempergunakan template RTF yang disediakan oleh OpenSID di folder _surat_. Misalnya, _Surat Keterangan Pengantar_ akan diunduh mempergunakan template <em>surat/surat_ket_pengantar/surat_ket_pengantar.rtf</em>.
 
 Suratnya diunduh dalam format RTF, atau dalam format PDF apabila fitur _Cetak ke PDF_ diaktifkan sebagai dijelaskan berikut.
 
-Surat yang dihasilkan oleh _Export Dok_ akan direkam dalam arsip surat OpenSID, yang dapat dilihat di laman [[Arsip Layanan]].
+Surat yang dihasilkan oleh _Ekspor Dok_ akan direkam dalam arsip surat OpenSID, yang dapat dilihat di laman [[Arsip Layanan]].
 
 ## Lampiran PDF
 
-Pada tabel [[Pengaturan Surat]], terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Export Dok_.
+Pada tabel [[Pengaturan Surat]], terlihat ada surat yang mempunyai lampiran. Sebagai contoh, Surat Keterangan Pindah Penduduk mempunyai lampiran formulir F-1.08 (format dari Disdukcapil). Lampiran tersebut dihasilkan dalam bentuk PDF pada saat mencetak surat menggunakan tombol _Ekspor Dok_.
 
 <img src="https://user-images.githubusercontent.com/33612251/58370342-e5645f00-7f37-11e9-94a6-12359ab4a715.png" width="80%">
 
-Setelah mencetak surat yang bersangkutan menggunakan _Export Doc_, lampiran yang dihasilkan dapat diunduh pada tabel _Surat Keluar_ dengan menekan tombol _Lampiran_ seperti terlihat pada gambar berikut.
+Setelah mencetak surat yang bersangkutan menggunakan _Ekspor Doc_, lampiran yang dihasilkan dapat diunduh pada tabel _Surat Keluar_ dengan menekan tombol _Lampiran_ seperti terlihat pada gambar berikut.
 
 <img src="https://user-images.githubusercontent.com/33612251/58370308-7c7ce700-7f37-11e9-9519-2b7a24ee484c.png" width="80%">
 
@@ -70,7 +70,7 @@ Berikut ini adalah contoh formulir lampiran PDF yang dihasilkan.
 
 ## Mengaktifkan Fitur Cetak ke PDF
 
-Cetak surat memakai fitur _Export Doc_ dapat menghasilkan surat dalam format PDF. Format PDF memberi kelebihan tidak bisa diubah, sehingga surat yang tersimpan di arsip surat SID bisa diyakini sama dengan surat yang diberikan kepada warga.
+Cetak surat memakai fitur _Ekspor Dok_ dapat menghasilkan surat dalam format PDF. Format PDF memberi kelebihan tidak bisa diubah, sehingga surat yang tersimpan di arsip surat SID bisa diyakini sama dengan surat yang diberikan kepada warga.
 
 Sesudah fitur cetak PDF ini diaktifkan, apabila memakai browser Firefox, suratnya akan langsung tampil di browser, seperti tampak di gambar berikut. Kalau pakai Chrome, suratnya akan terunduh dan akan dibuka secara otomatis sesuai dengan setting di Chrome.
 
