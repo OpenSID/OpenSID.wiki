@@ -89,6 +89,32 @@ Sebagai contoh, widget _Lokasi Kantor Desa_ di sidebar modul web tidak akan mena
 
 Ikuti [Panduan Memasang Google API Key](Memasang-Google-API-Key) untuk mendapatkan Google API Key dan memasangnya di OpenSID.
 
+## Langkah install GitHub Desktop
+Panduan berikut ini memberi langkah menginstall OpenSID dengan melakukan Cloning script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
+
+1. Siapkan server
+1. Buat folder 'opensid' di C:\xampp\htdocs
+1. Pastikan memiliki Akses internet karena ini adalah instalasi Online
+1. Downlload dan Install GitHub Desktop dari https://central.github.com/deployments/desktop/desktop/latest/win32
+1. Copy Clone Url https://github.com/OpenSID/OpenSID.git
+1. Buka Aplikasi GitHub Desktop yang sudah di instal tadi
+1. Klik File >> Clone Repository (Ctrl+shift+O) >> Klik tab URL dan paste alamat url yang tadi di copy
+1. Masukkan nama folder 'C:\xampp\htdocs\opensid' pada kolom isian local folder --> Pastikan **Folder harus Kosong**
+1. Klik tombol biru Clone untuk mengkloning data dari github... Tunggu sampai selesai
+1. Setelah selesai, Buka Folder Opensid lalu >>
+1. Buat folder _desa_
+1. Buat database SID
+1. Siapkan file konfigurasi database
+1. Import data awal
+
+## Update Dengan GitHub
+Untuk melakukan update Opensid dari gitHub, caranya cukup Gampang.
+1. Buka Aplikasi Github Desktop
+1. Pilih Repository OpenSID
+1. Pastikan berada di branch 'master'
+1. Klik tombol 'fetch origin' tunggu sampai selesai
+1. OpenSID anda sudah terupdate
+1. Login admin dan lakukan migrasi database
 ## Daftar Bacaan
 
 * [Panduan Install OpenSID di Linux Ubuntu atau LinuxMint](Install-OpenSID-di-Linux-Ubuntu-LinuxMint)
