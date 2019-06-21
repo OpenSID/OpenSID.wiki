@@ -44,7 +44,7 @@ Tombol _Cetak_ akan menampilkan surat mempergunakan template PHP yang disediakan
 
 > **Perhatian**: Surat yang dihasilkan oleh _Cetak_ hanya akan direkam di [[Arsip Layanan]] namun tidak bisa untuk dicetak ulang.
 
-> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Ekspor Dok_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak bisa di cetak ulang. Fitur _Cetak_ langsung akan dihapus dari rilis resmi mulai versi v2001, yaitu pada rilis tgl 1 Januari 2020. Dengan demikian, apabila anda masih menggunakan fitur _Cetak_ langsung, anda perlu segera memindahkan surat anda ke _Ekspor Dok_.
+> **Perhatian**: Rilis resmi OpenSID tidak akan memperbaiki atau membuat template baru untuk surat _Cetak_. OpenSID akan fokus pada surat _Ekspor Dok_. Ini untuk menghindari ada dua versi surat yang mungkin berbeda, dan juga karena surat _Cetak_ lebih sulit disesuaikan oleh pengguna, dan surat _Cetak_ tidak disimpan di Arsip Layanan sehingga tidak bisa di cetak ulang. Fitur _Cetak_ langsung akan dihapus dari rilis resmi mulai versi v20.01, yaitu pada rilis tgl 1 Januari 2020. Dengan demikian, apabila anda masih menggunakan fitur _Cetak_ langsung, anda perlu segera memindahkan surat anda ke _Ekspor Dok_.
 
 ### Tombol: Ekspor Dok
 
