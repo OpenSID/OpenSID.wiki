@@ -12,7 +12,7 @@ Di form surat, disediakan kolom isian _Tertanda Atas Nama_ untuk memilih jenis p
 
 Penandatangan a.n dan u.b yang ditampilkan adalah Staf Pemerintah Desa yang dipilih sebagai _Penandatangan Surat a.n_ dan _Penandatangan Surat u.b_ di halaman _Info Desa > Pemerintahan Desa_ (lihat https://github.com/OpenSID/OpenSID/wiki/Pemerintahan-Desa).
 
-[tampakan layar halaman Pemerintahan Desa]
+![penandatangan-atas-nama](https://user-images.githubusercontent.com/249563/60474232-13b22880-9cb4-11e9-9d3d-d1ed6439d8b6.jpg)
 
 ### Hasil cetak
 
