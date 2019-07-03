@@ -33,7 +33,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 Perangkat lunak yang diperlukan:
 * PHP 5.x, minimal 5.3.7 (disarankan PHP 7.x)
 * Apache 2.x
-* Mysql 5.x
+* Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi TIMESTAMP pada suatu tabel
 
     > Untuk pengguna linux, install: php-gd
 
