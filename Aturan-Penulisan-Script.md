@@ -66,13 +66,13 @@ Pada script yang rumit atau ada kekhususan, tuliskan komentar untuk membantu mai
 1. Selalu menggunakan PHP di dalam HTML bukan sebaliknya.
 2. Selalu menggunakan tag pembuka PHP ```<?php``` daripada hanya ```<?```, kecuali untuk output sebaiknya menggunakan ```<?=```.
 3. Selalu menggunakan sintak ```<?= $variabel ?>``` daripada ```<?php echo $variabel ?>``` untuk output variabel PHP
-4. Jika ada kasus output variabel dengan suatu kondisi (if...else), maka menggunakan sintak ternary.
+4. Jika ada kasus output simpel dengan percabangan (if...else), maka menggunakan sintaks ternary.
 
-	Contoh: ```<?= $status_aktif ? 'Aktif' : 'Tidak Aktif' ?>```
+	Contoh: ```<?= $is_aktif ? 'Aktif' : 'Tidak Aktif' ?>```
 5. (opsional) Hindari sintaks ```''``` (string kosong).
 
-	Contohnya jika ada penggunaan sintaks ternary dan salah satu nilainya adalah string kosong seperti ```<div class=<?= $aktif ? 'active' : '' ?>>```
-	Maka gunakan kode ```<?php {kondisi} {and atau or} print('output') ?>```.
+	Contohnya jika ada penggunaan sintaks ternary dan salah satu nilainya adalah string kosong seperti ```<div class=<?= $is_aktif ? 'active' : '' ?>>```
+	Maka gunakan kode ```<?php {kondisi TRUE} and print('output') ?>``` atau ```<?php {kondisi TRUE} or print('output negatif') ?>```.
 
 	Contoh:
 	~~~html
