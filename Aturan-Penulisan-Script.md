@@ -69,10 +69,10 @@ Pada script yang rumit atau ada kekhususan, tuliskan komentar untuk membantu mai
 4. Jika ada kasus output variabel dengan suatu kondisi (if...else), maka menggunakan sintak ternary.
 
 	Contoh: ```<?= $status_aktif ? 'Aktif' : 'Tidak Aktif' ?>```
-5. (opsional) Hindari output seperti ```''``` (string kosong).
+5. (opsional) Hindari sintaks ```''``` (string kosong).
 
-	Jika ada kasus sintax ternary dan salah satu nilainya adalah string kosong seperti ```<?= $aktif ? 'aktif' : '' ?>```
-	Maka lebih baik menggunakan ```<?php```, ```and``` atau ```or```, dan ```print()```.
+	Contohnya jika ada penggunaan sintaks ternary dan salah satu nilainya adalah string kosong seperti ```<div class=<?= $aktif ? 'active' : '' ?>>```
+	Maka gunakan kode ```<?php {kondisi} {and atau or} print('output') ?>```.
 
 	Contoh:
 	~~~html
@@ -112,7 +112,7 @@ Pada script yang rumit atau ada kekhususan, tuliskan komentar untuk membantu mai
 
 ### Tautan ke situs eksternal
 
-Tautan ke URL eksternal (di luar aplikasi OpenSID) sebaiknya membuka tab browser baru (gunakan `target='_blank'`) dan tidak menggantikan/menutup halaman berisi tautan tersebut.
+Tautan ke URL eksternal (di luar aplikasi OpenSID) sebaiknya membuka tab browser baru (gunakan `target='_blank'`) supaya tidak menggantikan/menutup halaman referensi dari tautan tersebut.
 
 ### Judul tombol form isian
 
