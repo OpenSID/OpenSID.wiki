@@ -99,14 +99,30 @@ Pada script yang rumit atau ada kekhususan, tuliskan komentar untuk membantu mai
 7. Sebaiknya tidak ada kode PHP di kode Javascript.
 8. Jika terpaksa harus ada PHP di Javascript, maka hanya output variabel yang boleh dimasukan sebagai nilai pada variabel javascript dan harus diletakkan paling atas pada blok javascript.
 
-	Contoh:
+	Contoh salah: kode bercampur
 	~~~javascript
 	<script>
 	var data = <?= json_encode($variabel_php) ?>
 	
 	// kode javascript lainnya
+	<?php // kode php ?>
+	// kode javascript
+
+	for (x in <?= "kode php lagi" ?>) {
+		// kode js
+	}
 	</script>
 	~~~
+	Contoh benar:
+	~~~javascript
+	<script>
+	var data = <?= json_encode($variabel_php_di_tempatkan_paling_atas_pada_kode_javascript) ?>
+	
+	// kode javascript lainnya
+	// dan tidak ada kode php lagi di sini
+	</script>
+	~~~
+
 
 ## Aturan UX
 
