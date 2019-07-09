@@ -95,6 +95,7 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 
 | Kode isian | Keterangan |
 |------------|------------|
+| [format_nomor_surat] | Nomor surat mengikuti format di setting aplikasi |
 | [jabatan] | Jabatan staf desa yang menandatangani surat |
 | [keperluan] | Data isian Keperluan |
 | [keterangan] | Data isian Keterangan |
