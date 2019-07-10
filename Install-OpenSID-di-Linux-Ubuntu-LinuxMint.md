@@ -6,84 +6,126 @@ Pada windows kita mengenal Xampp sebegai webserver dan database server, namun pa
 
 Oke langsung aja kita mulai proses installasi servernya.
 
-Pertama buka console/terminal (jendela berwarna hitam seperti jendela command promt)
-lalu jalan kan perintah dibawah ini
+Pertama buka console/terminal (jendela berwarna hitam seperti jendela command promt) lalu jalankan perintah di bawah ini:
 
-`sudo apt-get install tasksel`
-`sudo tasksel`
-setelah jendela tasksel muncul pilih Lamp Server
-biarkan proses berjalan dan selanjutnya anda akan diminta memasukan password root/administrator database.
-Lalu proses installasi akan berlanjut sampai selesai.
-Apabila anda menggunakan linux desktop sebagai server, silahkan anda periksa apakah instalasi Lamp anda berhasil melalui browser (Firefox/Google Chrome) dengan cara akses ke http://localhost
-Apabila halaman browser memberikan respon biasanya akan keluar halaman webserver Ubuntu.
-Sampai disini anda telah berhasil menginstall Webserver dengan Lamp
+```bash
+sudo apt-get install tasksel
+```
+```bash
+sudo tasksel
+```
+Setelah jendela tasksel muncul pilih Lamp Server. Biarkan proses berjalan dan selanjutnya anda akan diminta memasukan password root/administrator database. Lalu proses installasi akan berlanjut sampai selesai.
 
-Langkah selanjutnya adalah dengan menginstall PHPMyadin untuk mempermudah anda mengelola database OpenSID
-Jalankan perintah
+Apabila anda menggunakan linux desktop sebagai server, silahkan anda periksa apakah instalasi Lamp anda berhasil melalui browser (Firefox/Google Chrome) dengan cara akses ke http://localhost. Apabila halaman browser memberikan respon biasanya akan keluar halaman webserver Ubuntu. Sampai disini anda telah berhasil menginstall Webserver dengan Lamp.
+
+Langkah selanjutnya adalah dengan menginstall PHPMyadin untuk mempermudah anda mengelola database OpenSID. Jalankan perintah:
+
+```bash
 sudo apt-get install phpmyadmin
-Pilih Apache2 dan biarkan proses berjalan, lalu anda akan menemui pilihan configurasi dbconfig-common untuk database phpmyadmin.
-Saya sarankan anda untuk memilih "Yes" dan anda akan diminta untuk memasukan password baru akses ke PHPMyadmin, silahkan masukan sesuai selera anda.
-Coba anda akses halaman PHPMyadmin dengan cara akses ke http://localhost/phpmyadmin
-Apabila muncul halaman login PHPMyadmin berarti anda berhasil menginstall Webserver Lamp lengkap dengan modul PHPMyadmin
+```
 
-Selanjutnya buat virtual host sebagai host dari file OpenSID
-Langkah - langkahnya sebagai berikut
-Jalankan perintah dibawah ini melalui halaman console/terminal
-`sudo mkdir /var/www/opensid.com/`
-perintah diatas adalah perintah untuk membuat folder OpenSID di dalam folder /var/www
+Pilih Apache2 dan biarkan proses berjalan, lalu anda akan menemui pilihan configurasi dbconfig-common untuk database phpmyadmin. Saya sarankan anda untuk memilih "Yes" dan anda akan diminta untuk memasukan password baru akses ke PHPMyadmin, silahkan masukan sesuai selera anda. Coba anda akses halaman PHPMyadmin dengan cara akses ke http://localhost/phpmyadmin. Apabila muncul halaman login PHPMyadmin berarti anda berhasil menginstall Webserver Lamp lengkap dengan modul PHPMyadmin.
 
-karena directory/folder yang tadi di buat & di miliki oleh root, kita harus merubah ownership menjadi regular user ( user1), supaya user1 bisa mengedit file yang ada di directory 'opensid' & mengganti Permission nya menjadi 755 (user1 adalah contoh, jadi sesuaikanlah dengan user anda masing - masing).
+Selanjutnya buat virtual host sebagai host dari file OpenSID. Langkah - langkahnya sebagai berikut. Jalankan perintah di bawah ini melalui halaman console/terminal:
 
-jalankan perintah dibawah ini
-`sudo chown -R user1:user1 /var/www/opensid.com/`
-`sudo chmod 755 -R /var/www/opensid.com`
+```bash
+sudo mkdir /var/www/opensid.com/
+```
+Perintah diatas adalah perintah untuk membuat folder OpenSID di dalam folder `/var/www`. Karena directory/folder yang tadi di buat & di miliki oleh root, kita harus merubah ownership menjadi regular user (user1), supaya user1 bisa mengedit file yang ada di directory `opensid` & mengganti Permission nya menjadi 755 (user1 adalah contoh, jadi sesuaikanlah dengan user anda masing - masing).
 
-Sekarang kita memerlukan File VirtualHost dan sekarang kita akan membuat file VirtualHost dengan meng-Copy Konfigurasi File default VirtualHost yang telah ada dengan cara menjalankan perintah dibawah ini
-`sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/opensid.com.conf`
-lalu editlah file virtual host yang baru dibuat dengan cara jalankan perintah dibawah ini
-`sudo gedit /etc/apache2/sites-available/opensid.com.conf `
-(apabila gagal dan aplikasi gedit tidak muncul silahkan install terlebih dahulu aplikasi gedit dengan cara menjalankan perintah `sudo apt-get install gedit`).
-edit isi file virtual host OpenSID tersebut hingga menjadi seperti dibawah ini
+Jalankan perintah di bawah ini:
 
-> +<VirtualHost *:80>
-> +    ServerAdmin admin@opensid.com
-> +    ServerName opensid.com
-> +    ServerAlias www.opensid.com
-> +    DocumentRoot /var/www/opensid.com/
-> +    ErrorLog ${APACHE_LOG_DIR}/error.log
-> +    CustomLog ${APACHE_LOG_DIR}/access.log combined
-> +</VirtualHost>
+```bash
+sudo chown -R user1:user1 /var/www/opensid.com/
+```
+```bash
+sudo chmod 755 -R /var/www/opensid.com
+```
 
-+# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+Sekarang kita memerlukan File VirtualHost dan sekarang kita akan membuat file VirtualHost dengan meng-copy konfigurasi file default VirtualHost yang telah ada dengan cara menjalankan perintah di bawah ini:
 
-simpan dan tutup file virtual host OpenSID tersebut lalu jalankan perintah dibawah ini
+```bash
+sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/opensid.com.conf
+```
+
+Lalu editlah file virtual host yang baru dibuat dengan cara jalankan perintah di bawah ini:
+
+```bash 
+sudo gedit /etc/apache2/sites-available/opensid.com.conf
+```
+
+Apabila gagal dan aplikasi gedit tidak muncul silahkan install terlebih dahulu aplikasi gedit dengan cara menjalankan perintah: 
+
+```bash
+sudo apt-get install gedit
+```
+
+Edit isi file virtual host OpenSID tersebut hingga menjadi seperti di bawah ini:
+
+```
+<VirtualHost *:80>
+     ServerAdmin admin@opensid.com
+     ServerName opensid.com
+     ServerAlias www.opensid.com
+     DocumentRoot /var/www/opensid.com/
+     ErrorLog ${APACHE_LOG_DIR}/error.log
+     CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+```
+
+Simpan dan tutup file virtual host OpenSID tersebut lalu jalankan perintah di bawah ini:
+
+```bash
 sudo a2ensite opensid.com.conf
-apabila muncul pesan seperti dibawah ini
+```
 
-Enabling site opensid.
-To activate the new configuration, you need to run:
-  service apache2 reload
+Apabila muncul pesan seperti di bawah ini:
 
-berarti anda diminta untuk me-Reload ulang service webserver anda, jalankan perintah dibawah ini untuk mereload `service webserver apache anda`
-`service apache2 reload`
-dan anda akan diminta memasukan password root/administrator linux anda.
+> Enabling site opensid.  
+To activate the new configuration, you need to run:  
+service apache2 reload
 
-Sekarang mulai proses install OpenSID
-pertama akses folder webhost opensid di /var/www/opensid.com/ dengan cara
-`cd /var/www/opensid.com/`
-download installer openSID dengan perintah
+Berarti anda diminta untuk me-_reload_ ulang service webserver anda. Jalankan perintah di bawah ini untuk me-_reload_ service webserver apache anda:
+
+```bash
+service apache2 reload
+```
+
+Anda akan diminta memasukan password root/administrator linux anda.
+
+Sekarang mulai proses install OpenSID. Pertama akses folder webhost opensid di `/var/www/opensid.com/` dengan cara:
+
+```bash
+cd /var/www/opensid.com/
+```
+Download installer openSID dengan perintah:
+
+```bash
 wget https://github.com/eddieridwan/OpenSID/archive/master.zip
-setelah proses download selesai extrak file master.zip yang telah di download dengan cara
-unzip master.zip
-lalu cek hasil ekstrak tersebut dengan menjalankan perintah
-ls
-dari perintah ls tersebut terlihat folder OpenSID-master didalamnya
-sekarang masuk ke folder OpenSID-master tersebut dan pindahkan isi folder OpenSID-master tersebut
-untuk mempermudah install nautilus terlebih dahulu dengan menjalankan perintah
-`sudo apt-get install nautilus`
-bagi yang sudah terinstall nautilus lewatkan step perintah diatas
-setelah proses installasi nautilus selesai jalankan perintah
-`sudo nautilus`
-setelah jendela nautilus terbuka silahkan anda akses ke /var/www/opensid.com/OpenSID-master/ kemudian pindahkan semua isi folder tersebut ke /var/www/opensid.com/
-lalu install opensid seperti biasa dengan mengikuti panduan https://github.com/eddieridwan/OpenSID/wiki/Panduan-Install-OpenSID
+```
 
+Setelah proses download selesai extrak file master.zip yang telah di download dengan cara:
+
+```bash
+unzip master.zip
+```
+
+Lalu cek hasil ekstrak tersebut dengan menjalankan perintah:
+
+```bash
+ls
+```
+
+Dari perintah ls tersebut terlihat folder OpenSID-master di dalamnya. Sekarang masuk ke folder OpenSID-master tersebut dan pindahkan isi folder OpenSID-master tersebut. Untuk mempermudah install nautilus terlebih dahulu dengan menjalankan perintah:
+
+```bash
+sudo apt-get install nautilus
+```
+
+Bagi yang sudah terinstall nautilus lewatkan step perintah di atas setelah proses installasi nautilus selesai jalankan perintah:
+
+```bash
+sudo nautilus
+```
+
+Setelah jendela nautilus terbuka silahkan anda akses ke `/var/www/opensid.com/OpenSID-master/` kemudian pindahkan semua isi folder tersebut ke `/var/www/opensid.com/`. Lalu install opensid seperti biasa dengan mengikuti panduan https://github.com/eddieridwan/OpenSID/wiki/Panduan-Install-OpenSID.
