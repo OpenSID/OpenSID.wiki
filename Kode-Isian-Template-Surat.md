@@ -107,6 +107,8 @@ Data untuk kode isian berikut diambil dari data yang diisi di form input surat. 
 | [pamong_nip] | NIP staf desa yang menandatangani surat |
 | [penandatangan] | Blok penandatangan surat, termasuk a.n, u.b. dan pamong yang menandatangani surat. Untuk keterangan lebih lanjut, lihat [[Blok Penandatangan Surat]] |
 | [tgl_akhir] | Tanggal keberlakuan surat berakhir |
+| [alamat_kantor] | Menampilkan alamat yang sesuai dengan isian  kolom (Alamat Kantor Desa) di identitas desa |
+| [alamat_surat] | Menampilkan 2 baris otomatis, sesuai issue #2138 |   
 
 Selain kode isian umum di atas, juga disediakan kode isian khusus untuk setiap jenis surat. Kode isian ini dijelaskan di [[Kode-Isian-Form-Surat]].
 
