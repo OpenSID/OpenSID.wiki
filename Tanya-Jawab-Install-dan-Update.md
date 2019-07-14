@@ -1,3 +1,8 @@
+## T: Sering error ketika import database contoh_data_awal_xxxxxxxx.sql menggunakan phpmyadmin ?
+
+** J: **Bisa dicoba menggunakan _command prompt windows_ akan tetapi jika tidak terbiasa menggunakannya, sudah disiapkan alatbantu _import database_ menggunakan batch file (.bat), tinggal dijalankan dan isi form nya. Bisa di unduh di alamat berikut : https://drive.google.com/file/d/1O3FQyMEAM8O4bSOJPZE9IFIvDnTsI3rQ/view?usp=sharing
+
+
 ## T: Mengapa di edit artikel, layar kosong ditampilkan pada waktu menyisipkan media?
 
 ** J: **Periksa setting PHP sudah lengkap seperti terlihat di gambar berikut. Library Reponsive Filemanager yg digunakan untuk mengunggah media memerlukan setting `mbstring` dicentang.
