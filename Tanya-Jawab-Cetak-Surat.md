@@ -1,3 +1,18 @@
+## T: Mengapa waktu cetak surat menggunakan Ekspor Dok tampil error seperti berikut?
+![error-surat](https://user-images.githubusercontent.com/249563/61193682-5afed700-a700-11e9-98d0-815166026b39.jpg)
+
+**J: ** Semua arsip surat disimpan di folder desa. Untuk itu semua sub-folder desa harus lengkap dan harus mempunyai _permission_ 755 atau minimal 751. Untuk melacak masalah ini, lakukan:
+
+1. Periksa semua subfolder desa lengkap. Lihat panduan [[Folder-Desa]]
+2. Periksa permission untuk folder desa dan setiap subfoldernya adalah 755 atau minimal 751
+
+Kalau subfolder desa sudah lengkap dan yakin permissionnya sudah betul, tapi masih mengalami masalah, silakan tanyakan di forum https://www.facebook.com/groups/OpenSID/.
+
+Untuk mengubah permission suatu folder, bisa menggunakan menu File Manager di cPanel, seperti terlihat di gambar berikut.
+
+![ubah-permission](https://user-images.githubusercontent.com/249563/51230648-dc291b80-19b4-11e9-93a4-334a2bd1df17.jpg)
+
+
 ## T: Setelah update ke v18.09, ada tampilan form surat terlihat tidak rapi, tidak seperti tampilan form surat lain
 
 **J:** Error ini disebabkan di folder _desa/surat_ ada subfolder untuk surat bermasalah tersebut yang masih menggunakan format form lama (sebelum v18.09), seperti terlihat di gambar berikut. Untuk mengatasi masalah ini, perbaiki form surat di folder _desa/surat_ tersebut supaya mengikuti format yang digunakan di v18.09. Ikuti contoh form surat bawaan sistem di folder _surat_.
