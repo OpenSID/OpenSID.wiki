@@ -1,7 +1,8 @@
 ## T: Mengapa waktu cetak surat menggunakan Ekspor Dok tampil error seperti berikut?
+
 ![error-surat](https://user-images.githubusercontent.com/249563/61193682-5afed700-a700-11e9-98d0-815166026b39.jpg)
 
-**J: ** Semua arsip surat disimpan di folder desa. Untuk itu semua sub-folder desa harus lengkap dan harus mempunyai _permission_ 755 atau minimal 751. Untuk melacak masalah ini, lakukan:
+**J:** Semua arsip surat disimpan di folder desa. Untuk itu semua sub-folder desa harus lengkap dan harus mempunyai _permission_ 755 atau minimal 751. Untuk melacak masalah ini, lakukan:
 
 1. Periksa semua subfolder desa lengkap. Lihat panduan [[Folder-Desa]]
 2. Periksa permission untuk folder desa dan setiap subfoldernya adalah 755 atau minimal 751
