@@ -11,7 +11,9 @@ Berikut ini dijelaskan cara untuk membuat salinan seluruh database SID.
 
 Untuk melakukan _Backup_ masuk ke laman tersebut dengan menekan _Database_ > _Backup/Restore_ > _Download_. Tampak seperti gambar berikut:
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/18682889/9188fd9e-7fa0-11e6-81ec-28bd22149109.png" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61541119-3b9ddc00-aa69-11e9-97a4-880ceff82d2c.png" width="80%">
+
+<img src="https://user-images.githubusercontent.com/51182125/61541123-3e003600-aa69-11e9-90d2-7d3bdee0630a.jpg" width="80%">
 
 ## Restore
 
@@ -19,14 +21,14 @@ Lakukan _restore_ database SID apabila terjadi kerusakan pada database SID yang 
 
 _Restore_ ini berfungsi untuk mengembalikan data _backup_ database SID ke dalam bentuk dan format aslinya. _Restore_ menggantikan seluruh isi database, sehingga data yang ada sebelumnya akan terhapus.
 
-Untuk melakukan _Restore_, klik tombol _Choose File_ setelah itu cari data yang sudah di _backup_ sebelumnya, lalu pilih data tersebut dan klik _Open_. Tampak seperti gambar berikut:
+Untuk melakukan _Restore_, klik tombol _Browse_ setelah itu cari data yang sudah di _backup_ sebelumnya, lalu pilih data tersebut dan klik _Open_. Tampak seperti gambar berikut:
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/18683687/d52dfbc8-7fa3-11e6-9d1e-0cf055724621.png" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61541122-3d679f80-aa69-11e9-9aa4-c78a68124c21.jpg" width="80%">
 
 
 Apabila data _Backup_ sudah masuk ke sistem, selanjutnya klik tombol _Restore_.
 
-<img src="https://cloud.githubusercontent.com/assets/20512335/18684813/2a5b0b3c-7fa8-11e6-9cc2-2bda92cfc560.png" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61541120-3b9ddc00-aa69-11e9-8cfd-11fcf264d669.png" width="80%">
 
 
 _Catatan_:
