@@ -1,4 +1,17 @@
-Berikut ini dijelaskan error yang sering ditemukan pada waktu _Import Data Kependudukan_ dan penanganannya.
+Berikut ini dijelaskan error yang sering ditemukan pada waktu _Impor Data Kependudukan_ dan penanganannya.
+
+## Jumlah penduduk berbeda dengan yg dilaporkan pada waktu impor
+
+**Error yang dialami**:
+
+Jumlah penduduk setelah impor berbeda dengan jumlah penduduk yg dilaporkan pada waktu impor.
+
+<img src="https://user-images.githubusercontent.com/249563/61578100-c7306f00-ab34-11e9-9914-f7386439d822.jpg" width="45%">
+
+<img src="https://user-images.githubusercontent.com/249563/61578101-c7c90580-ab34-11e9-9a57-b4b6f08de923.jpg" width="45%">
+
+**Solusinya**: Masalah ini bisa terjadi apabila di data yang diimpor ada baris/penduduk dengan NIK yang sama/dobel. Bila ini terjadi, yang tersimpan hanya satu penduduk dengan NIK tersebut, berisi data pada baris terakhir untuk NIK tersebut. Untuk menghindari masalah ini, pastikan tidak ada NIK dobel.
+
 
 ## Berkas impor tidak bisa dibaca
 
