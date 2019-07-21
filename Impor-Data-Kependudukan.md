@@ -4,7 +4,8 @@ Data penduduk dapat diimpor secara massal melalui fitur _Impor Data Kependudukan
 
 Untuk menampilkan laman _Impor Data Kependudukan_ di modul Administrasi, klik _Database > Impor Data Kependudukan_, seperti gambar di bawah ini.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17589493/bcd1a662-6007-11e6-9b5f-32730e811cd7.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61541119-3b9ddc00-aa69-11e9-97a4-880ceff82d2c.png" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61586196-5b7fed80-ab98-11e9-8ea3-4089faf12e67.png" width="80%">
 
 Laman itu menampilkan petunjuk pengisian data penduduk pada file Excel yang akan diimpor. Penjelesan itu juga memberikan tautan file Excel yang berisi urutan kolom pengisian data dan daftar kode yang perlu digunakan. Tautan itu ditunjukkan pada gambar di atas.
 
@@ -12,23 +13,25 @@ File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan di
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17590076/c84796de-600a-11e6-9247-18c43d7bcec8.jpg" width="80%">
 
-Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Choose File" untuk memilih file Excel yang telah anda siapkan untuk diimport.
+Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Browse" untuk memilih file Excel yang telah anda siapkan untuk diimport.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17589495/bcd7fc9c-6007-11e6-848a-52841a6d79f5.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61586230-21fbb200-ab99-11e9-9888-07c9149ed6a9.png" width="80%">
 
-Setelah memilih file Excel yang akan diimpor, maka akan muncul tampilan gambar seperti di bawah ini:
+Setelah memilih file Excel yang akan diimpor, Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada, maka akan muncul tampilan gambar seperti di bawah ini:
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17589492/bcd02cb0-6007-11e6-95fe-aa50366d051a.jpg" width="80%">
-
-Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/17589805/4da63d00-6009-11e6-8c7f-037fc65c5cd2.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61586149-76059700-ab97-11e9-8adf-daac006e59c6.png" width="80%">
 
 Klik tombol "Impor Data Penduduk" untuk mengimpor file pilihan anda. Lamanya proses impor ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting).
 
 Berikut tampilan gambar proses impor data setelah anda klik "Impor Data Penduduk":
 
-<img src="https://cloud.githubusercontent.com/assets/20571259/17046538/17915400-5007-11e6-9e6e-e6e08a84a495.png" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/61586258-7e5ed180-ab99-11e9-815c-b018ec65a9a8.png" width="80%">
+
+## 
+
+Setelah selesai proses impor terdapat informasi data yang telah diimpor, seperti gambar dibawah ini.
+
+<img src="https://user-images.githubusercontent.com/51182125/61586320-fb3e7b00-ab9a-11e9-967a-2e1ae1a8c6e8.png" width="80%">
 
 ## Data Yang Ada Menggunakan Teks Bukan Kode
 
