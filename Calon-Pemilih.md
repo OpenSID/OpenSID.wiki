@@ -2,6 +2,11 @@
 
 Laporan Daftar Pemilih Tetap (DPT) pada tanggal pemungutan suara dapat ditampilkan melalui menu _Penduduk > Calon Pemilih_, seperti terlihat di gambar berikut.
 
+Penduduk yang ditampilkan sebagai calon pemilih adalah penduduk yang:
+1. berumur 17 tahun atau lebih pada tanggal pemilihan; ATAU
+2. statusnya telah pernah kawin; DAN
+3. pekerjaannya bukan TNI atau POLRI
+
 Di halaman _Calon Pemilih_, tanggal pemilihan bisa dipilih seperti ditunjukkan di gambar di bawah.
 
 <img width="80%" alt="daftar-calon-pemilih" src="https://user-images.githubusercontent.com/33612251/58256264-473e9080-7da1-11e9-8ee3-aa2417f637b4.png">
