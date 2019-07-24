@@ -4,6 +4,7 @@
 
 
 ## T: Mengapa di edit artikel, layar kosong ditampilkan pada waktu menyisipkan media?
+![responsive-filemanager-kosong](https://user-images.githubusercontent.com/249563/61795156-1abcf880-ae66-11e9-88b6-d9cf46158d8c.jpg)
 
 ** J: **Periksa setting PHP sudah lengkap seperti terlihat di gambar berikut. Library Responsive Filemanager yg digunakan untuk mengunggah media memerlukan setting `mbstring` dicentang.
 
