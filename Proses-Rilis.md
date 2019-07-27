@@ -6,7 +6,7 @@ Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu 
 
 Langkah-langkah membuat rilis:
 
-1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan
+1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan. Dua hari sebelum rilis, bekukan semua perubahan script, dan umumkan di https://www.facebook.com/groups/OpenSID/ mengajak seluruh komunitas untuk ikut melakukan testing. Hanya lakukan perbaikan apabila ada kesalahan fatal akibat perubahan sejak rilis sebelumnya.
 1. Ubah nomor versi di `opensid_helper.php`
 1. Ubah nama file `catatan_rilis_[versi-1]_pasca.txt` menjadi `catatan_rilis_[versi].txt`. Lengkapi catatan rilis di file tersebut.
 1. Tambahkan baris migrasi untuk [versi] di array `$versionMigrate` di file `donjo-app/models/Database_model.php`, seperti contoh berikut: <br> `'19.05' => array('migrate' => NULL, 'nextVersion' => NULL)` 
