@@ -5,7 +5,9 @@
 ## T: Sering error ketika import database contoh_data_awal_xxxxxxxx.sql menggunakan phpmyadmin ?
 
 ** J: **Bisa dicoba menggunakan _command prompt windows_ akan tetapi jika tidak terbiasa menggunakannya, sudah disiapkan alatbantu _import database_ menggunakan batch file (.bat), tinggal dijalankan dan isi form nya. Bisa di unduh di alamat berikut : https://drive.google.com/file/d/1O3FQyMEAM8O4bSOJPZE9IFIvDnTsI3rQ/view?usp=sharing
-cara menjalankan nya cukup mudah : <br />
+<br />
+<br />
+**Cara menjalankannya cukup mudah :** 
 1. Jalankan file abopensid.bat dengan cara klik dua kali (2x).
 2. Isikan/ketik nama database yang sudah dibuat.
 3. Isikan/ketik nama folder dimana script OpenSID diletakkan.
