@@ -7,9 +7,9 @@
 ** J: **Bisa dicoba menggunakan _command prompt windows_ akan tetapi jika tidak terbiasa menggunakannya, sudah disiapkan alatbantu _import database_ menggunakan batch file (.bat), tinggal dijalankan dan isi form nya. Bisa di unduh di alamat berikut : https://drive.google.com/file/d/1O3FQyMEAM8O4bSOJPZE9IFIvDnTsI3rQ/view?usp=sharing
 <br />
 <br />
-**Cara menjalankannya cukup mudah :** 
+Cara menjalankannya cukup mudah, download terlebih dulu file `abopensid.bat` dari link di atas, kemudian : 
 1. Jalankan file abopensid.bat dengan cara klik dua kali (2x).
-2. Isikan/ketik nama database yang sudah dibuat.
+2. Isikan/ketik nama database OpenSid, yang sudah dibuat sebelumnya.
 3. Isikan/ketik nama folder dimana script OpenSID diletakkan.
 4. Isikan nama file SQL untuk diimport.
 ----------------------------------------------------------------
