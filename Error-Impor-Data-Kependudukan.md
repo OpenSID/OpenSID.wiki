@@ -12,6 +12,7 @@ Jumlah penduduk setelah impor berbeda dengan jumlah penduduk yg dilaporkan pada 
 
 **Solusinya**: Masalah ini bisa terjadi apabila di data yang diimpor ada baris/penduduk dengan NIK yang sama/dobel. Bila ini terjadi, yang tersimpan hanya satu penduduk dengan NIK tersebut, berisi data pada baris terakhir untuk NIK tersebut. Untuk menghindari masalah ini, pastikan tidak ada NIK dobel.
 
+> Perhatian. Untuk mengimpor penduduk yang belum memiliki NIK, isi dengan NIK bernilai 0 (nol). NIK nol menunjukkan penduduk tersebut belum memiliki NIK resmi.
 
 ## Berkas impor tidak bisa dibaca
 
@@ -24,12 +25,6 @@ Masalah ini terjadi saat mengimpor berkas yg dihasilkan oleh _Pengaturan > Datab
 Untuk mengatasinya, buka berkas yg bermasalah menggunakan Microsoft Excel dan _Save As..._ dalam format Excel 2003 (.xls). 
 
 ## Jumlah data yang diimpor tidak sesuai dengan jumlah penduduk di halaman Penduduk
-
-**Error yang dialami**: Pada waktu impor, jumlah data yang dilaporkan lebih dari jumlah data yang tampil di halaman Penduduk.
-
-Hal ini bisa terjadi apabila ada data dengan NIK yang sama. Baris-baris itu akan menghasilkan satu penduduk untuk NIK itu, dengan data yang diisi dari baris terakhir yang mempunyai NIK tersebut. Yaitu, impor penduduk akan menimpa data penduduk dengan NIK yang sama, kalau ada.
-
-> Perhatian. Untuk mengimpor penduduk yang belum memiliki NIK, isi dengan NIK bernilai 0 (nol). NIK nol menunjukkan penduduk tersebut belum memiliki NIK resmi.
 
 ## Dusun, RW, RT tidak tampil
 
