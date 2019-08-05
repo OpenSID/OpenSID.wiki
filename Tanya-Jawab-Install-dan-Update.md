@@ -13,9 +13,6 @@
 3. Isikan/ketik nama folder dimana script OpenSID diletakkan.
 4. Isikan nama file SQL untuk diimport.
 ----------------------------------------------------------------
-Selesai.
---------
-
 
 ## T: Mengapa di edit artikel, layar kosong ditampilkan pada waktu menyisipkan media?
 <img src="https://user-images.githubusercontent.com/249563/61795156-1abcf880-ae66-11e9-88b6-d9cf46158d8c.jpg" width="25%">
