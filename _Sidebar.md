@@ -34,5 +34,5 @@ Admin Web<br>
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
 
-[Modul Keuangan](Modul-Keuangan)<br>
+[Modul Keuangan](Keuangan)<br>
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
