@@ -33,3 +33,6 @@ Admin Web<br>
 * [Dokumen](Pengelolaan-Dokumen)
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
+
+Modul Keuangan<br>
+* [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
