@@ -79,8 +79,8 @@ Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki. Cara me
 3. Klik tanda '+'
 4. Isi comment
 
-### Pengaturan file dan method script perlu sesuai dengan praktek baik koding
-Selain penulisan script, pe-review perlu juga memeriksa struktur script, method dan file yang ditambah atau diubah oleh PR. Yakinkan semua script mengikuti praktek baik koding, termasuk:
+### Pengaturan file dan method script perlu sesuai dengan praktik baik koding
+Selain penulisan script, pe-review perlu juga memeriksa struktur script, method dan file yang ditambah atau diubah oleh PR. Yakinkan semua script mengikuti praktik baik koding, termasuk:
 - penamaan variabel yang baik
 - tidak ada duplikasi script
 - method diletakkan di file yang sesuai
