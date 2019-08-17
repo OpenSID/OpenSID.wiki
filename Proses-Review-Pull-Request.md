@@ -9,8 +9,8 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 1. Setiap PR perlu terkait suatu issue
 1. Setiap PR perlu dibatasi satu issue saja
 2. Yakinkan issue tersebut masih berlaku dan memang perlu dikerjakan
-3. Perubahan file PR hanya terbatas pada file yg diubah saja
-4. Perubahan isi file hanya terbatas pada script yg diubah saja
+3. Perubahan file PR harus dibatasi pada file yg diubah saja
+4. Perubahan isi file harus dibatasi pada script yg diubah saja
 4. Kalau PR memerlukan perubahan struktur database, perlu ada migrasi
 4. PR perlu berjalan sukses di lokal
 5. PR perlu berjalan sukses untuk berbagai skenario penggunaan terkait issue 
@@ -32,7 +32,7 @@ Yang melakukan review perlu memeriksa issue terkait untuk meyakinkan issue terse
 * beritahu pengirim bahwa issue terkait tidak akan dikerjakan dan PRnya tidak akan digabung dan akan ditutup
 * tambahkan comment di issue terkait menjelaskan mengapa issue tersebut tidak disetujui dan kemudian tutup issue tersebut.
 
-### Perubahan file PR hanya terbatas pada file yg diubah saja
+### Perubahan file PR harus dibatasi pada file yg diubah saja
 Pengirim PR terkadang belum perpengalaman mengirim PR. Situasi yang terkadang ditemukan:
 * tidak ada file yang diubah, di mana pengirim melampirkan file kiriman di dalam comment
 * banyak file yang diubah, termasuk file yang tidak ada kaitannya dengan issue yang sedang dikerjakan
@@ -45,7 +45,7 @@ Apabila keadaan di atas ditemukan, pe-review perlu melakukan:
 * mengusulkan agar pengirim konsultasi dengan pegiat lain yang dapat membantu
 * meminta pengirim untuk mengirim PR susulan setelah diperbaiki
 
-### Perubahan isi file hanya terbatas pada script yg diubah saja
+### Perubahan isi file harus dibatasi pada script yg diubah saja
 Ada kalanya semua script berubah dalam file yang dikirim dalam PR. Hal ini bisa terjadi karena pengirim menggunakan editor yang mengubah semua script secara otomatis, atau pengirim mengubah format indentasi atau lainnya. Perubahan seperti ini akan sulit direview, karena kita tidak bisa melihat apa saja yang sebenarnya telah diubah oleh pengirim.
 
 [Gambar contoh semua script di file terubah]
