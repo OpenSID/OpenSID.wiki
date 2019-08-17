@@ -16,6 +16,7 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 5. PR perlu berjalan sukses untuk berbagai skenario penggunaan terkait issue 
 6. Penulisan script perlu sesuai dengan aturan penulisan script OpenSID
 7. Pengaturan file dan method script perlu sesuai dengan praktik baik koding
+8. Sekalian lakukan perbaikan lain kalau sempat
 
 ### Setiap PR perlu terkait suatu issue
 Setiap perubahan OpenSID yang berasal dari publik perlu terkait suatu kebutuhan yang jelas. Kebutuhan tersebut terrekam di issue di https://github.com/OpenSID/OpenSID/issues. Kalau ada PR yang tidak terkait issue, pengirim diminta untuk membuat issue dulu sebelum review dapat dilanjutkan.
@@ -38,3 +39,22 @@ Apabila keadaan di atas ditemukan, pe-review perlu melakukan:
 * menganjurkan pengirim melihat contoh PR lain yang sudah benar
 * mengusulkan agar pengirim konsultasi dengan pegiat lain yang dapat membantu
 * meminta pengirim untuk mengirim PR susulan setelah diperbaiki
+
+### Perubahan isi file hanya terbatas pada script yg diubah saja
+Ada kalanya semua script berubah dalam file yang dikirim dalam PR. Hal ini bisa terjadi karena pengirim menggunakan editor yang mengubah semua script secara otomatis, atau pengirim mengubah format indentasi atau lainnya. Perubahan seperti ini akan sulit direview, karena kita tidak bisa melihat apa saja yang sebenarnya telah diubah oleh pengirim.
+
+Kalau keadaannya ini ditemukan, minta pengirim untuk mengirim ulang PR-nya supaya review dapat dilanjutkan.
+
+### Kalau PR memerlukan perubahan struktur database, perlu ada migrasi
+Sering pengirim belum mengetahui cara untuk melakukan perubahan database melalui proses migrasi yang digunakan OpenSID, sehingga pengirim tidak mengikutsertakan perubahan database atau mengirim contoh data awal yang telah mereka ubah. Untuk kasus seperti ini, beritahu pengirim petunjuk menambahkan migrasi ([[Menambah-Migrasi-Database]]) dan minta mereka menambahkan migrasi DB ke PR susulan supaya review dapat dilanjutkan.
+
+### PR perlu berjalan sukses di lokal
+
+### PR perlu berjalan sukses untuk berbagai skenario penggunaan terkait issue 
+
+### Penulisan script perlu sesuai dengan aturan penulisan script OpenSID
+
+### Pengaturan file dan method script perlu sesuai dengan praktik baik koding
+
+### Sekalian lakukan perbaikan lain kalau sempat
+
