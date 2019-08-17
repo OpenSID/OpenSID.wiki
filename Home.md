@@ -42,6 +42,7 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 * [Cara ikut mengembangkan OpenSID](Cara-Ikut-Mengembangkan-OpenSID)
 * [Cara mengirimkan hasil koding anda ke OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
 * [Proses rilis](proses-rilis)
+* [Proses review pull request](proses-review-pull-request)
 
 ### Lain-Lain
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
