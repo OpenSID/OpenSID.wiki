@@ -16,6 +16,7 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 5. PR perlu berjalan sukses untuk berbagai skenario penggunaan terkait issue 
 6. Penulisan script perlu sesuai dengan aturan penulisan script OpenSID
 7. Pengaturan file dan method script perlu sesuai dengan praktik baik koding
+8. Selesaikan review untuk meminta PR diperbaiki
 8. Sekalian lakukan perbaikan lain kalau sempat
 9. Commit perubahan yang dibuat oleh pe-review
 10. Gabungkan PR ke branch `master`
@@ -79,8 +80,27 @@ Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki. Cara me
 4. Isi comment
 
 ### Pengaturan file dan method script perlu sesuai dengan praktek baik koding
+Selain penulisan script, pe-review perlu juga memeriksa struktur script, method dan file yang ditambah atau diubah oleh PR. Yakinkan semua script mengikuti praktek baik koding, termasuk:
+- penamaan variabel yang baik
+- tidak ada duplikasi script
+- method diletakkan di file yang sesuai
+- tidak ada method yang terlalu panjang
+- script yang rumit menggunakan struktur yang mudah dimengerti
+- script yang rumit diberi komen menjelaskan cara bekerja script
+- dsbnya
+
+Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki.
+
+### Selesaikan review untuk meminta PR diperbaiki
+
+Apabila PR perlu diperbaiki dan belum siap untuk digabung, beritahu pengirim dan selesaikan review mengikut cara sebagai berikut:
+1. Beri komentar seperlunya
+[gambar contoh mengisi komenar di github]
+2. Selesaikan review dengan meminta perubahan PR
+[gambar menyelesaikan review]
 
 ### Sekalian lakukan perbaikan lain kalau sempat
+Pada saat memeriksa file yang diubah, ada kalanya ditemukan masalah lain di script yang tidak secara langsung terkait PR atau issue yang sedang dikerjakan. Kalau sempat, dianjurkan pe-review sekalian saja melakukan perbaikan supaya script OpenSID bisa terus membaik dan bertambah mapan.
 
 ### Commit perubahan yang dibuat oleh pe-review
 
