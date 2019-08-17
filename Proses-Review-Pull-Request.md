@@ -17,6 +17,8 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 6. Penulisan script perlu sesuai dengan aturan penulisan script OpenSID
 7. Pengaturan file dan method script perlu sesuai dengan praktik baik koding
 8. Sekalian lakukan perbaikan lain kalau sempat
+9. Commit perubahan yang dibuat oleh pe-review
+10. Gabungkan PR ke branch `master`
 
 ### Setiap PR perlu terkait suatu issue
 Setiap perubahan OpenSID yang berasal dari publik perlu terkait suatu kebutuhan yang jelas. Kebutuhan tersebut terrekam di issue di https://github.com/OpenSID/OpenSID/issues. Kalau ada PR yang tidak terkait issue, pengirim diminta untuk membuat issue dulu sebelum review dapat dilanjutkan.
@@ -34,6 +36,8 @@ Pengirim PR terkadang belum perpengalaman mengirim PR. Situasi yang terkadang di
 * tidak ada file yang diubah, di mana pengirim melampirkan file kiriman di dalam comment
 * banyak file yang diubah, termasuk file yang tidak ada kaitannya dengan issue yang sedang dikerjakan
 
+[Gambar melihat file di PR]
+
 Apabila keadaan di atas ditemukan, pe-review perlu melakukan:
 * meminta pengirim untuk mempelajari lagi cara mengirim PR
 * menganjurkan pengirim melihat contoh PR lain yang sudah benar
@@ -43,18 +47,42 @@ Apabila keadaan di atas ditemukan, pe-review perlu melakukan:
 ### Perubahan isi file hanya terbatas pada script yg diubah saja
 Ada kalanya semua script berubah dalam file yang dikirim dalam PR. Hal ini bisa terjadi karena pengirim menggunakan editor yang mengubah semua script secara otomatis, atau pengirim mengubah format indentasi atau lainnya. Perubahan seperti ini akan sulit direview, karena kita tidak bisa melihat apa saja yang sebenarnya telah diubah oleh pengirim.
 
+[Gambar contoh semua script di file terubah]
+
 Kalau keadaannya ini ditemukan, minta pengirim untuk mengirim ulang PR-nya supaya review dapat dilanjutkan.
 
 ### Kalau PR memerlukan perubahan struktur database, perlu ada migrasi
 Sering pengirim belum mengetahui cara untuk melakukan perubahan database melalui proses migrasi yang digunakan OpenSID, sehingga pengirim tidak mengikutsertakan perubahan database atau mengirim contoh data awal yang telah mereka ubah. Untuk kasus seperti ini, beritahu pengirim petunjuk menambahkan migrasi ([[Menambah-Migrasi-Database]]) dan minta mereka menambahkan migrasi DB ke PR susulan supaya review dapat dilanjutkan.
 
 ### PR perlu berjalan sukses di lokal
+Pasang PR di komputer lokal untuk diuji coba. Yakinkan perubahan di PR ini betul-betul merupakan solusi untuk issue terkait. Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki.
+
+Untuk memasang PR di komputer lokal ikuti langkah-langkah berikut:
+1. Copas perintah untuk pull PR ke branch baru
+[gambar copy di Github]
+[gambar paste di terminal]
+2. Jalankan Migrasi DB
 
 ### PR perlu berjalan sukses untuk berbagai skenario penggunaan terkait issue 
+Antisipasi berbagai skenario terkait PR, termasuk memasukkan data salah, melakukan langkah tidak terduga, menjalankan menu/fitur yang mungkin terdampak oleh perubahan di PR. Yakinkan tidak ada dampak tidak terduga dari PR. 
+
+Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki.
 
 ### Penulisan script perlu sesuai dengan aturan penulisan script OpenSID
+Periksa perubahan pada setiap file di PR. Yakinkan semua script yang ditambah atau diubah mengikuti aturan penulisan script di https://github.com/OpenSID/OpenSID/wiki/Aturan-Penulisan-Script.
 
-### Pengaturan file dan method script perlu sesuai dengan praktik baik koding
+Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki. Cara memberitahu masalah terkait baris tertentu di script dijelaskan berikut ini:
+1. Di Github, periksa file di PR
+[gambar periksa file PR]
+2. Scroll ke baris terkait
+3. Klik tanda '+'
+4. Isi comment
+
+### Pengaturan file dan method script perlu sesuai dengan praktek baik koding
 
 ### Sekalian lakukan perbaikan lain kalau sempat
+
+### Commit perubahan yang dibuat oleh pe-review
+
+### Gabungkan PR ke branch `master`
 
