@@ -7,7 +7,7 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 ## Langkah review PR
 
 1. Setiap PR perlu terkait suatu issue
-1. Setiap PR perlu terbatas pada satu issue saja
+1. Setiap PR perlu dibatasi satu issue saja
 2. Yakinkan issue tersebut masih berlaku dan memang perlu dikerjakan
 3. Perubahan file PR hanya terbatas pada file yg diubah saja
 4. Perubahan isi file hanya terbatas pada script yg diubah saja
@@ -24,7 +24,7 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 ### Setiap PR perlu terkait suatu issue
 Setiap perubahan OpenSID yang berasal dari publik perlu terkait suatu kebutuhan yang jelas. Kebutuhan tersebut terrekam di issue di https://github.com/OpenSID/OpenSID/issues. Kalau ada PR yang tidak terkait issue, pengirim diminta untuk membuat issue dulu sebelum review dapat dilanjutkan.
 
-### Setiap PR perlu terbatas pada satu issue saja
+### Setiap PR perlu dibatasi satu issue saja
 PR yang menerapkan beberapa issue sekaligus sulit direview. Pada prakteknya, ada kemungkinan solusi untuk suatu issue lolos review, sedangkan solusi untuk issue lainnya perlu perbaikan. Keadaannya ini akan membuat proses review dan penggabungan script rumit. Karena itu, kalau ada PR yang berisi solusi untuk beberapa issue sekaligus, pengirim diminta untuk memisahkan menjadi PR tersendiri untuk masing-masing issue. Yaitu, review untuk PR gabungan tidak bisa dilanjutkan.
 
 ### Yakinkan issue tersebut masih berlaku dan memang perlu dikerjakan
