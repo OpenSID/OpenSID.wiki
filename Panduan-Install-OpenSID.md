@@ -78,6 +78,8 @@ Setelah contoh data awal selesai diimport, anda dapat mengakses modul Admin di h
     Username: admin
     Password: sid304
 ```
+Catatan: 
+* Jika anda menggunakan versi pra rilis, yang terdapat pada branch `master`. Lakukan proses [Migrasi DB](https://github.com/OpenSID/OpenSID/wiki/Panduan-Administrasi-Database#migrasi-db) setelah berhasil import data awal. 
 
 ### 7. Dapatkan Google API Key dan masukkan ke SID
 
