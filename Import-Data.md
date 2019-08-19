@@ -1,6 +1,6 @@
 ## Import Data
 
-Adalah fitur untuk meng-_import_ data dari SISKEUDES ke dalam database OpenSID. Sebelum melakukan _import_ pastikan sudah memiliki data hasil _export _dari SISKEUDES berupa format _.mde_ seperti contoh pada gambar.
+Adalah fitur untuk meng-_import_ data dari SISKEUDES ke dalam database OpenSID. Sebelum melakukan _import_ pastikan sudah memiliki data hasil _export_ dari SISKEUDES berupa format _.mde_ seperti contoh pada gambar.
 
 
 <img src="https://user-images.githubusercontent.com/39932698/63232503-347e0f80-c25b-11e9-8c18-f8463049210a.png" width="80%" alt="Contoh data hasil export dari SISKEUDES" />
