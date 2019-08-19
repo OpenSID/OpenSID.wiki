@@ -1,5 +1,5 @@
 ## Format Post Berita Transparansi Anggaran
-Adalah fitur untuk menampilkan data Anggaran & Realisasi APBDes dalam berita maupun artikel.
+Adalah fitur untuk menampilkan data Anggaran & Realisasi APBDes dalam berita maupun artikel. Adapun sebelum menggunakan fitur ini harus memastikan bahwa data dari SISKEUDES sudah di-_import_ ke dalam database OpenSID, untuk proses import bisa dilakukan pada _**[Artikel Import Data](https://github.com/OpenSID/OpenSID/wiki/Import-Data)**_ berikut.
 
 Untuk menggunakannya sama seperti pada halaman **_[Artikel](https://github.com/OpenSID/OpenSID/wiki/Artikel)_** hanya saja ada penambahan fitur untuk menampilkan data menggunakan **_kode_tampilan_**, seperti pada gambar di bawah :
 
