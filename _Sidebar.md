@@ -35,4 +35,5 @@ Admin Web<br>
 * [Slider](Slider-Header)
 
 [Modul Keuangan](Keuangan)<br>
+* [Import Data](Import-Data)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
