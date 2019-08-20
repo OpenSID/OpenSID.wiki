@@ -20,6 +20,8 @@ Perubahan tersebut dikirim ke OpenSID melalui _pull request_ (PR). Petunjuk ini 
 8. Sekalian lakukan perbaikan lain kalau sempat
 9. Commit perubahan yang dibuat oleh pe-review
 10. Gabungkan PR ke branch `master`
+11. Mutakhirkan catatan rilis
+12. Muat ke situs demo.opensid.my.id
 
 ### Setiap PR perlu terkait suatu issue
 Setiap perubahan OpenSID yang berasal dari publik perlu terkait suatu kebutuhan yang jelas. Kebutuhan tersebut terrekam di issue di https://github.com/OpenSID/OpenSID/issues. Kalau ada PR yang tidak terkait issue, pengirim diminta untuk membuat issue dulu sebelum review dapat dilanjutkan.
@@ -50,7 +52,7 @@ Ada kalanya semua script berubah dalam file yang dikirim dalam PR. Hal ini bisa 
 
 [Gambar contoh semua script di file terubah]
 
-Kalau keadaannya ini ditemukan, minta pengirim untuk mengirim ulang PR-nya supaya review dapat dilanjutkan.
+Kalau keadaan ini ditemukan, minta pengirim untuk mengirim ulang PR-nya supaya review dapat dilanjutkan.
 
 ### Kalau PR memerlukan perubahan struktur database, perlu ada migrasi
 Sering pengirim belum mengetahui cara untuk melakukan perubahan database melalui proses migrasi yang digunakan OpenSID, sehingga pengirim tidak mengikutsertakan perubahan database atau mengirim contoh data awal yang telah mereka ubah. Untuk kasus seperti ini, beritahu pengirim petunjuk menambahkan migrasi ([[Menambah-Migrasi-Database]]) dan minta mereka menambahkan migrasi DB ke PR susulan supaya review dapat dilanjutkan.
@@ -102,7 +104,19 @@ Apabila PR perlu diperbaiki dan belum siap untuk digabung, beritahu pengirim dan
 ### Sekalian lakukan perbaikan lain kalau sempat
 Pada saat memeriksa file yang diubah, ada kalanya ditemukan masalah lain di script yang tidak secara langsung terkait PR atau issue yang sedang dikerjakan. Kalau sempat, dianjurkan pe-review sekalian saja melakukan perbaikan supaya script OpenSID bisa terus membaik dan bertambah mapan.
 
+### Mutakhirkan catatan rilis
+Sesudah PR lolos review, mutakhirkan catatan rilis. Tambahkan keterangan singkat mengenai issue yang telah dikerjakan. Tambahkan juga nama pegiat yang mengirim PR.
+
 ### Commit perubahan yang dibuat oleh pe-review
+Yang melakukan review umumnya perlu juga melakukan perubahan, termasuk untuk:
+* memperbaiki hal-hal yang lebih cepat langsung diperbaiki daripada meminta pengirim PR mengirim PR ulang
+* mengubah script yang sebaiknya diubah, tapi bukan terkait langsung dengan issue atau PR
+* memutakhirkan catatan rilis
+
+Perubahan yang dilakukan oleh pe-review perlu dicommit ke branch yang sedang direview.
 
 ### Gabungkan PR ke branch `master`
 
+Sesudah semua perubahan telah dicommit, branch yang sedang direview perlu digabung ke `master`. Setelah digabung, branch `master` perlu dipush ke Github.
+
+### Muat ke situs demo.opensid.my.id
