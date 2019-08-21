@@ -25,9 +25,9 @@ Tim Rilis OpenSID bertanggung jawab menjaga supaya script OpenSID mengikuti stan
 7. Pengaturan file dan method script perlu sesuai dengan praktik baik koding
 8. Selesaikan review untuk meminta PR diperbaiki
 8. Sekalian lakukan perbaikan lain kalau sempat
+11. Mutakhirkan catatan rilis
 9. Commit perubahan yang dibuat oleh pe-review
 10. Gabungkan PR ke branch `master`
-11. Mutakhirkan catatan rilis
 12. Muat ke situs demo.opensid.my.id
 
 ### Setiap PR perlu terkait suatu issue
