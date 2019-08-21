@@ -116,7 +116,7 @@ Yang melakukan review umumnya perlu juga melakukan perubahan, termasuk untuk:
 Perubahan yang dilakukan oleh pe-review perlu dicommit ke branch yang sedang direview.
 
 ### Gabungkan PR ke branch `master`
-
-Sesudah semua perubahan telah dicommit, branch yang sedang direview perlu digabung ke `master`. Setelah digabung, branch `master` perlu dipush ke Github.
+Sesudah semua perubahan telah dicommit, branch yang sedang direview perlu digabung ke `master`. Setelah digabung, branch `master` perlu dipush ke Github. Setelah dipush ke Github, hasil PR tersebut langsung tersedia untuk diunduh oleh siapa saja.
 
 ### Muat ke situs demo.opensid.my.id
+Kita perlu selalu usahakan supaya situs demo di demo.opensid.my.id berisi pra-rilis terkini. Tujuannya supaya pengguna bisa ikut ujicoba, dan juga supaya pengguna yang berminat menggunakan perbaikan/tambahan baru dapat memeriksa dulu sebelum memutuskan apakah mereka akan update ke versi terkini.
