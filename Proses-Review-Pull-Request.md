@@ -9,7 +9,7 @@ Tim Rilis OpenSID bertanggung jawab menjaga supaya script OpenSID mengikuti stan
 * hanya perubahan yang memang dibutuhkan digabungkan ke rilis
 * perubahan telah diuji-coba dan sejauh mungkin tidak mengandung error
 * rancangan script terjaga dibuat mudah dimengerti dan mudah diubah, yaitu menganut cara koding yang baik
-* penulisan script mengikuti aturan penulisan script yang telah ditentukan untuk OpenSId
+* penulisan script mengikuti aturan penulisan script yang telah ditentukan untuk OpenSID
 
 ## Langkah review PR
 
