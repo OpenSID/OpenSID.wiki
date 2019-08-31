@@ -29,6 +29,7 @@ _Pada hari rilis:_
 1. Update situs demo http://demo.opensid.my.id dengan rilis baru
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
 1. Lengkapi panduan
+1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru
 
 ## Testing
 
@@ -48,6 +49,12 @@ Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secar
 4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
 5. Ubah nama berkas data contoh menggunakan tanggal waktu melakukan backup.
 
+## Lengkapi Panduan
+
+Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/OpenSID/wiki) sesuai dengan perubahan atau penambahan fitur yang dilakukan di rilis.
+
+Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
+
 ## Pembuatan Installer
 
 Untuk setiap rilis versi resmi diusahakan adanya installer untuk Windows, supaya memudahkan pengguna pemula yang baru mulai menerapkan OpenSID. Installer yang dibuat umumnya disimpan di Google Drive, dan tautan ke installer tersebut ditambahkan pada masing-masing catatan rilis di https://github.com/OpenSID/OpenSID/releases.
@@ -56,9 +63,3 @@ Berikut ini diberikan dua cara untuk membuat installer OpenSID untuk Windows. Si
 
 * Petunjuk pembuatan installer untuk Windows menggunakan innosetup ada di [[Pembuatan Installer Menggunakan Innosetup]].
 * Petunjuk pembuatan installer untuk Windows menggunakan NSIS (Nullsoft Scriptable Install System) ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]].
-
-## Lengkapi Panduan
-
-Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/OpenSID/wiki) sesuai dengan perubahan atau penambahan fitur yang dilakukan di rilis.
-
-Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
