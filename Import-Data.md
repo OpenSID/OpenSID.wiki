@@ -18,3 +18,31 @@ Hasil konversi biasanya bernama _result.zip_, pastikan isi filenya seperti berik
 Setelah itu klik menu _Keuangan > Import Data_ kemudian klik tombol _Browse_ untuk memilih file _.zip_ hasil konversi tadi, kemudian klik tombol _Simpan_ untuk memproses _import_ data ke dalam database OpenSID. Maka hasil _import_ data akan tampil dalam tabel.
 
 <img src="https://user-images.githubusercontent.com/39932698/63232502-347e0f80-c25b-11e9-9fd5-763b6eaa980b.png" width="80%" alt="Import Data Zip ke dalam OpenSID" />
+
+
+**_## Adapun untuk tingkat lanjut, untuk pengisian data progres realisasi perlu memperhatikan beberapa hal sebagai berikut : _**
+
+* **Tabel-tabel yang harus terisi : **
+1. keuangan_ta_anggaran_rinci : merupakan isi rincian dari tabel anggaran desa, berikut daftar field yang harus terisi
+<img src="https://user-images.githubusercontent.com/39932698/64233081-e25d0f80-cf25-11e9-910f-d137ba0c747d.png" width="80%" alt="Tabel Anggaran Rinci" />
+
+berikut adalah contoh anggaran yang sudah terisi, biasanya terisi langsung melalui fitur import di atas
+<img src="https://user-images.githubusercontent.com/39932698/64233082-e25d0f80-cf25-11e9-88e0-d2b63577d6ea.png" width="80%" alt="Tabel Terisi" />
+
+2. keuangan_ta_anggaran : merupakan rekapitulasi dari tabel _keuangan_ta_anggaran_rinci_ berdasarkan field _KD_Rincian_ , berikut contoh nya 
+<img src="https://user-images.githubusercontent.com/39932698/64233083-e25d0f80-cf25-11e9-9e42-149f2f840ce8.png" width="80%" alt="Tabel Rekap Anggaran" />
+
+berikut contoh tabel yang sudah terisi, biasanya terisi langsung melalui fitur import di atas
+<img src="https://user-images.githubusercontent.com/39932698/64233084-e2f5a600-cf25-11e9-83a6-c9a7da80c537.png" width="80%" alt="Tabel Terisi" />
+
+3. keuangan_ta_spj_rinci : tabel ini berisi data-data penyerapan anggaran secara rinci (bukti, tanggal SPJ, dll)
+<img src="https://user-images.githubusercontent.com/39932698/64233086-e2f5a600-cf25-11e9-9dab-51c5a33d1f17.png" width="80%" alt="Tabel SPJ Rinci" />
+
+berikut contoh data yang sudah terisi, pada kasus ini kedepannya sistem yang akan dibuat adalah input data-data SPJ langsung menggunakan aplikasi _**OpenSID**_ secara langsung sehingga akan disediakan fitur SPJ kedepannya
+<img src="https://user-images.githubusercontent.com/39932698/64233087-e38e3c80-cf25-11e9-95db-69cdb39ef935.png" width="80%" alt="Tabel Terisi" />
+
+4. keuangan_ta_spj : sama seperti tabel _**keuangan_ta_anggaran**_ , merupakan rekapan dari tabel _**keuangan_ta_spj_rinci**_ berdasarkan field _**No_SPJ**_
+<img src="https://user-images.githubusercontent.com/39932698/64233088-e38e3c80-cf25-11e9-9cc4-d065d5bfd46e.png" width="80%" alt="Tabel SPJ Rekap" />
+
+berikut contoh tabel yang sudah terisi, nantinya ini akan terisi otomatis berdasarkan rincian yang telah terisi
+<img src="https://user-images.githubusercontent.com/39932698/64233079-e1c47900-cf25-11e9-9627-d0e85beea105.png" width="80%" alt="Tabel Terisi" />
