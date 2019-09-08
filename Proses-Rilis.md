@@ -5,6 +5,7 @@ Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perb
 Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
 Langkah-langkah membuat rilis:
+
 Sistem penomoran versi OpenSID menggunakan [Calendar Versioning](https://calver.org) dengan format _vYY.MM_, di mana v adalah inisial dari kata Versi, _YY_ adalah Dua digit terakhir tahun rilis, dan _MM_ adalah bulan rilis (contoh _v18.06_ untuk rilis bulan Juni 2018)
 
 _Dua hari sebelum rilis:_
