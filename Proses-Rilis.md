@@ -1,10 +1,11 @@
 Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID.
 
-Rilis OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Perubahan yang telah rampung langsung dimasukkan ke branch master sebagai versi pra-rilis yang dapat diunduh kapan saja.
+Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Perubahan yang telah rampung langsung dimasukkan ke branch master sebagai versi pra-rilis yang dapat diunduh kapan saja.
 
 Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
 Langkah-langkah membuat rilis:
+Sistem penomoran versi OpenSID menggunakan [Calendar Versioning](https://calver.org) dengan format _vYY.MM_, di mana v adalah inisial dari kata Versi, _YY_ adalah Dua digit terakhir tahun rilis, dan _MM_ adalah bulan rilis (contoh _v18.06_ untuk rilis bulan Juni 2018)
 
 _Dua hari sebelum rilis:_
 
@@ -13,18 +14,18 @@ _Dua hari sebelum rilis:_
 
 _Pada hari rilis:_
 
-1. Ubah nomor versi di `opensid_helper.php`
-1. Ubah nama file `catatan_rilis_[versi-1]_pasca.txt` menjadi `catatan_rilis_[versi].txt`. Lengkapi catatan rilis di file tersebut.
-1. Tambahkan baris migrasi untuk [versi] di array `$versionMigrate` di file `donjo-app/models/Database_model.php`, seperti contoh berikut: <br> `'19.05' => array('migrate' => NULL, 'nextVersion' => NULL)` 
+1. Ubah nomor versi sesuai format di atas pada file `opensid_helper.php`
+1. Ubah nama file `catatan_rilis_[versi lama]_pasca.txt` menjadi `catatan_rilis_[versi baru].txt`. Lengkapi catatan rilis di file tersebut.
+1. Tambahkan baris migrasi untuk [versi baru] di array `$versionMigrate` di file `donjo-app/models/Database_model.php`, seperti contoh berikut: <br> `'19.05' => array('migrate' => NULL, 'nextVersion' => NULL)` 
 1. Lengkapi contoh data awal menggunakan langkah berikut:
-    1. Restore database ke contoh data awal untuk [versi-1].
+    1. Restore database ke contoh data awal untuk [versi lama].
     1. Jalankan _Database > Migrasi DB_.
-    1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi]. 
+    1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi baru]. 
     1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
-    1. Hapus file contoh data awal untuk [versi-1].
+    1. Hapus file contoh data awal untuk [versi lama].
 1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade menggunakan menu _Database > Migrasi DB_
 1. Commit semua perubahan ke branch `master`
-1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, menggunakan tag _vxx.yy_, di mana _xx_ adalah dua digit terakhir tahun, dan _yy_ adalah nomor bulan (contoh _v18.06_ untuk rilis bulan Juni 2018)
+1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas.
 1. Publish rilis
 1. Update situs demo http://demo.opensid.my.id dengan rilis baru
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
