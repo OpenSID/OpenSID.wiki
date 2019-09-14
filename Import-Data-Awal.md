@@ -8,4 +8,7 @@ Selanjutnya buka database yang sudah dibuat > Klik Import > Pilih _Choose File_ 
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/17802583/9e8075c2-6623-11e6-939b-49ebefadee7a.png" width="80%">
 
+**gagal inport data awal versi opensid 2019**
+Jika mengalami kendala dalam inport data awal pada phpmyadmin , dapat mengunakan data awal versi 2018 dapat di download disini.
 
+Kemudian lakukan migrasi database pada modul pengaturan => database pada laman admin opensid
