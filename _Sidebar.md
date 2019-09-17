@@ -37,3 +37,4 @@ Admin Web<br>
 [Modul Keuangan](Keuangan)<br>
 * [Import Data](Import-Data)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
+* [Widget Transparansi](Widget-Transparansi)
