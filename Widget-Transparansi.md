@@ -6,7 +6,7 @@ Secara default, widget ini harusnya sudah terpasang di aplikasi OpenSID Anda. Un
 ![Lokasi menu widget](https://user-images.githubusercontent.com/24503760/65029275-a6836a80-d967-11e9-9345-33ee5538d9b7.png)
 
 ## Mulai Menggunakan Widget
-Widget akan bisa ditampilkan secara sempurna jika ada data keuangan yang sudah diimpor. Maka, terlebih dahulu, imporlah data keuangan menggunakan menu **Keuangan > Impor Data**. Cara mengimpor data sendiri dapat dilihat di 
+Widget akan bisa ditampilkan secara sempurna jika ada data keuangan yang sudah diimpor. Maka, terlebih dahulu, imporlah data keuangan menggunakan menu **Keuangan > Impor Data**. Cara mengimpor data sendiri dapat dilihat di [halaman wiki Impor Data](https://github.com/OpenSID/OpenSID/wiki/Import-Data).
 
 ## Menggunakan Widget Keuangan
 Secara defaultnya, widget ini akan menampilkan Pelaksanaan APBDesa untuk tahun yang terbaru. Untuk mengganti jenis dan tahun grafik yang ditampilkan, klik menu di kiri atas, lalu klik di menu yang diinginkan.
