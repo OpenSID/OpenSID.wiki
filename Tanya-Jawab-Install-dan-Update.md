@@ -1,3 +1,10 @@
+## T: Ada error seperti 'Field 'gambar1' doesn't have a default value'
+![no-default-value](https://user-images.githubusercontent.com/249563/65104470-1ba47d80-da04-11e9-8ada-d07a792cf7c2.jpg)
+
+**J: ** Error seperti ini bisa diabaikan dengan mengubah setting mysql/mariadb supaya tidak menggunakan _strict mode_. Cari file my.ini atau my.cnf dan hapus setting sql-mode "STRICT_TRANS_TABLES" . Lihat https://stackoverflow.com/questions/15438840/mysql-error-1364-field-doesnt-have-a-default-values ....
+
+Atau bisa juga di phpmyadmin: tab "More" -> "Variables" -> cari sql mode, dan hapus.
+
 ## T: Tambah/ubah penduduk gagal dengan pesan error column `created_at` dan `updated_at` punya nilai default yang sama yaitu CURRENT_TIMESTAMP ?
 
 ** J: **Error ini disebabkan versi MySQL tidak memenuhi syarat seperti dijelaskan di [[Panduan-Install-OpenSID]]. Untuk mengatasi ini, upgrade MySQL supaya minimal versi 5.6.5 (2012-04-10, Milestone 8). 
