@@ -2,9 +2,9 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk v18.07, petunjuk untuk installer [OpenSID-18.07-VC9-installer.exe](https://drive.google.com/file/d/15BB0fAenMnSf8NigFeT8_LI7UpvQY4au/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk v19.09, petunjuk untuk installer [OpenSID-19.09-installer.exe](https://drive.google.com/file/d/1s8Dmvj_qQkn8oFdZ68_v0guoz9vJiY-d/view?fbclid=IwAR2iy8yLVz-UNXi8ZjDm2Q2y02RfcmVZIZQafZNxrAnuPi_xQ47pkN31-cA) adalah sebagai berikut:
 
-1. Unduh berkas installer melalui tautan [OpenSID-18.07-VC9-installer.exe](https://drive.google.com/file/d/15BB0fAenMnSf8NigFeT8_LI7UpvQY4au/view)
+1. Unduh berkas installer melalui tautan [setup_opensid_19.09.exe](https://drive.google.com/file/d/1s8Dmvj_qQkn8oFdZ68_v0guoz9vJiY-d/view?fbclid=IwAR2iy8yLVz-UNXi8ZjDm2Q2y02RfcmVZIZQafZNxrAnuPi_xQ47pkN31-cA)
 1. Jalankan installer <em>[installer].exe</em>
 
 Informasi tambahan :
