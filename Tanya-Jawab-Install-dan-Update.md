@@ -9,7 +9,7 @@ Atau bisa juga di phpmyadmin: tab "More" -> "Variables" -> cari sql mode, dan ha
 
 ** J: **Error ini disebabkan versi MySQL tidak memenuhi syarat seperti dijelaskan di [[Panduan-Install-OpenSID]]. Untuk mengatasi ini, upgrade MySQL supaya minimal versi 5.6.5 (2012-04-10, Milestone 8). 
 
-## T: Sering error ketika import database contoh_data_awal_xxxxxxxx.sql menggunakan phpmyadmin ?
+## T: Sering error ketika import database contoh_data_awal_xxxxxxxx.sql menggunakan phpmyadmin, disebabkan melebihi waktu maksimum ?
 
 ** J: **Bisa dicoba menggunakan _command prompt windows_ akan tetapi jika tidak terbiasa menggunakannya, sudah disiapkan alatbantu _import database_ menggunakan batch file (.bat), tinggal dijalankan dan isi form nya. Bisa di unduh di alamat berikut : https://drive.google.com/file/d/1O3FQyMEAM8O4bSOJPZE9IFIvDnTsI3rQ/view?usp=sharing
 <br />
