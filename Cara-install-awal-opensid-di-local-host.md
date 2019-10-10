@@ -5,3 +5,9 @@ pada saat saya import data mysql dari file contoh_data_awal_20190731 tapi tetap 
 mohon arahannya apakah ada cara lain untuk buat struktur database awal?
 kemudian apa ada file index.php dan lainnya yang wajib di copy ke dalam folder desa? karena kalau sudah bisa saya install di local host rencana saya install nanti di domain desa untuk desa Bak Buloh di Kabupaten Aceh Besa Prov. Aceh.
 thanks
+
+> _**JAWAB :**_
+> 
+> Silakan edit file D:\WEB\xampp02\phpMyAdmin\libraries\config.default.php 
+> Cari baris $cfg['ExecTimeLimit'] = 300;
+> Ubah 300 menjadi 3600, save, lalu restart apache dan mySQL
