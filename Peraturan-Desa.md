@@ -14,7 +14,7 @@ Pilih `Tambah Menu Baru` untuk menambah menu baru pada tampilan depan website, k
 
 **2. Upload Dokumen Baru**
 
-Upload Dokumen Peraturan Desa pada halaman admin untuk ditampilkan pada halaman depan website.
+Upload Dokumen Peraturan Desa pada halaman admin untuk ditampilkan pada halaman depan website. Contoh pada link artikel [berikut](https://github.com/OpenSID/OpenSID/wiki/SK-Kades)
 
 <img src="https://user-images.githubusercontent.com/39932698/66791759-1d406300-ef28-11e9-87b9-6b7dfc2c2bd7.png" width="80%" alt="Buat Dokumen Peraturan Desa" />
 
