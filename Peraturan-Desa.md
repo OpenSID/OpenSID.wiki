@@ -24,9 +24,5 @@ Untuk kategori `Peraturan Desa` berada pada mini sidebar. Sementara hanya berisi
 
 <img src="https://user-images.githubusercontent.com/39932698/66791795-3a753180-ef28-11e9-98bb-79c44ef05120.png" width="80%" alt="Buat Dokumen Peraturan Desa" />
 
-**3. Filter Dokumen Peraturan Desa**
 
-Filter dokumen per `Nama Dokumen` ,  `Tahun Terbit` , `Kata Kunci` kemudian file yang dikehendaki akan terfilter.
-
-
-<img src="https://user-images.githubusercontent.com/39932698/66791831-70b2b100-ef28-11e9-9511-4be3a74386c8.png" width="80%" alt="Filter Dokumen Peraturan Desa" />
+Untuk filter dokumen Peraturan Desa dapat merujuk pada link [berikut](https://github.com/OpenSID/OpenSID/wiki/Modul-Filter-Dokumen-Peraturan)
