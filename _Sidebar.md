@@ -37,6 +37,8 @@ Admin Web<br>
 [Sekretariat](Sekretariat)<br>
 * [Peraturan Desa](Peraturan-Desa)
 
+[Modul Filter Dokumen Peraturan](Modul-Filter-Dokumen-Peraturan)<br>
+
 [Modul Keuangan](Keuangan)<br>
 * [Import Data](Import-Data)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
