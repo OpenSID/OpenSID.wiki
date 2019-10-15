@@ -34,6 +34,8 @@ Admin Web<br>
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
 
+[Peraturan Desa](Peraturan-Desa)<br>
+
 [Modul Keuangan](Keuangan)<br>
 * [Import Data](Import-Data)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
