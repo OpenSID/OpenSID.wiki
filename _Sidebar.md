@@ -34,7 +34,8 @@ Admin Web<br>
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
 
-[Peraturan Desa](Peraturan-Desa)<br>
+[Sekretariat](Sekretariat)<br>
+* [Peraturan Desa](Peraturan-Desa)
 
 [Modul Keuangan](Keuangan)<br>
 * [Import Data](Import-Data)
