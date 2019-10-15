@@ -59,3 +59,7 @@ berikut contoh data yang sudah terisi, pada kasus ini kedepannya sistem yang aka
 berikut contoh tabel yang sudah terisi, nantinya ini akan terisi otomatis berdasarkan rincian yang telah terisi
 
 <img src="https://user-images.githubusercontent.com/39932698/64233079-e1c47900-cf25-11e9-9627-d0e85beea105.png" width="80%" alt="Tabel Terisi" />
+
+## Konversi data Siskeudes .mdb dan impor
+
+https://www.youtube.com/watch?v=q8_vlfYEH3g&feature=share
