@@ -4,10 +4,8 @@ Menu sekretariat secara garis besar berfungsi mempermudah perangkat desa dalam a
 3. [[Peraturan Desa]]
    * [SK Kades](SK-Kades)
    * [Perdes](Perdes)
-3. [[SK Kades]]
-4. [[Perdes]]
-5. [[Inventaris]], dan
-6. [[Klasifikasi Surat]]
+4. [[Inventaris]], dan
+5. [[Klasifikasi Surat]]
 
 Berikut ini tampilan menu sekretariat:
 
