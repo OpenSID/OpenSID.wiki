@@ -21,3 +21,5 @@ Untuk menampilkan halaman Surat Keluar klik menu Sekretariat > Surat Keluar sepe
 
 ## Hapus Surat Keluar 
 ![](https://user-images.githubusercontent.com/33612251/58367418-9b688280-7f11-11e9-970e-2741849bf9e9.png)
+
+CATATAN: UNTUK FILE YANG DI UPLOAD FORMAT PDF
