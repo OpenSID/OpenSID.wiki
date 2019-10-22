@@ -51,7 +51,7 @@ Menu ini mengelompokkan modul yang merupakan bagian dari sekretariat kantor desa
 
 * _Surat Masuk_, untuk mengelola surat masuk yang diterima kantor desa. Panduannya ada di [[Surat Masuk]].
 * _Surat Keluar_, untuk mengelola surat keluaryang diterima kantor desa. Panduannya ada di [[Surat Keluar]].
-* _Peraturan Desa_, untuk mengelola dokumen peraturan desa, termasuk Surat Keputusan Kepala Desa dan Peraturan Desa. Panduannya ada di [[Peraturan Desa]].
+* _Produk Hukum_, untuk mengelola dokumen produk hukum, termasuk Surat Keputusan Kepala Desa dan Peraturan Desa. Panduannya ada di [[Produk Hukum]].
 * _Inventaris_, untuk mengelola Inventaris Desa sesuai Permendagri No. 4 Tahun 2007 tentang Pedoman Pengelolaan Kekayaan
 Desa dan Permendagri No. 17 Tahun 2007 tentang Pedoman Teknis Pengelolaan Barang Milik Daerah. Panduannya ada di [[Inventaris]].
 * _Klasifikasi Surat_, untuk mengelola klasifikasi surat dan kearsipan yang defaultnya sesuai dengan Permendagri No.78 tahun 2012. Panduannya ada di [[Klasifikasi Surat]].
