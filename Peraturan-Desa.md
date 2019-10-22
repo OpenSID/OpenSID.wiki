@@ -1,4 +1,4 @@
-Menu _Peraturan Desa_ digunakan untuk mengelola dokumen terkait peraturan desa. Jenis peraturan yang dikelola saat ini adalah:
+Menu _Peraturan Desa_ digunakan untuk mengelola dokumen terkait produk hukum desa. Jenis produk hukum yang dikelola saat ini adalah:
 
 * Surat Keputusan Kepala Desa
 * Peraturan Desa
