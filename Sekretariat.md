@@ -7,12 +7,6 @@ Menu sekretariat secara garis besar berfungsi mempermudah perangkat desa dalam a
 4. [[Inventaris]], dan
 5. [[Klasifikasi Surat]]
 
-Berikut ini tampilan menu sekretariat:
-
-Tampilan **lama** Menu `Sekretariat` sebelum ada fitur Peraturan Desa:
-
-![Menu Sekretariat](https://user-images.githubusercontent.com/33612251/58302641-ce7e1980-7e1e-11e9-8ebd-62b1229ae3f4.png)
-
-Tampilan **baru** Menu `Sekretariat` sesudah migrasi untuk rilis terakhir :
+Berikut ini tampilan halaman Sekretariat:
 
 ![Menu Sekretariat](https://user-images.githubusercontent.com/39932698/66791759-1d406300-ef28-11e9-87b9-6b7dfc2c2bd7.png)
