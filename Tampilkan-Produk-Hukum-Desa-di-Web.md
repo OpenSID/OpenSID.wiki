@@ -1,11 +1,20 @@
-Menu _Peraturan Desa_ digunakan untuk mengelola dokumen terkait peraturan desa. Jenis peraturan yang dikelola saat ini adalah:
+Daftar _Produk Hukum Desa_ dapat ditampilkan di Web melalui _menu statis_.
 
-* Surat Keputusan Kepala Desa
-* Peraturan Desa
+[gambar tampilan produk hukum desa di Web]
 
- peraturan-peraturan (SK Kades, Perdes, dll) pada website OpenSID. Langkah pertama yang dilakukan adalah :
+Langkahnya sebagai berikut:
 
-**1. Buat Menu pada Navbar Halaman Depan Website**
+1. Unggah produk hukum yang akan ditampilkan
+2. Buat menu statis dengan tautan ke _Produk Hukum Desa_.
+
+**Unggah Produk Hukum**
+
+Unggah produk hukum yang diperlukan mengikuti petunjuk di:
+
+* [SK Kades](SK-Kades)
+* [Perdes](Perdes)
+
+**Buat Menu Statis dengan tautan _Produk Hukum Desa_**
 
 Langkah ini untuk mengaktifkan link ke fitur `peraturan desa` agar dapat digunakan oleh viewers. Contoh pada artikel [berikut](https://github.com/OpenSID/OpenSID/wiki/Menu-Statis)
 
@@ -17,17 +26,6 @@ Pilih `Tambah Menu Baru` untuk menambah menu baru pada tampilan depan website, k
 
 <img src="https://user-images.githubusercontent.com/39932698/66791704-e4a08980-ef27-11e9-9ec1-41e0bf7d8518.png" width="80%" alt="Aktifkan Menu Peraturan Desa" />
 
-**2. Upload Dokumen Baru**
-
-Upload Dokumen Peraturan Desa pada halaman admin untuk ditampilkan pada halaman depan website. Contoh pada link artikel [berikut](https://github.com/OpenSID/OpenSID/wiki/SK-Kades)
-
-<img src="https://user-images.githubusercontent.com/39932698/66791759-1d406300-ef28-11e9-87b9-6b7dfc2c2bd7.png" width="80%" alt="Buat Dokumen Peraturan Desa" />
-
-
-Untuk kategori `Peraturan Desa` berada pada mini sidebar. Sementara hanya berisi `SK Kades` dan `Perdes`.
-
-
-<img src="https://user-images.githubusercontent.com/39932698/66791795-3a753180-ef28-11e9-98bb-79c44ef05120.png" width="80%" alt="Buat Dokumen Peraturan Desa" />
 
 
 Untuk filter dokumen Peraturan Desa dapat merujuk pada link [berikut](https://github.com/OpenSID/OpenSID/wiki/Modul-Filter-Dokumen-Peraturan)
