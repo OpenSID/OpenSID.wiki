@@ -33,8 +33,8 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 * [Contoh website desa](Contoh-website-desa)
 
 ### Penggunaan
-* [Panduan penggunaan OpenSID (versi sebelum v18.09)](Panduan-Penggunaan-OpenSID)
-* [Panduan penggunaan OpenSID (versi v18.09+)](Panduan-Penggunaan-OpenSID-18.09-Keatas)
+* [Panduan penggunaan OpenSID](Panduan-Penggunaan-OpenSID-18.09-Keatas)
+* [=== Arsip Panduan penggunaan OpenSID (versi sebelum v18.09)](Panduan-Penggunaan-OpenSID)
 
 ### Pengembangan Aplikasi
 * [Cara melaporkan masalah dan permintaan perbaikan](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
