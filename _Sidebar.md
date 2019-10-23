@@ -35,7 +35,7 @@ Admin Web<br>
 * [Slider](Slider-Header)
 
 [Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
-* [Produk Hukum](Produk Hukum)
+* [Produk Hukum](Produk-Hukum)
 
 [Modul Filter Dokumen Peraturan](Modul-Filter-Dokumen-Peraturan)<br>
 
