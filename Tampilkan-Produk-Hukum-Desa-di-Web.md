@@ -9,22 +9,23 @@ Langkahnya sebagai berikut:
 
 **Unggah Produk Hukum**
 
-Unggah produk hukum yang diperlukan mengikuti petunjuk di:
+Unggah produk hukum yang akan ditampilkan mengikuti petunjuk di:
 
 * [SK Kades](SK-Kades)
 * [Perdes](Perdes)
 
 **Buat Menu Statis dengan tautan _Produk Hukum Desa_**
 
-Langkah ini untuk mengaktifkan link ke fitur `peraturan desa` agar dapat digunakan oleh viewers. Contoh pada artikel [berikut](https://github.com/OpenSID/OpenSID/wiki/Menu-Statis)
+Menu statis (menu di bagian atas halaman Web) digunakan untuk menampilkan informasi yang sifatnya bukan berita sesaat. Antara lain, menu statis dapat digunakan untuk menampilkan daftar Produk Hukum. Caranya adalah dengan membuat menu statis yang tautannya menunjuk ke daftar Produk Hukum. Petunjuk membuat menu statis dijelaskan di [[Menu Statis]].
 
-<img src="https://user-images.githubusercontent.com/39932698/66791637-a30fde80-ef27-11e9-83fe-94a723e6fd23.png" width="80%" alt="Aktifkan Menu Peraturan Desa" />
+Langkahnya dirangkum di gambar berikut:
+
+<img src="https://user-images.githubusercontent.com/39932698/66791637-a30fde80-ef27-11e9-83fe-94a723e6fd23.png" width="80%" alt="Buat menu Produk Hukum" />
 
 
-Pilih `Tambah Menu Baru` untuk menambah menu baru pada tampilan depan website, kemudian isi `Nama Link` setelah itu pilih `Halaman Statis Lainnya` -> `Peraturan Desa` seperti pada gambar di bawah : 
+Pilih `Tambah Menu Baru` untuk menambah menu statis baru. Kemudian isi `Nama` (judul menu) dan setelah itu pilih `Halaman Statis Lainnya` -> `Produk Hukum` seperti pada gambar di bawah : 
 
-
-<img src="https://user-images.githubusercontent.com/39932698/66791704-e4a08980-ef27-11e9-9ec1-41e0bf7d8518.png" width="80%" alt="Aktifkan Menu Peraturan Desa" />
+<img src="https://user-images.githubusercontent.com/249563/67352467-ce37a500-f59b-11e9-9f63-d31df6c18146.jpg" width="80%" alt="Menu Produk Hukum" />
 
 
 
