@@ -1,8 +1,11 @@
 Daftar _Produk Hukum Desa_ dapat ditampilkan di Web melalui _menu statis_.
 
-[gambar tampilan produk hukum desa di Web]
+Cara untuk memilah daftar Produk Hukum dijelaskan di [Memilah Daftar Produk Hukum](Modul-Filter-Dokumen-Peraturan).
 
-Langkahnya sebagai berikut:
+<img src="https://user-images.githubusercontent.com/249563/67352768-9e3cd180-f59c-11e9-9969-2e4f2328f0ca.jpg" width="80%" />
+<br><br>
+
+Langkah untuk menampilkan daftar Produk Hukum di Web adalah sebagai berikut:
 
 1. Unggah produk hukum yang akan ditampilkan
 2. Buat menu statis dengan tautan ke _Produk Hukum Desa_.
@@ -28,6 +31,3 @@ Pilih `Tambah Menu Baru` untuk menambah menu statis baru. Kemudian isi `Nama` (j
 <img src="https://user-images.githubusercontent.com/249563/67352467-ce37a500-f59b-11e9-9f63-d31df6c18146.jpg" width="80%" alt="Menu Produk Hukum" />
 
 
-
-
-Untuk filter dokumen Peraturan Desa dapat merujuk pada link [berikut](https://github.com/OpenSID/OpenSID/wiki/Modul-Filter-Dokumen-Peraturan)
