@@ -5,7 +5,7 @@ Menu _Produk Hukum_ digunakan untuk mengelola dokumen terkait produk hukum desa.
 
 Gambar berikut menunjukkan tampilan halaman _Produk Hukum_.
 
-[gambar produk hukum - pilih jenis produk hukum]
+![halaman-produk-hukum](https://user-images.githubusercontent.com/249563/67354071-e4dffb00-f59f-11e9-9fc2-05c2fc4aaa31.jpg)
 
 Untuk mengelola masing-masing jenis peraturan, klik tombol yang bersangkutan di panel _Jenis Produk Hukum_.
 
