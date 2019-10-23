@@ -1,6 +1,6 @@
 Daftar _Produk Hukum Desa_ dapat ditampilkan di Web melalui _menu statis_.
 
-Cara untuk memilah daftar Produk Hukum dijelaskan di [Memilah Daftar Produk Hukum](Modul-Filter-Dokumen-Peraturan).
+Cara untuk memilah daftar Produk Hukum dijelaskan di [Memilah Daftar Produk Hukum](Memilah-Daftar-Produk-Hukum).
 
 <img src="https://user-images.githubusercontent.com/249563/67352768-9e3cd180-f59c-11e9-9969-2e4f2328f0ca.jpg" width="80%" />
 <br><br>
