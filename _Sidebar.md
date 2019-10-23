@@ -37,8 +37,6 @@ Admin Web<br>
 [Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
 * [Produk Hukum](Produk-Hukum)
 
-[Modul Filter Dokumen Peraturan](Modul-Filter-Dokumen-Peraturan)<br>
-
 [Modul Keuangan](Keuangan)<br>
 * [Import Data](Import-Data)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
