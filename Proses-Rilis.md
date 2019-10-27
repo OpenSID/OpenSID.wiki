@@ -21,6 +21,7 @@ _Pada hari rilis:_
 1. Lengkapi contoh data awal menggunakan langkah berikut:
     1. Restore database ke contoh data awal untuk [versi lama].
     1. Jalankan _Database > Migrasi DB_.
+    1. Tambahkan contoh data untuk fitur baru yg ditambahkan di rilis ini.
     1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi baru]. 
     1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
     1. Hapus file contoh data awal untuk [versi lama].
