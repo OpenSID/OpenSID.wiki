@@ -161,10 +161,32 @@ Pemerintah Desa wajib membuka akses Informasi Publik Desa bagi setiap Pemohon In
 
 ## PETUGAS LAYANAN INFORMASI PUBLIK
 
-Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkip 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. 
+Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkip 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. [(Download Contoh SK PPID Desa)](https://drive.google.com/file/d/1D7JqEPwkmFCUOqp45l0hKmwTTYqkoeDL/view?usp=sharing)
 
 ## PENERAPAN INFORMASI PUBLIK DI WEBSITE DESA MELALUI OPENSID
 Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa di tempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
+
+Berikut menu (Menu Statis/dinamis) yang harus ada pada website desa :
+1. Menu PPID
+   Pada menu PPID ini berisi tentang :+1: 
+   * Profil PPID
+   * Visi dan Misi PPID
+   * Struktur Organisasi PPID Desa
+   * Tugas dan Wewenang PPID Desa
+   * Maklumat Layanan [(klik contoh)](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/431)
+   * Prosedur layanan informasi [(Klik Contoh)](https://www.tanjungharosikabukabupadangpanjang.desa.id/index.php/first/kategori/79)
+   * Regulasi Informasi Publik Desa [(Klik Contoh)](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
+   * Laporan Tahunan PPID Desa [(Contoh Laporan)](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/685)
+   
+2. Menu DIP
+   Pada menu Daftar Informasi Publik (DIP) sebagai berikut :+1: 
+   * Informasi Berkala
+   * Informasi Serta Merta
+   * Informasi Setiap Saat
+   * Informasi Yang di Kecualikan
+   * Rekap DIP Setiap Tahun
+
+Catatan : pembuatan menu (statis/dinamis) disesuaikan saja tergantung inovasi kita dimasing-masing desa.
 
 Sebagai contoh lain, untuk memudahkan pencarian produk hukum desa, seperti Peraturan Desa dan SK Kepala Desa, daftar produk hukum dapat disediakan di halaman tersendiri dan tidak harus dicampur dengan informasi publik lainnya.
 
