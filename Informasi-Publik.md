@@ -26,6 +26,10 @@ Sesuai peraturan, informasi publik yang harus ada pada website desa :
    * Informasi Yang di Kecualikan
    * Rekap DIP Setiap Tahun
 
+Contoh website OpenSID yang menyediakan menu statis sesuai dengan daftar di atas dapat dilihat di https://www.tanjungharosikabukabupadangpanjang.desa.id/
+
+![contoh-website](https://user-images.githubusercontent.com/249563/67661282-e2710d00-f9b4-11e9-8b17-0eb7ddd2f9dd.jpg)
+
 Pembuatan menu (statis/dinamis) untuk menampilkan informasi tersebut dapat disesuaikan tergantung inovasi masing-masing desa.
 
 Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa di tempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
