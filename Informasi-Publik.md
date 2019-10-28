@@ -1,6 +1,7 @@
 ![jenis-informasi-publik](https://user-images.githubusercontent.com/249563/67644629-30ffb680-f977-11e9-8271-a6f2a3dddf35.jpg)
 
-**Dasar Hukum :**
+Dasar Hukum :
+
 Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 1. Undang Undang Republik Indonesia Nomor 14 Tahun 2008 Tentang Keterbukaan Informasi Publik.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
 2. Peraturan Komisi Informasi Publik  Nomor 1 tahun 2010 tentang Pelaksanaan Undang-Undang Nomor 14 tahun 2008 tentang 
