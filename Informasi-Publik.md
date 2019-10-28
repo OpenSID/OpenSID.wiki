@@ -169,7 +169,7 @@ Penampakan informasi publik di website desa tidak harus diartikan secara literal
 Berikut menu (Menu Statis/dinamis) yang harus ada pada website desa :
 1. Menu PPID
    
-  Pada menu PPID ini berisi tentang :+1: 
+   Pada menu PPID ini berisi tentang :+1: 
    * Profil PPID
    * Visi dan Misi PPID
    * Struktur Organisasi PPID Desa
