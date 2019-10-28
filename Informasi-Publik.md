@@ -43,17 +43,17 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
         * Laporan penyelenggaraan Pemerintahan Desa akhir tahun anggaran; dan/atau 
         * laporan penyelenggaraan Pemerintahan Desa akhir masa jabatan;
 
-    g.	Laporan Keuangan Pemerintah Desa yang paling sedikit terdiri atas:
+     g.	Laporan Keuangan Pemerintah Desa yang paling sedikit terdiri atas:
 
-        1.	laporan realisasi Anggaran Pendapatan dan Belanja Desa;
+        1. laporan realisasi Anggaran Pendapatan dan Belanja Desa;
 
-       2.	laporan realisasi kegiatan;
+        2. laporan realisasi kegiatan;
 
-       3.	kegiatan yang belum selesai dan/atau tidak terlaksana;
+        3. kegiatan yang belum selesai dan/atau tidak terlaksana;
 
-       4.	sisa anggaran; dan
+        4. sisa anggaran; dan
 
-       5.	alamat pengaduan;
+        5. alamat pengaduan;
 
     h.	daftar peraturan dan rancangan peraturan Pemerintah Desa; dan
 
