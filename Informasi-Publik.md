@@ -1,5 +1,14 @@
 ![jenis-informasi-publik](https://user-images.githubusercontent.com/249563/67644629-30ffb680-f977-11e9-8271-a6f2a3dddf35.jpg)
 
+**Dasar Hukum :**
+Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
+1. Undang Undang Republik Indonesia Nomor 14 Tahun 2008 Tentang Keterbukaan Informasi Publik.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
+2. Peraturan Komisi Informasi Publik  Nomor 1 tahun 2010 tentang Pelaksanaan Undang-Undang Nomor 14 tahun 2008 tentang 
+   Keterbukaan Informasi Publik. [Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
+3. Peraturan Mentri Dalam Negeri Republik Indonesia Nomor 3 Tahun 2017, tentang Pedoman Pengelolaan Informasi dan 
+   Dokumentasi Kementrian Dalam Negeri dan Pemerintah Daerah. [Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)	
+4. Peraturan Komisi Informasi Publik (Perkip) Nomor 1 Tahun 2018 tentang Standar Layanan Informasi Publik Desa.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
+
 Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkim 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. Informasi tersebut wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018.
 
 Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa di tempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
