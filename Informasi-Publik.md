@@ -7,7 +7,7 @@ Sebelum menggunakan OpenSID untuk memenuhi kewajiban desa menyediakan informasi 
 Sesuai peraturan, informasi publik yang harus ada pada website desa :
 1. Informasi PPID
    
-   Pada informasi PPID ini berisi tentang :+1: 
+   Informasi PPID yang perlu ditampilkan termasuk :+1: 
    * Profil PPID
    * Visi dan Misi PPID
    * Struktur Organisasi PPID Desa
@@ -19,7 +19,7 @@ Sesuai peraturan, informasi publik yang harus ada pada website desa :
    
 2. Informasi DIP
   
-   Pada menu Daftar Informasi Publik (DIP) sebagai berikut :+1: 
+   Daftar Informasi Publik (DIP) yang perlu ditampilkan termasuk :+1: 
    * Informasi Berkala
    * Informasi Serta Merta
    * Informasi Setiap Saat
