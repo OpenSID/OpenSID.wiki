@@ -75,6 +75,24 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 * informasi tentang racun pada bahan makanan yang dikonsumsi oleh masyarakat; dan/atau
 * informasi tentang rencana gangguan terhadap utilitas publik.
 
+(2)	Standar pengumuman informasi sebagaimana dimaksud pada ayat (1) paling sedikit meliputi:
+
+* potensi bahaya dan/atau besaran dampak yang dapat ditimbulkan;
+
+* pihak yang berpotensi terkena dampak bagi masyarakat umum;
+
+* prosedur dan tempat evakuasi apabila keadaan darurat terjadi;
+
+* cara menghindari bahaya dan/atau dampak yang ditimbulkan;
+
+* cara mendapatkan bantuan dari pihak yang berwenang;
+
+* pihak yang wajib mengumumkan informasi yang dapat mengancam hajat hidup orang banyak dan ketertiban umum;
+
+* tata cara pengumuman informasi apabila keadaan darurat terjadi; dan
+
+* upaya yang dilakukan oleh Badan Publik dan/atau pihak yang berwenang dalam menanggulangi bahaya dan/atau dampak yang ditimbulkan.
+
 
 Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkim 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. Informasi tersebut wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018.
 
