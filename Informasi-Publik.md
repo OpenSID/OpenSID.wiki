@@ -21,8 +21,13 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
         *  tugas dan fungsi,
         *  struktur organisasi,
         *  profil singkat pejabat (Kades & PraDes);
-     b. matriks Program atau kegiatan yang sedang dijalankan yang meliputi; nama program/kegiatan, jadwal waktu 
-        pelaksanaan, penanggungjawab sumber dan besaran anggaran;
+
+     b. matriks Program atau kegiatan yang sedang dijalankan yang meliputi;
+        *  nama program/kegiatan,
+        *  jadwal waktu pelaksanaan,
+        *  penanggungjawab sumber dan,
+        *  besaran anggaran;
+
      c. matriks Program masuk Desa yang meliputi program dari Pemerintah Pusat, Daerah Provinsi, Daerah Kabupaten/Kota, 
         dan pihak ke 3 (tiga) serta data penerima bantuan program;
 
