@@ -1,6 +1,6 @@
 ![jenis-informasi-publik](https://user-images.githubusercontent.com/249563/67644629-30ffb680-f977-11e9-8271-a6f2a3dddf35.jpg)
 
-Dasar Hukum :
+## DASAR HUKUM :
 
 Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 1. Undang Undang Republik Indonesia Nomor 14 Tahun 2008 Tentang Keterbukaan Informasi Publik.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
@@ -9,6 +9,19 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 3. Peraturan Mentri Dalam Negeri Republik Indonesia Nomor 3 Tahun 2017, tentang Pedoman Pengelolaan Informasi dan 
    Dokumentasi Kementrian Dalam Negeri dan Pemerintah Daerah. [Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)	
 4. Peraturan Komisi Informasi Publik (Perkip) Nomor 1 Tahun 2018 tentang Standar Layanan Informasi Publik Desa.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
+
+## INFORMASI PUBLIK DESA YANG WAJIB DISEDIAKAN DAN DIUMUMKAN
+
+1. Informasi Berkala
+   * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
+profil Badan Publik Desa yang meliputi alamat, visi-misi, tugas dan fungsi, struktur organisasi, dan profil singkat pejabat;
+
+b.	matriks Program atau kegiatan yang sedang dijalankan yang meliputi; nama program/kegiatan, jadwal waktu pelaksanaan, penanggungjawab sumber dan besaran anggaran;
+
+c.	matriks Program masuk Desa yang meliputi program dari Pemerintah Pusat, Daerah Provinsi, Daerah
+
+1. 
+
 
 Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkim 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. Informasi tersebut wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018.
 
