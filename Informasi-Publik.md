@@ -32,6 +32,7 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
         *  program dari Pemerintah Pusat,Daerah Provinsi, Daerah Kabupaten/Kota, dan
         *  kerjasama pihak ke 3 (tiga) 
         *  data penerima bantuan program;DLL
+    
     d. Dokumen Rencana Pembangunan Jangka Menengah Desa, Rencana Kerja Pemerintah Desa dan Daftar Usulan Rencana Kerja 
        Pemerintah dan Anggaran Pendapatan dan Belanja Desa;
     e. Peraturan Desa tentang Anggaran Pendapatan dan Belanja Desa tahun berjalan;
