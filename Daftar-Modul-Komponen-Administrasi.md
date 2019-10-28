@@ -98,7 +98,7 @@ Menu ini mengelompokkan modul terkait mengatur unsur Komponen Web termasuk menge
 * _Menu_, untuk mengelola menu statis maupun menu dinamis (kategori artikel) yang ditampilkan di Web. Panduannya ada di [[Menu]].
 * _Komentar_, untuk mengelola komentar yang ditulis oleh pengunjung pada artikel Web. Panduannya ada di [[Komentar]].
 * _Galeri_, untuk mengelola album gambar yang ditampilkan di Web. Panduannya ada di [[Galeri]].
-* _Dokumen_, untuk mengelola dokumen yang potensial ditampilkan di Web. Panduannya ada di [[Dokumen]].
+* _Informasi Publik_, untuk mengelola dokumen yang diperlukan untuk memenuhi kewajiban informasi publik untuk ditampilkan di Web. Panduannya ada di [Informasi Publik](Informasi-Publik).
 * _Media Sosial_, untuk mengelola penampilan tautan di widget media sosial. Panduannya ada di [[Media Sosial]].
 * _Slider_, untuk mengatur gambar yang ditampilkan pada slider di Web. Panduannya ada di [[Slider]].
 
