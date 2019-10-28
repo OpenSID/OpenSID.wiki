@@ -15,19 +15,20 @@ Arsip _Informasi Publik_ dapat ditampilkan di website OpenSID melalui menu stati
 
 Arsip Informasi Publik dikelola di halaman _Informasi Publik_, yang dapat diakses melalui menu _Admin Web > Informasi Publik_, seperti terlihat di gambar berikut.
 
-<img width="80%" alt="halaman-dokumen" src="https://user-images.githubusercontent.com/33612251/58425782-4b361f80-80cd-11e9-8630-74491d8a3d1e.png">
+<img width="80%" alt="informasi-publik" src="https://user-images.githubusercontent.com/249563/67645782-b63a9980-f97e-11e9-875c-58a3f808e8dc.jpg">
 
 ## Tambahkan Informasi Publik Baru
 
 Untuk menambah dokumen Informasi Publik baru, klik tombol _Tambah Informasi Publik Baru_.
 
-<img width="80%" alt="tambah-dokumen-baru" src="https://user-images.githubusercontent.com/33612251/58425860-87698000-80cd-11e9-82cf-58c602ef1a26.png">
+<img width="80%" alt="tambah-informasi-publik" src="https://user-images.githubusercontent.com/249563/67645783-b6d33000-f97e-11e9-82a6-011188c0eaad.jpg">
 
 Di form yang ditampilkan, isi judul dokumen/keterangan singkat, unggah berkas dokumen, pilih kategori Informasi Publik, dan isi tahun diterbitkannya dokumen tersebut.  Klik _Simpan_ untuk menyimpan data dokumen informasi publik baru itu.
 
-<img width="80%" alt="form-tambah-dokumen-baru" src="https://user-images.githubusercontent.com/33612251/58425965-dadbce00-80cd-11e9-9d66-4819c25594de.png">
+<img width="80%" alt="form-informasi-publik" src="https://user-images.githubusercontent.com/249563/67645781-b63a9980-f97e-11e9-92b4-95527dd0751e.jpg">
 
 ## Aksi Data Dokumen
 
 Untuk mengubah data, menghapus, mengunduh, mengaktifkan atau menonaktifkan suatu dokumen informasi publik, klik tombol seperti terlihat di gambar berikut.
-![](https://user-images.githubusercontent.com/33612251/58426140-3f972880-80ce-11e9-8c43-6b69b29cc36a.png)
+
+<img width="80%" alt="aksi-informasi-publik" src="https://user-images.githubusercontent.com/249563/67645779-b63a9980-f97e-11e9-876f-a40e6cc3b56d.jpg">
