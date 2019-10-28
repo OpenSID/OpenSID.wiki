@@ -13,6 +13,8 @@ Petunjuk berikut di halaman ini menjelaskan pengelolaan arsip _Informasi Publik_
 
 Arsip _Informasi Publik_ dapat ditampilkan di website OpenSID melalui menu statis. Cara menampilkan arsip _Informasi Publik_ di website OpenSID dijelaskan di [[Tampilkan Informasi Publik di Web]].
 
+## Halaman Informasi Publik
+
 Arsip Informasi Publik dikelola di halaman _Informasi Publik_, yang dapat diakses melalui menu _Admin Web > Informasi Publik_, seperti terlihat di gambar berikut.
 
 <img width="80%" alt="informasi-publik" src="https://user-images.githubusercontent.com/249563/67645782-b63a9980-f97e-11e9-875c-58a3f808e8dc.jpg">
