@@ -4,6 +4,8 @@ Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang 
 
 Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa ditempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
 
+Sebagai contoh lain, untuk memudahkan pencarian produk hukum desa, seperti Peraturan Desa dan SK Kepala Desa, daftar produk hukum dapat disediakan di halaman tersendiri dan tidak harus dicampur dengan informasi publik lainnya.
+
 Walaupun demikian, untuk memudahkan pengumpulan dokumen yang bertujuan memenuhi kewajiban desa menyediakan informasi publik, 
 OpenSID menyediakan arsip dokumen _Informasi Publik_ untuk memudahkan penyimpanan, pencarian dan penampakan dokumen informasi publik. Dokumen yang sudah dalam format elektronik, seperti PDF atau MS Word, dapat langsung diunggah. Dokumen berbentuk cetakan kertas atau bentuk cetakan lain perlu discan dulu ke format elektronik.
 
@@ -15,17 +17,17 @@ Arsip Informasi Publik dikelola di halaman _Informasi Publik_, yang dapat diakse
 
 <img width="80%" alt="halaman-dokumen" src="https://user-images.githubusercontent.com/33612251/58425782-4b361f80-80cd-11e9-8630-74491d8a3d1e.png">
 
-## Tambahkan Dokumen Baru
+## Tambahkan Informasi Publik Baru
 
 Untuk menambah dokumen Informasi Publik baru, klik tombol _Tambah Informasi Publik Baru_.
 
 <img width="80%" alt="tambah-dokumen-baru" src="https://user-images.githubusercontent.com/33612251/58425860-87698000-80cd-11e9-82cf-58c602ef1a26.png">
 
-Di form yang ditampilkan, isi judul dokumen/keterangan singkat dan unggah berkas dokumen.  Klik _Simpan_ untuk menyimpan data dokumen baru itu.
+Di form yang ditampilkan, isi judul dokumen/keterangan singkat, unggah berkas dokumen, pilih kategori Informasi Publik, dan isi tahun diterbitkannya dokumen tersebut.  Klik _Simpan_ untuk menyimpan data dokumen informasi publik baru itu.
 
 <img width="80%" alt="form-tambah-dokumen-baru" src="https://user-images.githubusercontent.com/33612251/58425965-dadbce00-80cd-11e9-9d66-4819c25594de.png">
 
 ## Aksi Data Dokumen
 
-Untuk mengubah data, menghapus, mengunduh, mengaktifkan atau menonaktifkan suatu dokumen, klik tombol seperti terlihat di gambar berikut.
+Untuk mengubah data, menghapus, mengunduh, mengaktifkan atau menonaktifkan suatu dokumen informasi publik, klik tombol seperti terlihat di gambar berikut.
 ![](https://user-images.githubusercontent.com/33612251/58426140-3f972880-80ce-11e9-8c43-6b69b29cc36a.png)
