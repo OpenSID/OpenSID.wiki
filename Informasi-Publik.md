@@ -12,7 +12,7 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 
 ## INFORMASI PUBLIK DESA YANG WAJIB DISEDIAKAN DAN DIUMUMKAN
 
-1. Informasi Berkala
+### 1. Informasi Berkala
    * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
 
      a. Profil Badan Publik Desa yang meliputi :
