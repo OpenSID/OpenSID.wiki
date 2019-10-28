@@ -11,7 +11,7 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 4. Peraturan Komisi Informasi Publik (Perkip) Nomor 1 Tahun 2018 tentang Standar Layanan Informasi Publik Desa.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
 
 ## INFORMASI PUBLIK DESA YANG WAJIB DISEDIAKAN DAN DIUMUMKAN 
-Informasi publik yang wajib wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 S/D 6 Peraturan Komisi Informasi RI Nomor 1 tahun 2018 adalah sebagai berikut :
+Informasi publik yang wajib wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 2 s/d Pasal 6 Peraturan Komisi Informasi RI Nomor 1 tahun 2018 adalah sebagai berikut :
 
 ### 1. Informasi Berkala
    * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
