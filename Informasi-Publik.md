@@ -11,6 +11,7 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 4. Peraturan Komisi Informasi Publik (Perkip) Nomor 1 Tahun 2018 tentang Standar Layanan Informasi Publik Desa.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
 
 ## INFORMASI PUBLIK DESA YANG WAJIB DISEDIAKAN DAN DIUMUMKAN 
+Informasi publik yang wajib wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018 adalah sebagai berikut :
 
 ### 1. Informasi Berkala
    * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
@@ -148,21 +149,34 @@ n. Anggaran Dasar dan Anggaran Rumah Tangga BUM Desa; dan
 o. Standar Operasional Prosedur Pengelolaan BUM Desa.
 
 
+### 4. Informasi Dikecualikan
+Pemerintah Desa wajib membuka akses Informasi Publik Desa bagi setiap Pemohon Informasi Publik, selain informasi yang dikecualikan sebagaimana diatur dalam Pasal 17 Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik.
 
-Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkim 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. Informasi tersebut wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018.
+(1) Pengecualian Informasi Publik Desa didasarkan pada pengujian tentang konsekuensi yang timbul apabila suatu informasi 
+    diberikan serta setelah dipertimbangkan dengan saksama bahwa menutup Informasi Publik Desa dapat melindungi 
+    kepentingan yang lebih besar daripada membukanya atau sebaliknya.
 
+(2) Pengeculian Informasi Publik Desa sebagaimana dimaksud pada ayat (1) dibahas dalam musyawarah Desa.
+
+
+## PETUGAS LAYANAN INFORMASI PUBLIK
+
+Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkip 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. 
+
+## PENERAPAN INFORMASI PUBLIK DI WEBSITE DESA MELALUI OPENSID
 Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa di tempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
 
 Sebagai contoh lain, untuk memudahkan pencarian produk hukum desa, seperti Peraturan Desa dan SK Kepala Desa, daftar produk hukum dapat disediakan di halaman tersendiri dan tidak harus dicampur dengan informasi publik lainnya.
 
 Walaupun demikian, untuk memudahkan pengumpulan dokumen yang bertujuan memenuhi kewajiban desa menyediakan informasi publik, 
+
 OpenSID menyediakan arsip dokumen _Informasi Publik_ untuk memudahkan penyimpanan, pencarian dan penampakan dokumen informasi publik. Dokumen yang sudah dalam format elektronik, seperti PDF atau MS Word, dapat langsung diunggah. Dokumen berbentuk cetakan kertas atau bentuk cetakan lain perlu discan dulu ke format elektronik.
 
 Petunjuk berikut di halaman ini menjelaskan pengelolaan arsip _Informasi Publik_. 
 
 Arsip _Informasi Publik_ dapat ditampilkan di website OpenSID melalui menu statis. Cara menampilkan arsip _Informasi Publik_ di website OpenSID dijelaskan di [[Tampilkan Informasi Publik di Web]].
 
-## Halaman Informasi Publik
+## HALAMAN INFORMASI PUBLIK
 
 Arsip Informasi Publik dikelola di halaman _Informasi Publik_, yang dapat diakses melalui menu _Admin Web > Informasi Publik_, seperti terlihat di gambar berikut.
 
