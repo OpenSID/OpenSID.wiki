@@ -93,6 +93,8 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 
 * upaya yang dilakukan oleh Badan Publik dan/atau pihak yang berwenang dalam menanggulangi bahaya dan/atau dampak yang ditimbulkan.
 
+(3)	Informasi Publik Desa yang Wajib Diumumkan Secara Serta Merta diumumkan paling sedikit pada papan pengumuman Desa 
+        dan/atau media lain yang lazim digunakan dan dijangkau dengan mudah oleh masyarakat.
 
 Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkim 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. Informasi tersebut wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018.
 
