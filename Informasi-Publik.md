@@ -10,7 +10,7 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
    Dokumentasi Kementrian Dalam Negeri dan Pemerintah Daerah. [Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)	
 4. Peraturan Komisi Informasi Publik (Perkip) Nomor 1 Tahun 2018 tentang Standar Layanan Informasi Publik Desa.[Download](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
 
-## INFORMASI PUBLIK DESA YANG WAJIB DISEDIAKAN DAN DIUMUMKAN
+## INFORMASI PUBLIK DESA YANG WAJIB DISEDIAKAN DAN DIUMUMKAN 
 
 ### 1. Informasi Berkala
    * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
@@ -95,6 +95,59 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 
 (3)	Informasi Publik Desa yang Wajib Diumumkan Secara Serta Merta diumumkan paling sedikit pada papan pengumuman Desa 
         dan/atau media lain yang lazim digunakan dan dijangkau dengan mudah oleh masyarakat.
+
+### 3. Informasi Setiap Saat
+Setiap Pemerintah Desa wajib menyediakan Informasi Publik Desa yang Wajib Tersedia Setiap Saat yang paling sedikit terdiri atas:
+
+a. Daftar Informasi Publik Desa yang paling sedikit berisi ringkasan isi informasi, pejabat/unit yang menguasai informasi, 
+   penanggungjawab pembuatan/penerbitan informasi, waktu dan tempat pembuatan informasi, format informasi yang tersedia, 
+   jangka waktu penyimpanan atau masa retensi arsip;
+
+b. informasi tentang Peraturan Desa, Peraturan Bersama Kepala Desa, Peraturan Kepala Desa, Keputusan Badan Permusyawaratan 
+   Desa yang paling sedikit terdiri atas:
+
+* dokumen pendukung kajian atau pertimbangan yang mendasari terbitnya peraturan dan/atau keputusan tersebut;
+
+* peraturan dan/atau keputusan dari berbagai pihak;
+
+* risalah rapat dari proses pembentukan peraturan dan/atau keputusan tersebut;
+
+* rancangan peraturan dan/atau keputusan tersebut;
+
+* tahap perumusan peraturan dan/atau keputusan tersebut; dan
+
+* peraturan dan/atau keputusan yang telah diterbitkan.
+
+
+c. seluruh dokumen Informasi Publik Desa Berkala wajib disediakan;
+
+d. profil lengkap Kepala Desa dan Perangkat Desa;
+
+e. profil Desa;
+f. surat perjanjian dengan pihak ketiga berikut dokumen pendukungnya;
+
+g. surat menyurat pimpinan atau pejabat Pemerintah Desa dalam rangka pelaksanaan tugas pokok dan fungsinya;
+
+h. data perbendaharaan atau inventaris;
+
+i. informasi mengenai proses dan penetapan pemilihan kepala Desa;
+
+j. berita acara hasil musyawarah Badan Permusyawaratan Desa, Musyawarah Desa dan Musyawarah Perencanaan Pembangunan Desa;
+
+k. informasi mengenai kegiatan pelayanan Informasi Publik yang dilaksanakan, sarana dan prasarana layanan Informasi Publik 
+   yang dimiliki beserta kondisinya, sumber daya manusia yang menangani layanan Informasi Publik beserta kualifikasinya, 
+   anggaran layanan Informasi Publik serta laporan penggunaannya;
+
+l. Informasi Publik Desa lainnya yang telah dinyatakan terbuka bagi masyarakat berdasarkan mekanisme keberatan dan/atau 
+   penyelesaian sengketa di Komisi Informasi dan proses hukum lainnya;
+
+m. Berita Acara Pembentukan, Penggabungan dan/atau Pembubaran BUM Desa;
+
+n. Anggaran Dasar dan Anggaran Rumah Tangga BUM Desa; dan
+
+o. Standar Operasional Prosedur Pengelolaan BUM Desa.
+
+
 
 Sesuai Peraturan Komisi Informasi Republik Indonesia Nomor 1 tahun 2018 tentang Standar Layanan Informasi Publik Desa, bahwa Pemerintah Desa wajib menetapkan Pejabat Pengelola Informasi dan Dokumnentasi  (PPID) Desa (Pasal 9 Ayat (1) sampai dengan Ayat (4) Perkim 1/2018 sebagai petugas yang mengelola semua dokumen informasi desa seperti informasi berkala, informasi sedia setiap saat, informasi serta merta, dan informasi yang dikecualikan. Informasi tersebut wajib di umumkan atau di informasikan kepada masyarakat melalui Sistem Informasi Desa (SID) sebagaimana diatur dalam Pasal 1 Ayat (17) Peraturan Komisi Informasi RI Nomor 1 tahun 2018.
 
