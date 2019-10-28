@@ -3,12 +3,11 @@
 Sebelum menggunakan OpenSID untuk memenuhi kewajiban desa menyediakan informasi publik, pastikan anda telah memahami dasar hukumnya termasuk informasi apa yang perlu disediakan dan apa peran Petugas Layanan Informasi Publik. Informasi itu dapat anda lihat di [[Dasar Hukum Informasi Publik]].
 
 ## PENERAPAN INFORMASI PUBLIK DI WEBSITE DESA MELALUI OPENSID
-Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa di tempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
 
-Berikut menu (Menu Statis/dinamis) yang harus ada pada website desa :
-1. Menu PPID
+Sesuai peraturan, informasi publik yang harus ada pada website desa :
+1. Informasi PPID
    
-   Pada menu PPID ini berisi tentang :+1: 
+   Pada informasi PPID ini berisi tentang :+1: 
    * Profil PPID
    * Visi dan Misi PPID
    * Struktur Organisasi PPID Desa
@@ -18,7 +17,7 @@ Berikut menu (Menu Statis/dinamis) yang harus ada pada website desa :
    * Regulasi Informasi Publik Desa [(Klik Contoh)](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/436)
    * Laporan Tahunan PPID Desa [(Contoh Laporan)](https://tanjungharosikabukabupadangpanjang.desa.id/first/artikel/685)
    
-2. Menu DIP
+2. Informasi DIP
   
    Pada menu Daftar Informasi Publik (DIP) sebagai berikut :+1: 
    * Informasi Berkala
@@ -27,7 +26,9 @@ Berikut menu (Menu Statis/dinamis) yang harus ada pada website desa :
    * Informasi Yang di Kecualikan
    * Rekap DIP Setiap Tahun
 
-Catatan : pembuatan menu (statis/dinamis) disesuaikan saja tergantung inovasi kita dimasing-masing desa.
+Pembuatan menu (statis/dinamis) untuk menampilkan informasi tersebut dapat disesuaikan tergantung inovasi masing-masing desa.
+
+Penampakan informasi publik di website desa tidak harus diartikan secara literal, yaitu tidak perlu dilakukan melalui menu dengan judul 'Informasi Publik', melainkan dapat di tampilkan di website desa di tempat yang sesuai dengan fungsi informasi yang bersangkutan. Sebagai contoh, _Informasi Serta Merta_, seperti pengumuman adanya ancaman bencana, selain di papan pengumuman desa, tentunya juga baiknya di pasang di website desa secara menyolok, misalnya di banner halaman muka.
 
 Sebagai contoh lain, untuk memudahkan pencarian produk hukum desa, seperti Peraturan Desa dan SK Kepala Desa, daftar produk hukum dapat disediakan di halaman tersendiri dan tidak harus dicampur dengan informasi publik lainnya.
 
