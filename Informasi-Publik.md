@@ -14,9 +14,13 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 
 1. Informasi Berkala
    * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
+
      a. profil Badan Publik Desa yang meliputi :
         * alamat
-          visi-misi, tugas dan fungsi, struktur organisasi, dan profil singkat pejabat;
+        *  visi-misi
+        *  tugas dan fungsi,
+        *  struktur organisasi,
+        *  profil singkat pejabat (Kades & PraDes);
      b. matriks Program atau kegiatan yang sedang dijalankan yang meliputi; nama program/kegiatan, jadwal waktu 
         pelaksanaan, penanggungjawab sumber dan besaran anggaran;
      c. matriks Program masuk Desa yang meliputi program dari Pemerintah Pusat, Daerah Provinsi, Daerah Kabupaten/Kota, 
