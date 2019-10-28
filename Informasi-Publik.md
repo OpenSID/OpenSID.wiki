@@ -36,9 +36,7 @@ Penampakan informasi publik di website desa tidak harus diartikan secara literal
 
 Sebagai contoh lain, untuk memudahkan pencarian produk hukum desa, seperti Peraturan Desa dan SK Kepala Desa, daftar produk hukum dapat disediakan di halaman tersendiri dan tidak harus dicampur dengan informasi publik lainnya.
 
-Walaupun demikian, untuk memudahkan pengumpulan dokumen yang bertujuan memenuhi kewajiban desa menyediakan informasi publik, 
-
-OpenSID menyediakan arsip dokumen _Informasi Publik_ untuk memudahkan penyimpanan, pencarian dan penampakan dokumen informasi publik. Dokumen yang sudah dalam format elektronik, seperti PDF atau MS Word, dapat langsung diunggah. Dokumen berbentuk cetakan kertas atau bentuk cetakan lain perlu discan dulu ke format elektronik.
+Walaupun demikian, untuk memudahkan pengumpulan dokumen yang bertujuan memenuhi kewajiban desa menyediakan informasi publik, OpenSID menyediakan arsip dokumen _Informasi Publik_ untuk memudahkan penyimpanan, pencarian dan penampakan dokumen informasi publik. Dokumen yang sudah dalam format elektronik, seperti PDF atau MS Word, dapat langsung diunggah. Dokumen berbentuk cetakan kertas atau bentuk cetakan lain perlu discan dulu ke format elektronik.
 
 Petunjuk berikut di halaman ini menjelaskan pengelolaan arsip _Informasi Publik_. 
 
