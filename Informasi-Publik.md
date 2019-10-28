@@ -35,11 +35,13 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
     
      d. Dokumen Rencana Pembangunan Jangka Menengah Desa, Rencana Kerja Pemerintah Desa dan Daftar Usulan Rencana Kerja 
         Pemerintah dan Anggaran Pendapatan dan Belanja Desa;
-     e. Peraturan Desa tentang Anggaran Pendapatan dan Belanja Desa tahun berjalan;
-     f. Laporan Kinerja Pemerintah Desa yang meliputi paling sedikit:
-     g. Laporan penyelenggaraan Pemerintahan Desa akhir tahun anggaran; dan/atau
 
-2.	laporan penyelenggaraan Pemerintahan Desa akhir masa jabatan;
+     e. Peraturan Desa tentang Anggaran Pendapatan dan Belanja Desa tahun berjalan;
+
+     f. Laporan Kinerja Pemerintah Desa yang meliputi paling sedikit:
+
+        * Laporan penyelenggaraan Pemerintahan Desa akhir tahun anggaran; dan/atau 
+        * laporan penyelenggaraan Pemerintahan Desa akhir masa jabatan;
 
 g.	Laporan Keuangan Pemerintah Desa yang paling sedikit terdiri atas:
 
