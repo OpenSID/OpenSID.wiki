@@ -30,7 +30,7 @@ Admin Web<br>
     * [Menu Dinamis](Menu-Dinamis)
 * [Komentar](Pengelolaan-Komentar)
 * [Galeri](Pengelolaan-Galeri)
-* [Dokumen](Pengelolaan-Dokumen)
+* [Informasi Publik](Informasi-Publik)
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
 
