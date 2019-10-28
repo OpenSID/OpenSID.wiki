@@ -1,5 +1,4 @@
-![Informasi Publik](https://user-images.githubusercontent.com/32125282/67658920-9eb6dd00-f98d-11e9-8912-19ee1b38dfec.jpg)
-
+![Informasi Publik](https://user-images.githubusercontent.com/32125282/67659373-b80c5900-f98e-11e9-8d7b-f56ec0fc82cb.jpg)
 
 ## DASAR HUKUM :
 
