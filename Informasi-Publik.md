@@ -15,21 +15,48 @@ Dasar hukum Keterbukaan informasi publik untuk desa adalah sebagai berikut:
 1. Informasi Berkala
    * Setiap Pemerintah Desa wajib mengumumkan secara berkala Informasi Publik Desa yang paling sedikit terdiri atas:
 
-     a. profil Badan Publik Desa yang meliputi :
+     a. Profil Badan Publik Desa yang meliputi :
         * alamat
         *  visi-misi
         *  tugas dan fungsi,
         *  struktur organisasi,
         *  profil singkat pejabat (Kades & PraDes);
 
-     b. matriks Program atau kegiatan yang sedang dijalankan yang meliputi;
+     b. Matriks Program atau kegiatan yang sedang dijalankan yang meliputi;
         *  nama program/kegiatan,
         *  jadwal waktu pelaksanaan,
         *  penanggungjawab sumber dan,
         *  besaran anggaran;
 
-     c. matriks Program masuk Desa yang meliputi program dari Pemerintah Pusat, Daerah Provinsi, Daerah Kabupaten/Kota, 
-        dan pihak ke 3 (tiga) serta data penerima bantuan program;
+     c. Matriks Program masuk Desa yang meliputi :
+        *  program dari Pemerintah Pusat,Daerah Provinsi, Daerah Kabupaten/Kota, dan
+        *  kerjasama pihak ke 3 (tiga) 
+        *  data penerima bantuan program;DLL
+    d. Dokumen Rencana Pembangunan Jangka Menengah Desa, Rencana Kerja Pemerintah Desa dan Daftar Usulan Rencana Kerja 
+       Pemerintah dan Anggaran Pendapatan dan Belanja Desa;
+    e. Peraturan Desa tentang Anggaran Pendapatan dan Belanja Desa tahun berjalan;
+    f. Laporan Kinerja Pemerintah Desa yang meliputi paling sedikit:
+    g. Laporan penyelenggaraan Pemerintahan Desa akhir tahun anggaran; dan/atau
+
+2.	laporan penyelenggaraan Pemerintahan Desa akhir masa jabatan;
+
+g.	Laporan Keuangan Pemerintah Desa yang paling sedikit terdiri atas:
+
+1.	laporan realisasi Anggaran Pendapatan dan Belanja Desa;
+
+2.	laporan realisasi kegiatan;
+
+3.	kegiatan yang belum selesai dan/atau tidak terlaksana;
+
+4.	sisa anggaran; dan
+
+5.	alamat pengaduan;
+
+h.	daftar peraturan dan rancangan peraturan Pemerintah Desa; dan
+
+i.	informasi tentang hak dan tata cara mendapatkan Informasi Publik Desa.
+
+
 
 1. 
 
