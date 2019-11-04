@@ -96,8 +96,15 @@ Di contoh data awal v2.5.1 dan seterusnya, semua artikel kategori 1006, 1004, 10
 <img width="80%" title="phpmyadmin-import-error" src="https://user-images.githubusercontent.com/249563/30526619-bf15469e-9c5c-11e7-86dd-47db30ab9176.jpg">
 
 **J:** Error ini biasanya terjadi di server hosting pada waktu mengimport data yang diexport menggunakan phpmyadmin di server lokal. Untuk mengatasi masalah ini, hapus script `DEFINER='root'@'localhost'`. Error terjadi karena di hosting account 'root'@'localhost' tidak ada.
+Cara mencarinya : 
+1. buka database yang dibackup tersebut kemudian edit dengan notepad dan aplikasi scrip lainnya.
 
-Cara lain adalah dengan menggunakan fitur backup/restore yang disediakan oleh OpenSID. Masalah ini tidak akan terjadi jika menggunakan fitur yang dijelaskan di https://github.com/eddieridwan/OpenSID/wiki/Backup-dan-Restore.
+2. Berikut contoh script DEFINER='root'@'localhost'` yang akan dihapus tersebut, disini kita menggunakan DEFINER=`pema5553_pematangrahim3`@`localhost`:
+Lihat gambar dibawah ini :
+![hapus](https://user-images.githubusercontent.com/32125282/68104843-37f66e00-ff0f-11e9-9c2a-42c3fe5bc9ce.jpg)
+
+
+3. Cara lain adalah dengan menggunakan fitur backup/restore yang disediakan oleh OpenSID. Masalah ini tidak akan terjadi jika menggunakan fitur yang dijelaskan di https://github.com/eddieridwan/OpenSID/wiki/Backup-dan-Restore.
 
 ## T: Browser di hosting menampilkan pesan "Tidak aman". Bagaimana cara menghilangkan?
 
