@@ -38,11 +38,11 @@ Nama domain bisa dibeli di berbagai penyedia nama domain. Contoh desa yang memak
 
 Ada juga desa yang menumpang pada domain kabupaten atau kecamatan. Contoh desa yang menumpang di domain kabupaten: http://sid.sidoarjokab.go.id/.
 
-Ada pula yang mempergunakan domain yang disediakan oleh penyedia aplikasi SID, seperti _sideka.id_. Contoh desa yang menggunakan domain dari _sideka.id_: http://kemawi-somagede.sideka.id/.
+Ada pula yang mempergunakan domain yang disediakan oleh Layanan Mengonlinekan OpenSID, seperti namadesa.opendesa.id_. Contoh desa yang menggunakan domain dari opendesa.id_: http://www.pematangrahim.desa.id.
 
 ## Dapatkan layanan hosting
 
-Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang memanfaatkan fasilitas hosting yang disediakan penyedia aplikasi (seperti http://sideka.id), pada umumnya cukup membuat perjanjian dengan penyedia tersebut mengenai hosting yang mereka sediakan.
+Nanti pada waktu mau dipasang online, hosting website desa bisa di mana saja. Desa yang menumpang pada domain kabupaten biasanya tidak perlu memperoleh layanan hosting sendiri, karena cukup menumpang pada server kabupaten. Demikian juga, desa yang memanfaatkan fasilitas hosting yang disediakan oleh Perkumpulan Desa Digital Terbuka (OpenDesa) https://www.opendesa.id/.
 
 Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, biasanya perlu mendapatkan layanan hosting web sendiri.
 
@@ -50,22 +50,9 @@ Beberapa penyedia hosting telah menyatakan kesediaan mereka untuk memberi donasi
 
 1. [OpenDesa](https://www.opendesa.id/mengonlinekan-opensid/) 
 2. [Jogjaweb](https://jogjaweb.co.id/pelanggan/aff.php?aff=41)
+3. Dll
 
-
-Beberapa penyedia hosting lainnya yang digunakan desa:
-
-* dapurhosting.com
-* idhostinger.com
-* indoreg.co.id
-* cangkirhost.net, menyediakan ssl
-* hoststres.com, menyediakan ssl
-* rumahweb.com, mengizinkan penggunaan .htaccess
-* domainesia.com (Pilih paket super agar bisa menggunakan SSH, git, composer dll)
-* dll
-
-> Silakan tambahkan hosting lain yang juga digunakan desa.
-
-    Perhatian. OpenSID tidak memberikan rekomendasi hosting. Desa perlu melakukan evaluasi sendiri hosting mana 
+    Perhatian : OpenSID tidak memberikan rekomendasi hosting. Desa perlu melakukan evaluasi sendiri hosting mana 
     yang cocok untuk kebutuhan masing-masing desa. Berikut ini diuraikan beberapa kriteria yang dapat digunakan untuk 
     memilih hosting yang tepat.
 
@@ -101,7 +88,7 @@ Pertama-tama, kita perlu paham bahwa tidak ada satupun aplikasi online yang sepe
 
 Meskipun resiko kebobolan selalu ada, pemasangan aplikasi online terus berjalan, karena kemudahan/pendayagunaan/manfaat yang dimungkinkan oleh aplikasi online dianggap setimpal dengan resiko yang ada.
 
-Demikian juga dengan penyediaan aplikasi SID online, termasuk OpenSID. Sudah banyak aplikasi OpenSID desa, aplikasi SID CRI (OpenSID berasal dari SID CRI) dan aplikasi SIDEKA yang sudah online, demi memperoleh manfaat adanya SID online. Bahkan banyak aplikasi SID CRI desa yang sudah bertahun-tahun online.
+Demikian juga dengan penyediaan aplikasi SID online, termasuk OpenSID. Sudah banyak aplikasi OpenSID desa, aplikasi SID CRI (OpenSID berasal dari SID CRI) yang sudah online, demi memperoleh manfaat adanya SID online. Bahkan banyak aplikasi SID CRI desa yang sudah bertahun-tahun online.
 
 Pada umumnya, penyedia aplikasi atau hosting berusaha untuk mengantisipasi resiko serangan, dan menerapkan pertahanan terhadap resiko serangan tersebut (kalau tidak, aplikasi atau hosting mereka tidak akan laku). Jika terjadi peristiwa serangan, umumnya penyedia aplikasi atau hosting akan mempelajari serangan yang terjadi dan menutup titik lemah yang ditemukan.
 
