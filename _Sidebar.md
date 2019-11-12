@@ -30,12 +30,12 @@ Admin Web<br>
     * [Menu Dinamis](Menu-Dinamis)
 * [Komentar](Pengelolaan-Komentar)
 * [Galeri](Pengelolaan-Galeri)
-* [Informasi Publik](Informasi-Publik)
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
 
 [Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
 * [Produk Hukum](Produk-Hukum)
+* [Informasi Publik](Informasi-Publik)
 
 [Modul Keuangan](Keuangan)<br>
 * [Import Data](Import-Data)
