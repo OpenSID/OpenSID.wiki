@@ -4,24 +4,21 @@ OpenSID menyediakan berbagai setting konfigurasi aplikasi untuk menyesuaikan apl
 
 Di modul Admin, admin dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
 
-Setting modul dilakukan di halaman _Manajemen Modul_. Untuk menampilkan halaman _Manajemen Modul_, klik menu seperti terlihat di gambar berikut.
+Setting modul dilakukan di halaman _Pengaturan_. Untuk menampilkan halaman _Modul_, klik menu seperti terlihat di gambar berikut.
 
-<img width="80%" alt="menu-pengaturan-modul" src="https://cloud.githubusercontent.com/assets/249563/25831926/ac197566-34aa-11e7-9a16-63d033298595.png">
+Untuk mengubah setting suatu modul, klik tombol _Ubah_ seperti ditunjukkan pada gambar berikut untuk menampilkan _Form Modul_.
 
-<span>&nbsp;</span><br>
-Untuk mengubah setting suatu modul, klik tombol _Ubah_ seperti ditunjukkan pada gambar berikut untuk menampilkan _Form Manajemen Modul_.
-
-<img width="80%" alt="tombol-ubah-setting-modul" src="https://cloud.githubusercontent.com/assets/249563/25831928/ac1af440-34aa-11e7-9d25-02ea46ff5231.png">
+<img width="80%" alt="menu-pengaturan-modul" src="https://user-images.githubusercontent.com/51182125/68497028-34077a80-0286-11ea-9d82-b18ab8894a42.jpg">
 
 <span>&nbsp;</span><br>
 Klik tombol _Aktif_ untuk mengaktifkan modul itu dan klik tombol _Tidak Aktif_ untuk me-nonaktifkan modul tersebut. Klik _Simpan_ untuk menyimpan setting yang dipilih.
 
-<img width="80%" alt="aktif-nonaktifkan-modul" src="https://cloud.githubusercontent.com/assets/249563/25831925/ac186c98-34aa-11e7-870f-b3fe5788cd0d.png">
+<img width="80%" alt="aktif-nonaktifkan-modul" src="https://user-images.githubusercontent.com/51182125/68678262-3886a880-0590-11ea-8570-916379c2a39a.jpg">
 
 <span>&nbsp;</span><br>
-Gambar berikut menunjukkan tampilan menu modul utama setelah modul _Persil_, _Plan_, _Peta_ dan _SMS_ di-nonaktifkan.
+Gambar berikut menunjukkan tampilan menu modul utama setelah modul _Pertanahan di-nonaktifkan.
 
-<img width="80%" alt="tampilan-modul-setelah-dinonaktifkan" src="https://cloud.githubusercontent.com/assets/249563/25831927/ac1a9572-34aa-11e7-81bc-6bf5b7561698.png">
+<img width="80%" alt="tampilan-modul-setelah-dinonaktifkan" src="https://user-images.githubusercontent.com/51182125/68678608-d67a7300-0590-11ea-9c0a-0d676dad61ea.jpg">
 
 ## Setting Aplikasi
 
@@ -29,18 +26,18 @@ Di modul Admin, admin dapat menentukan setting aplikasi sesuai dengan kebutuhan 
 
 Setting aplikasi dilakukan di halaman _Setting Aplikasi_. Untuk menampilkan halaman _Setting Aplikasi_, klik menu seperti terlihat di gambar berikut.
 
-<img width="80%" alt="navigasi-halaman-setting-aplikasi" src="https://user-images.githubusercontent.com/249563/27312815-11760306-55ae-11e7-9b9e-0c24d1ce944a.png">
-
-<span>&nbsp;</span><br>
 Di halaman _Setting Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk menyimpan perubahan yang dibuat.
 
-<img width="80%" alt="navigasi-halaman-setting-aplikasi" src="https://user-images.githubusercontent.com/249563/27312815-11760306-55ae-11e7-9b9e-0c24d1ce944a.png">
+<img width="80%" alt="navigasi-halaman-setting-aplikasi" src="https://user-images.githubusercontent.com/51182125/68687238-79d28480-059f-11ea-86ca-b782bf0203f2.jpg">
+
 
 ## Daftar Setting
 
 |Setting|Keterangan|Default|
 | ---   | ---      | ---   |
 |admin_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan modul Administrasi.|Sistem Informasi Desa|
+|current_version|Setting ini untuk melihat Versi sekarang untuk migrasi|
+|dashboard_program_bantuan|Setting ini untuk melihat ID program bantuan yang ditampilkan di dashboard|
 |enable_tracking|Setting ini untuk menentukan apakah akan mengirim data nama dan lokasi desa ke server Tracker OpenSID. Data yang dikirim ditampilkan di http://tracksid.bangundesa.info/| Ya |
 |format_nomor_surat| Format penomoran surat, yang berisi kode isian template surat lainnya untuk membentuk nomor surat lengkap. |[kode_surat]/[nomor_surat, 3]/PEM/[tahun]|
 |google_key|** Perhatian. Mulai versi v18.06 (Juni 2018) semua peta menggunakan OpenStreetMap, dan Google API Key tidak diperlukan lagi.** Masukkan Google API Key yang diperoleh dari Google. API Key ini diperlukan untuk menampilkan peta di modul web. Panduan memperoleh Google API Key ada di [Panduan Memasang Google API Key](Memasang-Google-API-Key).||
@@ -60,14 +57,15 @@ Di halaman _Setting Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ 
 |timezone|Pilih zona waktu sesuai dengan lokasi desa|Asia/Jakarta|
 |tombol_cetak_surat|Tentukan apakah di form surat, akan ditampilkan tombol Cetak surat langsung kalau templatenya tersedia. |Tidak|
 |warna_tema_admin|Tentukan warna dasar tema komponen Admin |skin-purple|
-|web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema _hadakewa_ yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
 |website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
+|web_artikel_per_page|Setting ini untuk menentukan Jumlah artikel dalam satu halaman.|8|
+|web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema _hadakewa_ yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
 
 ## Setting sebutan_desa
 
 Berikut ini contoh tampilan layar aplikasi dan surat setelah mengubah setting sebutan_desa menjadi _kampung_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20515107/d8a0795c-b0f4-11e6-8126-5203b242978e.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68683694-d16df180-0599-11ea-9c08-88722c103a07.png" width="80%">
 
 <img src="https://cloud.githubusercontent.com/assets/249563/20515106/d89ff41e-b0f4-11e6-9bf5-265b01dfbf39.jpg" width="80%">
 
@@ -75,7 +73,7 @@ Berikut ini contoh tampilan layar aplikasi dan surat setelah mengubah setting se
 
 Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusun menjadi _jorong_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20827952/2e7654ba-b8c9-11e6-8c87-27633e972756.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68684563-47bf2380-059b-11ea-8908-cea29fd8e4cb.png" width="80%">
 
 ## Setting web_theme
 
@@ -83,11 +81,14 @@ Style untuk setiap tema harus ada di folder tersendiri di bawah folder _desa/css
 
 Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hadakewa_.
 
-<img width="80%" alt="contoh-tema-hadakewa" src="https://cloud.githubusercontent.com/assets/249563/25802599/4d72916a-3436-11e7-9798-bf7d28ba1520.png">
+<img width="80%" alt="contoh-tema-hadakewa" src="https://user-images.githubusercontent.com/51182125/68685347-95885b80-059c-11ea-9ae5-082477f5ee1f.png">
 
 <span>&nbsp;</span><br>
 Jika setting <em>web_theme</em> dikosongkan atau dihapus, tema yang diaktifkan adalah tema _default_ yang tersimpan di folder _desa/css/default_.
 
+<img width="80%" alt="contoh-tema-default" src="https://user-images.githubusercontent.com/51182125/68685707-1c3d3880-059d-11ea-858b-727532e23ea8.png">
+
+<span>&nbsp;</span><br>
 Di dalam OpenSID diperkenankan untuk menambah/membuat sendiri web_theme, dengan mengikuti ketentuan yang ada tentunya, kemudian meletakkan folder web_theme tersebut didalam folder _desa/themes/_ kemudian jangan lupa untuk melakukan _Migrasi Database_ terlebih dahulu. Karena salah satu fungsi _Migrasi Database_ adalah berfungsi untuk mendeteksi tema yang ditambahkan supaya bisa tampil di pilihan Pengaturan>Aplikasi.
 
 ## Menghapus index.php dari URL OpenSID
