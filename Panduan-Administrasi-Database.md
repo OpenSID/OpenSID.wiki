@@ -17,11 +17,17 @@ Fitur ini meng-ekspor data penduduk dalam format yang bisa langsung diimpor deng
 
 Untuk mengekspor data penduduk dalam format _Import Excel_, klik tombol _Download_ seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/20508254/284c3bce-b0c5-11e6-8009-dd673fdfdee9.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68697150-d7230180-05b0-11ea-9ee5-a7e1ed5d9c82.jpg" width="80%">
 
 ### Ekspor Data Dasar Kependudukan
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Fitur ini meng-ekspor data penduduk dalam format  _.Sid_.
 
+Untuk mengekspor data penduduk dalam format _.Sid_, klik tombol _Download_ seperti terlihat di gambar berikut.
+
+<img src="https://user-images.githubusercontent.com/51182125/68698745-2e76a100-05b4-11ea-8cbd-fddb14e181ae.jpg" width="80%">
+
+Berikut hasil ekspor data dengan format _.Sid_
+<img src="https://user-images.githubusercontent.com/51182125/68702862-186cde80-05bc-11ea-984b-882952a0c863.png" width="80%">
 ### Ekspor Data Analisis
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
@@ -60,13 +66,13 @@ Biasanya pada saat menginstall SID, desa mengimpor data awal yang merupakan cont
 
 Sebelum memasukkan data desa yang sebenarnya ke dalam database SID, data contoh tersebut perlu dikosongkan dulu. Pengosongan ini dapat dilakukan dengan mudah di laman Backup/Restore, seperti terlihat di gambar berikut. Fitur ini akan menghapus semua data contoh, termasuk data penduduk, data analisis, program bantuan, menu web, artikel dsbnya.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21410273/8bfd211c-c833-11e6-8b78-e38ac8d9d7b0.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68697530-97104e80-05b1-11ea-8acd-809aa602e97d.jpg" width="80%">
 
 ## Migrasi DB
 
 Fitur ini melakukan migrasi database SID ke struktur database OpenSID terkini. Jalankan migrasi setelah melakukan upgrade ke versi OpenSID baru, apabila catatan rilis tersebut menyatakan adanya perubahan struktur database. Catatan setiap rilis disediakan pada setiap rilis di https://github.com/OpenSID/OpenSID/releases.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/59740346-077ca300-9292-11e9-8727-5c55c7f735d9.png" width="80%">
 
 
 Fitur ini juga dapat digunakan untuk membantu pengguna SID CRI (3.04, 3.10) memindahkan database mereka ke format OpenSID, tanpa kehilangan data. Petunjuk pindah dari SID CRI ada di [Panduan Pindah Dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID).
