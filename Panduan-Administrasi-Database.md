@@ -47,7 +47,7 @@ Panduan _Impor Data Kependudukan_ ada di [Panduan Impor Data Kependudukan](Impor
 
 ### Impor Pengelompokan Data Rumah Tangga
 
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Data rumah tangga dapat diimpor secara masal melalui fitur Impor Data Rumah Tangga. Data rumah tangga yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimpor. Fitur Impor Data Kerumah tangga ini umumnya dipakai untuk memasukkan data rumah tangga awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan menu analisis untuk pendataan BDT. 
 
 Penduan _Impor Pengelompokan Data Rumah Tangga_ ada di [[Impor-Pengelompokan-Data-Rumah-Tangga]]
 
