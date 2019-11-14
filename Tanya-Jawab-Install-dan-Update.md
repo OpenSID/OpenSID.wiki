@@ -149,10 +149,10 @@ Apabila masalah ini dialami di hosting cPanel, pilihan anda:
 
 Error seperti ini (tidak persis) disebabkan adanya migrasi yang belum dijalankan. Solusinya:
 
-1. Pergi ke modul Administrasi: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB_.
+1. Pergi ke modul Pengaturan: http://localhost/index.php/siteman. Navigasi ke _Database > Migrasi DB_.
 1. Jalankan _Migrasi Database ke OpenSID [versi-terkini]_. Proses ini akan menjalankan semua migrasi, kalau dibutuhkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/21634690/2b44745e-d2ad-11e6-9519-c2ce1b482f1f.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/59740346-077ca300-9292-11e9-8727-5c55c7f735d9.png" width="80%">
 
 ## T: Saya memakai SID CRI asli dan mengikuti rilis OpenSID untuk mengambil perubahan yang saya perlukan. Untuk bug fix kenapa OpenSID tidak buat _patch_ saja daripada rilis penuh?
 
