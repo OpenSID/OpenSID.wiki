@@ -8,7 +8,7 @@ Widget _Sinergi Program_ ditampilkan di _sidebar_ modul Web, berisi tautan berga
 
 Gambar dan tautan yang tampil di widget _Sinergi Program_ diatur di halaman _Pengaturan Sinergi Program_. Halaman ini bisa diakses melalui halaman _Admin Web > Widget_ (lihat [[Pengelolaan Widget]]).
 
-<img width="80%" alt="setting_sinergitas_program" src="https://user-images.githubusercontent.com/249563/27818637-d7884cf8-60d9-11e7-8a46-c92fbe293fa7.png">
+<img width="80%" alt="setting_sinergitas_program" src="https://user-images.githubusercontent.com/51182125/68856353-defab700-0712-11ea-8c8c-a4f142f7915e.jpg">
 
 <p>&nbsp;</p>
 
