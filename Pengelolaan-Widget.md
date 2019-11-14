@@ -6,7 +6,7 @@ Seperti terlihat di gambar di atas, _widget_ adalah tampilan persegi empat di _s
 
 Pengelolaan _widget_ dilakukan di laman Widget. Untuk ke laman Widget, klik <em>Admin Web > Widget</em>, seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904528/fd5e31ba-8590-11e6-8a42-987c844fce60.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68836288-95977100-06ec-11ea-9c14-a69f33d22687.jpg" width="80%">
 
 Ada tiga jenis widget:
 
@@ -18,13 +18,13 @@ Ada tiga jenis widget:
 
 Untuk menambah widget, klik tombol _Tambah Widget Baru_, seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904526/fd58589e-8590-11e6-8695-7f8531f54f17.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68836725-8fee5b00-06ed-11ea-99ba-e62a4453e542.jpg" width="80%">
 
 ### Widget Dinamis
 
 Untuk menambahkan widget _dinamis_, pilih jenis widget _dinamis_ dan isi form yang ditampilkan dengan script HTML yang diperlukan. Klik _Simpan_ untuk menyimpan script yang telah diisi itu.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18909962/69d7dfd2-85a8-11e6-85c4-3a1c2fcca05c.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68839889-35a4c880-06f4-11ea-92f7-992d3e5fadf0.jpg" width="80%">
 
 Script HTML widget _dinamis_ disimpan di database SID. Di <em>contoh_data_awal_[tgl].sql</em> yang ada di rilis OpenSID, disediakan contoh widget _dinamis_. Pelajari widget itu untuk melihat contoh script HTMl untuk menampilkan widget.
 
@@ -34,7 +34,7 @@ Sebelum menambahkan widget _statis_ di laman Widget, file script PHP yang menamp
 
 Setelah file script PHP untuk widget tersebut selesai disusun, masukkan nama file script tersebut ke form isian seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18909961/69d5cf9e-85a8-11e6-80c5-3b9c78c516fd.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68838492-430c8380-06f1-11ea-8619-612c5c1bb89c.jpg" width="80%">
 
 
 Contoh script PHP widget _sistem_ (bentuknya serupa dengan widget _statis_) dapat dilihat di folder <em>donjo-app/views/widgets</em>.
@@ -43,7 +43,7 @@ Contoh script PHP widget _sistem_ (bentuknya serupa dengan widget _statis_) dapa
 
 Untuk meng-aktifkan atau non-aktifkan suatu widget, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904525/fd561dea-8590-11e6-9bbd-20254c0512be.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68839907-3b021300-06f4-11ea-98b1-21c5d2bd5f62.jpg" width="80%">
 
 Widget yang aktif akan ditampilkan di _sidebar_ website desa.
 
@@ -51,25 +51,25 @@ Widget yang aktif akan ditampilkan di _sidebar_ website desa.
 
 Widget yang aktif akan ditampilkan di _sidebar_ web dengan urutan seperti tampak di laman Widget. Masing-masing widget bisa dinaikkan atau diturunkan dalam urutan ini dengan menekan tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904524/fd5379dc-8590-11e6-9560-50ee9a190bd8.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68839918-3f2e3080-06f4-11ea-8cda-4862f58e17a2.jpg" width="80%">
 
 ## Mengubah Widget
 
 Untuk mengubah isi suatu widget, klik tombol seperti terlihat di gambar berikut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904523/fd51be12-8590-11e6-8606-37f23bcf8298.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68839919-3fc6c700-06f4-11ea-916d-922425e3eefc.jpg" width="80%">
 
 ### Mengubah Widget Dinamis
 
 Di form yang ditampilkan, lakukan perubahan yang diinginkan dan klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18909959/69d0a44c-85a8-11e6-91ef-4dd79349adfa.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68840905-2fafe700-06f6-11ea-9f5e-faf992c30ec6.jpg" width="80%">
 
 ### Mengubah Widget Statis
 
 Perubahan penampilan widget statis dilakukan di file script PHP untuk widget yang bersangkutan. Widgetnya disimpan di folder _desa/widget_. Apabila nama file scriptnya berubah, perubahan itu perlu dilakukan juga di form berikut. Klik _Simpan_ untuk menyimpan perubahan tersebut.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18909960/69d18d8a-85a8-11e6-8a8c-3d2d4a3b9367.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68841941-17d96280-06f8-11ea-9005-e2a9efabf0b7.jpg" width="80%">
 
 ### Mengubah Widget Sistem
 
@@ -87,7 +87,7 @@ Perhatikan bahwa semua widget sistem jenis statis, yaitu ada script php-nya. Apa
 
 Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di dialog yang ditampilkan, klik _Ya_ untuk konfirmasi widget akan dihapus. Widget sistem tidak bisa dihapus.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18904527/fd5862d0-8590-11e6-983a-3f993bc23f95.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68841941-17d96280-06f8-11ea-9005-e2a9efabf0b7.jpg" width="80%">
 
 Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi. Widget sistem tidak akan terhapus.
 
