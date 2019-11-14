@@ -91,25 +91,25 @@ Untuk menghapus suatu widget, klik tombol seperti terlihat di gambar berikut. Di
 
 Beberapa widget dapat dihapus sekaligus, dengan mencentang widget yang akan dihapus, dan kemudian menekan tombol _Hapus_, seperti terlihat di gambar berikut. Di dialog yang tampil, klik _Ya_ untuk konfirmasi. Widget sistem tidak akan terhapus.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18905186/8d972c84-8594-11e6-8acc-201bcdb47e0d.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68846593-ec5a7600-06ff-11ea-802d-7861bb942330.jpg" width="80%">
 
 ## Mencari Widget
 
 Untuk mencari widget berdasarkan judul dan isinya, masukkan kata yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik _Cari_. Widget yang judul atau isinya berisi kata yang dicari akan ditampilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18905187/8d981734-8594-11e6-9f86-076f0d5b45e5.jpg" width="80%">
+<img src="(https://user-images.githubusercontent.com/51182125/68847756-c33ae500-0701-11ea-9369-a85d367152d4.jpg" width="80%">
 
 ## Memilah Widget
 
-Daftar widget bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar widget, pilih status yang diinginkan seperti terlihat di gambar berikut. Widget dengan status yang dipilih akan ditampilkan.
+Daftar widget bisa dipilah berdasarkan status aktif atau tidak aktif. Untuk memilah daftar widget, pilih status yang diinginkan seperti terlihat di gambar berikut. Widget dengan status yang dipilih akan ditampilkan.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/18905185/8d948fc4-8594-11e6-8a1b-11c71cddb38b.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/68848173-74da1600-0702-11ea-8954-644d54821c42.jpg" width="80%">
 
 ## Pengaturan Widget
 
 Bagi widget sistem yang dapat diubah settingnya oleh pengguna, kolom _Aksi_ di halaman Widget menampilkan tombol _Admin_ yang bila di-klik akan membuka halaman pengaturan widget yang bersangkutan.
 
-<img width="80%" alt="tombol-setting-widget" src="https://user-images.githubusercontent.com/249563/27818638-d7b9cb5c-60d9-11e7-8b54-2e24bc94a8ab.png">
+<img width="80%" alt="tombol-setting-widget" src="https://user-images.githubusercontent.com/51182125/68848522-02b60100-0703-11ea-8f85-36c4835761d6.jpg">
 
 <p>&nbsp;</p>
 
