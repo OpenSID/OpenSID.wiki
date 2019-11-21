@@ -244,7 +244,7 @@ Informasi PHP yang aktif di hosting anda dapat dilihat menggunakan menu _Pengatu
 * yakinkan versi PHP yang digunakan adalah yang disupport OpenSID. PHP v7 belum disupport penuh.
 * yakinkan extension _fileinfo_ di-enable. _fileinfo_ diperlukan untuk memeriksa jenis file yang diunggah agar menjaga keamanan situs.
 
-<img width="80%" alt="enable-fileinfo" src="https://user-images.githubusercontent.com/249563/37030819-6db3f6e2-2190-11e8-9aef-37746b323469.png">
+<img width="80%" alt="enable-fileinfo" src="https://user-images.githubusercontent.com/51182125/69337607-de729b00-0c93-11ea-8929-c3dda44ec090.png">
 
 Kalau versi PHP bukan yang disupport, ubah menggunakan CPanel yang biasanya menyediakan fasilitas untuk memilih versi PHP yang diinginkan. Gambar berikut menunjukkan contoh menu untuk memilih versi PHP.
 
