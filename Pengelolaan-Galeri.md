@@ -32,142 +32,49 @@ Di form yang ditampilkan, ganti Nama Album atau unggah gambar baru yang akan dip
 
 <img src="https://user-images.githubusercontent.com/51182125/69348572-fbfe2f80-0ca8-11ea-94a1-8ed302ae2232.jpg" width="80%">
 
-Aktifkan/Non-aktifkan Album
+## Aktifkan/Non-aktifkan Album
 Untuk mengaktifkan atau non-aktifkan album, klik tombol seperti terlihat di gambar berikut.
-
-<img src="https://user-images.githubusercontent.com/51182125/69341382-1251be80-0c9c-11ea-80a7-d46c6bbfae7a.jpg" width="80%">
-
 Album aktif akan tampil di Arsip Galeri di Modul Web, sedangkan album non-aktif tidak akan tampil.
-Hapus Album
+
+<img src="https://user-images.githubusercontent.com/51182125/69473790-19d3ad80-0deb-11ea-86d3-7d31f805a431.jpg" width="80%">
+
+## Hapus Album
 Untuk menghapus suatu album, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik Ya untuk konfirmasi.
 
-<img src="https://user-images.githubusercontent.com/51182125/69341382-1251be80-0c9c-11ea-80a7-d46c6bbfae7a.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/51182125/69473834-9bc3d680-0deb-11ea-8006-60e8f6df05f6.jpg" width="80%">
 
 Beberapa album dapat dihapus sekaligus, dengan mencentang album yang akan dihapus, dan kemudian menekan tombol Hapus, seperti terlihat di gambar berikut. Di dialog yang tampil, klik Yauntuk konfirmasi.
 
+<img src="https://user-images.githubusercontent.com/51182125/69474091-cf543000-0dee-11ea-98af-87ed56d55213.jpg" width="80%">
 
+## Menambah Rincian Album
+Untuk menghapus suatu album, klik tombol seperti terlihat di gambar berikut. Di dialog yang tampil, klik Ya untuk konfirmasi.
 
+<img src="https://user-images.githubusercontent.com/51182125/69473789-193b1700-0deb-11ea-804e-5d3bf3861bb9.jpg" width="80%">
 
+<img src="https://user-images.githubusercontent.com/51182125/69473917-8e5b1c00-0dec-11ea-9496-767064955dba.jpg" width="80%">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-Cari Album
+## Cari Album
 
 
 Untuk mencari album berdasarkan namanya, masukkan nama yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik Cari. Album yang namanya berisi nama yang dicari akan ditampilkan.
 
 
+<img src="https://user-images.githubusercontent.com/51182125/69474039-d7f83680-0ded-11ea-800b-b10111e44ee9.jpg" width="80%">
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Memilah Album
+## Memilah Album
 
 
 Daftar album bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar album, pilih status yang diinginkan seperti terlihat di gambar berikut. Album dengan status yang dipilih akan ditampilkan.
 
 
+<img src="https://user-images.githubusercontent.com/51182125/69474174-4807bc00-0df0-11ea-8493-18d4bc91eda3.jpg" width="80%">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-Cari Gambar
+## Cari Gambar
 
 
 Untuk mencari gambar berdasarkan judulnya, masukkan judul yang dicari ke dalam kotak isian seperti terlihat di gambar berikut, dan klik Cari. Album yang judulnya berisi tulisan yang dicari akan ditampilkan.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -176,27 +83,5 @@ Memilah Gambar
 
 
 Daftar gambar bisa dipilah berdasarkan status aktif atau non-aktif. Untuk memilah daftar gambar, pilih status yang diinginkan seperti terlihat di gambar berikut. Gambar dengan status yang dipilih akan ditampilkan.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
