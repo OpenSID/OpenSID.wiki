@@ -71,9 +71,9 @@ Website konversi online di https://www.rebasedata.com/convert-mde-to-csv-online 
 Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
 
 1. Install mdbtools di ubuntu, 
-    `sudo apt-get install mdbtools`
-    enter saja dan pastikan terkoneksi internet, jika sudah terinstall lanjut ke langkah berikutnya
-2. Proses convert `mdb` ke csv
+    * `sudo apt-get install mdbtools`
+    * enter saja dan pastikan terkoneksi internet, jika sudah terinstall lanjut ke langkah berikutnya
+2. Proses convert `mdb` ke `csv`
     * untuk memudahkan, letakkan semua file yang dibutuhkan dalam satu folder `siskeudes`
     * buat subfolder `csv` dalam folder `siskeudes` untuk tempat menyimpan hasil konversi
     * salin file `mdb` ke dalam folder `siskeudes`
