@@ -1,4 +1,4 @@
-## Import Data
+## Import Data Siskeudes
 
 Adalah fitur untuk meng-_import_ data dari SISKEUDES ke dalam database OpenSID. Sebelum melakukan _import_ pastikan sudah memiliki data hasil _export_ dari SISKEUDES berupa format _.mde_ seperti contoh pada gambar.
 
@@ -63,3 +63,23 @@ berikut contoh tabel yang sudah terisi, nantinya ini akan terisi otomatis berdas
 ## Konversi data Siskeudes .mdb dan impor
 
 https://www.youtube.com/watch?v=q8_vlfYEH3g&feature=share
+
+## Konversi data Siskeudes 2019
+
+Website konversi online di https://www.rebasedata.com/convert-mde-to-csv-online dilaporkan tidak berhasil melakukan konversi data Siskeudes 2019. 
+
+Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
+
+1. Install mdbtools di ubuntu, 
+    `sudo apt-get install mdbtools`
+    enter saja dan pastikan terkoneksi internet, jika sudah terinstall lanjut ke langkah berikutnya
+2. Proses convert `mdb` ke csv
+    * untuk memudahkan, letakkan semua file yang dibutuhkan dalam satu folder `siskeudes`
+    * buat subfolder `csv` dalam folder `siskeudes` untuk tempat menyimpan hasil konversi
+    * salin file `mdb` ke dalam folder `siskeudes`
+    * buka terminal dan masuk ke direktori tempat `mdbconvert.sh`
+    * pastikan file `mdbconvert.sh` statusnya executable 
+        `sudo chmod +x mdbconvert.sh`
+    * jika sudah berhasil compress file dalam folder `csv` menjadi satu file zip    
+
+File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenSID/files/3895236/mdbconvert.sh.zip).
