@@ -83,3 +83,6 @@ Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
     * jika sudah berhasil compress file dalam folder `csv` menjadi satu file zip    
 
 File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenSID/files/3895236/mdbconvert.sh.zip).
+
+Contoh file hasil konversi data Siskeudes 2019 ada di [siskeudes_2019.zip](https://github.com/OpenSID/OpenSID/files/3896145/siskeudes_2019.zip).
+
