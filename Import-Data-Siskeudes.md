@@ -80,6 +80,8 @@ Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
     * buka terminal dan masuk ke direktori tempat `mdbconvert.sh`
     * pastikan file `mdbconvert.sh` statusnya executable 
         `sudo chmod +x mdbconvert.sh`
+    * lakukan konversi dengan instruksi terminal seperti contoh berikut:
+        `$ ./mdbconvert.sh siskeudes/DataAPBDES.mdb csv`
     * jika sudah berhasil compress file dalam folder `csv` menjadi satu file zip    
 
 File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenSID/files/3895236/mdbconvert.sh.zip).
