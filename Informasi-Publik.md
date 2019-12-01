@@ -63,3 +63,11 @@ Di form yang ditampilkan, isi judul dokumen/keterangan singkat, unggah berkas do
 Untuk mengubah data, menghapus, mengunduh, mengaktifkan atau menonaktifkan suatu dokumen informasi publik, klik tombol seperti terlihat di gambar berikut.
 
 <img width="80%" alt="aksi-informasi-publik" src="https://user-images.githubusercontent.com/249563/67645779-b63a9980-f97e-11e9-876f-a40e6cc3b56d.jpg">
+
+
+## Ekspor Keseluruhan Data Informasi Publik.
+
+Untuk mengunduh seluruh data informasi publik, klik tombol seperti terlihat di gambar berikut.
+
+<img width="80%" alt="expor-informasi-publik" src="https://user-images.githubusercontent.com/46939846/69908132-11e0c280-1416-11ea-8a79-7dece953b76b.png">
+
