@@ -81,15 +81,15 @@ Setelah contoh data awal selesai diimport, anda dapat mengakses modul Admin di h
 Catatan: 
 * Jika anda menggunakan versi pra rilis, yang terdapat pada branch `master`. Lakukan proses [Migrasi DB](https://github.com/OpenSID/OpenSID/wiki/Panduan-Administrasi-Database#migrasi-db) setelah berhasil import data awal. 
 
-### 7. Dapatkan Google API Key dan masukkan ke SID
+### 7. Dapatkan MAPBOX API Key dan masukkan ke SID
 
-> Perhatian. Di versi v18.06 (Juni 2018), semua peta menggunakan OpenStreetMap, dan Google API key tidak diperlukan lagi.
+> Perhatian. Di versi v18.06 (Juni 2018), semua peta menggunakan OpenStreetMap, dan Google API key tidak diperlukan lagi, dan untuk selanjut di opensid versi v19.12 kolom Google API key dipergunakan untuk Mapbox API Key
 
-SID menyediakan berbagai fitur yang memakai fasilitas peta dari Google Maps. Untuk mempergunakan fasilitas Google tersebut, Google mengharuskan pemakai memiliki Google API Key.
+SID menyediakan berbagai fitur yang memakai fasilitas peta dari Mapbox Maps. Untuk mempergunakan fasilitas Mapbox Map tersebut, Mapbox mengharuskan pemakai memiliki Mapbox API Key.
 
-Sebagai contoh, widget _Lokasi Kantor Desa_ di sidebar modul web tidak akan menampilkan peta apabila Google API Key belum terpasang.
+Sebagai contoh, pilihan tampilan peta di modul pemetaan tidak akan menampilkan peta apabila Mapbox API Key belum terpasang.
 
-Ikuti [Panduan Memasang Google API Key](Memasang-Google-API-Key) untuk mendapatkan Google API Key dan memasangnya di OpenSID.
+Ikuti [Panduan Memasang Mapbox API Key](Memasang-Mapbox-API-Key) untuk mendapatkan Mapbox API Key dan memasangnya di OpenSID.
 
 ## Langkah install GitHub Desktop
 Panduan berikut ini memberi langkah menginstall OpenSID dengan melakukan Cloning script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
