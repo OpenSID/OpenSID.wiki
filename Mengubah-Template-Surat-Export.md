@@ -13,7 +13,7 @@ Isi dan penampilan surat itu ditentukan oleh template yang disediakan oleh OpenS
 Untuk mengubah template suatu surat, ikuti langkah-langkah berikut:
 
 1. Di laman _Pengaturan Surat_, temukan surat yang akan diubah.
-1. Unduh template surat itu dengan menekan tombol _Unudh_. Template akan diunduh dalam format .rtf.
+1. Unduh template surat itu dengan menekan tombol _Unduh_. Template akan diunduh dalam format .rtf.
 1. Ubah template yang sudah diunduh mempergunakan editor .rtf, seperti _Microsoft Word_. Untuk petunjuk menyunting template, harap lihat di bawah.
 1. Setelah diubah, unggah template tersebut melalui laman _Pengaturan Surat_ dengan menekan tombol _unggah_ untuk surat yang bersangkutan. Setelah diunggah, template baru itu akan menggantikan template sebelumnya. Pencetakan selanjutnya untuk surat itu akan mempergunakan template baru itu.
 
