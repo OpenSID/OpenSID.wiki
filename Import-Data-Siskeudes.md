@@ -64,7 +64,7 @@ berikut contoh tabel yang sudah terisi, nantinya ini akan terisi otomatis berdas
 
 https://www.youtube.com/watch?v=q8_vlfYEH3g&feature=share
 
-## Konversi data Siskeudes 2019
+## Konversi data Siskeudes di server sendiri
 
 Website konversi online di https://www.rebasedata.com/convert-mde-to-csv-online dilaporkan tidak berhasil melakukan konversi data Siskeudes 2019. 
 
