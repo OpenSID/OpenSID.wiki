@@ -4,10 +4,10 @@ Halaman ini menjelaskan fitur yang umum ditemukan pada setiap halaman modul. Dij
 
 Halaman Modul terdiri dari beberapa bagian, sebagai berikut:
 
-* Header, di bagian atas halaman
-* Panel Proses Data Tabel, yang ada di atas _Tabel Data_
-* _Tabel Data_
-* _Panel Paginasi_, di bawah _Tabel Data_
+* [Header, di bagian atas halaman](#header)
+* [Panel Proses Data Tabel, yang ada di atas _Tabel Data_](#panel-proses-data-tabel)
+* [_Tabel Data_](tabel-data)
+* [_Panel Paginasi_, di bawah _Tabel Data_](#panel-paginasi)
 
 Masing-masing bagian dijelaskan berikut ini, dengan memperhatikan gambar di atas.
 
@@ -21,9 +21,9 @@ Bagian Header berisi:
 ## Panel Proses Data Tabel
 
 Panel ini berisi:
-* _Panel Tombol_
-* _Panel Penyaring_
-* _Kotak Pencarian_
+* [_Panel Tombol_](#panel-tombol)
+* [_Panel Penyaring_](#panel-penyaring)
+* [_Kotak Pencarian_](#kotak-pencarian)
 
 ### Panel Tombol
 
@@ -47,10 +47,10 @@ Isi teks di _Kotak Pencarian_ dan klik tombol _Cari_ untuk menampilkan data di _
 
 _Tabel Data_ umumnya merupakan bagian utama dari halaman suatu modul. Beberapa unsur _Tabel Data_ berikut dijelaskan lebih rinci di bawah:
 
-* Kolom _Pilih Data_
-* _Tombol Aksi_
-* Mengurut kolom
-* Tautan data
+* [Kolom _Pilih Data_](#kolom-pilih-data)
+* [_Tombol Aksi_](#tombol-aksi)
+* [Mengurut kolom](#mengurut-kolom)
+* [Tautan data](#tautan-data)
 
 ### Kolom Pilih Data
 
