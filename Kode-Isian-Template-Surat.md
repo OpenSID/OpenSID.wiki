@@ -39,7 +39,9 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 | [kode_pos] | Kode pos desa |
 | [nama_desa] | Nama desa |
 | [nama_kabupaten] | Nama kabupaten |
+| [kode_kabupaten] | Kode kabupaten |
 | [nama_kecamatan] | Nama kecamatan |
+| [kode_kecamatan] | Kode kecamatan |
 | [nama_kepala_camat] | Nama Kepala Kecamatan |
 | [nama_kepala_desa] | Nama Kepala Desa |
 | [nama_provinsi] | Nama provinsi |
