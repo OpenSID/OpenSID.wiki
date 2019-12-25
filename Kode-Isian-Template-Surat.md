@@ -45,6 +45,7 @@ Data untuk kode isian berikut diambil dari halaman _Identitas Desa_.
 | [nama_kepala_camat] | Nama Kepala Kecamatan |
 | [nama_kepala_desa] | Nama Kepala Desa |
 | [nama_provinsi] | Nama provinsi |
+| [kode_provinsi] | Kode provinsi |
 | [nip_kepala_camat] | NIP Kepala Kecamatan |
 | [nip_kepala_desa] | NIP Kepala Desa |
 | [telepon_desa] | Nomor telepon resmi kantor desa |
