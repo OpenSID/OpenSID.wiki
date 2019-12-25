@@ -6,7 +6,7 @@ Halaman Modul terdiri dari beberapa bagian, sebagai berikut:
 
 * [Header, di bagian atas halaman](#header)
 * [Panel Proses Data Tabel, yang ada di atas _Tabel Data_](#panel-proses-data-tabel)
-* [_Tabel Data_](tabel-data)
+* [_Tabel Data_](#tabel-data)
 * [_Panel Paginasi_, di bawah _Tabel Data_](#panel-paginasi)
 
 Masing-masing bagian dijelaskan berikut ini, dengan memperhatikan gambar di atas.
