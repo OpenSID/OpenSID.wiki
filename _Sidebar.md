@@ -38,6 +38,6 @@ Admin Web<br>
 * [Informasi Publik](Informasi-Publik)
 
 [Modul Keuangan](Keuangan)<br>
-* [Import Data](Import-Data)
+* [Import Data](Import-Data-Siskeudes)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
 * [Widget Transparansi](Widget-Transparansi)
