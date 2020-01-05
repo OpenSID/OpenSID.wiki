@@ -2,9 +2,9 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 19.12, petunjuk untuk installer [OpenSID-19.12-installer.exe](http://desa-ngasinan.com/downloads/opensid/setup_opensid_19.12.exe) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.01, petunjuk untuk installer [OpenSID-20.01-installer.exe](https://drive.google.com/uc?id=1_Kmu-RJXeVF17zp86JjV8K4dQY58MGrp&export=download) adalah sebagai berikut:
 
-1. Unduh berkas installer melalui tautan [setup_opensid_19.12.exe](http://desa-ngasinan.com/downloads/opensid/setup_opensid_19.12.exe)
+1. Unduh berkas installer melalui tautan [setup_opensid_20.01.exe](https://drive.google.com/uc?id=1_Kmu-RJXeVF17zp86JjV8K4dQY58MGrp&export=download)
 1. Jalankan installer <em>[installer].exe</em>
 
 Informasi tambahan :
@@ -123,3 +123,4 @@ Untuk melakukan update Opensid dari gitHub, caranya cukup Gampang.
 * [Menginstall OpenSID dengan XAMPP di Ubuntu 16.04](http://wiki.samsul.web.id/linux/Menginstall.OpenSID.degan.XAMPP.di.Ubuntu.16.04)
 * [Panduan penggunaan SID yang dikeluarkan CRI](https://drive.google.com/file/d/0B7LNzEl-w45qX0d4MWM0cE1WYmc/view)
 * [Video: Instalasi SID Secara Lokal (Offline) di Linux](https://www.youtube.com/watch?v=rN37HvFT__0) oleh Ari Widodo
+* [Panduan Instal OpenSID 20.01 Oleh Parso Widodo](https://drive.google.com/file/d/1g6QmSe0ozMCtMN2blKNUJugcJz_RSaXV/view)
