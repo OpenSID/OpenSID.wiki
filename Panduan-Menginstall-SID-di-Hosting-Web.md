@@ -49,8 +49,7 @@ Desa yang mempergunakan domain _desa.id_ atau yang membeli nama domain sendiri, 
 Beberapa penyedia hosting telah menyatakan kesediaan mereka untuk memberi donasi kepada Komunitas OpenSID sebesar 10% (atau lebih) dari pesanan hosting yang mereka terima dari pengguna OpenSID. Penyedia hosting tersebut adalah:
 
 1. [OpenDesa](https://www.opendesa.id/mengonlinekan-opensid/) 
-2. [Jogjaweb](https://jogjaweb.co.id/pelanggan/aff.php?aff=41)
-3. Dll
+2. Dll
 
     Perhatian : OpenSID tidak memberikan rekomendasi hosting. Desa perlu melakukan evaluasi sendiri hosting mana 
     yang cocok untuk kebutuhan masing-masing desa. Berikut ini diuraikan beberapa kriteria yang dapat digunakan untuk 
