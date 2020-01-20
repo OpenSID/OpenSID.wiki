@@ -88,3 +88,12 @@ File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenS
 
 Contoh file hasil konversi data Siskeudes 2019 ada di [siskeudes_2019.zip](https://github.com/OpenSID/OpenSID/files/3896145/siskeudes_2019.zip).
 
+## Konversi data Siskeudes di Windows
+
+Tautan di bawah program converter MDE ke CSV untuk Windows: 
+1. Extract ke drive C,
+2. Jalankan opensid_mdb2csv.exe, pilih file MDE,
+3. Hasil konversi tersimpan di folder C:\mdb2csv\zip\opensid_data.zip
+
+[mdb2csv.zip](https://github.com/OpenSID/OpenSID/files/4086054/mdb2csv.zip)
+
