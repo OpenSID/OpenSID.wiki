@@ -19,7 +19,7 @@ Source code OpenSID dikelola di Github (https://github.com/OpenSID/OpenSID). Kar
 
 Sebelum membuat kontribusi pelajari dulu aplikasinya. Install OpenSID dan pelajari pengoperasiannya. Pelajari source codenya dan pahami garis besar arsitekturnya.
 
-Bergabung pada forum teknis OpenSID di https://opensid.slack.com. Anda dapat bergabung di forum itu melalui tautan ini: http://bit.ly/opensid-slack. Perkenalkan diri anda di forum itu dan ceritakan kontribusi apa yang akan anda lakukan. 
+Bergabung pada forum teknis OpenSID di https://opensid.slack.com. Anda dapat bergabung di forum itu melalui tautan ini: http://bit.ly/slack-opensid. Perkenalkan diri anda di forum itu dan ceritakan kontribusi apa yang akan anda lakukan. 
 
 Siapkan tempat anda akan lakukan perubahan OpenSID:
 
