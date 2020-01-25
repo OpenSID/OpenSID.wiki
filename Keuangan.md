@@ -5,4 +5,4 @@ Terdiri dari beberapa fitur, antara lain :
 2. **[Format Post Berita Transparansi Anggaran](https://github.com/OpenSID/OpenSID/wiki/Format-Post-Berita-Transparansi-Anggaran)**
 3. **[[Widget Transparansi]]**
 4. **[[Artikel Statis Keuangan]]**
-5. **[Laporan Keuangan di Halaman-Muka](https://github.com/OpenSID/OpenSID/wiki/Laporan-Keuangan-di-Halaman-Muka)**
+5. **[Laporan Keuangan di Halaman Muka](https://github.com/OpenSID/OpenSID/wiki/Laporan-Keuangan-di-Halaman-Muka)**
