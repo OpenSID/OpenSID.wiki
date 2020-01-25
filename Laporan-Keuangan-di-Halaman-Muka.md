@@ -1,4 +1,4 @@
-Pada Tema OpenSID yang ingin menampilan data APBDes di halaman muka dengan data yang otomatis diambil dari hasil impor data Siskeudes, perlu ada penyesuaian script di 2 file yg terkait.
+Pada Tema OpenSID yang ingin menampilan data APBDes di halaman muka dengan data yang otomatis diambil dari hasil impor data keuangan, perlu ada penyesuaian script di 2 file yg terkait.
 
 ### A. Tambahkan shortcode modul keuangan = $transparansi
 
@@ -26,7 +26,7 @@ $subdata['anggaran']     = Jumlah Anggaran
 $subdata['persen']       = Persentase
 ```
 
-Nama dan letak 2 file tersebut berbeda-beda tiap2 tema :
+Nama dan letak 2 file tersebut pada setiap tema berbeda :
 
 ```
 Cosmos :
@@ -45,6 +45,8 @@ Khobor :
 themes/khobor/partials/apdes.php
 themes/khobor/footer.php
 ```
+
+Contoh file2 tersebut diatas yg sudah disesuaikan -> [Tema APBDes](https://github.com/fusionid/files/raw/master/themes.zip)
 
 
 
