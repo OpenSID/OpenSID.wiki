@@ -3,6 +3,7 @@ Pada Tema OpenSID yang ingin menampilan data APBDes di halaman muka dengan data 
 ### A. Tambahkan shortcode modul keuangan = $transparansi
 
 Misalnya tema Cosmos di file themes/cosmos/partials/content.php
+
 Dari :
 
 ```
