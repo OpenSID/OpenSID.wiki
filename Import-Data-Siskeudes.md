@@ -92,7 +92,7 @@ Contoh file hasil konversi data Siskeudes 2019 ada di [siskeudes_2019.zip](https
 
 Tautan di bawah program converter MDE ke CSV untuk Windows: 
 1. Extract ke drive C,
-2. Perlu diperhatikan, untuk menghindari kegagalan proses import, apabila file MDE diletakkan dalam sebuah folder, maka folder dimaksud tidak diperkenankan menggunakan spasi. Contoh nama folder yang menyebabkan kegagalan : `c:\siskeudes 2020`, dikarenakan ada spasi pada penamaan folder.
+2. Perlu diperhatikan, untuk menghindari kegagalan proses import, apabila file MDE diletakkan dalam sebuah folder, maka folder dimaksud tidak diperkenankan menggunakan spasi. Contoh nama folder yang menyebabkan kegagalan : **`c:\siskeudes 2020`**, dikarenakan ada spasi pada penamaan folder. Yang benar adalah : **`c:\siskeudes2020`**
 3. Jalankan opensid_mdb2csv.exe, pilih file MDE,
 3. Hasil konversi tersimpan di folder C:\mdb2csv\zip\opensid_data.zip
 
