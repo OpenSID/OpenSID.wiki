@@ -99,3 +99,6 @@ Tautan di bawah program converter MDE ke CSV untuk Windows:
 
 Tautan untuk Unduh (Download) ==> [mdb2csv.zip](https://github.com/OpenSID/OpenSID/files/4086054/mdb2csv.zip)
 
+Video Tutorial ->
+https://youtu.be/vlkHBsKJRg4
+
