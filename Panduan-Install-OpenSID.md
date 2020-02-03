@@ -2,9 +2,9 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.02, petunjuk untuk installer [OpenSID-20.02-installer.exe](https://drive.google.com/uc?id=1_Kmu-RJXeVF17zp86JjV8K4dQY58MGrp&export=download) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.02, petunjuk untuk installer sama dengan [OpenSID-20.01-installer.exe](https://drive.google.com/uc?id=1_Kmu-RJXeVF17zp86JjV8K4dQY58MGrp&export=download) adalah sebagai berikut:
 
-1. Unduh berkas installer melalui tautan [setup_opensid_20.02.exe](https://drive.google.com/file/d/17vRtsJTUrmMX0aXQ64G0EGSsk63SYDah/view)
+1. Unduh berkas installer melalui tautan [setup_opensid_20.02.exe](https://drive.google.com/file/d/15P5Fi7oMf0J16zRlukXL-TG5SCO0QETx/view?fbclid=IwAR3jb5rc0VVi9TeZvlg_HylrrORNRuT-VPf-ejOEg3Tr-maOZf0RFPXtbsA)
 1. Jalankan installer <em>[installer].exe</em>
 
 Informasi tambahan :
