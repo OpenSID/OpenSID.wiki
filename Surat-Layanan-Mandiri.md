@@ -2,7 +2,7 @@
 
 Permohonan surat melalui Layanan Mandiri adalah fitur premium.
 
-Tidak semua surat cocok untuk disediakan melalui Layanan Mandiri. Khususnya, surat yang memerlukan data dari pihak selain warga pemohon sebaiknya tidak disediakan, karena akan membuka celah pelanggaran privasi data. 
+Tidak semua surat cocok untuk disediakan melalui Layanan Mandiri. Khususnya, surat yang memerlukan data dari pihak selain warga pemohon (seperti data saksi atau pelapor), sebaiknya tidak disediakan, karena akan membuka celah pelanggaran privasi data. Untuk surat seperti itu, sebaiknya pemohon diharuskan datang langsung ke kantor desa. 
 
 Untuk surat yang cocok disediakan melalui Layanan Mandiri, surat tersebut harus mengikuti format teknis yang memungkinkan digunakan melalui Layanan Mandiri. 
 
