@@ -18,3 +18,11 @@ Harap diingat Kode PIN hanya bisa dilihat sekali saja, selanjutnya hanya bisa di
 
 <img width="80%" alt="widget-Hasilkan-PIN-layanan-mandiri" src="https://user-images.githubusercontent.com/51182125/59663054-67af0e80-91d8-11e9-87bd-1d42039ceba1.jpg">
 
+## Menghapus Pengguna Layanan Mandiri
+
+Untuk menghapus seorang pengguna _Layanan Mandiri_, klik tombol seperti terlihat di gambar berikut. Di form yang ditampilkan klik _Ya_ untuk konfirmasi pengguna itu akan dihapus.
+
+<img src="https://cloud.githubusercontent.com/assets/249563/18511801/6e5e136e-7ab8-11e6-9f28-6ae8823f02b7.jpg" width="80%">
+
+Data laporan yang telah dimasukkan oleh pengguna itu tidak akan dihapus. Hanya, setelah dihapus, penduduk tersebut tidak bisa login lagi di widget _Layanan Mandiri_ di modul web.
+
