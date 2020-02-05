@@ -1,3 +1,8 @@
+## T: Ada error seperti 'Aplikasi Tidak Dapat Terhubung Ke Database'
+![no-default-value](https://user-images.githubusercontent.com/51182125/73842211-b506eb80-484e-11ea-853a-501c450884bd.jpg)
+
+**J: ** Error ini terjadi karena database OpenSID versi lama (18.09 kebawah) masih menggunakan struktur lama dan juga ada perubahan difolder desa, Untuk mengatasi, error seperti ini bisa dilakukan dengan cara extrak OpenSID terbaru ke folder Xampp->htdocs->nama folder , kemudian copy data desa lama (arsip,Config,logo,surat,themes,upload) ke folder desa_contoh lalu hapus folder desa, kemudian rename desa_contoh menjadi desa. Buka aplikasi lalu migrasidb
+
 ## T: Ada error seperti 'Field 'gambar1' doesn't have a default value'
 ![no-default-value](https://user-images.githubusercontent.com/249563/65104470-1ba47d80-da04-11e9-8ada-d07a792cf7c2.jpg)
 
