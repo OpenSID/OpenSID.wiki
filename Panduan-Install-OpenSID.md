@@ -10,7 +10,7 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.02, pet
 Informasi tambahan :
 1. Web portal akses ke http://localhost
 2. Akses halaman administrator web portal http://localhost/wp-admin
-3. Akses OpenSID http://localhost/opensid
+3. Akses OpenSID http://localhost/opensid/index.php/siteman
 4. Username : admin | Password : sid304 (digunakan di Web Portal dan OpenSID).
 5. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
 
