@@ -7,3 +7,4 @@ Selamat datang di halaman **Tanya Jawab**!
 - [Tanya Jawab OpenSID vs SID CRI](Tanya-Jawab-OpenSID-vs-SID-CRI)
 - [Tanya Jawab Pengaturan Pengguna](Tanya-Jawab-Pengaturan-Pengguna)
 - [[Tanya Jawab Keamanan]]
+- [Tanya Jawab Setting Gambar Utama Pada Artikel](Tanya-Jawab-Setting-Gambar-Utama-Pada-Artikel)
