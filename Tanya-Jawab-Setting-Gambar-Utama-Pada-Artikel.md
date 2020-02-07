@@ -38,3 +38,5 @@ c. Save as Format gambar jpg atau jpeg
 Setelah gambar utama baik ukuran/dimensi maupun nama gambar dibuat sebagaimana point  a dan point b diatas maka saat di share ke medsos, hasilnya sebagai berikut :
 ## Setelah gambar di edit agar seo maka hasil Sharenya sebagai berikut:
 ![error-gambar](https://user-images.githubusercontent.com/51182125/74011502-99205880-49ba-11ea-893e-e3a0db66586b.png)
+
+Panduan Dapat diunduh di [Setting Gambar Artikel](https://drive.google.com/open?id=10oa1SIwY3aDe8BbNg1sEZXidE1QSW9Fq)
