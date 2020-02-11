@@ -19,6 +19,7 @@ Di halaman _Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk me
 |current_version|Setting ini menentukan Versi Rilis dari OpenSID.|Sesuai Versi|
 |dashboard_program_bantuan|Setting ini menentukan Jenis Program bantuan yang ditampilkan di dashboard OpenSID|1|
 |enable_track|Setting ini untuk menentukan apakah akan mengirim data nama dan lokasi desa ke server Tracker OpenSID. Data yang dikirim ditampilkan di http://tracksid.bangundesa.info/| Ya |
+|format_nomor_surat| Format penomoran surat, yang berisi kode isian template surat lainnya untuk membentuk nomor surat lengkap. |[kode_surat]/[nomor_surat, 3]/PEM/[tahun]|
 |google_key|** Perhatian. Mulai versi v18.06 (Juni 2018) semua peta menggunakan OpenStreetMap, dan Google API Key tidak diperlukan lagi.** Masukkan Google API Key yang diperoleh dari Google. API Key ini diperlukan untuk menampilkan peta di modul web. Panduan memperoleh Google API Key ada di [Panduan Memasang Google API Key](Memasang-Google-API-Key).||
 |libreoffice_path|Apabila server SID memakai sistem operasi Windows dan LibreOffice terpasang, masukkan di sini path ke program LibreOffice di server SID. LibreOffice dibutuhkan untuk menampilkan surat dalam format PDF, bukun RTF. Petunjuk lebih lanjut ada di [Panduan Mencetak Surat](Panduan-Mencetak-Surat). Kosongkan apabila libreoffice tidak terpasang di server SID.||
 |login_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ saat menampilkan laman login ke modul Administrasi (http://localhost/index.php/siteman).|OpenSID|
@@ -37,7 +38,6 @@ Di halaman _Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk me
 |timezone|Pilih zona waktu sesuai dengan lokasi desa|Asia/Jakarta|
 |tombol_cetak_surat|Tentukan apakah di form surat, akan ditampilkan tombol Cetak surat langsung kalau templatenya tersedia. |Tidak|
 |warna_tema_admin|Tentukan warna dasar tema komponen Admin |skin-purple|
-|website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 |website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 |web_artikel_per_page|Setting ini menentukan jumlah artikel yang kelihatan di front end.|5|
 |web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema _hadakewa_ yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
