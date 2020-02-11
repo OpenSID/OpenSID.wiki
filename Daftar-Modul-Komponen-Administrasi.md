@@ -83,7 +83,7 @@ Modul SMS digunakan untuk mengelola daftar kontak dan pengiriman SMS kepada daft
 
 Menu ini mengelompokkan modul yang mengatur berbagai aspek aplikasi OpenSID. Terdiri dari:
 
-* _Modul_, untuk mengatur modul OpenSID yang diaktikan. Panduannya ada di [[Pengaturan---Modul]].
+* _Modul_, untuk mengatur modul OpenSID yang diaktikan. Panduannya ada di [[Pengaturan-Modul]].
 * _Aplikasi_, untuk menyesuaikan berbagai fitur OpenSID menurut kebutuhan desa. Panduannya ada di [[Aplikasi]].
 * _Pengguna_, untuk mengelola daftar pengguna yang dapat mengakses Komponen Administrasi. Panduannya ada di [[Pengguna]].
 * _Database_, yang berisi berbagai fitur untuk mengatur data yang tersimpan di database OpenSID. Panduannya ada di [[Database]].
