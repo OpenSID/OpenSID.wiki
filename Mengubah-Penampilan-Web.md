@@ -62,6 +62,8 @@ Bagi yang ingin menyusun tema sendiri atau menggunakan tema yang di-share oleh p
 
 Penyusunan berkas tema bisa menggunakan folder themes/default atau themes/hadakewa sebagai contoh.
 
+Setelah meletakkan subfolder tema ubahan tersebut di dalam folder _desa/themes/_ kemudian jangan lupa untuk melakukan _Migrasi Database_ terlebih dahulu. _Migrasi Database_ akan mendeteksi tema yang ditambahkan supaya bisa tampil di pilihan Pengaturan>Aplikasi.
+
 Aktifkan tema ubahan desa di halaman Pengaturan dengan memasukkan tema dengan prefix "desa/",
 misalnya "desa/tema_saya", di mana sub-folder desa/themes/tema-saya berisi berkas tema 'tema_saya'.
 
