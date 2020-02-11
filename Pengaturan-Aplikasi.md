@@ -58,17 +58,17 @@ Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusu
 
 ## Setting web_theme
 
-Style untuk setiap tema harus ada di folder tersendiri di bawah folder _desa/css_. Misalnya, untuk tema _hadakewa_, file styling yang digunakan oleh tema ini perlu diletakkan di folder _desa/css/hadakewa_.
+Rilis OpenSID menyediakan dua tema web, yaitu tema _default_ dan tema _hadakewa_. Gunakan setting ini untuk memilih tema web yang akan digunakan.
 
 Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hadakewa_.
 
 <img width="80%" alt="contoh-tema-hadakewa" src="https://user-images.githubusercontent.com/51182125/68685347-95885b80-059c-11ea-9ae5-082477f5ee1f.png">
 
 <span>&nbsp;</span><br>
-Jika setting <em>web_theme</em> dikosongkan atau dihapus, tema yang diaktifkan adalah tema _default_ yang tersimpan di folder _desa/css/default_.
+Jika setting <em>web_theme</em> dikosongkan atau dihapus, tema yang diaktifkan adalah tema _default_.
 
 <img width="80%" alt="contoh-tema-default" src="https://user-images.githubusercontent.com/51182125/68685707-1c3d3880-059d-11ea-858b-727532e23ea8.png">
 
 <span>&nbsp;</span><br>
-Di dalam OpenSID diperkenankan untuk menambah/membuat sendiri web_theme, dengan mengikuti ketentuan yang ada tentunya, kemudian meletakkan folder web_theme tersebut didalam folder _desa/themes/_ kemudian jangan lupa untuk melakukan _Migrasi Database_ terlebih dahulu. Karena salah satu fungsi _Migrasi Database_ adalah berfungsi untuk mendeteksi tema yang ditambahkan supaya bisa tampil di pilihan Pengaturan>Aplikasi.
+OpenSID diperkenankan untuk menambah/membuat tema web sendiri, dengan mengikuti ketentuan yang ada. Petunjuk mengubah tampilan web ada di [[Mengubah Penampilan Web]].
 
