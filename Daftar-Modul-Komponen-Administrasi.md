@@ -85,7 +85,7 @@ Menu ini mengelompokkan modul yang mengatur berbagai aspek aplikasi OpenSID. Ter
 
 * _Modul_, untuk mengatur modul OpenSID yang diaktikan. Panduannya ada di [[Pengaturan Modul]].
 * _Aplikasi_, untuk menyesuaikan berbagai fitur OpenSID menurut kebutuhan desa. Panduannya ada di [[Pengaturan Aplikasi]].
-* _Pengguna_, untuk mengelola daftar pengguna yang dapat mengakses Komponen Administrasi. Panduannya ada di [[Pengguna]].
+* _Pengguna_, untuk mengelola daftar pengguna yang dapat mengakses Komponen Administrasi. Panduannya ada di [[Pengaturan Pengguna]].
 * _Database_, yang berisi berbagai fitur untuk mengatur data yang tersimpan di database OpenSID. Panduannya ada di [[Database]].
 * _Info Sistem_, menampilkan informasi teknis mengenai server tempat OpenSID dijalankan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
 
