@@ -41,3 +41,34 @@ Di halaman _Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk me
 |website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 |web_artikel_per_page|Setting ini menentukan jumlah artikel yang kelihatan di front end.|5|
 |web_theme| Setting ini untuk menentukan tema penampilan web yang akan digunakan. Saat ini, selain tema _default_ yang tersedia adalah tema _hadakewa_ yang dikembangkan oleh Happy Agung untuk Desa Hadakewa|default|
+
+## Setting sebutan_desa
+
+Berikut ini contoh tampilan layar aplikasi dan surat setelah mengubah setting sebutan_desa menjadi _kampung_.
+
+<img src="https://user-images.githubusercontent.com/51182125/68683694-d16df180-0599-11ea-9c08-88722c103a07.png" width="80%">
+
+<img src="https://cloud.githubusercontent.com/assets/249563/20515106/d89ff41e-b0f4-11e6-9bf5-265b01dfbf39.jpg" width="80%">
+
+## Setting sebutan_dusun
+
+Berikut ini contoh tampilan layar aplikasi setelah mengubah setting sebutan_dusun menjadi _jorong_.
+
+<img src="https://user-images.githubusercontent.com/51182125/68684563-47bf2380-059b-11ea-8908-cea29fd8e4cb.png" width="80%">
+
+## Setting web_theme
+
+Style untuk setiap tema harus ada di folder tersendiri di bawah folder _desa/css_. Misalnya, untuk tema _hadakewa_, file styling yang digunakan oleh tema ini perlu diletakkan di folder _desa/css/hadakewa_.
+
+Berikut ini contoh tampilan Web setelah mengubah setting web_theme menjadi _hadakewa_.
+
+<img width="80%" alt="contoh-tema-hadakewa" src="https://user-images.githubusercontent.com/51182125/68685347-95885b80-059c-11ea-9ae5-082477f5ee1f.png">
+
+<span>&nbsp;</span><br>
+Jika setting <em>web_theme</em> dikosongkan atau dihapus, tema yang diaktifkan adalah tema _default_ yang tersimpan di folder _desa/css/default_.
+
+<img width="80%" alt="contoh-tema-default" src="https://user-images.githubusercontent.com/51182125/68685707-1c3d3880-059d-11ea-858b-727532e23ea8.png">
+
+<span>&nbsp;</span><br>
+Di dalam OpenSID diperkenankan untuk menambah/membuat sendiri web_theme, dengan mengikuti ketentuan yang ada tentunya, kemudian meletakkan folder web_theme tersebut didalam folder _desa/themes/_ kemudian jangan lupa untuk melakukan _Migrasi Database_ terlebih dahulu. Karena salah satu fungsi _Migrasi Database_ adalah berfungsi untuk mendeteksi tema yang ditambahkan supaya bisa tampil di pilihan Pengaturan>Aplikasi.
+
