@@ -60,6 +60,15 @@ Desa dan Permendagri No. 17 Tahun 2007 tentang Pedoman Teknis Pengelolaan Barang
 
 Modul Analisis digunakan untuk mengelola data survei dan himpunan data lainnya yang bersifat rumit dan bervariasi. Panduannya ada di [[Analisis]].
 
+## Keuangan
+
+Modul Keuangan adalah untuk menyediakan fitur transparansi keuangan. Data keuangan diimpor dari Siskeudes dan disediakan laporan yang bisa ditampilkan di website desa untuk memenuhi kewajiban transparansi.
+
+Menu yang tersedia:
+
+* _Impor Data_, untuk mengimpor data Siskeudes. Panduannya ada di [[Import Data Siskeudes]]
+* _Laporan_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
+
 ## Bantuan
 
 Modul Bantuan digunakan untuk mengelola program bantuan dari desa sendiri dan juga untuk mengelola peserta program bantuan dari instansi luar. Panduannya ada di [[Bantuan]].
