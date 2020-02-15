@@ -6,3 +6,4 @@ Terdiri dari beberapa fitur, antara lain :
 3. **[[Widget Transparansi]]**
 4. **[[Artikel Statis Keuangan]]**
 5. **[Laporan Keuangan di Halaman Muka](https://github.com/OpenSID/OpenSID/wiki/Laporan-Keuangan-di-Halaman-Muka)**
+6. **[Laporan Keuangan dan Grafik](https://github.com/OpenSID/OpenSID/wiki/Laporan-Keuangan/4)**
