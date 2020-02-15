@@ -4,7 +4,7 @@
 
 Beberapa faktor yang perlu diperhatikan supaya proses unggah data ke OpenSID berjalan baik dan meminimalisir perbedaan antara Laporan OpenSID dan Siskeudes :
 
-1. Ketika melakukan pengisian data di siskeudes pada kolom Keterangan khususnya pada transaksi SPP, SPJ dan Mutasi, harap diisi tanpa Whitespace di akhir kalimat. Whitespace ini akan membuat baris kosong di CSV dan datanya tidak akan ikut dalam data yg diunggah ke OpenSID.
+[1](https://github.com/OpenSID/OpenSID/wiki/Laporan-Keuangan/). Ketika melakukan pengisian data di siskeudes pada kolom Keterangan khususnya pada transaksi SPP, SPJ dan Mutasi, harap diisi tanpa Whitespace di akhir kalimat. Whitespace ini akan membuat baris kosong di CSV dan datanya tidak akan ikut dalam data yg diunggah ke OpenSID.
 Proses cek dan perbaikan :
     * Extract file zip berisi csv / opensid_data.zip
     * Buka file Ta_SPP dengan Notepad++
