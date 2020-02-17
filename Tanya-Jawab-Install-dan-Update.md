@@ -178,3 +178,11 @@ OpenSID dirancang supaya mudah diupgrade, asal perubahan yang dibuat oleh penggu
 Sekiranya pengguna memerlukan perubahan pada script SID inti, sebaiknya membuat akun di http://github.com dan mendaftarkan perubahan yang diinginkan di [[https://github.com/eddieridwan/OpenSID/issues]] untuk ditambahkan oleh pegiat OpenSID pada rilis berikutnya. Kalau pengguna mempunyai script yang ingin ditambahkan, silakan dilampirkan juga.
 
 Panduan mengupgrade OpenSID ada di [[Panduan-Update-OpenSID]].
+
+## T: Saat Install OpenSID melalui Installer menemukan pesan kesalahan error  The program can’t start because VCRUNTIME140.DLL is missing from your computer.
+
+![vcruntime](https://user-images.githubusercontent.com/60131374/74691719-7ee64600-5216-11ea-8592-eedf23480990.png)
+
+J: VCRUNTIME140.DLL adalah ekstensi aplikasi Microsoft C Runtime Library ukuran file ini hanya sekitar 80 KB, terletak di folder System32, dan diinstal dari aplikasi Microsoft Visual Studio. Langkah mudah memperbaiki error VCRUNTIME140.DLL adalah Install Ulang Microsoft Visual C++ Redistributable Packages
+1. Download Microsoft Visual C++ [disini](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+1. Install Ulang Aplikasi OpenSID agar Berjalan Normal
