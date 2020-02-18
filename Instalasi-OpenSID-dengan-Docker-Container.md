@@ -60,8 +60,15 @@ verifikasi hasil instalasinya dengan mengetikkan
 docker-compose
 ```
 
+Selengkapnya untuk instalasi docker compose dapat merujuk ke https://docs.docker.com/compose/install/
 
 ## 4. Clone repository
+Sembari menanti PR [#2677](https://github.com/OpenSID/OpenSID/pull/2677) di-merge, kita unduh/clone dari repository berikut yang telah tersedia konfigurasi docker-nya
+
+```
+git clone -b docker-deployment https://github.com/samsulmaarif/OpenSID.git
+cd OpenSID
+```
 
 ## 5. Siapkan konfigurasi
 
