@@ -28,16 +28,35 @@ Langkah instalasi Docker dapat dibaca di https://docs.docker.com/install/
 
 khususnya untuk Ubuntu dapat dilakukan dengan mengetikkan perintah-perintah berikut di terminal
 
-```
+```bash
 sudo apt update
 sudo apt install docker.io git
 ```
-paket `git` diperlukan pada langkah berikutnya. Verifikasi hasil instalasi docker dengan mengetikan perintah berikut
+paket `git` diperlukan pada langkah berikutnya. Aktifkan _service_ docker dengan perintah ini
 
-```
-docker info
+```bash
+sudo systemctl enable docker
+sudo systemctl start docker
 ```
 
+Verifikasi hasil instalasi docker dengan mengetikan perintah berikut
+
+```bash
+sudo docker info
+```
+
+agar docker dapat dieksekusi oleh user biasa, tambahkan user ke group `docker`
+
+```bash
+sudo usermod -aG docker `whoami`
+```
+> perintah di atas dijalankan dengan asumsi bahwa saat ini Anda sedang menggunakn user biasa. Namun jika Anda sedang menggunakan user `root`, silakan ganti *\`whoami\`* dengan nama user yang dimaksud.
+
+Logout/exit, lalu login lagi agar perubahan yang baru saja kita lakukan dapat berfungsi.
+
+```bash
+exit
+```
 
 ## 3. Instalasi Docker Compose
 Docker Compose adalah alat untuk menjalankan dan mendefinisikan aplikasi berbasis docker dengan metode multi-container. Dengan Compose, kita dapat menggunakan file `docker-compose.yml` untuk mengonfigurasi service aplikasi kita. Lalu dengan satu perintah, kita membuat dan menjalankan semua _service_ dari file konfigurasi tadi.
@@ -46,17 +65,17 @@ Oke, langsung saja ke instalasinya ya...
 
 Eksekusi perintah berikut untuk mendownload `docker-compose`
 
-```
+```bash
 sudo curl -L "https://github.com/docker/compose/releases/download/1.25.3/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 ```
 Beri hak akses eksekusi
 
-```
+```bash
 sudo chmod +x /usr/local/bin/docker-compose
 ```
 verifikasi hasil instalasinya dengan mengetikkan 
 
-```
+```bash
 docker-compose
 ```
 
@@ -71,5 +90,110 @@ cd OpenSID
 ```
 
 ## 5. Siapkan konfigurasi
+Default konfigurasi dari repo tersebut file `docker-compose.yml`-nya adalah sebagai berikut
+
+```yaml
+version: "3.1"
+services:
+
+  webserver:
+    image: nginx:alpine
+    restart: always
+    depends_on:
+      - php
+    networks:
+      - frontend
+    ports:
+      - 80:80
+    volumes:
+      - ./:/public_html
+      - ./.docker/nginx.conf:/etc/nginx/nginx.conf
+
+  php:
+    networks:
+      - backend
+      - frontend
+    build:
+      context: ./
+      dockerfile: .docker/Dockerfile.php
+    ports:
+      - 9000:9000
+    depends_on:
+      - db
+    volumes:
+      - ./:/public_html
+      - ./.docker/php-fpm.conf:/usr/local/etc/php-fpm.d/www.conf
+
+  db:
+    restart: always
+    build:
+      context: ./
+      dockerfile: .docker/Dockerfile.db
+    networks:
+      - backend
+    environment:
+      # MYSQL_ROOT_PASSWORD: rahasia
+      MYSQL_RANDOM_ROOT_PASSWORD: 1
+      MYSQL_DATABASE: opensid
+      MYSQL_USER: opensid
+      MYSQL_PASSWORD: rahasia
+    volumes:
+      - db_data:/var/lib/mysql
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    restart: always
+    networks:
+      - frontend
+      - backend
+    environment:
+      PMA_HOST: db
+      PMA_PORTS: 3306
+      UPLOAD_LIMIT: 100M
+      HIDE_PHP_VERSION: 1
+    ports:
+      - 8081:80
+    volumes:
+      - /sessions
+
+volumes:
+  db_data:
+
+networks:
+  frontend:
+  backend:
+```
+
+lakukan perubahan jika diperlukan, misal Anda ingin mengubah password MySQL-nya, ganti `rahasia` dengan password yang lebih aman.
+
+Selanjutnya, buat/salin folder `desa` dari `desa-contoh`
+
+```bash
+cp -a desa-contoh desa
+```
+
+pada file `desa/config/database.php`, sesuaikan konfigurasi database-nya dengan file yml tadi. Misalnya sebagai berikut
+
+```php
+$db['default']['hostname'] = 'db';
+$db['default']['username'] = 'opensid';
+$db['default']['password'] = 'rahasia';
+$db['default']['database'] = 'opensid';
+```
+
+> *CATATAN*: db hostname harus ditulis sebagai `db`, jika tidak, aplikasi akan error karena tidak dapat terhubung dengan database. Kecuali Anda mengubah file `docker-compose.yml` pada bagian nama service db.
 
 ## 6. Jalankan Instalasi
+Jika proses di atas sudah dilakukan, sekarang saatnya kita jalankan proses deployment-nya.
+
+```bash
+docker-compose up --build
+```
+
+Tunggu hingga sekitar 10-30 menit. Kecepatannya tentunya tergantung dari spesifikasi server Anda dan koneksi internet yang digunakan. Setelah selesai, silakan akses melalui browser di url http://localhost atau http://ip-server
+
+Sekian!
+
+## 
+- Jika ada pertanyaan, silakan ajukan melalui issue berikut https://github.com/OpenSID/OpenSID/issues/431 
+- Saya (@samsulmarif) akan bantu jawab di masa senggang.
