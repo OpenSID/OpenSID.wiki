@@ -196,4 +196,4 @@ Sekian!
 
 ## 
 - Jika ada pertanyaan, silakan ajukan melalui issue berikut https://github.com/OpenSID/OpenSID/issues/431 
-- Saya (@samsulmarif) akan bantu jawab di masa senggang.
+- Saya [Samsul Ma'arif](https://github.com/samsulmarif) akan bantu jawab di masa senggang.
