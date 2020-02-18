@@ -44,9 +44,22 @@ Docker Compose adalah alat untuk menjalankan dan mendefinisikan aplikasi berbasi
 
 Oke, langsung saja ke instalasinya ya...
 
-```
+Eksekusi perintah berikut untuk mendownload `docker-compose`
 
 ```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.25.3/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
+Beri hak akses eksekusi
+
+```
+sudo chmod +x /usr/local/bin/docker-compose
+```
+verifikasi hasil instalasinya dengan mengetikkan 
+
+```
+docker-compose
+```
+
 
 ## 4. Clone repository
 
