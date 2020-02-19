@@ -5,7 +5,7 @@ Petunjuk ini menjelaskan langkah-langkah pembuatan installer OpenSID untuk Windo
 * pembuatan database untuk OpenSID
 * pengisian contoh data awal 
 
-Installer ini menginstal XAMPP dan semua file ke dalam folder _opensid_.
+Installer ini menginstal XAMPP dan semua file ke dalam folder _OpenSID_.
 
 Petunjuk ini menggunakan _innosetup_, perangkat installer yang open source.
 
@@ -13,25 +13,27 @@ Petunjuk ini menggunakan _innosetup_, perangkat installer yang open source.
 
 * Unduh dan install _innosetup_ dari http://www.jrsoftware.org/isdl.php
 * Buat folder _packing-opensid_. Folder ini tempat semua file aplikasi yang akan masuk ke installer.
-* Unduh script installer ([script-installer-opensid-2.9.zip](https://github.com/OpenSID/OpenSID/files/1689691/script-installer-opensid-2.9.zip)) dan ubah sesuai dengan versi OpenSID yang akan dibuatkan installer
+* Unduh script installer ([script-installer-opensid-20.02.zip](https://github.com/OpenSID/OpenSID/files/4222724/script-installer-opensid-20.02.zip)) dan ubah sesuai dengan versi OpenSID yang akan dibuatkan installer
 
 ### Siapkan OpenSID yang akan dimasukkan ke installer
 
-* Install XAMPP ke folder _opensid_;
+* Install XAMPP ke folder _OpenSID_;
 * Install OpenSID, termasuk mengimpor contoh data awal
 * Hapus folder/file di XAMPP yang tidak diperlukan untuk OpenSID (untuk mengurangi ukuran installer)
 * Matikan Apache, MySQL dan control panel XAMPP
+* Edit script `apache_installservice.bat` dan `apache_uninstallservice.bat` didalam folder `OpenSID/apache/` hapus `pause` di baris paling bawah
+* Edit script `mysql_installservice.bat` dan `mysql_uninstallservice.bat` didalam folder `OpenSID/mysql/` hapus `pause` di baris paling bawah
 
 ### Buat installer
 
-* Salin seluruh folder _opensid_ ke folder _packing-opensid_
+* Salin seluruh folder _OpenSID_ ke folder _packing-opensid_
 * Build innosetup
 
 ### Jalankan installer
 
 Sebelum dirilis, installer yang baru dibuat perlu diuji dulu.
 
-* uninstall XAMPP yang ada folder opensid (atau rename foldernya)
+* uninstall XAMPP yang ada folder _OpenSID_ (atau rename foldernya)
 * yakinkan tidak ada XAMPP yang jalan
 * jalankan installer
 * cek OpenSID jalan seperti normal
@@ -55,6 +57,6 @@ Bagi yang mempunyai cara lain lain membuat installer, tidak menggunakan _innoset
     * script OpenSID
     * pembuatan database untuk OpenSID
     * pengisian contoh data awal 
-* Menginstall ke folder _opensid_.
+* Menginstall ke folder _OpenSID_.
 
 Harap juga menambahkan petunjuk pembuatannya di halaman ini (atau buatkan halaman wiki baru), supaya teman2 lain juga bisa membuatnya.
