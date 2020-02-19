@@ -27,6 +27,8 @@ Petunjuk ini menggunakan _innosetup_, perangkat installer yang open source.
 ### Buat installer
 
 * Salin seluruh folder _OpenSID_ ke folder _packing-opensid_
+* Ekstrak file _script-installer-opensid-20.02.zip_ ke folder _packing-opensid_
+* Copy file _uninstall.ico_ ke `OpenSID/img/`
 * Build innosetup
 
 ### Jalankan installer
