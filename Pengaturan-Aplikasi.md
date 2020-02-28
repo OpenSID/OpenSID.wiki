@@ -36,7 +36,6 @@ Di halaman _Aplikasi_ setiap setting dapat diubah. Klik tombol _Simpan_ untuk me
 |sebutan_singkatan_kadus|Masukkan setting ini untuk mengubah sebutan kepala dusun yang akan ditampilkan di lembar disposisi pada halaman _Surat Masuk_|kawil|
 |sumber_gambar_slider|Pilih setting untuk menentukan gambar yang akan ditampilkan di slider besar di modul Web|Gambar utama artikel terbaru|
 |timezone|Pilih zona waktu sesuai dengan lokasi desa|Asia/Jakarta|
-|tombol_cetak_surat|Tentukan apakah di form surat, akan ditampilkan tombol Cetak surat langsung kalau templatenya tersedia. |Tidak|
 |warna_tema_admin|Tentukan warna dasar tema komponen Admin |skin-purple|
 |website_title|Setting ini menentukan judul yang muncul di tab pada halaman _browser_ (misalnya Chrome/Firefox) saat menampilkan modul Web.|Website Desa nama-desa|
 |web_artikel_per_page|Setting ini menentukan jumlah artikel yang kelihatan di front end.|5|
