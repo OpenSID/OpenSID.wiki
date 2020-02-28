@@ -10,6 +10,7 @@ Untuk mengakses Admin Web, silahkan klik menu _Admin Web_. Sub menu yang ada di 
 7. Media Sosial
 8. Slider
 9. Teks Berjalan (Di versi 19.05 keatas) 
+10. Pengunjung (Di versi 20.03 keatas)
 
 
 
@@ -21,3 +22,5 @@ Untuk mengakses Admin Web, silahkan klik menu _Admin Web_. Sub menu yang ada di 
 ## [[Dokumen]]
 ## [[Media Sosial]]
 ## [[Slider]]
+## [[Teks Berjalan]]
+## [[Pengunjung]]
