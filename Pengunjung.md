@@ -8,7 +8,7 @@ Pengelolaan pengunjung dilakukan di laman Pengunjung. Untuk ke laman Pengunjung,
 
 ## Catatan Pengunjung
 1. Jika website pernah tidak dikunjungi 1 hari / 1 bulan / 1 tahun, data yang ditampilkan akan kurang lengkap. Karena data diambil secara langsung dari database pada tabel sys_traffic. Sehingga ada kemungkinan ada tgl(hari) / bulan / tahun yang tidak ditampilkan pada tabel dan grafik.
-2. Data pengunjugndapat dicetak (klik tombol  
+2. Data pengunjug dapat dicetak (klik tombol  cetak) dan diunduh (klik tombol unduh)
 3. Hitungan data pengujung diambil dari rincian berikut:
 * Hari Ini = Tgl Hari Ini
 * Kemarin = Tgl Hari Ini - 1 Hari
