@@ -33,7 +33,7 @@ Admin Web<br>
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
 * [Teks Berjalan](Teks-Berjalan)
-* [Pengunjung](Pengunjung]
+* [Pengunjung](Pengunjung)
 
 [Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
 * [Produk Hukum](Produk-Hukum)
