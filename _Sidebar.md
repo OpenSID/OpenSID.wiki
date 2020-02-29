@@ -32,6 +32,8 @@ Admin Web<br>
 * [Galeri](Pengelolaan-Galeri)
 * [Media Sosial](Pengelolaan-Widget)
 * [Slider](Slider-Header)
+* [Teks Berjalan](Teks-Berjalan)
+* [Pengunjung](Pengunjung]
 
 [Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
 * [Produk Hukum](Produk-Hukum)
