@@ -15,4 +15,4 @@ Pengelolaan pengunjung dilakukan di laman Pengunjung. Untuk ke laman Pengunjung,
 * Minggu Ini = Tgl Hari Ini - 6 Hari (7 Hari/1 Minggu sebelumnya)
 * Bulan Ini = Bulan Ini (Tgl 1 sampai Tgl akhir)
 * Tahun Ini = Tahun Ini (Bulan 1 sampai Bulan 12)
-* Jumlah/ = Jumlah Keseluruhan Pengunjung
+* Jumlah = Jumlah Keseluruhan Pengunjung (Semua Tahun)
