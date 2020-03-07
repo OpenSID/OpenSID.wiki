@@ -45,9 +45,5 @@ Untuk melihat perubahan yang dilakukan untuk rilis tertentu, ikuti langkah-langk
 
 1. Daftar perubahan dalam _commit_ itu akan ditampilkan. Sebagai contoh, gambar berikut menunjukkan ada dua file yang diubah, dan juga menunjukkan perubahan yang dilakukan di file tersebut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220838/4038cd48-8e69-11e6-8aac-41e8b5471704.jpg" width="80%">
 
-### Update SID CRI
 
-CRI sewaktu-waktu akan mengeluarkan SID versi baru. OpenSID akan menyerap dan menyesuaikan setiap rilis SID CRI yang kami peroleh.
-
-Apabila anda memiliki aplikasi SID CRI yang berisi fitur yang belum digabung ke OpenSID, silakan beritahu kami supaya kami gabungkan. Untuk itu, buat issue di https://github.com/OpenSID/OpenSID/issues dan lampirkan script SID CRI yang bersangkutan.
 
