@@ -1,7 +1,7 @@
 Buat teman2 yang bingung bagaimana membuat installar OpenSID yang mudah diinstall (khususnya bagi pengguna baru) mungkin petunjuk ini bisa membantu meringankan beban anda. Awalnya saya bingung bagaimana membuat web installer dengan menginclude XAMPP di dalamnya, sehingga user yang tidak paham teknis nya dapat dengan mudah menginstall OpenSID di pc nya.
 Sebelum bertarung siapkan dulu alat tempurnya:
 
-1. NSIS (Nullsoft Scriptable Install System), ini program yang bertugas mambuat installer dari script yang akan kita buat. Bisa diunduh dari https://sourceforge.net/projects/nsis/files/NSIS%203/
+1. NSIS (Nullsoft Scriptable Install System), ini program yang bertugas membuat installer dari script yang akan kita buat. Bisa diunduh dari https://sourceforge.net/projects/nsis/files/NSIS%203/
 2. Untuk saat ini saya menggunakan XAMPP 3.2.2
 3. Di bawah disain contoh file nsi untuk XAMPP 3.2.2
 4. Script yang mau dipackage.
