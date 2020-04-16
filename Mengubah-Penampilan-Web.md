@@ -71,6 +71,10 @@ Sebagai contoh, anda dapat mengunduh tema _batudaa_ dari https://github.com/batu
 
 Jika diperlukan anda dapat mengubah sendiri script di _desa/themes/batudaa_ sesuai kebutuhan. Perubahan yang dilakukan di folder ini tidak akan tertimpa pada waktu mengupgrade ke rilis OpenSID baru.
 
+## Catatan bagi Pembuat Tema
+
+Untuk mengaktifkan fitur anti-CSRF di tema anda, tambahkan kode `<?php $this->load->view('head_tags_front') ?>` pada `[NAMA_TEMA]/layouts/header.php` seperti contoh yang bisa dilihat di file `themes/klasik/layouts/header.php`.
+
 ## Buat Issue Jika Perlu
 
 Jika ada kustomisasi tema yang diinginkan tetapi tidak bisa dilakukan melalui css di folder desa/css, sebaiknya anda buat issue di https://github.com/eddieridwan/OpenSID/issues untuk diterapkan oleh pegiat OpenSID. Petunjuk membuat issue ada di [[Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID]].
