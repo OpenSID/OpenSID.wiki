@@ -19,3 +19,8 @@ Langkah-langkah menambah script migrasi database dijelaskan berikut ini.
 5. Buka file `donjo-app/helpers/opensid_helper.php`, dan naikkan nilai constant `VERSI_DATABASE`. VERSI_DATABASE disimpan di tabel `migrasi`. Kalau `VERSI_DATABASE` itu belum tercatat di tabel `migrasi`, maka Migrasi DB akan dijalankan secara otomatis pada waktu membuka OpenSID, untuk menjalankan perubahan database di langkah (4) di atas. 
 
 <img width="1280" alt="migrasi-4" src="https://user-images.githubusercontent.com/249563/77908230-d2988480-72d6-11ea-96bd-2e521c3cca65.png">
+
+6. Kalau perubahan yang dilakukan termasuk menambah `foreign key constraint` pada tabel, maka tabel tersebut perlu ditambahkan ke method `public function backup()` di file `donjo-app/models/Export_model.php`. Lihat gambar berikut. Perubahan ini diperlukan supaya hasil backup berisi urutan pembuatan tabel yang betul buat proses `restore` atau untuk diimpor melalui phpmyadmin.
+
+<img width="1280" alt="petunjuk-migrasi" src="https://user-images.githubusercontent.com/249563/80769492-bcf5d380-8b90-11ea-9c64-1cba0e06ecfb.png">
+
