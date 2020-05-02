@@ -8,6 +8,7 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.05, pet
 1. Jalankan installer <em>[installer].exe</em>
 
 atau bisa menggunakan script installer berikut [setup_opensid_20.05.zip](https://github.com/afa28/OpenSID-Installer/releases/tag/20.05)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/afa28/OpenSID-Installer/blob/20.05/readme.txt )
 
 Informasi tambahan :
 1. Web portal akses ke http://localhost
