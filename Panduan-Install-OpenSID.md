@@ -125,3 +125,4 @@ Untuk melakukan update Opensid dari gitHub, caranya cukup Gampang.
 * [Video: Instalasi SID Secara Lokal (Offline) di Linux](https://www.youtube.com/watch?v=rN37HvFT__0) oleh Ari Widodo
 * [Panduan Instal OpenSID 20.01 Oleh Parso Widodo](https://drive.google.com/file/d/1g6QmSe0ozMCtMN2blKNUJugcJz_RSaXV/view)
 * [Instalasi OpenSID dengan Docker Container](Instalasi-OpenSID-dengan-Docker-Container)
+* [Instalasi OpenSID dengan Installer Oleh Bung Andi Fahruddin Akas](https://github.com/afa28/OpenSID-Installer)
