@@ -7,6 +7,8 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.05, pet
 1. Unduh berkas installer melalui tautan [setup_opensid_20.05.exe](https://drive.google.com/file/d/1tFrkHCQC48zEaZQcCu2R2OSr1zxhhJQV/view)
 1. Jalankan installer <em>[installer].exe</em>
 
+atau bisa menggunakan script installer berikut [setup_opensid_20.05.zip](https://github.com/afa28/OpenSID-Installer/releases/tag/20.05)
+
 Informasi tambahan :
 1. Web portal akses ke http://localhost
 2. Akses halaman administrator web portal http://localhost/wp-admin
