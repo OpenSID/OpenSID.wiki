@@ -16,4 +16,4 @@ Bagi pihak-pihak yang sedang menjajaki untuk mengomersialkan ubahan OpenSID, kam
 
 Banyak pemberi jasa telah berhasil meningkatkan usaha mereka berpijak dari banyaknya peminat OpenSID -- yang faktor-faktor penarik utamanya adalah karena OpenSID gratis, dikembangkan secara terus-menerus, dan adanya komunitas pendukung yang aktif.
 
-Sekiranya anda mengambil langkah membuat usaha berbasis OpenSID, jangan lupa untuk ikut kontribusi pada pengembangan OpenSID. Jangan lupa bahwa usaha anda berasal dari jerih payah banyak orang yang memberikan ilmu dan waktu mereka secara sukarela. 
+Sekiranya anda mengambil langkah membuat usaha berbasis OpenSID, jangan lupa untuk ikut berkontribusi pada pengembangan OpenSID. Jangan lupa bahwa usaha anda berasal dari jerih payah banyak orang yang memberikan ilmu dan waktu mereka secara sukarela. 
