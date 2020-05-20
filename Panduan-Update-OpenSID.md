@@ -12,8 +12,10 @@
     Sebelum upadate cek atau lihat terlebih dahulu Perangkat lunak yang digunakan:
         1. Mulai OpenSID v20.05-pasca, minimal PHP 7.2
         2. Apache 2.x
-        3. Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi
+        3. Aktifkan cURL
+        4. Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi
            TIMESTAMP pada suatu tabel
+
 
 Untuk pengguna linux, install: php-gd
 
