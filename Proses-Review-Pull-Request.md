@@ -23,6 +23,7 @@ Tim Rilis OpenSID bertanggung jawab menjaga supaya script OpenSID mengikuti stan
 5. PR perlu berjalan sukses untuk berbagai skenario penggunaan terkait issue 
 6. Penulisan script perlu sesuai dengan aturan penulisan script OpenSID
 7. Pengaturan file dan method script perlu sesuai dengan praktik baik koding
+8. Praktik baik keamanan data telah diterapkan
 8. Selesaikan review untuk meminta PR diperbaiki
 8. Sekalian lakukan perbaikan lain kalau sempat
 11. Mutakhirkan catatan rilis
@@ -99,6 +100,14 @@ Selain penulisan script, pe-review perlu juga memeriksa struktur script, method 
 - dsbnya
 
 Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki.
+
+### Praktik baik keamanan data telah diterapkan
+
+OpenSID digunakan oleh desa untuk menyimpan data yg perlu dijamin keamanannya. Untuk setiap perubahan, periksa apakah celah keamanan telah ditutup, termasuk hal2 berikut:
+1. Tidak menggunakan `mass assignment` pada waktu menyimpan data form ke database. Yaitu jangan simpan `post` secara utuh, tapi hanya simpan data yg memang perlu disimpan (ambil satu-per-satu)
+2. Di form lakukan validasi di browser (jquery validate) dan juga di server. Sterilkan data sebelum disimpan di database sesuai dengan spesifikasi masing2 kolom isian. Misalnya, pastikan javascript atau tag HTML tidak tersimpan bagi kolom isian yg seharusnya tidak berisi unsur itu.
+3. Jika menggunggah file, pastikan hanya jenis file yg diperbolehkan yg diunggah. Pastikan file berisi script PHP tidak dapat diunggah.
+4. Gunakan query builder CI, dan bukan native SQL, supaya otomatis menggunakan fitur anti-sql-injection dari CI.
 
 ### Selesaikan review untuk meminta PR diperbaiki
 
