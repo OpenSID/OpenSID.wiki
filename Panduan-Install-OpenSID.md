@@ -2,20 +2,19 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.05, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer]( ) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.06, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer melalui tautan [setup_opensid_20.05.exe](https://drive.google.com/file/d/1tFrkHCQC48zEaZQcCu2R2OSr1zxhhJQV/view)
+1. Unduh berkas installer melalui tautan [setup_opensid_20.06.exe](https://drive.google.com/file/d/1G7tvs4oSwYGb_I0wjUX1R4i1IeAgbRIm/view)
 1. Jalankan installer <em>[installer].exe</em>
 
-atau bisa menggunakan script installer berikut [setup_opensid_20.05.zip](https://github.com/afa28/OpenSID-Installer/releases/tag/20.05)
-petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/afa28/OpenSID-Installer/blob/20.05/readme.txt )
+atau bisa menggunakan script installer berikut [setup_opensid_20.06.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.06)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.06/README.md)
 
 Informasi tambahan :
-1. Web portal akses ke http://localhost
-2. Akses halaman administrator web portal http://localhost/wp-admin
-3. Akses OpenSID http://localhost/opensid/index.php/siteman
-4. Username : admin | Password : sid304 (digunakan di Web Portal dan OpenSID).
-5. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
+1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
+2. Web OpenSID akses ke http://localhost
+3. Akses halaman administrator OpenSID http://localhost/opensid/index.php/siteman
+4. Username : admin | Password : sid304 (digunakan di halaman administrator OpenSID).
 
 Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
 
