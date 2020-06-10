@@ -16,7 +16,11 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 5. Unggah folder _desa_ kembali ke folder <em>public_html</em> di cPanel. Jika tidak mempunyai berkas cadangan folder Desa, bisa gunakan folder desa yang ada, namun pastikan mengecek semua file yang ada di folder desa, terutama di folder desa>>upload>>media. Hapus semua file berektensi .php dan atau .html kecuali file index.html.
 6. Jalankan menu Database > Migrasi DB. Fungsi ini akan memeriksa setiap subfolder di folder _desa_ dan meyakinkan ada berkas _index.html_ untuk menutup pengunjung situs langsung melihat isi subfolder tersebut.
 7. Ganti SEMUA password pengguna menggunakan kata sandi yang sukar ditebak. Jangan lupa melakukan ini secara rutin. Termasuk ganti password untuk Responsive File Manager yg disimpan di file `desa/config/config.php`.
-8. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
+8. Khusus untuk celah yang ada pada Reposnsive File Manager, selain bisa dengan mengganti password seperti yang di terangkan di poin 8, bisa juga dengan mengganti file .htaccess dengan yang terbaru. File ini disertakan dalam rilis terbaru dengan nama file htaccess.txt, tinggal di ganti namanya menjadi .htaccess.
+9. Bisa juga dengan menambahkan file index.html yang di dalamnya bertuliskan script seperti berikut ini : 
+![image](https://user-images.githubusercontent.com/45786885/84228383-17c80680-ab11-11ea-91d6-f02896736edf.png)
+
+10. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
 
 > **Perhatian**. Kalau anda tidak mempunyai akses ke cPanel, anda perlu menghubungi pihak yang mengelola hosting anda untuk dibantu.
 
