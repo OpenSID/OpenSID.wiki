@@ -22,7 +22,7 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 ![image](https://user-images.githubusercontent.com/45786885/84228383-17c80680-ab11-11ea-91d6-f02896736edf.png)
 
 ***
-10. **Perlu diulangi pentingnya mencari dan menghapus file-file mencurigakan yang ada, terutama folder desa (lihat langkah (4) di atas) dan juga di luar folder `public_html` (file rilis OpenSID di `public_html` sdh aman melalui langkah 2 dan 3 di atas). Kalau script _backdoor_ tidak ditemukan dan dihapus, peretas dapat dengan mudah mengulangi peretasan semau mereka. Jika kesulitan menemukan script _backdoor_ yg bermasalah, sebaiknya gunakan alat bantu _Backdoor Scanner_, seperti dijelaskan di bagian bawah halaman ini.**
+10. **Perlu diulangi pentingnya mencari dan menghapus file-file mencurigakan yang ada, terutama di folder desa (lihat langkah (4) di atas) dan juga di luar folder `public_html` (file rilis OpenSID di `public_html` sdh aman melalui langkah 2 dan 3 di atas). Kalau script _backdoor_ tidak ditemukan dan dihapus, peretas dapat dengan mudah mengulangi peretasan semau mereka. Jika kesulitan menemukan script _backdoor_ yg bermasalah, sebaiknya gunakan alat bantu _Backdoor Scanner_, seperti dijelaskan di bagian bawah halaman ini.**
 11. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
 
 > **Perhatian**. Kalau anda tidak mempunyai akses ke cPanel, anda perlu menghubungi pihak yang mengelola hosting anda untuk dibantu.
