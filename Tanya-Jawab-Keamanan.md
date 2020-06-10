@@ -17,7 +17,7 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 6. Jalankan menu Database > Migrasi DB. Fungsi ini akan memeriksa setiap subfolder di folder _desa_ dan meyakinkan ada berkas _index.html_ untuk menutup pengunjung situs langsung melihat isi subfolder tersebut.
 7. Ganti SEMUA password pengguna menggunakan kata sandi yang sukar ditebak. Jangan lupa melakukan ini secara rutin. Termasuk ganti password untuk Responsive File Manager yg disimpan di file `desa/config/config.php`.
 8. Khusus untuk celah yang ada pada Reposnsive File Manager, selain bisa dengan mengganti password seperti yang di terangkan di poin 8, bisa juga dengan mengganti file .htaccess dengan yang terbaru. File ini disertakan dalam rilis terbaru dengan nama file htaccess.txt, tinggal di ganti namanya menjadi .htaccess. Ingat versi terbaru, sekali lagi versi terbaru, kalau OpenSID anda saat install adalah di bawah versi 20.06, maka file .htaccess nya adalah versi lama. Segera ganti dengan versi terbaru.
-9. Bisa juga dengan menambahkan file index.html kedalam folder `assets/filemanager/`, yang di dalamnya bertuliskan script seperti berikut : 
+9. Sebagai langkah tambahan juga bisa menambahkan file `index.html` ke dalam folder `assets/filemanager/`, yang di dalamnya bertuliskan script seperti disalin di bawah. Namum perhatikan bahwa langkah ini sekadar mencegah pengunjung untuk iseng melihat isi folder `assets/filemanager/` dan bukan pengamanan terhadap penyalahgunaan File Manager. Untuk mengamankan perlu lakukan langkah (7) di atas.
 ***
 ![image](https://user-images.githubusercontent.com/45786885/84228383-17c80680-ab11-11ea-91d6-f02896736edf.png)
 
