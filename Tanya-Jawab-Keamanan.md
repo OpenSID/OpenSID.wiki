@@ -18,7 +18,10 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 7. Ganti SEMUA password pengguna menggunakan kata sandi yang sukar ditebak. Jangan lupa melakukan ini secara rutin. Termasuk ganti password untuk Responsive File Manager yg disimpan di file `desa/config/config.php`.
 8. Khusus untuk celah yang ada pada Reposnsive File Manager, selain bisa dengan mengganti password seperti yang di terangkan di poin 8, bisa juga dengan mengganti file .htaccess dengan yang terbaru. File ini disertakan dalam rilis terbaru dengan nama file htaccess.txt, tinggal di ganti namanya menjadi .htaccess.
 9. Bisa juga dengan menambahkan file index.html kedalam folder `assets/filemanager/`, yang di dalamnya bertuliskan script seperti berikut : 
+***
 ![image](https://user-images.githubusercontent.com/45786885/84228383-17c80680-ab11-11ea-91d6-f02896736edf.png)
+
+***
 
 10. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
 
