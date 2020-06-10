@@ -22,8 +22,8 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 ![image](https://user-images.githubusercontent.com/45786885/84228383-17c80680-ab11-11ea-91d6-f02896736edf.png)
 
 ***
-
-10. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
+10. Perlu dicari juga file-file mencurigakan yang ada di dalam folder-folder opensid, terutama folder desa. Gunakan Backdor Scanner.
+11. Pelajari lagi petunjuk2 menjaga keamanan di pedoman [[Panduan Menginstall SID di Hosting Web]].
 
 > **Perhatian**. Kalau anda tidak mempunyai akses ke cPanel, anda perlu menghubungi pihak yang mengelola hosting anda untuk dibantu.
 
