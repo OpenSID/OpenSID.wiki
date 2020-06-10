@@ -95,7 +95,7 @@ Resiko yang lebih tinggi umumnya berada di pihak administrator atau pengguna apl
 
 Langkah-langkah untuk mengurangi resiko kebobolan dan dampaknya, antara lain:
 
-- ganti semua password dan setting aplikasi default supaya lebih aman
+- ganti semua password dan setting aplikasi default supaya lebih aman, termasuk mengubah password untuk Responsive File Manager di file `desa/config/config.php`
 - ganti semua password secara rutin
 - jaga kerahasiaan semua password
 - identifikasi kelemahan aplikasi OpenSID dari segi keamanan data, dan laporkan supaya bisa diperbaiki
