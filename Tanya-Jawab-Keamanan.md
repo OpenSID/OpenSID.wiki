@@ -20,8 +20,8 @@ Cara mengatasi perusakan seperti ini, lakukan langkah berikut di cPanel hosting:
 
 > **Perhatian**. Kalau script _backdoor_ tidak terhapus, penyerang akan bisa menggunakan lagi untuk mengulang serangan. 
 
-> **Perhatian**. Apabila anda merasa ragu2 atau tidak percaya diri melakukan langkah (4) di atas, anda dapat meminta bantuan pegiat OpenSID yang mengerti. Coba tanyakan di forum https://www.facebook.com/groups/OpenSID/.
+> **Perhatian**. Apabila anda merasa ragu2 atau tidak percaya diri melakukan langkah (4) di atas, anda dapat meminta bantuan pegiat OpenSID yang mengerti. Coba tanyakan di forum https://www.facebook.com/groups/OpenSID/. Atau gunakan layanan yang disediakan oleh OpenDesa. Silakan hubungi pengurus di WA +62 852-4609-8111 atau +62 813-3266-5358. 
 
-> **Perhatian**. Cara di atas berasumsi aplikasi OpenSID diinstall menggunakan cPanel tersendiri (langsung di folder <em>public_html</em>. Jika aplikasi OpenSID dipasang di subfolder di dalam folder <em>public_html</em>, penanganan akan berbeda, karena celah keamanan bisa ada di aplikasi lain yang juga ada di <em>public_html</em>.
+> **Perhatian**. Cara di atas berasumsi aplikasi OpenSID diinstall menggunakan cPanel tersendiri (langsung di folder <em>public_html</em>. Jika aplikasi OpenSID dipasang di subfolder di dalam folder <em>public_html</em>, penanganan akan berbeda, karena celah keamanan bisa ada di aplikasi lain yang juga ada di <em>public_html</em>. Kalau anda tidak mempunyai akses ke cPanel, anda perlu menghubungi pihak yang mengelola hosting anda untuk dibantu.
 
 > **Perhatian**. Cara di atas tidak menggunakan _scanner backdoor_ seperti yang bisa diunduh dari http://www.nubihaxor.com/2017/11/download-shell-backdoor-scanner-terbaru.html. Alat bantu seperti itu memang bermanfaat untuk mencari script _backdoor_. Tapi untuk menggunakan alat bantu seperti ini, anda sebaiknya meminta bantuan dari pegiat yang mengerti.
