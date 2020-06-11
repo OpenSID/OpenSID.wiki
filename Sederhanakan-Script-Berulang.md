@@ -50,4 +50,18 @@ foreach ($kolom_kode as $kolom)
 {
 	$sql .= $this->get_sql_kolom_kode($kolom[0], $kolom[1]);
 }
+
+protected function get_sql_kolom_kode($kode_session, $kode_kolom)
+{
+	$value = $this->session->$kode_session;
+
+	if (isset($value))
+	{
+		if ($value == BELUM_MENGISI)
+			$sql = " AND (".$kode_kolom." IS NULL OR ".$kode_kolom." = '')";
+		else
+			$sql = " AND ".$kode_kolom." = '$value'";
+		return $sql;
+	}
+}
 ```
