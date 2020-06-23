@@ -34,6 +34,40 @@ Contoh:
 
 `penolong_kelahiran`
 
+### Penggunaan space sebelum return dan sesudah break
+Tambahkan 1 baris kosong sebelum menuliskan **return** danatau setelah menuliskan **break**
+```
+function foo($bar)
+{
+        // ...
+
+        return $var;
+}
+```
+
+Tambahkan 1 baris kosong setelah menuliskan **return** atau **break**
+```
+switch ($var)
+{
+    case 0:
+           // ...
+	   break;
+
+    case 1:
+           // ...
+           // no break
+    case 2:
+    case 3:
+    case 4:
+           // ...
+           return;
+
+    default:
+           // ...
+           break;
+}
+```
+
 ### Penggunaan kurung kurawal
 
 Mengikuti Codeigniter PHP Style Guide, kurung kurawal untuk fungsi dan struktur kontrol diletakkan di baris tersendiri, seperti contoh berikut:
