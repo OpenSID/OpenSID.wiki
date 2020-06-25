@@ -210,3 +210,7 @@ Cara tersebut dilakukan supaya _service_ gammu berjalan sebagai Administrator.
 
 ![](https://user-images.githubusercontent.com/46939846/52827719-9321cf80-30f8-11e9-8b5d-f5d7eb347c8d.png)
 
+## Daftar Bacaan
+
+* https://www.natairaya.desa.id/artikel/2019/1/29/panduan-integrasi-gammu-dengan-opensid-untuk-menerapkan-fitur-sms
+
