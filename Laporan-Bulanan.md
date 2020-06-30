@@ -5,7 +5,7 @@ Laporan Bulanan merupakan menu untuk menampilkan perkembangan penduduk setiap bu
 untuk menampilkan laporan bulanan, bisa dengan mengklik menu _**Statistik >> Laporan Bulanan**_.
 ![](https://user-images.githubusercontent.com/33612251/58260782-a2748100-7da9-11e9-898a-66fa1f1bc43a.png)
 
-### memilih Tahun dan Bulan Laporan 
+### Memilih Tahun dan Bulan Laporan 
 Untuk memilih tahun dan bulan laporan bisa dilakukan seperti dibawah ini:
 ![](https://user-images.githubusercontent.com/33612251/58260942-f717fc00-7da9-11e9-80b8-efeb0aba55c2.png)
 
@@ -19,6 +19,8 @@ Ketika muncul jendela popup untuk penandatangan, lakukan seperti dibawah ini:
 
 Dibawah ini hasil cetak dari menu Laporan Bulanan
 ![](https://user-images.githubusercontent.com/33612251/58261429-e2883380-7daa-11e9-9ef2-ac096f316e74.png)
+
+Penjelasan isi dan penghitungan data di laporan tersebut dapat dilihat di [[Laporan-Kependudukan-Bulanan]].
 
 ### Mengunduh Laporan Bulanan
 Untuk mengunduh laporan bulanan dalam format exel, klik tombol unduh seperti gambar dibawah ini:
