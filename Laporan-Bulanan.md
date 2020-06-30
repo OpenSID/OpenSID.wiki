@@ -1,5 +1,8 @@
 Laporan Bulanan merupakan menu untuk menampilkan perkembangan penduduk setiap bulannya. Perkembangan yang dimaksud seperti kelahiran, kematian, penduduk pendatang, penduduk hilang, penduduk awal dan penduduk akhir setiap bulan di desa.
 
+Penjelasan isi dan penghitungan data di Laporan Bulanan dapat dilihat di [[Laporan-Kependudukan-Bulanan]].
+
+
 ### Menampilkan Laporan Bulanan
 
 untuk menampilkan laporan bulanan, bisa dengan mengklik menu _**Statistik >> Laporan Bulanan**_.
@@ -19,8 +22,6 @@ Ketika muncul jendela popup untuk penandatangan, lakukan seperti dibawah ini:
 
 Dibawah ini hasil cetak dari menu Laporan Bulanan
 ![](https://user-images.githubusercontent.com/33612251/58261429-e2883380-7daa-11e9-9ef2-ac096f316e74.png)
-
-Penjelasan isi dan penghitungan data di laporan tersebut dapat dilihat di [[Laporan-Kependudukan-Bulanan]].
 
 ### Mengunduh Laporan Bulanan
 Untuk mengunduh laporan bulanan dalam format exel, klik tombol unduh seperti gambar dibawah ini:
