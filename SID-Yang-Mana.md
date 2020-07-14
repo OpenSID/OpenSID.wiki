@@ -68,7 +68,7 @@ Contoh skala penilaian:
 |Kemudahan Penyesuaian | 4-Memadai. Mudah mengupdate ke versi baru. Banyak kemudahan mengubah penampilan, seperti urutan menu dan widget. Mudah menyesuaikan surat. | 2-Kurang Memadai. Sukar update ke versi baru. |
 |Jumlah Pengguna| 5-Sangat Memadai. Jumlah pengguna sudah ribuan, dan terus berkembang. | 4-Memadai |
 |Komunitas Pengguna dan Pegiat | 5-Sangat memadai. Ada kelompok Facebook dengan ribuan anggota yang aktif mengawal pengembangan aplikasi dan yang aktif saling membantu | 4-Memadai. |
-|<strong>Total</strong>|29 | 27 |
+|<strong>Total</strong>| 31 | 27 |
 
 
     Siapa yang dapat meneruskan penulisan halaman ini?
