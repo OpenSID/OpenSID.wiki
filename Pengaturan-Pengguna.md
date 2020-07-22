@@ -9,7 +9,7 @@ Kategori pengguna SID adalah sebagai berikut:
 |Redaksi|Adalah orang/tim yang bertugas memeriksa dan memperbaiki materi yang ditampilkan di website desa. Biasanya juga berperan menentukan isi website desa.<br><br>_Peran olah informasi_: tulis, edit semua artikel dan unsur website|
 |Kontributor|Orang yang menulis artikel untuk disetujui redaksi untuk ditampilkan di website desa.<br><br>_Peran olah informasi_: tulis, edit artikel karangan sendiri|
 
-Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SID.
+Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SID. Hak akses masing-masing kategori pengguna dijabarkan di http://bit.ly/2Vhqmyz.
 
     Sebaiknya setiap orang yang mengakses modul Administrasi SID dibuatkan akun (pengguna SID) 
     tersendiri. Yaitu, hindari situasi di mana semua orang menggunakan akun yang sama, 
