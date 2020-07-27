@@ -16,5 +16,3 @@ Proses cek dan perbaikan :
 
 3. Nilai realisasi pembiayaan akan 0 jika belum melakukan proses pra-penatausahaan yaitu diharuskan membuat jurnal umum supaya SILPA tahun sebelumnya bisa digunakan/tercatat di realisasi. Jumlah Realisasi pada Akun : 6.1.Penerimaan Pembiayaan, Sub Akun : 6.1.1. SILPA Tahun Sebelumnya, diperoleh jika ada transaksi pada Jurnal Umum yg biasanya dicatat di awal tahun atau kemudian pada jurnal penyesuaian.
 
-4. Jika ingin menampilkan atau merubah pos-pos pendapatan pada grafik dengan alasan misalnya supaya daftarnya tidak terlalu panjang atau disesuaikan dengan pos-pos pendapatan yg hanya berkaitan dengan desanya, bisa melakukannya di file /donjo-app/models/Keuangan_grafik_model.php dengan menambah/merubah baris 88 - 93. Jenis dan Nama_Jenis bisa dilihat pada tabel keuangan_ref_rek3 di database atau file ref_rek3.csv di opensid_data.zip. (Harap diingat script perubahan ini hanya berlaku lokal dan akan terhapus/tergantikan dengan script default ketika install/update aplikasi OpenSID)
-
