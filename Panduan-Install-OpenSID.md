@@ -31,17 +31,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script 
 1. Dapatkan Google API key and masukkan ke SID
 
 ### 1. Siapkan server
-
-Perangkat lunak yang diperlukan:
-* Mulai OpenSID v20.05-pasca, minimal PHP 7.2
-* Apache 2.x
-* Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi TIMESTAMP pada suatu tabel
-
-    > Untuk pengguna linux, install: php-gd
-
-Umumnya, untuk memudahkan, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan.
-
-Ikuti [Panduan Install XAMPP](Panduan-Install-XAMPP) untuk mengunduh dan menginstal XAMPP.
+https://github.com/OpenSID/OpenSID/wiki/Persiapan-Install-OpenSID
 
 ### 2. Unduh script OpenSID
 
