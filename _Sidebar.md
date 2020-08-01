@@ -7,7 +7,7 @@ Panduan OpenSID
 - [[Tanya Jawab]]
 
 ### Install dan Update
-* [Persiapan Install OpenSID] (Persiapan-Install-OpenSID)
+* [Persiapan Install OpenSID](Persiapan-Install-OpenSID)
 * [Install OpenSID](Panduan-Install-OpenSID)
 * [Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)
 * [Update OpenSID](Panduan-Update-OpenSID)
