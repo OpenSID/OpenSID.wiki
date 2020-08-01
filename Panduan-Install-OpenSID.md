@@ -2,19 +2,20 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.07, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.08, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer melalui tautan [setup_opensid_20.07.exe](https://drive.google.com/file/d/1fm-RrDhkpCqEm-3UCkzUWmSRtKJzzM4n/view)
-1. Jalankan installer <em>[installer].exe</em>
+1. Unduh berkas installer melalui tautan [setup_opensid_20.08.exe](https://drive.google.com/file/d/1kF4O_T_CmdG-h_8jMoFr9azR7bKdmV9P/view?usp=sharing)
+2. Jalankan installer <em>[OpenSID_v20.08.exe]</em>
 
-atau bisa menggunakan script installer berikut [setup_opensid_20.06.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.06)
-petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.06/README.md)
+atau bisa menggunakan script installer berikut [setup_opensid_20.08.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.08)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.08/README.md)
 
 Informasi tambahan :
 1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
 2. Web OpenSID akses ke http://localhost
 3. Akses halaman administrator OpenSID http://localhost/opensid/index.php/siteman
 4. Username : admin | Password : sid304 (digunakan di halaman administrator OpenSID).
+5. Jangah lupa ubah Password bawaan OpenSID, dengan mengisi 2 kolom pada saat login pertama kali.
 
 Perlu diperhatikan, data yang tampil berasal dari contoh yang disediakan di rilis OpenSID. Data tersebut perlu diganti dengan data untuk desa anda.
 
