@@ -25,7 +25,7 @@ OpenSID menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah p
 
 Untuk mengubah penampilan masing-masing tema, letakkan berkas css di:
 
-1. untuk tema _default_, letakkan di folder _desa/css/klasik_, dan
+1. untuk tema _klasik_, letakkan di folder _desa/css/klasik_, dan
 2. untuk tema _hadakewa_, letakkan di folder _desa/css/hadakewa_.
 
 Pada masing-masing folder ini, letakkan perubahan css di berkas sebagai berikut:
