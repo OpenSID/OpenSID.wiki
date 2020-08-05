@@ -2,14 +2,14 @@
 
 OpenSID menyediakan dua tema penampilan web:
 
-1. Tema _default_, dan
+1. Tema _klasik_, dan
 2. Tema _hadakewa_ (tema ini responsif).
 
-Setting tema yang akan digunakan dijelaskan di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi), lihat bagian <em>Setting web_theme</em>. Jika setting ini dikosongkan, yang akan ditampilkan adalah tema _default_.
+Setting tema yang akan digunakan dijelaskan di [Panduan Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi), lihat bagian <em>Setting web_theme</em>. Jika setting ini dikosongkan, yang akan ditampilkan adalah tema _klasik_.
 
 Pada SID inti (berkas asli rilis unduhan), berkas tema ada di folder _themes_. Style/css masing-masing tema ada di:
 
-1. Style/css tema _default_ ada di folder _themes/default/css_, dan
+1. Style/css tema _klasik_ ada di folder _themes/klasik/css_, dan
 2. Style/css tema _hadakewa_ ada di folder _themes/hadakewa/css_.
 
 Di masing-masing folder tersebut bisa ditemukan berkas berikut:
@@ -25,7 +25,7 @@ OpenSID menyediakan folder khusus _desa/css_ untuk menyimpan css yang mengubah p
 
 Untuk mengubah penampilan masing-masing tema, letakkan berkas css di:
 
-1. untuk tema _default_, letakkan di folder _desa/css/default_, dan
+1. untuk tema _default_, letakkan di folder _desa/css/klasik_, dan
 2. untuk tema _hadakewa_, letakkan di folder _desa/css/hadakewa_.
 
 Pada masing-masing folder ini, letakkan perubahan css di berkas sebagai berikut:
@@ -39,7 +39,7 @@ Script css yang dimasukkan ke dalam kedua file tersebut hanya perlu mencakup sty
 
 Rilis OpenSID menyediakan contoh di folder _desa-contoh_. Apabila anda belum membuat folder _desa_, anda dapat men-copy keseluruhan folder _desa-contoh_ ke folder _desa_.
 
-Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/default_ dan di folder _css/hadakewa_. 
+Di dalam folder _desa-contoh_ disediakan contoh perubahan css di folder _css/klasik_ dan di folder _css/hadakewa_. 
 Sebagai contoh, di berkas _css/hadakewa/desa-web.css_, bisa ditemukan css berikut:
 
 ```
