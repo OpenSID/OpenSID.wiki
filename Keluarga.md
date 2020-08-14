@@ -1,4 +1,10 @@
-Menu Keluarga digunakan untuk mengelola data keluarga, Tambah KK Baru, Tambah KK, Cetak KK, Status KK, Penyaringan data penduduk menurut alamat / jenis kelamin, dan Cari Penduduk
+Menu Keluarga digunakan untuk mengelola data keluarga, Tambah KK Baru, Tambah KK, Cetak KK, Status KK, Penyaringan data penduduk menurut alamat / jenis kelamin, dan Cari Penduduk.
+
+Halaman panduan di bawah ini menjelaskan tampilan, tombol dan fitur di Menu Keluarga.
+
+Penanganan beberapa kasus perubahan Keluarga dijelaskan di [[Tanya-jawab Keluarga]].
+
+
 ![keluarga](https://user-images.githubusercontent.com/35319600/52048243-7bd1d680-257d-11e9-87d3-93dbb01992c1.png)
 
 ## Tambah KK Baru
