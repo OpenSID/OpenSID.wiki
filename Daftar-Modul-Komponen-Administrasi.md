@@ -1,22 +1,23 @@
 Halaman ini memberi penjelasan ringkas setiap modul di menu utama (_sidebar_), beserta tautan ke halaman petunjuk masing-masing modul.
 
-![menu-utama](https://user-images.githubusercontent.com/51182125/90247604-26100700-de61-11ea-86c6-19d2c1d86b3e.png)
+![menu-utama](https://user-images.githubusercontent.com/51182125/90290108-7ca03400-dea7-11ea-85ec-0ddedcb6223b.png)
 
 ## Siaga Covid-19
-* _Pendataan_,
-* _Pemantauan_,
+Menu ini mengelompokkan modul terkait data Covid-19. Terdiri dari:
+* _Pendataan_, Mencatat pemudik yang tiba ke desa Saat Pandemi Covid-19.
+* _Pemantauan_,Mencatat data Pemantauan Isolasi Mandiri Saat Pandemi Covid-19.
 
 
 ## Home
 
 Menu ini adalah menampilkan dashboard tentang OpenSid yang terdiri dari :
-* _Wilayah Dusun_,
-* _Penduduk_,
-* _Keluarga_,
-* _Surat Tercetak_,
-* _Kelompok_,
-* _Rumah Tangga_,
-* _Bantuan_,
+* _Wilayah Dusun_, Menampilkan total wilayah dusun.
+* _Penduduk_, Menampilkan total Jumlah Penduduk.
+* _Keluarga_, Menampilkan total Jumlah Kepala Keluarga.
+* _Surat Tercetak_, Menampilkan total Surat Tercetak.
+* _Kelompok_, Menampilkan total Kelompok.
+* _Rumah Tangga_, Menampilkan total daftar rumah tangga.
+* _Bantuan_, Menampilkan total penerima bantuan dan jenis bantuan.
 
 ## Info Desa
 
@@ -64,7 +65,7 @@ Menu ini mengelompokkan modul terkait layanan surat pada warga. Terdiri dari:
 * _Cetak Surat_, di mana perangkat desa dapat membuat surat sesuai permintaan warga. Panduannya ada di [[Cetak Surat]].
 * _Arsip Layanan_, untuk mengelola arsip surat yang telah dicetak. Panduannya ada di [[Arsip Layanan]].
 * _Panduan_, berisi penjelasan singkat pengelolaan layanan surat bagi warga.
-* _Daftar Persyaratan_, 
+* _Daftar Persyaratan_, Daftar Dokumen Persyaratan Surat yang digunakan untuk layanan surat mandiri.
 
 ## Analisis
 
@@ -79,7 +80,7 @@ Menu yang tersedia:
 * _Impor Data_, untuk mengimpor data Siskeudes. Panduannya ada di [[Import Data Siskeudes]]
 * _Laporan_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
 * _Input Data_, untuk menginput data Siskeudes secara manual.
-* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
+* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi.
 
 ## Bantuan
 
@@ -100,9 +101,9 @@ Menu ini mengelompokkan modul untuk menampilkan dan mengatur peta data desa, seb
 
 Modul SMS digunakan untuk mengelola daftar kontak dan pengiriman SMS kepada daftar kontak. Panduannya ada di [[SMS]].
 
-* _SMS_, 
-* _Daftar Kontak_, 
-* _Pengaturan Kontak_, 
+* _SMS_, untuk menulis pesan,melihat kotak masuk, pesan terkirim dan pesan tertunda.
+* _Daftar Kontak_, untuk melihat daftar kontak dan menambahkan kontak.
+* _Pengaturan Kontak_, untuk mengelola autoreplay (pesan balan otomatis) kepada pengirim pesan.
 
 ## Pengaturan
 
@@ -113,7 +114,7 @@ Menu ini mengelompokkan modul yang mengatur berbagai aspek aplikasi OpenSID. Ter
 * _Pengguna_, untuk mengelola daftar pengguna yang dapat mengakses Komponen Administrasi. Panduannya ada di [[Pengaturan Pengguna]].
 * _Database_, yang berisi berbagai fitur untuk mengatur data yang tersimpan di database OpenSID. Panduannya ada di [[Database]].
 * _Info Sistem_, menampilkan informasi teknis mengenai server tempat OpenSID dijalankan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
-* _QRCode_, 
+* _QRCode_, Modul QRCOde Generator ini untuk membuat file QRCode yang nanti bisa disisipkan dalam berbagai keperluan misalnya ke dalam Artikel atau Dokumen Surat dengan konten yg bersifat umum dan tidak berisi informasi penandatanganan dokumen. Panduannya ada di [[QRCode Generator]].
 
 ## Admin Web
 
@@ -126,16 +127,16 @@ Menu ini mengelompokkan modul terkait mengatur unsur Komponen Web termasuk menge
 * _Galeri_, untuk mengelola album gambar yang ditampilkan di Web. Panduannya ada di [[Galeri]].
 * _Media Sosial_, untuk mengelola penampilan tautan di widget media sosial. Panduannya ada di [[Media Sosial]].
 * _Slider_, untuk mengatur gambar yang ditampilkan pada slider di Web. Panduannya ada di [[Slider]].
-* _Teks Berjalan_, 
-* _Pengunjung_, 
-* _Pengaturan_, 
+* _Teks Berjalan_, untuk mengatur teks berjalan yang akan ditampilkan pada website desa.
+* _Pengunjung_, menampilkan grafik pengunjung website.
+* _Pengaturan_, untuk mengatur tampilan seperti footer APBDes yang akan ditampikan di website.
 
 ## Layanan Mandiri
 
 Menu ini mengelompokkan modul terkait fitur Layanan Mandiri yang dapat diakses warga di Komponen Web. Terdiri dari:
 
 
-* _Permohonan Surat_, 
+* _Permohonan Surat_, untuk menampilkan dan mengelola permohonan surat yang masuk melalui layanan mandiri.
 * _Kotak Pesan_, untuk mengelola pesan yang dikirim oleh warga melalui Layanan Mandiri. Panduannya ada di [[Laporan Masuk]].
 * _Pendaftar Layanan Mandiri_, untuk mengelola penduduk yang terdaftar sebagai pengguna Layanan Mandiri. Panduannya ada di [[Pendaftar Layanan Mandiri]].
 
