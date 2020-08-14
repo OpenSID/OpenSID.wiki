@@ -2,12 +2,21 @@ Halaman ini memberi penjelasan ringkas setiap modul di menu utama (_sidebar_), b
 
 ![menu-utama](https://user-images.githubusercontent.com/51182125/90247604-26100700-de61-11ea-86c6-19d2c1d86b3e.png)
 
+## Siaga Covid-19
+* _Pendataan_,
+* _Pemantauan_,
+
+
 ## Home
 
-Menu ini mengumpulkan penjelasan umum mengenai OpenSID. Ada dua submenu:
-
-* _SID_, menampilkan dashboard beserta penjelasan sistem informasi desa dan OpenSID secara garis besar
-* _Donasi_, mengajak pengguna untuk memberi donasi pada Komunitas OpenSID dan menjelaskan cara mengirim donasi.
+Menu ini adalah menampilkan dashboard tentang OpenSid yang terdiri dari :
+* _Wilayah Dusun_,
+* _Penduduk_,
+* _Keluarga_,
+* _Surat Tercetak_,
+* _Kelompok_,
+* _Rumah Tangga_,
+* _Bantuan_,
 
 ## Info Desa
 
@@ -36,15 +45,6 @@ Menu ini mengelompokkan modul terkait penampilan dan pelaporan data statistik pe
 * _Laporan Bulanan_, untuk menampilkan laporan perubahan jumlah penduduk per bulan. Panduannya ada di [[Laporan Bulanan]].
 * _Laporan Kelompok Rentan_, untuk menampilkan laporan warga yang dianggap rentan. Panduannya ada di [[Laporan Kelompok Rentan]].
 
-## Layanan Surat
-
-Menu ini mengelompokkan modul terkait layanan surat pada warga. Terdiri dari:
-
-* _Pengaturan Surat_, untuk mengatur daftar surat yang akan digunakan untuk layanan cetak surat. Panduannya ada di [[Pengaturan Surat]].
-* _Cetak Surat_, di mana perangkat desa dapat membuat surat sesuai permintaan warga. Panduannya ada di [[Cetak Surat]].
-* _Arsip Layanan_, untuk mengelola arsip surat yang telah dicetak. Panduannya ada di [[Arsip Layanan]].
-* _Panduan_, berisi penjelasan singkat pengelolaan layanan surat bagi warga.
-
 ## Sekretariat
 
 Menu ini mengelompokkan modul yang merupakan bagian dari sekretariat kantor desa. Terdiri dari:
@@ -55,6 +55,16 @@ Menu ini mengelompokkan modul yang merupakan bagian dari sekretariat kantor desa
 * _Inventaris_, untuk mengelola Inventaris Desa sesuai Permendagri No. 4 Tahun 2007 tentang Pedoman Pengelolaan Kekayaan
 Desa dan Permendagri No. 17 Tahun 2007 tentang Pedoman Teknis Pengelolaan Barang Milik Daerah. Panduannya ada di [[Inventaris]].
 * _Klasifikasi Surat_, untuk mengelola klasifikasi surat dan kearsipan yang defaultnya sesuai dengan Permendagri No.78 tahun 2012. Panduannya ada di [[Klasifikasi Surat]].
+
+## Layanan Surat
+
+Menu ini mengelompokkan modul terkait layanan surat pada warga. Terdiri dari:
+
+* _Pengaturan Surat_, untuk mengatur daftar surat yang akan digunakan untuk layanan cetak surat. Panduannya ada di [[Pengaturan Surat]].
+* _Cetak Surat_, di mana perangkat desa dapat membuat surat sesuai permintaan warga. Panduannya ada di [[Cetak Surat]].
+* _Arsip Layanan_, untuk mengelola arsip surat yang telah dicetak. Panduannya ada di [[Arsip Layanan]].
+* _Panduan_, berisi penjelasan singkat pengelolaan layanan surat bagi warga.
+* _Daftar Persyaratan_, 
 
 ## Analisis
 
@@ -68,6 +78,8 @@ Menu yang tersedia:
 
 * _Impor Data_, untuk mengimpor data Siskeudes. Panduannya ada di [[Import Data Siskeudes]]
 * _Laporan_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
+* _Input Data_, untuk menginput data Siskeudes secara manual.
+* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
 
 ## Bantuan
 
@@ -88,6 +100,10 @@ Menu ini mengelompokkan modul untuk menampilkan dan mengatur peta data desa, seb
 
 Modul SMS digunakan untuk mengelola daftar kontak dan pengiriman SMS kepada daftar kontak. Panduannya ada di [[SMS]].
 
+* _SMS_, 
+* _Daftar Kontak_, 
+* _Pengaturan Kontak_, 
+
 ## Pengaturan
 
 Menu ini mengelompokkan modul yang mengatur berbagai aspek aplikasi OpenSID. Terdiri dari:
@@ -97,6 +113,7 @@ Menu ini mengelompokkan modul yang mengatur berbagai aspek aplikasi OpenSID. Ter
 * _Pengguna_, untuk mengelola daftar pengguna yang dapat mengakses Komponen Administrasi. Panduannya ada di [[Pengaturan Pengguna]].
 * _Database_, yang berisi berbagai fitur untuk mengatur data yang tersimpan di database OpenSID. Panduannya ada di [[Database]].
 * _Info Sistem_, menampilkan informasi teknis mengenai server tempat OpenSID dijalankan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
+* _QRCode_, 
 
 ## Admin Web
 
@@ -107,15 +124,19 @@ Menu ini mengelompokkan modul terkait mengatur unsur Komponen Web termasuk menge
 * _Menu_, untuk mengelola menu statis maupun menu dinamis (kategori artikel) yang ditampilkan di Web. Panduannya ada di [[Menu]].
 * _Komentar_, untuk mengelola komentar yang ditulis oleh pengunjung pada artikel Web. Panduannya ada di [[Komentar]].
 * _Galeri_, untuk mengelola album gambar yang ditampilkan di Web. Panduannya ada di [[Galeri]].
-* _Informasi Publik_, untuk mengelola dokumen yang diperlukan untuk memenuhi kewajiban informasi publik untuk ditampilkan di Web. Panduannya ada di [Informasi Publik](Informasi-Publik).
 * _Media Sosial_, untuk mengelola penampilan tautan di widget media sosial. Panduannya ada di [[Media Sosial]].
 * _Slider_, untuk mengatur gambar yang ditampilkan pada slider di Web. Panduannya ada di [[Slider]].
+* _Teks Berjalan_, 
+* _Pengunjung_, 
+* _Pengaturan_, 
 
 ## Layanan Mandiri
 
 Menu ini mengelompokkan modul terkait fitur Layanan Mandiri yang dapat diakses warga di Komponen Web. Terdiri dari:
 
-* _Laporan Masuk_, untuk mengelola pesan yang dikirim oleh warga melalui Layanan Mandiri. Panduannya ada di [[Laporan Masuk]].
+
+* _Permohonan Surat_, 
+* _Kotak Pesan_, untuk mengelola pesan yang dikirim oleh warga melalui Layanan Mandiri. Panduannya ada di [[Laporan Masuk]].
 * _Pendaftar Layanan Mandiri_, untuk mengelola penduduk yang terdaftar sebagai pengguna Layanan Mandiri. Panduannya ada di [[Pendaftar Layanan Mandiri]].
 
 
