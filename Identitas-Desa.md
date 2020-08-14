@@ -1,22 +1,37 @@
 
 Dalam penginputan Identitas Desa, langkah pertama yang harus dilakukan Klik Info Desa, kemudian langkah kedua adalah klik Identitas Desa;
 
-![Indetitas Desa](https://user-images.githubusercontent.com/35319600/45582491-459bff00-b8db-11e8-92cd-f622fd4caeb6.jpg)
+![identitas](https://user-images.githubusercontent.com/51182125/90292752-bc1d4f00-deac-11ea-99ee-bab9f6a62b75.png)
 
-tampilan gambar Form Isian Identitas Desa,
 
-### Logo/lambang Desa
+## Identitas Desa terdiri dari : 
+* _Ubah Data Desa_
+* _Lokasi Kantor Desa_
+* _Peta Wilayah Desa_
 
-Pengisian logo desa penting untuk di isi, karena dalam tampilan laman Web, akan muncul tampilan logo tersebut, selain itu fungsi dari logo desa ini adalah untuk menunjukkan identitas dari sebuah desa itu sendiri.
+### Ubah Data Desa
+Langkah pertama klik ubah data desa pada halaman identitas desa, selanjutnya lakukan pengisian sesuai data desa masing-masing.
 
-![logo desa](https://user-images.githubusercontent.com/35319600/45583238-661e8600-b8e8-11e8-86dd-01f948a4459f.png)
+![ubah data desa](https://user-images.githubusercontent.com/51182125/90293642-c50f2000-deae-11ea-9671-44632de748dc.png)
+
+* Logo/lambang Desa
+
+Pengisian logo desa penting untuk di isi, karena dalam tampilan laman Web, akan muncul tampilan logo tersebut, selain itu fungsi dari logo desa ini adalah untuk menunjukkan identitas dari sebuah desa itu sendiri dan digunakan untuk kop surat.
 
 Untuk Mengubah Logo Desa ikuti Petunjuk di [Ubah Logo Desa](https://github.com/OpenSID/OpenSID/wiki/Editing-Logo-Desa) 
+
+* Kantor Desa
+
+Menampilkan gambar kantor desa pada halaman awal identitas desa
+Untuk Mengubah Logo Desa ikuti Petunjuk di 
+
+
 ### Lokasi Kantor Desa
 
 Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web. 
 
-![lokasi kantor desa](https://user-images.githubusercontent.com/35319600/45583292-56537180-b8e9-11e8-9f80-7239b60fc690.png)
+![lokasi kantor](https://user-images.githubusercontent.com/51182125/90294787-7d3dc800-deb1-11ea-9223-c541499ab544.png)
+
 
 untuk mengubah lokasi kantor desa di peta ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa).
 
@@ -24,6 +39,6 @@ untuk mengubah lokasi kantor desa di peta ikuti petunjuk di [Lokasi Kantor Desa]
 
 Tombol _Wilayah Desa_ digunakan untuk membuat atau mengubah batas-batas wilayah desa yang ditampilkan di widget _Wilayah Desa_ di modul Web.
 
-![wilayah desa](https://user-images.githubusercontent.com/35319600/45583399-ccf16e80-b8eb-11e8-937e-41b40fa4ac9a.jpg)
+![wilayah desa](https://user-images.githubusercontent.com/51182125/90294575-fa1c7200-deb0-11ea-8642-ae5e4c3d1c6a.png)
 
 Petunjuk mengubah peta _Wilayah Desa_ ada di [[Widget Wilayah Desa]].
