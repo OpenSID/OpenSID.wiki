@@ -30,7 +30,7 @@ Untuk Mengubah Logo Desa ikuti Petunjuk di [[Editing gambar Kantor Desa]]
 
 ### Lokasi Kantor Desa
 
-Tombol _Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web, perlu diingat bahwa peta lokasi ini akan di  tampilkan pada petaSID baik diadmin maupun di website. 
+Tombol _Lokasi Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web, perlu diingat bahwa peta lokasi ini akan di  tampilkan pada petaSID baik diadmin maupun di website. 
 
 ![lokasi kantor](https://user-images.githubusercontent.com/51182125/90294787-7d3dc800-deb1-11ea-9223-c541499ab544.png)
 
