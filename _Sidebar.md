@@ -23,7 +23,7 @@ Panduan OpenSID
 * [Backup/Restore](Backup-dan-Restore)
 * [Migrasi DB](Panduan-Administrasi-Database)
 
-Admin Web<br>
+[[Admin Web]]<br>
 * [[Artikel]]
 * [Widget](Pengelolaan-Widget)
 * Menu
