@@ -1,4 +1,5 @@
 Gunakan modul _Wilayah Administratif_ untuk mengelola data Dusun, RW dan RT. Data wilayah ini digunakan untuk menentukan tempat tinggal Keluarga dan Penduduk.
+![dusun](https://user-images.githubusercontent.com/51182125/90317425-ac0c7a80-df53-11ea-9f64-341df4d491ba.png)
 
 Struktur wilayah yang digunakan OpenSID adalah sebagai berikut:
 
@@ -16,11 +17,25 @@ Sebutan untuk wilayah dusun dapat diubah di modul Pengaturan [[Aplikasi]] sesuai
 
 Untuk menambah dusun, klik tombol _Tambah Dusun_ seperti di gambar berikut ini.
 
-![tambah-dusun](https://user-images.githubusercontent.com/249563/45415652-3433d680-b6d2-11e8-9ff8-2257f462a4da.jpg)
+![tmbahdusun](https://user-images.githubusercontent.com/51182125/90317660-32758c00-df55-11ea-8069-de6ebedb4315.png)
 
 Pada form yang ditampilkan, isi data yang diperlukan dan klik tombol _Simpan_ untuk menyimpan data isian.
 
 ![form-isian-dusun](https://user-images.githubusercontent.com/249563/45415647-339b4000-b6d2-11e8-84f6-329224a8b1bb.jpg)
+
+## Mengisi Peta Dusun
+
+Untuk menambah peta dusun, klik tombol _peta_ seperti di gambar berikut ini.
+
+![peta dusun](https://user-images.githubusercontent.com/51182125/90317672-402b1180-df55-11ea-8855-ced6e0056811.png)
+
+terdapat dua pilihan peta yaitu _peta lokasi kantor dusun_ dan _peta wilayah kantor dusun_, kedua peta ini akan ditampilkan pada petaSID baik di admin maupun di Website
+
+Pada peta yang ditampilkan, ubah peta dan klik tombol _Simpan_ untuk menyimpan data isian.
+
+atau bisa menggunakan Import file GPX KML ke Peta, panduannya ada di [[Import file GPX KML ke Peta]]
+![petadusun](https://user-images.githubusercontent.com/51182125/90318095-3f47af00-df58-11ea-8ce8-5ff41e610e1d.png)
+
 
 ## Mengisi Data RW
 
