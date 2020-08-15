@@ -11,7 +11,10 @@ Untuk mengakses Admin Web, silahkan klik menu _Admin Web_. Sub menu yang ada di 
 8. Slider
 9. Teks Berjalan (Di versi 19.05 keatas) 
 10. Pengunjung (Di versi 20.03 keatas)
+11. Pengaturan (Di Versi 20.07 keatas)
 
+Lokasi menu _Admin Web_
+![image](https://user-images.githubusercontent.com/33612251/90300858-1d561a00-decf-11ea-8b64-d22338964d70.png)
 
 
 ## [[Artikel]]
@@ -24,3 +27,4 @@ Untuk mengakses Admin Web, silahkan klik menu _Admin Web_. Sub menu yang ada di 
 ## [[Slider]]
 ## [[Teks Berjalan]]
 ## [[Pengunjung]]
+## [[Pengaturan]]
