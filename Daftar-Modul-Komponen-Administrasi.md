@@ -65,7 +65,7 @@ Menu ini mengelompokkan modul terkait layanan surat pada warga. Terdiri dari:
 * _Cetak Surat_, di mana perangkat desa dapat membuat surat sesuai permintaan warga. Panduannya ada di [[Cetak Surat]].
 * _Arsip Layanan_, untuk mengelola arsip surat yang telah dicetak. Panduannya ada di [[Arsip Layanan]].
 * _Panduan_, berisi penjelasan singkat pengelolaan layanan surat bagi warga.
-* _Daftar Persyaratan_, Daftar Dokumen Persyaratan Surat yang digunakan untuk layanan surat mandiri.
+* _Daftar Persyaratan_, Daftar Dokumen Persyaratan Surat yang digunakan untuk layanan surat mandiri. Panduannya ada di [[Daftar Persyaratan]]
 
 ## Analisis
 
@@ -79,8 +79,8 @@ Menu yang tersedia:
 
 * _Impor Data_, untuk mengimpor data Siskeudes. Panduannya ada di [[Import Data Siskeudes]]
 * _Laporan_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
-* _Input Data_, untuk menginput data Siskeudes secara manual.
-* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi.
+* _Input Data_, untuk menginput data Siskeudes secara manual.Panduannya ada di [[Input Data Siskeudes Manual dan Laporan]].
+* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi.Panduannya ada di [[Input Data Siskeudes Manual dan Laporan]].
 
 ## Bantuan
 
@@ -101,9 +101,9 @@ Menu ini mengelompokkan modul untuk menampilkan dan mengatur peta data desa, seb
 
 Modul SMS digunakan untuk mengelola daftar kontak dan pengiriman SMS kepada daftar kontak. Panduannya ada di [[SMS]].
 
-* _SMS_, untuk menulis pesan,melihat kotak masuk, pesan terkirim dan pesan tertunda.
-* _Daftar Kontak_, untuk melihat daftar kontak dan menambahkan kontak.
-* _Pengaturan Kontak_, untuk mengelola autoreplay (pesan balan otomatis) kepada pengirim pesan.
+* _SMS_, untuk menulis pesan,melihat kotak masuk, pesan terkirim dan pesan tertunda.Panduannya ada di [[SMS]].
+* _Daftar Kontak_, untuk melihat daftar kontak dan menambahkan kontak.Panduannya ada di [[Kontak SMS]].
+* _Pengaturan SMS_, untuk mengelola autoreplay (pesan balan otomatis) kepada pengirim pesan.Panduannya ada di [[Pengaturan SMS]].
 
 ## Pengaturan
 
@@ -127,16 +127,16 @@ Menu ini mengelompokkan modul terkait mengatur unsur Komponen Web termasuk menge
 * _Galeri_, untuk mengelola album gambar yang ditampilkan di Web. Panduannya ada di [[Galeri]].
 * _Media Sosial_, untuk mengelola penampilan tautan di widget media sosial. Panduannya ada di [[Media Sosial]].
 * _Slider_, untuk mengatur gambar yang ditampilkan pada slider di Web. Panduannya ada di [[Slider]].
-* _Teks Berjalan_, untuk mengatur teks berjalan yang akan ditampilkan pada website desa.
-* _Pengunjung_, menampilkan grafik pengunjung website.
-* _Pengaturan_, untuk mengatur tampilan seperti footer APBDes yang akan ditampikan di website.
+* _Teks Berjalan_, untuk mengatur teks berjalan yang akan ditampilkan pada website desa.Panduannya ada di [[Teks Berjalan]].
+* _Pengunjung_, menampilkan grafik pengunjung website.Panduannya ada di [[Pengunjung]].
+* _Pengaturan_, untuk mengatur tampilan seperti footer APBDes yang akan ditampikan di website.Panduannya ada di [[Pengaturan Halaman WEB]].
 
 ## Layanan Mandiri
 
 Menu ini mengelompokkan modul terkait fitur Layanan Mandiri yang dapat diakses warga di Komponen Web. Terdiri dari:
 
 
-* _Permohonan Surat_, untuk menampilkan dan mengelola permohonan surat yang masuk melalui layanan mandiri.
+* _Permohonan Surat_, untuk menampilkan dan mengelola permohonan surat yang masuk melalui layanan mandiri. Panduannya ada di [[Permohonan Surat]].
 * _Kotak Pesan_, untuk mengelola pesan yang dikirim oleh warga melalui Layanan Mandiri. Panduannya ada di [[Laporan Masuk]].
 * _Pendaftar Layanan Mandiri_, untuk mengelola penduduk yang terdaftar sebagai pengguna Layanan Mandiri. Panduannya ada di [[Pendaftar Layanan Mandiri]].
 
