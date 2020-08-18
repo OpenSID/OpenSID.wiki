@@ -17,7 +17,7 @@ Sebutan untuk wilayah dusun dapat diubah di modul Pengaturan [[Aplikasi]] sesuai
 
 Untuk menambah dusun, klik tombol _Tambah Dusun_ seperti di gambar berikut ini.
 
-![tmbahdusun](https://user-images.githubusercontent.com/51182125/90317660-32758c00-df55-11ea-8069-de6ebedb4315.png)
+![tmbahdusun](https://user-images.githubusercontent.com/51182125/90532718-c5a30180-e1a1-11ea-9d97-68a99a84a86c.png)
 
 Pada form yang ditampilkan, isi data yang diperlukan dan klik tombol _Simpan_ untuk menyimpan data isian.
 
@@ -39,13 +39,12 @@ atau bisa menggunakan Import file GPX KML ke Peta, panduannya ada di [[Import fi
 
 ## Mengisi Data RW
 
-![wilayah-administratif](https://user-images.githubusercontent.com/249563/45415693-49106a00-b6d2-11e8-8aa3-969c586dc4f1.jpg)
 
 Untuk menambah data RW tekan rincian pada Dusun yang akan ditambahkan data RW. 
 
 Kalau desa Anda tidak memiliki RW, tidak perlu menambah data RW. _RW kosong_ yang disediakan, dengan tampilan '-', dapat digunakan untuk menambah RT.
 
-![tambah-rw](https://user-images.githubusercontent.com/249563/45416226-875a5900-b6d3-11e8-9d83-2e367afd9193.jpg)
+![rw](https://user-images.githubusercontent.com/51182125/90528199-8d4cf480-e19c-11ea-84b7-53641f7226eb.png)
 
 Di halaman rincian dusun, tekan tombol _Tambah RW_ seperti terlihat di gambar di atas.
 
@@ -55,11 +54,9 @@ Di form isian yang ditampilkan, isi data RW dan tekan _Simpan_ untuk menyimpan d
 
 ## Mengisi Data RT
 
-![rincian-rw](https://user-images.githubusercontent.com/249563/45416383-f20b9480-b6d3-11e8-9cdd-964365e90814.jpg)
-
 Untuk menambah data RT tekan rincian pada RW yang akan ditambahkan data RT.  
 
-![tambah-rt](https://user-images.githubusercontent.com/249563/45415653-3433d680-b6d2-11e8-8a4d-3cf7203b0dca.jpg)
+![rt](https://user-images.githubusercontent.com/51182125/90531736-a061c380-e1a0-11ea-8dff-9724e82c8e05.png)
 
 Di halaman rincian RW, tekan tombol _Tambah RT_ seperti terlihat di gambar di atas.
 
