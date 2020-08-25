@@ -19,12 +19,20 @@ Langkah-langkah Pull Requets:
 
 **II. Melakukan Commit**
 ![](https://user-images.githubusercontent.com/57283157/91124397-5b222200-e6c9-11ea-88dd-a40cef2a4719.JPG)
-Sebelum melakukan commit, pastikan bahwa semua ubah sudah sesuai. Bisa di cek dengan memilih file yg diubah (cek point [9]) dan lihat baris sintaks yg di ubah (cek point [10]).
+Point [10], Sebelum melakukan commit, pastikan bahwa semua ubah sudah sesuai. Bisa di cek dengan memilih file yg diubah (cek point [9]) dan lihat baris sintaks yg di ubah (cek point [10]).
 **Catatan : **
 Untuk point [9] ada 3 jenis aksi file yg dilakukan dgn simbol sbb :
 1. Simbol Plus/Tambah dengan warna hijau = anda akan menambahkan file baru pd branch.
 2. Simbol Lingkaran dengan warna jingga = anda akan mengubah baris sintaks file tsb pd branch.
 3. Simbol Minus/Kurang dengan warna jingga = anda akan menghapus file tsb pd branch.
 
+Point [9], Setelah memastikan semua file sudah sesuai maka centang file yg akan di commit tersebut (agar tdk terlalu banyak commit / 1 issue = 1 commit). Point [11], Berika judul commit, beserta desktipsi singkat apa yg anda kerjakan di commit tersebut dan tekan tombol commit to (nama branch).
 
+**III. Mengirim Pull Requets**
+Setelah melakukan Point [13] anda akan diarahkan untuk mempublish branch anda Point [14] dan setelah terpublish anda akan di alihkan ke halaman web repo anda dan repo yg dituju (repo yg di fork).
+![](https://user-images.githubusercontent.com/57283157/91124399-5c534f00-e6c9-11ea-9eff-5b0cc3ffe033.JPG)
+![](https://user-images.githubusercontent.com/57283157/91124401-5cebe580-e6c9-11ea-95e6-25d2b83a06e2.JPG)
+![](https://user-images.githubusercontent.com/57283157/91124404-5e1d1280-e6c9-11ea-97a4-fe575595f400.JPG)
 
+Isi judul PR beserta deskripsi yg sesuai dengan issue yg dikerjakan, kemudian pilih **Create pull requets** Point[15] dan jangan lupa untuk melakukan reques rivie pd pemilik repo Point[16].
+![](https://user-images.githubusercontent.com/57283157/91124416-61b09980-e6c9-11ea-8ba1-acb586143cb5.JPG)
