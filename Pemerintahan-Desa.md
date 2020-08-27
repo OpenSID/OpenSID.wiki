@@ -8,14 +8,15 @@ Halaman _Pemerintah Desa_ digunakan untuk mengelola data staf desa. Data ini dig
 
 Untuk navigasi ke halaman _Pemerintah Desa_ ikuti langkah seperti di gambar berikut.
  
-![pemerintah desa](https://user-images.githubusercontent.com/35319600/45584163-32982780-b8f9-11e8-8b6f-77c107f28ebc.jpg)
+![pemdes1](https://user-images.githubusercontent.com/51182125/91485899-bb85af00-e8d5-11ea-94fc-ad16262cd6d9.png)
 
 tampilan data semua staf desa yang sudah dimasukkan pada Opensid.
 
-## Menambah Staf Desa
+## Menambah Aparat Pemerintah Desa
 
-Untuk menambah staf desa, klik tombol _Tambah Staf Pemerintah Desa_ seperti di gambar berikut ini.
-![tambah staf](https://user-images.githubusercontent.com/35319600/45584201-bd792200-b8f9-11e8-8279-42bf4dfc0ff2.jpg)
+Untuk menambah aparat pemerintah desa, klik tombol _Tambah Aparat Pemerintah Desa_ seperti di gambar berikut ini.
+![pemdes2](https://user-images.githubusercontent.com/51182125/91486550-a4938c80-e8d6-11ea-9176-5e0a1200b1c1.png)
+
 
 <span>&nbsp;</span><br>
 Selanjutnya isi kolom pemerintah desa di form yang ditampilkan. Foto yang diunggah harus dalam format _png_ atau _jpeg_. Foto tersebut adalah yang ditampilkan di _Widget Aparatur Desa_.
