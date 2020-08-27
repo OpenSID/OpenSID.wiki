@@ -19,15 +19,20 @@ Untuk menambah aparat pemerintah desa, klik tombol _Tambah Aparat Pemerintah Des
 
 
 <span>&nbsp;</span><br>
+Untuk menambah staf Desa, terdapat dua (2) pilihan yaitu _dari database penduduk_ dan _tak terdata_.
+1. jika memilih _Dari Database Penduduk_ maka isian staf akan otomatis diambil dari database penduduk
+2. jika memilih _Tak Terdata_ maka isian staf desa diisi secara manual dengan memasukkan data staf desa sesuai form.
+
 Selanjutnya isi kolom pemerintah desa di form yang ditampilkan. Foto yang diunggah harus dalam format _png_ atau _jpeg_. Foto tersebut adalah yang ditampilkan di _Widget Aparatur Desa_.
 
 Klik tombol _Simpan_ untuk menyimpan data yang telah diisi.
-![isian staf](https://user-images.githubusercontent.com/35319600/45584249-67f14500-b8fa-11e8-86a3-c1c3f1e22fac.jpg)
+![tambah aparat](https://user-images.githubusercontent.com/51182125/91493097-f214f700-e8e0-11ea-9cd4-da3e1c16b6dc.png)
+
 
 ## Mengubah Data Staf Desa
 Untuk mengubah data Staf desa tekan tombol _Ubah_ seperti terlihat di gambar berikut. Di form yang ditampilkan, ubah data seperlunya. Klik tombol _Simpan_ untuk menyimpan perubahan yang telah dilakukan.
 
-![edit staf](https://user-images.githubusercontent.com/35319600/45584299-4b094180-b8fb-11e8-9078-ff0d588e66d1.jpg)
+![ubah](https://user-images.githubusercontent.com/51182125/91496534-7fa71580-e8e6-11ea-9aff-4a3d0a71c396.png)
 
 ## Mengaktif/non-aktifkan Staf Desa
 Untuk mengaktif/non-aktifkan staf desa, buka form untuk mengubah data staf desa seperti dijelaskan di atas. Di form isian itu klik tombol _Aktif_ atau _Tidak Aktif_ seperti terlihat di gambar berikut. Klik _Simpan_ untuk menyimpan perubahan yang dilakukan.
