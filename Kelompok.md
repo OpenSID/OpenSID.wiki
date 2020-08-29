@@ -12,7 +12,10 @@
 
 ### Menambah Kategori Kelompok
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+    Adapun langkah-langkah untuk menambah Kategori kelompok, yaitu:
+    1. Pergi ke  menu Kependudukan
+    2. Pilih submenu Kelompok kemudian tambah
+![image](https://user-images.githubusercontent.com/31026980/91636716-0b2abe80-ea2d-11ea-98c0-3531401a27f4.png)
 
 ### Mengubah Kategori Kelompok
 
