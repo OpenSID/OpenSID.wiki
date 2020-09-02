@@ -6,6 +6,8 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.09, pet
 
 1. Unduh berkas installer melalui tautan [setup_opensid_20.09.exe](https://drive.google.com/file/d/1dU7T9SKqlXylPadNQBVK6966az91l-bR/view?usp=sharing)
 2. Jalankan installer <em>[OpenSID_v20.09.exe]</em>
+3. Unduh berkas installer melalui tautan [setup_opensid_win32_20.09.exe](https://drive.google.com/file/d/1VF7d3-zQ3OBnYczkU7SR3-XPQkPL8F-W/view?usp=sharing)
+4. Jalankan installer <em>[OpenSID_win32_v20.09.exe]</em>
 
 atau bisa menggunakan script installer berikut [setup_opensid_20.09.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.09)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.09/README.md)
