@@ -2,10 +2,10 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.08, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.09, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
 1. Unduh berkas installer melalui tautan [setup_opensid_20.09.exe](https://drive.google.com/file/d/1dU7T9SKqlXylPadNQBVK6966az91l-bR/view?usp=sharing)
-2. Jalankan installer <em>[OpenSID_v20.08.exe]</em>
+2. Jalankan installer <em>[OpenSID_v20.09.exe]</em>
 
 atau bisa menggunakan script installer berikut [setup_opensid_20.08.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.08)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.08/README.md)
