@@ -14,7 +14,7 @@ Rumah Tangga bisa disebut suatu rumah utuh/besar, di dalamnya bisa terdapat 2 at
 Untuk masuk ke halaman Rumah tangga pilih menu penduduk=>Rumah tangga
 setelah terklik maka akan muncul halaman Rumah tangga seperti pada gambar berikut
 
-![1](https://cloud.githubusercontent.com/assets/22760871/24071086/562f333e-0c05-11e7-9bb3-ce6901138ef6.png)
+![IMG_20200905_164525](https://user-images.githubusercontent.com/51182125/92302642-f5bb1480-ef97-11ea-9c2c-e53593e95ffa.jpg)
 
 
 ## Menambah Rumah Tangga
