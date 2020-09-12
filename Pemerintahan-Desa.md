@@ -39,11 +39,12 @@ Untuk mengaktif/non-aktifkan staf desa, buka form untuk mengubah data staf desa 
 
 Staf yang tidak aktif tidak akan tampil di _Widget Aparatur Desa_ (lihat penjelasan di bagian bawah halaman ini).
 
-![status staf](https://user-images.githubusercontent.com/35319600/45584324-b9e69a80-b8fb-11e8-8192-1f3c0368655e.jpg)
+![staf desa](https://user-images.githubusercontent.com/51182125/92996695-b2344d80-f537-11ea-98cf-048dcf610dbe.png)
 
 ## Menghapus Staf Desa
 Untuk menghapus data staf desa
-![hapus staf](https://user-images.githubusercontent.com/35319600/45584363-56a93800-b8fc-11e8-8bd9-631f7f6ec8f0.jpg)
+![pemdes-Recovered](https://user-images.githubusercontent.com/51182125/92996806-86fe2e00-f538-11ea-98d3-142a0b315516.png)
+
 
 ## Setting Penandatangan Surat Default
 
@@ -57,7 +58,7 @@ Untuk mengaktifkan/non-aktifkan seorang perangkat desa sebagai _penandatangan de
 
 _Penandatangan default_ akan terpilih secara otomatis di form surat.
 
-![ganti ttd](https://user-images.githubusercontent.com/35319600/45584448-e0a5d080-b8fd-11e8-8adb-85e1a65f8aba.jpg)
+![Sistem Informasi Desa Desa Sebayan 2 - Pengurus - Google Chrome 12_09_2020 20 49 52](https://user-images.githubusercontent.com/51182125/92997294-6637d780-f53c-11ea-824a-9b159e06c982.png)
 
 ## Widget Aparatur Desa
 
