@@ -5,23 +5,27 @@ Halaman panduan di bawah ini menjelaskan tampilan, tombol dan fitur di Menu Kelu
 Penanganan beberapa kasus perubahan Keluarga dijelaskan di [[Tanya-jawab Keluarga]].
 
 
-![keluarga](https://user-images.githubusercontent.com/35319600/52048243-7bd1d680-257d-11e9-87d3-93dbb01992c1.png)
+![kk1](https://user-images.githubusercontent.com/51182125/93002190-4665db00-f55f-11ea-80a7-24d580b03895.png)
 
 ## Tambah KK Baru
-Tambah KK Baru berfungsi Untuk (Kepala) Keluarga Penduduk yang belum masuk pada database desa / penduduk Pindah datang dari luar desa, maka perlu dibuatkan KK baru, 
-![tambah keluarga](https://user-images.githubusercontent.com/35319600/52048472-0d414880-257e-11e9-97d9-c470ff6ba4ae.png)
-Isi alamat KK baru
-![alamat keluarga](https://user-images.githubusercontent.com/35319600/52048638-79bc4780-257e-11e9-8836-1b507b5173e2.png)
-isi data Kepala Keluarga KK Baru
-![biodata kepala keluarga](https://user-images.githubusercontent.com/35319600/52049043-5e9e0780-257f-11e9-888e-fa25d271fbb8.png)
-data KK baru penduduk berhasil dibuat
-![keluarga baru](https://user-images.githubusercontent.com/35319600/52049356-29de8000-2580-11e9-92b9-5e838fd3ca7a.png)
 
-## Tambah KK
-fungsi Tambah KK digunakan pada penduduk yang sudah terekam dalam database desa dan belum memiliki Nomor KK dikarenakan penduduk yang mengajukan Pecah KK dengan KK Keluarga lama (membentuk rumah tangga baru (nikah / bercerai ))
-![keluarga baru](https://user-images.githubusercontent.com/35319600/52049703-ff40f700-2580-11e9-900f-22087e1d13bf.png)
+Tambah KK Baru berfungsi Untuk (Kepala) Keluarga Penduduk yang belum masuk pada database desa / penduduk Pindah datang dari luar desa, maka perlu dibuatkan KK baru, terdapat dua pilihan tambah KK
+1. Tambah Penduduk Baru
+
+![kk baru](https://user-images.githubusercontent.com/51182125/92997741-8ddc6f00-f53f-11ea-9c3a-3ad5d5fa17ad.png)
+
+isi data Kepala Keluarga KK Baru
+![kk3](https://user-images.githubusercontent.com/51182125/93001697-321fdf00-f55b-11ea-9c5b-b70c4600a005.png)
+2. Tambah dari penduduk yang Sudah ada
+Pilih dari penduduk yang sudah ada, kemudian isi nomor kartu keluarga
+
 ![pilih kepala keluarga baru](https://user-images.githubusercontent.com/35319600/52049988-c81f1580-2581-11e9-93f5-228476462102.png)
 Catatan : Jika calon Kepala Keluarga baru tidak muncul, lakukan Pecah KK dari KK lama dari calon Kepala Keluarga Baru
+
+data KK baru penduduk berhasil dibuat
+![tmbhkk](https://user-images.githubusercontent.com/51182125/93002294-339fd600-f560-11ea-929a-220ae8cebf5c.png)
+
+
 
 Kependudukan > Keluarga > Pilih KK Penduduk > daftar Anggota Keluarga
 ![pecah kk](https://user-images.githubusercontent.com/35319600/52050441-226ca600-2583-11e9-8205-5c86923ee16c.png)
