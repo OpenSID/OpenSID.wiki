@@ -7,27 +7,38 @@
     Modul kelompok adalah modul yang mencatat kelompok-kelompok yang ada di Desa. Pada modul ini, terbagi menjadi Kategori Kelompok, Jenis Kelompok dan Nama-nama anggota kelompok.
 
 ## Mengelola Kategori Kelompok
-
-    Siapa yang dapat membantu menulis petunjuk ini?
+![kelompok](https://user-images.githubusercontent.com/51182125/93021382-77501980-f60c-11ea-8598-d6fa7ddc8678.png)
 
 ### Menambah Kategori Kelompok
 
     Adapun langkah-langkah untuk menambah Kategori kelompok, yaitu:
     1. Pergi ke  menu Kependudukan
     2. Pilih submenu Kelompok kemudian tambah
-![image](https://user-images.githubusercontent.com/31026980/91636716-0b2abe80-ea2d-11ea-98c0-3531401a27f4.png)
+![tmbhkategori](https://user-images.githubusercontent.com/51182125/93021478-f9d8d900-f60c-11ea-96b6-bdc1709c106a.png)
+
+Kemudian Klik Tambah 
+
+![tmbhkateg](https://user-images.githubusercontent.com/51182125/93021580-97cca380-f60d-11ea-82c5-1b759e9a5d58.png)
+
+Isi Data Kategori Kelompok kemudian klik Simpan
+
+![kategoriklmpk](https://user-images.githubusercontent.com/51182125/93021761-c4cd8600-f60e-11ea-9817-5bf2804d58cb.png)
 
 ### Mengubah Kategori Kelompok
+Untuk Mengubah kategori kelompok klik ubah seperti gambar berikut
+![ubahkategklmpk](https://user-images.githubusercontent.com/51182125/93021802-078f5e00-f60f-11ea-822f-733b3ac5b961.png)
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+![kategoriklmpk](https://user-images.githubusercontent.com/51182125/93021761-c4cd8600-f60e-11ea-9817-5bf2804d58cb.png)
 
 ### Menghapus Kategori Kelompok
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+![hapuskateg](https://user-images.githubusercontent.com/51182125/93021841-576e2500-f60f-11ea-9e20-7fe1f735c7c9.png)
+
 
 ### Mencari Kategori Kelompok
+Untuk Mencari Kelompok Kategori masukkan kata kunci di kolom pencarian lalu klik tombol cari seperti gambar berikut
+![carikateg](https://user-images.githubusercontent.com/51182125/93021878-a025de00-f60f-11ea-9d78-c227f17fb96f.png)
 
-    Siapa yang dapat membantu menulis petunjuk ini?
 
 ## Menambah Kelompok
 
