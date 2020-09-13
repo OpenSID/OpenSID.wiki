@@ -26,7 +26,9 @@ Isi Data Kategori Kelompok kemudian klik Simpan
 
 ### Mengubah Kategori Kelompok
 Untuk Mengubah kategori kelompok klik ubah seperti gambar berikut
-![ubahkategklmpk](https://user-images.githubusercontent.com/51182125/93021802-078f5e00-f60f-11ea-822f-733b3ac5b961.png)
+
+![ubahrtm](https://user-images.githubusercontent.com/51182125/93023342-791fda00-f618-11ea-94bf-b48d8dd951af.png)
+
 
 ![kategoriklmpk](https://user-images.githubusercontent.com/51182125/93021761-c4cd8600-f60e-11ea-9817-5bf2804d58cb.png)
 
@@ -41,16 +43,19 @@ Untuk Mencari Kelompok Kategori masukkan kata kunci di kolom pencarian lalu klik
 
 
 ## Menambah Kelompok
+Untuk Menambah Kelompok Klik Tambah Kelompok Baru seperti gambar berikut
+![tmbhkelm](https://user-images.githubusercontent.com/51182125/93022188-feec5700-f611-11ea-8174-487ecbcab1df.png)
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+![datakel](https://user-images.githubusercontent.com/51182125/93023210-8e483900-f617-11ea-98d6-0dd1a9757725.png)
+
+## Melihat Rincian Anggota Kelompok
+
+![rincianrtm](https://user-images.githubusercontent.com/51182125/93024675-424ec180-f622-11ea-91d9-702611f1d78d.png)
 
 ## Menambah Anggota Kelompok
 
-    Siapa yang dapat membantu menulis petunjuk ini?
+![tmbhrtm](https://user-images.githubusercontent.com/51182125/93024167-9788d400-f61e-11ea-978e-f5d0d7b3d692.png)
 
-## Menambah Anggota Kelompok
-
-    Siapa yang dapat membantu menulis petunjuk ini?
 
 ## Mengubah Data Kelompok
 
