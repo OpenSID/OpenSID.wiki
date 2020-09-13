@@ -80,8 +80,8 @@ Menu yang tersedia:
 
 * _Impor Data_, untuk mengimpor data Siskeudes. Panduannya ada di [[Import Data Siskeudes]]
 * _Laporan_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi. Panduannya ada di [[Laporan Keuangan]].
-* _Input Data_, untuk menginput data Siskeudes secara manual.Panduannya ada di [[Input Data Siskeudes Manual dan Laporan]].
-* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi.Panduannya ada di [[Input Data Siskeudes Manual dan Laporan]].
+* _Input Data_, untuk menginput data Siskeudes secara manual.Panduannya ada di [[Input Data Siskeudes Manual]].
+* _Laporan Manual_, untuk menampilkan laporan dan grafik keuangan di komponan Administrasi.Panduannya ada di [[Laporan Manual]].
 
 ## Bantuan
 
