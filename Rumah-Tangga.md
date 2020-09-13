@@ -68,6 +68,9 @@ Untuk mencetak daftar Rumah Tangga Klik Cetak
 ## Mengubah Hubungan Anggota Dalam Rumah Tangga
 ![uabhrtghub](https://user-images.githubusercontent.com/51182125/93004598-9f8b3a00-f572-11ea-86d6-d5d94c8e4992.png)
 
+## Melihat Kartu Rumah Tangga
+![rtkk](https://user-images.githubusercontent.com/51182125/93019320-71ecd200-f600-11ea-8761-9e7e0903cad9.png)
 
-
-
+## Mencetak Kartu Rumah Tangga
+![rtmcetak](https://user-images.githubusercontent.com/51182125/93019717-f2143700-f602-11ea-90af-56959c3db5d4.png)
+![Sistem Informasi Desa Desa Sebayan 2 - Rtm - Kartu Rtm 3 - Google Chrome 13_09_2020 20 53 25](https://user-images.githubusercontent.com/51182125/93019758-36073c00-f603-11ea-91b8-f8c95a5237a9.png)
