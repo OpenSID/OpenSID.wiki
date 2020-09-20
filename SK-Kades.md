@@ -25,7 +25,17 @@ hasil print out
 ![hasil sk](https://user-images.githubusercontent.com/51182125/93717041-6029a280-fb9d-11ea-9f55-d9b5dde02420.png)
 
 ## Mengunduh SK Kades
-![cari sk](https://user-images.githubusercontent.com/51182125/93717293-1477f880-fb9f-11ea-9695-b64cffe80efd.png)
+Unduhan SK Kades yaitu berupa File excel
+![unduhsk](https://user-images.githubusercontent.com/51182125/93717346-6ae53700-fb9f-11ea-981c-d1279dd8fbcb.png)
 
 ## Mencari SK Kades
 ![cari sk](https://user-images.githubusercontent.com/51182125/93717293-1477f880-fb9f-11ea-9695-b64cffe80efd.png)
+
+## Menampilkan SK Kades di Website
+![aktif sk](https://user-images.githubusercontent.com/51182125/93717480-535a7e00-fba0-11ea-9bf6-697c52ba9e00.png)
+
+Tampilan Produk Hukum
+![web produk hukum](https://user-images.githubusercontent.com/51182125/93717499-69683e80-fba0-11ea-9dca-cdfb3de77552.png)
+
+## Mengnduh Berkas SK Kades
+![berkassk](https://user-images.githubusercontent.com/51182125/93717481-55244180-fba0-11ea-9463-623fda12ed5c.png)
