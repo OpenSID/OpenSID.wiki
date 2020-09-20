@@ -28,4 +28,10 @@ Daftar surat Keluar dapat difilter menurut tahun surat. Untuk menampilkan surat 
 
 ![filter surat keluar](https://user-images.githubusercontent.com/51182125/93715984-e42c5c00-fb96-11ea-8523-3656d225e264.png)
 
+### Mencari surat
+
+Gunakan fitur _Cari_ untuk menampilkan surat berdasarkan isi kolom _Isi Singkat_ . Masukan kata yang ingin dicari di kotak isian dan klik tombol _Cari_, seperti terlihat di gambar berikut. Daftar surat akan menampilkan hanya surat di mana kolom _Isi Singkat_  berisi kata tersebut.
+
+![cari surat keluar](https://user-images.githubusercontent.com/51182125/93716111-d1feed80-fb97-11ea-8f54-aadbb7f6033b.png)
+
 CATATAN: UNTUK FILE YANG DI UPLOAD FORMAT PDF
