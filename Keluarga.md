@@ -34,7 +34,11 @@ Kependudukan > Keluarga > Pilih KK Penduduk > daftar Anggota Keluarga
 ## Cetak KK
 Fungsi Cetak KK seluruh database Penduduk desa
 ![cetak kk](https://user-images.githubusercontent.com/35319600/52050892-86439e80-2584-11e9-9536-afffb2f451ec.png)
+Ketika akan mencetak KK, terdapat checkbox apakah ingin menampilkan NIK dan KK, atau dilakukan _Sensor_ pada NIK dan KK.
+![sensor nik](https://user-images.githubusercontent.com/51182125/93717757-15f6f000-fba2-11ea-8803-84c623469d54.png)
 
+Print out
+![hasilkk](https://user-images.githubusercontent.com/51182125/93717748-0aa3c480-fba2-11ea-92a8-c15e8b9a0565.png)
 ## Unduh KK
 Fungsi Unduh KK untuk mengunduh data KK desa kedalam format excel
 ![unduh kk](https://user-images.githubusercontent.com/35319600/52051026-ec302600-2584-11e9-8873-147acc029cac.png)
