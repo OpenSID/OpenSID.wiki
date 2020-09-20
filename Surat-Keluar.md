@@ -8,7 +8,7 @@ Setelah data surat dimasukkan ke dalam database OpenSID, modul Surat Keluar dapa
 4. Arsip cadangan, untuk menjaga-jaga masalah dengan arsip hardcopy.
 
 Untuk menampilkan halaman Surat Keluar klik menu Sekretariat > Surat Keluar seperti terlihat di gambar di bawah.
-![](https://user-images.githubusercontent.com/33612251/58305584-2f135380-7e2b-11e9-963b-ada6c1d91f2b.png)
+![surat keluar](https://user-images.githubusercontent.com/51182125/93715872-2ef9a400-fb96-11ea-83f4-4c7ec1825085.png)
 
 ## Tambah Surat Keluar
 ![Tambah Surat Keluar](https://user-images.githubusercontent.com/33612251/58367301-4f690e00-7f10-11e9-9ab8-cc63d13e33f6.png)
@@ -21,5 +21,11 @@ Untuk menampilkan halaman Surat Keluar klik menu Sekretariat > Surat Keluar sepe
 
 ## Hapus Surat Keluar 
 ![](https://user-images.githubusercontent.com/33612251/58367418-9b688280-7f11-11e9-970e-2741849bf9e9.png)
+
+### Filter menurut tahun
+
+Daftar surat Keluar dapat difilter menurut tahun surat. Untuk menampilkan surat keluar untuk tahun tertentu, klik pilihan di isian _Tahun_ seperti terlihat di gambar berikut. Pilihan tahun yang tampil hanya tahun untuk surat keluar yang ada di arsip.
+
+![filter surat keluar](https://user-images.githubusercontent.com/51182125/93715984-e42c5c00-fb96-11ea-8523-3656d225e264.png)
 
 CATATAN: UNTUK FILE YANG DI UPLOAD FORMAT PDF
