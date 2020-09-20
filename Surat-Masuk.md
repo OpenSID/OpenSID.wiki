@@ -12,7 +12,7 @@ Setelah data surat dimasukkan ke dalam database OpenSID, modul _Surat Masuk_ dap
 
 Untuk menampilkan halaman _Surat Masuk_ klik menu _Sekretariat > Surat Masuk_ seperti terlihat di gambar di bawah.
 
-<img width="80%" alt="halaman-surat-masuk" src="https://user-images.githubusercontent.com/33612251/58302911-0df93580-7e20-11e9-81e0-02d6ef5a4cd1.png">
+![surat masuk (1)](https://user-images.githubusercontent.com/51182125/93715871-2d2fe080-fb96-11ea-861f-99e99ca2370c.png)
 
 ### Filter menurut tahun
 
