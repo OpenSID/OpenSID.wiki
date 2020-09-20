@@ -1,77 +1,74 @@
 ## Statistik Kependudukan
+Statistik Kependudukan merupakan menu untuk menampilkan laporan statistik kependudukan berupa tabel, grafik batang, dan grafik pie. Satatistik yang dimaksud seperti Umur, Pendidikan, Pekerjaan, Agama dan lain-lain.
 
 ### Menampilkan Statistik Kependudukan
 
 Pada tab Statistik Kependudukan terdiri dari 3 item tampilan statistik, yaitu Statistik Keluarga, Statistik Penduduk, dan Statistik Program Bantuan.
 
 Silakan memilih data statistik yang ingin ditampilkan seperti tampak pada gambar di bawah.
-![](https://user-images.githubusercontent.com/33612251/58257483-94bbfd00-7da3-11e9-8f8b-21dabb15bb4c.png)
+![statistikpenddk](https://user-images.githubusercontent.com/51182125/93712339-7cb6e200-fb7f-11ea-8c7a-e32e70e5bcdd.png)
 
 ### Statistik Penduduk
 
 Pengelompokkan data penduduk desa yang terbagi menjadi beberapa data statistik, seperti statistik umur, jenis kelamin, pekerjaan, agama, dan lain lain, dengan data statistik tersebut desa dapat mengetahui potensi yang dimiliki oleh desa
 
-![Statistik Kependudukan](https://user-images.githubusercontent.com/33612251/58257603-caf97c80-7da3-11e9-9ecb-ef76137c24cd.png)
+![ienisstatistik](https://user-images.githubusercontent.com/51182125/93713408-dcb08700-fb85-11ea-9364-c6a5ca628ca4.png)
 
 ### Statistik Keluarga
 
 Pengelompokkan data penduduk keluarga menurut klasifikasi sosial mulai dari penduduk prasejahtera - penduduk sejahtera, dengan statistik data ini diharapkan memudahkan desa untuk dapat menyalurkan program bantuan tepat sasaran sesuai dengan klasifikasi sosialnya.
 
-![](https://user-images.githubusercontent.com/33612251/58257777-19a71680-7da4-11e9-98ea-62ce1ceb4d20.png)
+![statistikkel](https://user-images.githubusercontent.com/51182125/93713736-fc48af00-fb87-11ea-8260-e4e0303e7924.png)
 
 ### Statistik Program bantuan
 
 Pengelompokkan data penduduk yang telah mendapat program bantuan pemerintah, dengan data ini diharapkan desa mengetahui berapa jumlah penduduk desa yang menerima bantuan dan yang belum menerima bantuan,
 
-<img src="https://user-images.githubusercontent.com/33612251/58257918-5ecb4880-7da4-11e9-9a0b-ef55704f90bf.png" width="80%">
+![statistikbantuan](https://user-images.githubusercontent.com/51182125/93713734-fa7eeb80-fb87-11ea-92a9-efb9327204df.png)
 
 ### Tampilkan/Sembunyikan Kelompok Statistik
 
-<img src="https://user-images.githubusercontent.com/33612251/58258022-8e7a5080-7da4-11e9-8bf3-b97b37743917.png" width="80%">
+![statistiktampil](https://user-images.githubusercontent.com/51182125/93713733-f783fb00-fb87-11ea-8443-fe3aad8ec384.png)
 
 ### Tampilkan Laporan Statistik
 
 Untuk menampilkan laporan statistik disediakan menu cetak, unduh, grafik data, dan pie chart, untuk statistik Umur ditambahkan atur rentang umur yang dipergunakan untuk mengatur statistik umur penduduk yang ingin ditampilkan di tabel data umur penduduk. 
 
-<img src="https://user-images.githubusercontent.com/33612251/58258174-d600dc80-7da4-11e9-8749-394de0211da8.png" width="80%">
+![tampilstatistik](https://user-images.githubusercontent.com/51182125/93713876-f901f300-fb88-11ea-9684-acdbbcb6fc29.png)
 
 **Cetak Laporan Statistik**
 
 Untuk mencetak Statistik Penduduk gunakan tombol cetak
 
-<img src="https://user-images.githubusercontent.com/33612251/58258230-f6c93200-7da4-11e9-8984-7bd7b8b1f940.png" width="80%">
+![cetakstatistik](https://user-images.githubusercontent.com/51182125/93713940-6dd52d00-fb89-11ea-9496-dbc645c64a03.png)
 
 **Unduh Laporan Statistik**
 
 Unduh mengunduh Statistik penduduk gunakan tombol unduh, file unduhan akan menghasilkan file excel
 
-<img src="https://user-images.githubusercontent.com/33612251/58258272-09dc0200-7da5-11e9-8a51-10e39217f337.png" width="80%">
+![unduhstat](https://user-images.githubusercontent.com/51182125/93713939-6c0b6980-fb89-11ea-8b94-319d567403b9.png)
 
 **Tampilkan Grafik Batang**
 
 Untuk menampilkan Grafik batang gunakan tombol grafik data, akan menampilkan statistik penduduk dengan model batang yang bisa di download dengan format gambar ataupun pdf
 
-<img src="https://user-images.githubusercontent.com/33612251/58258350-2aa45780-7da5-11e9-951e-e36a32dfff58.png" width="80%">
-<img src="(https://user-images.githubusercontent.com/33612251/58258470-62ab9a80-7da5-11e9-9746-5718e7711e5f.png" width="80%">
+![statistikgrafik](https://user-images.githubusercontent.com/51182125/93714049-2d29e380-fb8a-11ea-858d-ca21f575f5d7.png)
+
 
 **Tampilkan Grafik Pie Chart**
 
 Untuk menampilkan Grafik Pie Chart gunakan tombol Pie Chart, akan menampilkan statistik penduduk dengan model diagram lingkaran yang bisa di download dengan format gambar ataupun pdf
 
-<img src="https://user-images.githubusercontent.com/33612251/58258532-840c8680-7da5-11e9-9d67-abfc6597978d.png" width="80%">
-<img src="https://user-images.githubusercontent.com/33612251/58258586-97b7ed00-7da5-11e9-8eb2-0b66cb031482.png" width="80%">
+![statistikpie](https://user-images.githubusercontent.com/51182125/93714052-31ee9780-fb8a-11ea-80e7-a78629489cf6.png)
+
 
 ### Tampilkan Penduduk Pada Laporan Statistik
 
 Laporan Statistik menampilkan tabel laporan dimana rincian statistik data penduduk dikelompokkan menjadi beberapa jenis kelompok dengan jumlah penduduk dengan rincian jenis kelamin dimasing masing kelompok.
 
-contoh untuk menampilkan Statistik Pekerjaan Penduduk >> Pelajar >> Laki-laki
+contoh untuk menampilkan Statistik Pendidikan Dalam KK >> SLTA / SEDERAJAT
 
-<img src="https://user-images.githubusercontent.com/33612251/58258747-e36a9680-7da5-11e9-955c-02fdd13ce139.png" width="80%">
+![statistikpend](https://user-images.githubusercontent.com/51182125/93714193-3f585180-fb8b-11ea-962b-3344eddaabc6.png)
 
-### Tampilkan Daftar Peserta Program Bantuan
 
-Untuk menampilan daftar jumlah peserta program Bantuan Desa dapat dilihat langsung dengan menekan jumlah penerima bantuan
-
-<img src="https://user-images.githubusercontent.com/33612251/58259534-588a9b80-7da7-11e9-9b98-63810bc7e58e.png" width="80%">
 
