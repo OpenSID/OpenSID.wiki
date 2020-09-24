@@ -34,6 +34,8 @@ Setelah selesai melakukan perubahan, klik tombol simpan.
 ![Hapus data suplemen](https://user-images.githubusercontent.com/33612251/58251540-76033980-7d96-11e9-9cfc-486c702cadda.png)
 Di jendela konfirmasi yang muncul, pilih hapus untuk menghapus data suplemen seperti di gambar dibawah ini:
 ![konfirmasi hapus](https://user-images.githubusercontent.com/33612251/58251731-e9a54680-7d96-11e9-8ea8-390bc3310b90.png)
+Data suplemen tidak bisa dihapus jika masih terdapat penduduk/keluarga yang terdata
+![2020-09-24_22h00_12](https://user-images.githubusercontent.com/48144047/94166273-51046680-feb5-11ea-8c83-92aa3eaea253.png)
 
 ## Tampilkan Rincian Data Suplemen
 
