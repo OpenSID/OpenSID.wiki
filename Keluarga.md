@@ -25,7 +25,15 @@ Catatan : Jika calon Kepala Keluarga baru tidak muncul, lakukan Pecah KK dari KK
 data KK baru penduduk berhasil dibuat
 ![tmbhkk](https://user-images.githubusercontent.com/51182125/93002294-339fd600-f560-11ea-929a-220ae8cebf5c.png)
 
+3. Tambah Anggota Keluarga
+ 
+![2020-09-24_22h42_16](https://user-images.githubusercontent.com/48144047/94168895-531bf480-feb8-11ea-8cb2-57a0c12d9e11.png)
 
+![2020-09-24_22h09_33](https://user-images.githubusercontent.com/48144047/94169773-67acbc80-feb9-11ea-8353-acbbd941d4c0.png)
+
+jika semua kolom sudah terisi klik simpan
+
+4. Pecah KK
 
 Kependudukan > Keluarga > Pilih KK Penduduk > daftar Anggota Keluarga
 ![pecah kk](https://user-images.githubusercontent.com/35319600/52050441-226ca600-2583-11e9-8205-5c86923ee16c.png)
