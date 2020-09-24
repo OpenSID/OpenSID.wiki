@@ -1,12 +1,12 @@
 Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di laman Penduduk karena memang sudah bukan warga desa. Tetapi biodata bekas penduduk tersebut tidak hilang, dan bisa dilihat di _Log Penduduk_. 
 
-Untuk pergi ke laman _Log Penduduk_, klik _Penduduk > Penduduk > Log Penduduk_, seperti ditunjukkan di gambar berikut.
+Untuk pergi ke laman _Log Penduduk_, klik _Kependudukan > Penduduk > Pilih Aksi Lainnya > Log Penduduk_, seperti ditunjukkan di gambar berikut.
 
-[tampilan navigasi ke Log Penduduk]
+![2020-09-24_23h42_36](https://user-images.githubusercontent.com/48144047/94175420-dc372980-fec0-11ea-9270-814c833c3248.png)
 
 Tombol itu akan menampilkan halaman seperti terlihat di gambar berikut. Kolom _Umur_ di Log Penduduk menunjukkan umur yang bersangkutan pada waktu terjadinya peristiwa, bukan umur pada saat datanya ditampilkan.
 
-[screen shot laman Log Penduduk dengan contoh penduduk mati, hilang dan pindah]
+![2020-09-24_23h46_24](https://user-images.githubusercontent.com/48144047/94175454-e6592800-fec0-11ea-97fa-6d9238bd7ea3.png)
 
 ## Mengubah status dasar penduduk
 
