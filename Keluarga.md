@@ -71,6 +71,16 @@ untuk mengurutkan KK dari yang terbesar / dari yang terkecil
 di menu keluarga terdapat menu pencarian data penduduk yang berstatus kepala keluarga pada kk, 
 ![cari](https://user-images.githubusercontent.com/35319600/52053677-9a8b9980-258c-11e9-9afb-db95c7fd1a7c.png)
 
+## Cari Kumpulan KK
+![2020-09-24_23h16_13](https://user-images.githubusercontent.com/48144047/94173811-a42ee700-febe-11ea-82e8-6b6b5ffba827.png)
+
+![2020-09-24_23h22_20](https://user-images.githubusercontent.com/48144047/94173974-d80a0c80-febe-11ea-9e79-9ba286f3e2ae.png)
+
+Untuk mencari Kumpulan KK 
+- Pilih Aksi Lainnya
+- Pilih Kumpulan KK
+- setelah menu cari kumpulan KK tampil, masukkan KK yang dicari maksimal 20 KK dengan pemisah koma (,)
+
 ## Rincian Anggota Keluarga
 untuk melihat data anggota keluarga
 ![rincian kk](https://user-images.githubusercontent.com/35319600/52052545-5fd43200-2589-11e9-8713-b06ffaa50cbd.png)
