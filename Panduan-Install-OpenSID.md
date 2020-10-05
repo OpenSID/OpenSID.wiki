@@ -5,11 +5,9 @@ Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/
 Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.10, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
 1. Unduh berkas installer melalui tautan [setup_opensid_xampp_20.10.exe](https://drive.google.com/file/d/1--bzgwkW2jZFklMHznvCb6lK_WhAWdhT/view?usp=drivesdk)
-2. Jalankan installer <em>[OpenSID_v20.09.exe]</em>
-3. Unduh berkas installer melalui tautan [setup_opensid_win32_20.09.exe](https://drive.google.com/file/d/1VF7d3-zQ3OBnYczkU7SR3-XPQkPL8F-W/view?usp=sharing)
-4. Jalankan installer <em>[OpenSID_win32_v20.09.exe]</em>
-5.  Unduh berkas installer Opensid For Laragon Windows 64 bit melalui tautan [setup_opensid_20.09 x64.exe](https://drive.google.com/file/d/19bNaXE5gKvWxwe1_LMRsJ0cb_RqDPWit/view?usp=sharing)
-6. Jalankan installer Opensid For Laragon <em>[OpenSID_v20.09 x64.exe]</em>
+2. Jalankan installer <em>[OpenSID_xampp_v20.10.exe]</em>
+3. Unduh berkas installer melalui tautan [setup_opensid_laragon_20.10.exe](https://drive.google.com/file/d/1-3wgqcgRu4vvNHhEpZOTExwwiS4VDfYE/view?usp=drivesdk)
+4. Jalankan installer <em>[OpenSID_laragon_v20.10.exe]</em>
  
 atau bisa menggunakan script installer berikut [setup_opensid_20.09.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.09)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.09/README.md)
