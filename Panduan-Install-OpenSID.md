@@ -11,7 +11,7 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.10, pet
 5. Untuk Windows 32 Bit Unduh berkas installer melalui tautan [setup_opensid_x86_20.10.exe](https://drive.google.com/file/d/1-jWuBEK5z5CQZRUwHse24EwASeJmsp0n/view?usp=drivesdk)
 6. Jalankan installer <em>[OpenSID_x86_v20.10.exe]</em>
  
-atau bisa menggunakan script installer berikut [setup_opensid_20.09.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.09)
+atau bisa menggunakan script installer berikut [setup_opensid_20.10.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.10)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.09/README.md)
 
 Informasi tambahan :
