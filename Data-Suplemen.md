@@ -1,3 +1,4 @@
+## Modul Data Suplemen
 Modul Data Suplemen digunakan untuk merekam data tambahan di desa. Data ini merupakan kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa) dan tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
 
 Data yg direkam pada modul ini diambil dari referensi data modul berkaitan sesuai dgn sasarannya masing-masing. Adapun sasaran yg tersedia untuk modul ini ada 2 pilihan, yakni :
@@ -8,7 +9,8 @@ Contoh penggunaan modul ini, yakni :
 * Mencatat keluarga yang rumahnya belum ber-listrik,
 * Mencatat penduduk yang merupakan calon penerima penghargaan dari Kepala Desa.
 
-Tampilkan halaman Data Suplemen melalui menu Penduduk > Data Suplemen, seperti terlihat di gambar berikut.
+## Menggunakan Data Suplemen
+* Tampilkan halaman Data Suplemen melalui menu Penduduk > Data Suplemen, seperti terlihat di gambar berikut.
 
 ![Data Suplemen](https://user-images.githubusercontent.com/33612251/58250236-849c2180-7d93-11e9-8b75-a8b20029eedb.png)
 
