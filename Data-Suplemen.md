@@ -1,10 +1,10 @@
-Gunakan modul Data Suplemen untuk merekam data tambahan bagi Penduduk dan Keluarga yang:
+Modul Data Suplemen digunakan untuk merekam data tambahan di desa. Data ini merupakan kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa) dan tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
 
-Tidak disediakan kolom isiannya di halaman Penduduk dan Keluarga,
-Sepertinya merupakan kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa),
-Tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
-Contoh data yang mungkin cocok direkam menggunakan modul Data Suplemen:
+Data yg direkam pada modul ini diambil dari referensi data modul berkaitan sesuai dgn sasarannya masing-masing. Adapun sasaran yg tersedia untuk modul ini ada 2 pilihan, yakni :
+* Sasaran Pendududuk.
+* Sasaran Keluarga/KK.
 
+Contoh penggunaan modul ini, yakni :
 * Mencatat keluarga yang rumahnya belum ber-listrik,
 * Mencatat penduduk yang merupakan calon penerima penghargaan dari Kepala Desa.
 
