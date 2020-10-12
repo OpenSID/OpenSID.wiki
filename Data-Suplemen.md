@@ -10,9 +10,9 @@ Contoh penggunaan modul ini, yakni :
 * Mencatat penduduk yang merupakan calon penerima penghargaan dari Kepala Desa.
 
 ## Menggunakan Data Suplemen
-* Tampilkan halaman Data Suplemen melalui menu Penduduk > Data Suplemen, seperti terlihat di gambar berikut.
+Cara menampilkan halaman Data Suplemen dengan melalui menu **Kependudukan > Data Suplemen**.
 
-![Data Suplemen](https://user-images.githubusercontent.com/33612251/58250236-849c2180-7d93-11e9-8b75-a8b20029eedb.png)
+
 
 ## Menampilkan Daftar Data Suplemen
 Untuk menampilkan daftar suplemen, dibagian aksi, tekan tombol rincian data.
