@@ -63,3 +63,8 @@ Di halaman rincian RW, tekan tombol _Tambah RT_ seperti terlihat di gambar di at
 Di form isian yang ditampilkan, isi data RT dan tekan _Simpan_ untuk menyimpan data isian.
 
 ![form-isian-rt](https://user-images.githubusercontent.com/249563/45415648-339b4000-b6d2-11e8-84c5-237c7ec9d4e3.jpg)
+
+## Cetak Peta Wilayah Administratif (Premium)
+* Menampilkan Legenda Wilayah Desa/Dusun/RW/RT
+* Warna Wilayah di peta bisa di kustomisasi sesuai pilihan warna
+* Fitur Cetak peta tersedia di semua halaman admin dan web
