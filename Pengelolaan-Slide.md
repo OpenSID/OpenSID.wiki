@@ -2,7 +2,7 @@
 
 _Slide_ merupakan bagian _header_ yang berisi kumpulan gambar bergerak yang diambil dari gambar artikel.
 
-Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dalam _slide_. Gambar jika diklik akan membuka halaman artikel yang terkait.
+Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dalam _slide_. Gambar jika diklik akan membuka halaman artikel yang terkait. Untuk saat ini, slider atau bisa disebut juga slider kecil hanya dapat ditemukan pada tema klasik saja. Sedangkan untuk tema yg lain hanya menggunakan slider besar.
 
 ![](https://user-images.githubusercontent.com/57283157/95945841-8a295a00-0e15-11eb-9302-8600a8e5176f.JPG)
 
