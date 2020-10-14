@@ -5,8 +5,7 @@ Dalam beberapa kasus, ada hal yang tidak bisa dilakukan oleh sistem di OpenSID s
 
 Misalnya saja pada rilis terbaru ada ubahan format `template-surat` yang dilakukan oleh OpenSID dan harus juga diikuti oleh desa pengguna jika melakukan update.
 
-### Upgrade Template Surat Desa
-## v20.07 ke v20.08
+## Upgrade Template Surat Desa v20.07 ke v20.08
 Untuk melakukan upgrade, yang perlu anda lakukan adalah:
  
 **Langkah 1**: Bakcup Folder Desa dan Backup Database
