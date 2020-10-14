@@ -4,28 +4,30 @@ _Slide_ merupakan bagian _header_ yang berisi kumpulan gambar bergerak yang diam
 
 Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dalam _slide_. Gambar jika diklik akan membuka halaman artikel yang terkait.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17467760/42a673fa-5d54-11e6-8a9d-e20209c8d170.jpg" width="80%">
+![](https://user-images.githubusercontent.com/57283157/95945841-8a295a00-0e15-11eb-9302-8600a8e5176f.JPG)
 
 ## Menambahkan Artikel Pada Slide
 
 Penambahan gambar artikel pada slide dilakukan pada laman pengelolaan artikel. Pada modul Administrasi klik tombol _Admin Web > Artikel_ dan pilih kategori artikel yang akan ditambahkan. Untuk menambahkan slider, artikel harus diaktifikan terlebih dahulu. Sebagai contoh gambar di bawah menunjukkan laman pengelolaan artikel _Berita Desa_.
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17467759/42a4d252-5d54-11e6-9ad2-aa632ac7cb1e.jpg" width="80%">
+*** Artikel Aktif**
+![](https://user-images.githubusercontent.com/57283157/95945651-256dff80-0e15-11eb-8dbe-b201ffe9afe1.png)
+
+*** Artikel Tidak Aktif**
+![](https://user-images.githubusercontent.com/57283157/95945633-18e9a700-0e15-11eb-8d2b-68161f2f0623.png)
 
 Pada tabel artikel, cari artikel yang akan ditambahkan pada _slide_. Pada baris artikel itu klik tombol seperti ditunjukkan pada gambar di bawah.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/17468295/2694241e-5d59-11e6-9bd0-02290ada1059.jpg" width="80%">
+![](https://user-images.githubusercontent.com/57283157/95945906-ae853680-0e15-11eb-80e4-27abb8ed638c.JPG)
 
 Setelah diklik, tombol tersebut akan berubah seperti ditunjukkan pada gambar di bawah. Ini menunjukkan artikel tersebut sudh ditambahkan pada _slide_ dan gambar di dalam artikel tersebut akan tampil dalam _slide_.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/17468293/268ce730-5d59-11e6-9982-ba09532deacc.jpg" width="80%">
+![](https://user-images.githubusercontent.com/57283157/95945951-c65cba80-0e15-11eb-980e-fe8992856371.JPG)
 
 ## Mengeluarkan Artikel Dari Slide
 
 Artikel yang ada dalam _slide_ akan menunjukkan tombol seperti terlihat di gambar di bawah. Untuk mengeluarkan artikel tersebut dari _slide_, klik tombol tersebut.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/17468294/269228f8-5d59-11e6-896b-27abe6dcc91a.jpg" width="80%">
+![](https://user-images.githubusercontent.com/57283157/95945779-6cf48b80-0e15-11eb-9d8d-99bb9f34cc3c.png)
 
 Setelah diklik, tombol tersebut berubah seperti ditunjukkan pada gambar di bawah. Ini menunjukkan gambar artikel tersebut tidak lagi berada dalam _slide_.
+![](https://user-images.githubusercontent.com/57283157/95946342-8e09ac00-0e16-11eb-8910-128eebf7deba.png)
 
-<img src="https://cloud.githubusercontent.com/assets/249563/17468296/2694e6f6-5d59-11e6-873f-49d80413ff9c.jpg" width="80%">
+![](https://user-images.githubusercontent.com/57283157/95946438-babdc380-0e16-11eb-9fdc-9d6bb9c47d54.png)
