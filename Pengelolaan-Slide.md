@@ -10,10 +10,10 @@ Gambar yang ditampilkan diambil secara acak dari artikel yang dimasukkan ke dala
 
 Penambahan gambar artikel pada slide dilakukan pada laman pengelolaan artikel. Pada modul Administrasi klik tombol _Admin Web > Artikel_ dan pilih kategori artikel yang akan ditambahkan. Untuk menambahkan slider, artikel harus diaktifikan terlebih dahulu. Sebagai contoh gambar di bawah menunjukkan laman pengelolaan artikel _Berita Desa_.
 
-*** Artikel Aktif**
+**Artikel Aktif**
 ![](https://user-images.githubusercontent.com/57283157/95945651-256dff80-0e15-11eb-8dbe-b201ffe9afe1.png)
 
-*** Artikel Tidak Aktif**
+**Artikel Tidak Aktif**
 ![](https://user-images.githubusercontent.com/57283157/95945633-18e9a700-0e15-11eb-8d2b-68161f2f0623.png)
 
 Pada tabel artikel, cari artikel yang akan ditambahkan pada _slide_. Pada baris artikel itu klik tombol seperti ditunjukkan pada gambar di bawah.
@@ -27,7 +27,9 @@ Setelah diklik, tombol tersebut akan berubah seperti ditunjukkan pada gambar di 
 Artikel yang ada dalam _slide_ akan menunjukkan tombol seperti terlihat di gambar di bawah. Untuk mengeluarkan artikel tersebut dari _slide_, klik tombol tersebut.
 ![](https://user-images.githubusercontent.com/57283157/95945779-6cf48b80-0e15-11eb-9d8d-99bb9f34cc3c.png)
 
-Setelah diklik, tombol tersebut berubah seperti ditunjukkan pada gambar di bawah. Ini menunjukkan gambar artikel tersebut tidak lagi berada dalam _slide_.
+Setelah diklik, tombol tersebut berubah seperti ditunjukkan pada gambar di bawah.
+**Ini menunjukkan gambar artikel tersebut lagi berada dalam _slide_.**
 ![](https://user-images.githubusercontent.com/57283157/95946342-8e09ac00-0e16-11eb-8910-128eebf7deba.png)
 
+**Ini menunjukkan gambar artikel tersebut tidak lagi berada dalam _slide_.**
 ![](https://user-images.githubusercontent.com/57283157/95946438-babdc380-0e16-11eb-9fdc-9d6bb9c47d54.png)
