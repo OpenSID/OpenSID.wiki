@@ -1,6 +1,6 @@
 ### Panduan membuat bagan struktur pemerintah desa
 
-Bagan struktur pemerintah desa dibuat setelah database penduduk ter import,sebelum membuat bagan siapkan foto perangkat desa dan bisa di isi berikut nomor SK.selain bagan tersebut di download dalam bentuk jpeg atau png,juga dapat di sisipkan di menu artikel statis (menu struktur organisasi) dapat juga di tampilkan berikut BPD atau tanpa BPD.
+Bagan struktur pemerintah desa dibuat setelah database penduduk ter import dan daftar perangkat desa sudah ter input,sebelum membuat bagan siapkan/pastikan tersedia foto perangkat desa dan bisa di isi berikut nomor SK serta keterangan lain .selain bagan tersebut dapat di download dalam bentuk jpeg atau png,juga dapat di sisipkan di menu artikel statis (menu struktur organisasi) dapat juga di tampilkan berikut BPD atau tanpa BPD.
 
 ### langkah2 nya sebagai berikut : 
 
@@ -27,3 +27,6 @@ Bagan struktur pemerintah desa dibuat setelah database penduduk ter import,sebel
 
 * tingkat kadus
 ![](https://user-images.githubusercontent.com/55665526/96156652-82fc6c00-0f3b-11eb-91e3-2b4684473da8.png)
+
+*hasil nya kurang lebih sebagai berikut
+![](https://user-images.githubusercontent.com/55665526/96160706-86debd00-0f40-11eb-977b-b41b3fa12da3.png)
