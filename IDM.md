@@ -24,3 +24,6 @@ Menampilkan Status IDM Desa di Web ikuti langkah berikut :
 ![2020-09-28_09h18_30](https://user-images.githubusercontent.com/48144047/94384359-9d2d0080-016c-11eb-8ccd-dd55f583f2c1.png)
 
 ![2020-09-28_09h19_27](https://user-images.githubusercontent.com/48144047/94384368-a1f1b480-016c-11eb-8529-d94da6eaf82e.png)
+
+## Data Wilayah Administratif Pemerintahan Desa (berdasarkan Permendagri No. 72 tahun 2019)
+[kode_wilayah_administratif_pmdn72_2019.xlsx](https://github.com/OpenSID/OpenSID/files/5395654/kode_wilayah_administratif_pmdn72_2019.xlsx)
