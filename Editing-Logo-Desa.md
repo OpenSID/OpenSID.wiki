@@ -8,12 +8,14 @@ Tampilan Logo Desa Pada Tema bawaan (Default) Opensid
 
 Tampilan Logo Pada Tema hadakewa
 
-Untuk mengubah logo caranya Sebagai Berikut : 
+Untuk mengganti lambang desa, ikuti langkah-langkah berikut ini.
+1. Siapkan lambang desa dengan ukuran (100 x 100) px. Jika Anda belum memilikinya, silakan buat lambang desa menggunakan aplikasi Paint dengan mengikuti langkah-langkah berikut.
+* Buka gambar lambang desa Anda menggunakan aplikasi Paint.
+* Selanjutnya, ikuti petunjuk dalam gambar berikut.
 
-Langkah pertama yang harus dilakukan, menyiapkan logo desa dengan ukuran gambar (100 x 100)
+<img src="https://user-images.githubusercontent.com/39736008/97203291-2f193f00-17e7-11eb-945b-938218520a85.png" width="80%">
 
-berikut cara membuat ukuran gambar 100 x 100 menggunakan Editor Ms Paint
-![MsPaint](https://user-images.githubusercontent.com/35319600/45582813-b98cd600-b8e0-11e8-99ea-6fcbae986a3d.png)
+* Setelah ukuran gambar berubah menjadi (100 x 100) px, simpan kembali gambar tersebut.
 
 atau menggunakan editor gambar online, klik laman  http://resizepic.com/. 
 
