@@ -50,8 +50,12 @@ Untuk menghapus data pengguna, ikuti langkah-langkah berikut :
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97139462-23009380-178d-11eb-8653-c257a7cb8c0d.png" width="80%">
 3. Selanjutnya akan muncul pop-up konfirmasi. Klik _Hapus_.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97139581-6b1fb600-178d-11eb-9560-a1d9ef15c64b.png" width="60%">
+
+
 ### Meng-aktif/non-aktifkan pengguna
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Untuk mengaktifkan atau menonaktifkan data pengguna, caranya klik tanda _gembok_. Jika _gembok terbuka_, artinya pengguna tersebut aktif. Sebaliknya, jika _gembok dalam posisi terkunci_, artinya pengguna tersebut tidak aktif.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97144866-cf477780-1797-11eb-8168-79f3185de9c1.png" width="80%">
+
 
 ### Mencari pengguna
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
