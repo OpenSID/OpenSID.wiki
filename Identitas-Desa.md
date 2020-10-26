@@ -10,7 +10,9 @@ Pada laman _Ubah Data Desa_, ada tiga bagian yang bisa Anda ubah, yaitu: 1) iden
 2. Ubah logo desa
 3. Ubah gambar/foto kantor desa
 4. Simpan perubahan.
+
 Ketiga perubahan di atas dapat dilihat pada gambar berikut.
+
 <img src="https://user-images.githubusercontent.com/39736008/97197215-f4f86f00-17df-11eb-98d0-9abaa984dfa6.png" width="80%">
 
 * Logo/lambang Desa
