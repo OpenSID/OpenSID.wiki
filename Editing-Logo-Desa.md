@@ -7,7 +7,7 @@ Untuk mengganti lambang desa, ikuti langkah-langkah berikut ini.
 <br>atau menggunakan editor gambar online, klik laman  http://resizepic.com/. Berikut gambar cara pengisian:
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97205058-802a3280-17e9-11eb-9027-c12ebb530c1f.png" width="80%">
 2. Klik tombol Browse
-<br><br><img src="https://user-images.githubusercontent.com/39736008/97206323-23c81280-17eb-11eb-85fa-62f6b23e538e.png" width="60%">
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97206323-23c81280-17eb-11eb-85fa-62f6b23e538e.png" width="30%">
 3. Pilih gambar lambang desa Anda, kemudian klik Open.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97206446-53771a80-17eb-11eb-8890-03862f94dcf1.png" width="80%">
 4. Klik Simpan.
