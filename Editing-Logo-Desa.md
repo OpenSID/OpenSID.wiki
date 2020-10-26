@@ -1,13 +1,3 @@
-Pada web desa, lokasi kantor desa ditampilkan di header website
-
-![jalansehatkreasi4](https://user-images.githubusercontent.com/35319600/45583160-01aef700-b8e7-11e8-94f8-fd43d5b16ceb.jpg)
-
-Tampilan Logo Desa Pada Tema bawaan (Default) Opensid
-
-![jalansehatkreasi5](https://user-images.githubusercontent.com/35319600/45583161-02478d80-b8e7-11e8-8376-33fcdf97d76f.jpg)
-
-Tampilan Logo Pada Tema hadakewa
-
 Untuk mengganti lambang desa, ikuti langkah-langkah berikut ini.
 1. Siapkan lambang desa dengan ukuran (100 x 100) px. Jika Anda belum memilikinya, silakan buat lambang desa menggunakan aplikasi Paint dengan mengikuti langkah-langkah berikut.
 <br>a) Buka gambar lambang desa Anda menggunakan aplikasi Paint.
