@@ -64,8 +64,13 @@ Jika data pengguna berjumlah banyak, tentunya diperlukan cara pencarian yang cep
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97145923-94deda00-1799-11eb-84ab-7286db968617.png" width="80%">
 
 
-### Memilah pengguna
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+### Menyaring pengguna
+Sebagaimana dijelaskan sebelumnya, bahwa terdapat beberapa kategori pengguna. Bagaimana jika kita ingin menyaring satu kategori tertentu? Berikut ini caranya :
+1. Klik pada kotak yang bertuliskan _Semua_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97147093-8a254480-179b-11eb-8cab-5d800a7956fd.png" width="80%">
+2. Selanjutnya pilih kategori tertentu. Maka, secara otomatis akan tersaring data pengguna sesuai dengan kategori yang Anda pilih.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97147137-9c9f7e00-179b-11eb-8ea8-f41b9c71411e.png" width="80%">
+
 
 ## Kode Sandi
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
