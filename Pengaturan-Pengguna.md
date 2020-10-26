@@ -39,8 +39,12 @@ Untuk menambahkan pengguna, ikuti langkah-langkah berikut.
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 ### Menghapus pengguna
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
-
+Untuk menghapus data pengguna, ikuti langkah-langkah berikut :
+1. Pilih data pengguna yang ingin Anda hapus.
+2. Klik _Hapus Data Terpilih_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97139462-23009380-178d-11eb-8653-c257a7cb8c0d.png" width="80%">
+3. Selanjutnya akan muncul pop-up konfirmasi. Klik _Hapus_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97139581-6b1fb600-178d-11eb-9560-a1d9ef15c64b.png" width="80%">
 ### Meng-aktif/non-aktifkan pengguna
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
