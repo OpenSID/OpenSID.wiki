@@ -10,7 +10,7 @@ Tampilan Logo Pada Tema hadakewa
 
 Untuk mengganti lambang desa, ikuti langkah-langkah berikut ini.
 1. Siapkan lambang desa dengan ukuran (100 x 100) px. Jika Anda belum memilikinya, silakan buat lambang desa menggunakan aplikasi Paint dengan mengikuti langkah-langkah berikut.
-<br><br>* Buka gambar lambang desa Anda menggunakan aplikasi Paint.
+<br>* Buka gambar lambang desa Anda menggunakan aplikasi Paint.
 *  Selanjutnya, ikuti petunjuk dalam gambar berikut.
 
 <img src="https://user-images.githubusercontent.com/39736008/97203291-2f193f00-17e7-11eb-945b-938218520a85.png" width="80%">
