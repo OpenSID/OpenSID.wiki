@@ -16,3 +16,8 @@ Untuk membuat QR Code, ikuti langkah-langkah berikut.
 5. Pilih warna yang sesuai.
 6. Klik simpan.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97189093-cf1a9c80-17d6-11eb-832f-97011e9ae7b8.png" width="80%">
+
+Setelah langkah pertama sampai keenam Anda tempuh, maka akan muncul QR Code baru seperti gambar berikut.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97190542-6b916e80-17d8-11eb-8017-6f29b3dbd662.png" width="80%">
+
+Selanjutnya, klik _unduh_ agar QR Code tersebut dapat disisipkan di surat, artikel, dan sebagainya.
