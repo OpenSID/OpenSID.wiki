@@ -24,7 +24,7 @@ Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SI
 ### Menambah pengguna
 Untuk menambahkan pengguna, ikuti langkah-langkah berikut.
 1. Klik tombol _Tambah Pengguna Baru_ 
-![](![pengguna_2](https://user-images.githubusercontent.com/39736008/97130022-dd36d180-1772-11eb-85d0-2a126dd534e4.png))
+<img src="https://user-images.githubusercontent.com/39736008/97130022-dd36d180-1772-11eb-85d0-2a126dd534e4.png", width="80%">
 2. Pilih kategori pengguna pada  bagian Group.
 3. Tuliskan username dengan ketentuan: hanya boleh berisi karakter alpha, numerik, titik, dan garis bawah dan terdiri dari 4 hingga 30 karakter.
 4. Tuliskan Kata Sandi dengan ketentuan : Harus 8 sampai 20 karakter dan sekurangnya berisi satu angka dan satu huruf besar dan satu huruf kecil dan satu karakter khusus.
