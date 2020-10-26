@@ -58,7 +58,11 @@ Untuk mengaktifkan atau menonaktifkan data pengguna, caranya klik tanda _gembok_
 
 
 ### Mencari pengguna
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Jika data pengguna berjumlah banyak, tentunya diperlukan cara pencarian yang cepat. Adapun cara mencari pengguna adalah sebagai berikut :
+1. Ketikkan _username_ atau nama pengguna pada kotak _cari_.
+2. Klik gambar _kaca pembesar_ untuk mulai proses pencarian.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97145923-94deda00-1799-11eb-84ab-7286db968617.png" width="80%">
+
 
 ### Memilah pengguna
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
