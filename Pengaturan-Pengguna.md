@@ -32,7 +32,7 @@ Untuk menambahkan pengguna, ikuti langkah-langkah berikut.
 6. Tuliskan nomor HP Anda, minimal 8 karakter.
 7. Unggah foto dengan meng-klik tombol Browse kemudian pilih file foto dari komputer Anda.
 8. Klik Simpan untuk menyimpan data pengguna.
-![](![pengguna_3](https://user-images.githubusercontent.com/39736008/97130168-3141b600-1773-11eb-95e2-c5dcd301cd7c.png))
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97130168-3141b600-1773-11eb-95e2-c5dcd301cd7c.png" width="80%">
 
 
 ### Mengubah data pengguna
