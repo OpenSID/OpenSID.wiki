@@ -22,7 +22,18 @@ Kategori pengguna menentukan fitur apa yang bisa akses atau tidak di aplikasi SI
 ## Pengelolaan Pengguna
 
 ### Menambah pengguna
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Untuk menambahkan pengguna, ikuti langkah-langkah berikut.
+1. Klik tombol _Tambah Pengguna Baru_ 
+![](![pengguna_2](https://user-images.githubusercontent.com/39736008/97130022-dd36d180-1772-11eb-85d0-2a126dd534e4.png))
+2. Pilih kategori pengguna pada  bagian Group.
+3. Tuliskan username dengan ketentuan: hanya boleh berisi karakter alpha, numerik, titik, dan garis bawah dan terdiri dari 4 hingga 30 karakter.
+4. Tuliskan Kata Sandi dengan ketentuan : Harus 8 sampai 20 karakter dan sekurangnya berisi satu angka dan satu huruf besar dan satu huruf kecil dan satu karakter khusus.
+5. Tuliskan Nama Anda, minimal 3 karakter.
+6. Tuliskan nomor HP Anda, minimal 8 karakter.
+7. Unggah foto dengan meng-klik tombol Browse kemudian pilih file foto dari komputer Anda.
+8. Klik Simpan untuk menyimpan data pengguna.
+![](![pengguna_3](https://user-images.githubusercontent.com/39736008/97130168-3141b600-1773-11eb-95e2-c5dcd301cd7c.png))
+
 
 ### Mengubah data pengguna
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
