@@ -36,7 +36,12 @@ Untuk menambahkan pengguna, ikuti langkah-langkah berikut.
 
 
 ### Mengubah data pengguna
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
+Untuk melakukan perubahan data pengguna, ikuti langkah-langkah berikut :
+1. Klik tombol _Ubah_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97143876-12a0e680-1796-11eb-8a36-36217e399206.png" width="80%">
+2. Silakan lakukan perubahan-perubahan yang diperlukan (_lihat keterangan pada penambahan data pengguna_). Selanjutnya klik _Simpan _untuk menyimpan hasil perubahan.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97143958-36fcc300-1796-11eb-9f61-897bcb8079c3.png" width="80%">
+
 
 ### Menghapus pengguna
 Untuk menghapus data pengguna, ikuti langkah-langkah berikut :
