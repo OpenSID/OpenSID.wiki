@@ -5,9 +5,13 @@ Untuk masuk ke laman Identitas Desa, silakan klik _Info Desa_ > _Identitas Desa_
 <img src="https://user-images.githubusercontent.com/39736008/97192967-0d19bf80-17db-11eb-9426-696cf296907c.png" width="80%">
 
 ### Ubah Data Desa
-Langkah pertama klik ubah data desa pada halaman identitas desa, selanjutnya lakukan pengisian sesuai data desa masing-masing.
-
-![ubah data desa](https://user-images.githubusercontent.com/51182125/90293642-c50f2000-deae-11ea-9671-44632de748dc.png)
+Pada laman _Ubah Data Desa_, ada tiga bagian yang bisa Anda ubah, yaitu: 1) identitas desa yang meliputi nama desa, kode desa, dsb; 2) logo desa, 3) kantor desa. Secara garis besar, perubahan ketiga bagian tersebut dapat dilakukan dengan urutan sebagai berikut:
+1. Ubah identitas desa yang meliputi nama desa, dsb.
+2. Ubah logo desa
+3. Ubah gambar/foto kantor desa
+4. Simpan perubahan.
+Ketiga perubahan di atas dapat dilihat pada gambar berikut.
+<img src="https://user-images.githubusercontent.com/39736008/97197215-f4f86f00-17df-11eb-98d0-9abaa984dfa6.png" width="80%">
 
 * Logo/lambang Desa
 
