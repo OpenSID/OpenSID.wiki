@@ -1,7 +1,8 @@
 Identitas Desa yaitu tempat mengelola keterangan umum mengenai desa. Identitas Desa terdiri atas: 1) _Ubah Data Desa_; 2) _Lokasi Kantor Desa_, 3) _Peta Wilayah Desa_.
 
 Untuk masuk ke laman Identitas Desa, silakan klik _Info Desa_ > _Identitas Desa_ seperti terlihat pada gambar berikut ini.
-<br><img src="https://user-images.githubusercontent.com/39736008/97192967-0d19bf80-17db-11eb-9426-696cf296907c.png" width="80%">
+
+<img src="https://user-images.githubusercontent.com/39736008/97192967-0d19bf80-17db-11eb-9426-696cf296907c.png" width="80%">
 
 ### Ubah Data Desa
 Langkah pertama klik ubah data desa pada halaman identitas desa, selanjutnya lakukan pengisian sesuai data desa masing-masing.
