@@ -87,6 +87,13 @@ Untuk masuk ke laman Wilayah Administratif RT caranya adalah klik tombol _Rincia
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97321604-a4e1e100-18a1-11eb-9023-c0db3021ab3d.png" width="80%">
 
 ## Cetak Peta Wilayah Administratif (Premium)
-* Menampilkan Legenda Wilayah Desa/Dusun/RW/RT
-* Warna Wilayah di peta bisa di kustomisasi sesuai pilihan warna
-* Fitur Cetak peta tersedia di semua halaman admin dan web
+Khusus untuk OpenSID Premium saat ini ditambahkan fitur _cetak peta_. Untuk menggunakan fitur tersebut pada peta, baik peta desa maupun peta wilayah administratif (dusun, RW, dan RT) ikuti langkah-langkah berikut.
+1. Buka peta wilayah administratif yang akan dicetak. Misal: peta wilayah desa.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97324242-33576200-18a4-11eb-928c-917a8660b033.png" width="40%">
+2. Pilih warna.
+3. Klik tombol _Print Map_, maka akan muncul tiga opsi, yaitu: _auto_, _landscape_, dan _potrait_. Silakan klik salah satunya.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97325393-84b42100-18a5-11eb-88c1-92102eccf438.png" width="80%">
+4. Secara otomatis peta akan terunduh. Buka file tersebut, maka akan tampil gambar peta seperti contoh di bawah ini.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97325550-b3ca9280-18a5-11eb-9f5e-ae4814d16885.png" width="80%">
+5. Selanjutnya, Anda dapat mencetak gambar peta tersebut.
+
