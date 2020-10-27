@@ -39,32 +39,52 @@ Sebagaimana dijelaskan sebelumnya bahwa saat Anda mengimpor data penduduk, maka 
 2. Klik _Peta Wilayah Dusun_.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97304702-afdf4600-188e-11eb-85ea-71b6d4da0566.png" width="80%">
 3. Cara menggambar dan menyimpan peta wilayah dusun sama dengan cara menggambar [Peta Wilayah Desa](https://github.com/OpenSID/OpenSID/wiki/Peta-Wilayah-Desa).
-## Mengisi Data RW
 
+## Wilayah Administratif RW
 
-Untuk menambah data RW tekan rincian pada Dusun yang akan ditambahkan data RW. 
+Untuk masuk ke laman Wilayah Administratfi RW, caranya adalah klik tombol Rincian Sub Wilayah seperti gambar di bawah ini.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97319700-b4602a80-189f-11eb-87e3-af57882ce46b.png" width="80%">
 
-Kalau desa Anda tidak memiliki RW, tidak perlu menambah data RW. _RW kosong_ yang disediakan, dengan tampilan '-', dapat digunakan untuk menambah RT.
+Selanjutnya, perhatikan gambar berikut ini.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97319916-e70a2300-189f-11eb-97c2-b17c217e537c.png" width="80%">
 
-![rw](https://user-images.githubusercontent.com/51182125/90528199-8d4cf480-e19c-11ea-84b7-53641f7226eb.png)
+Jika pada kolom RW berisi tanda “-“, hal itu menandakan bahwa dalam wilayah dusun tidak terdapat RW. Namun jika kolom tersebut berisi angka, maka wilayah dusun tersebut memiliki RW.
 
-Di halaman rincian dusun, tekan tombol _Tambah RW_ seperti terlihat di gambar di atas.
+Berikut ini akan dibahas cara menambahkan dan mengubah data RW. Adapun untuk cara menambahkan Lokasi Kantor RW dan Peta Wilayah RW tidak dibahas karena caranya sama seperti menambahkan lokasi kantor dan peta wilayah dusun. 
 
-Di form isian yang ditampilkan, isi data RW dan tekan _Simpan_ untuk menyimpan data isian.
+### Menambah Data RW
+1. Klik tombol _Tambah RW_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97320305-3cdecb00-18a0-11eb-985b-eaae5125d007.png" width="80%">
+2. Isikan nama RW.
+3. Pilih ketua RW.
+4. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97320401-554ee580-18a0-11eb-88dd-af2ac89b1a94.png" width="80%">
 
-![form-isian-rw](https://user-images.githubusercontent.com/249563/45415651-339b4000-b6d2-11e8-98f6-17e80a3fa75f.jpg)
+### Mengubah Data RW
+1. Klik tombol _Ubah_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97320619-90e9af80-18a0-11eb-9e02-9d15962f73b4.png" width="80%">
+2. Lakukan perubahan pada Nama RW dan Ketua RW sesuai kebutuhan.
+3. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97320697-a6f77000-18a0-11eb-9b2d-02c6d21a7844.png" width="80%">
 
-## Mengisi Data RT
+## Wilayah Administratif RT
+Untuk masuk ke laman Wilayah Administratif RT caranya adalah klik tombol _Rincian Sub Wilayah > Rincian Sub Wilayah RW_. Perhatikan gambar berikut.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97320893-dc9c5900-18a0-11eb-8de1-50dd02c58845.jpg" width="80%">
 
-Untuk menambah data RT tekan rincian pada RW yang akan ditambahkan data RT.  
+### Menambah Data RT
+1. Klik tombol _Tambah RT_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97321148-25541200-18a1-11eb-825a-e8d1bfe21395.png" width="80%">
+2. Isikan Nomor RT.
+3. Pilih nama Ketua RT.
+4. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97321253-41f04a00-18a1-11eb-9052-e59618a01529.png" width="80%">
 
-![rt](https://user-images.githubusercontent.com/51182125/90531736-a061c380-e1a0-11ea-8dff-9724e82c8e05.png)
-
-Di halaman rincian RW, tekan tombol _Tambah RT_ seperti terlihat di gambar di atas.
-
-Di form isian yang ditampilkan, isi data RT dan tekan _Simpan_ untuk menyimpan data isian.
-
-![form-isian-rt](https://user-images.githubusercontent.com/249563/45415648-339b4000-b6d2-11e8-84c5-237c7ec9d4e3.jpg)
+### Mengubah Data RT
+1. Klik tombol _Ubah_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97321533-909de400-18a1-11eb-9801-07b4b7c1cf9c.png" width="80%">
+2. Lakukan perubahan pada Nomor RT dan Nama Ketua RT sesuai kebutuhan.
+3. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97321604-a4e1e100-18a1-11eb-9023-c0db3021ab3d.png" width="80%">
 
 ## Cetak Peta Wilayah Administratif (Premium)
 * Menampilkan Legenda Wilayah Desa/Dusun/RW/RT
