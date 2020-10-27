@@ -1,11 +1,10 @@
-coba cari dan edit "nginx.conf" (https://github.com/OpenSID/OpenSID/issues/846#issuecomment-371450073)
+Cari dan edit "nginx.conf", umumnya terletak di /etc/nginx untuk server Linux (https://github.com/OpenSID/OpenSID/issues/846#issuecomment-371450073).
 
-cari " location / { "
-tambahkan di bawah kode dibawah : 
+Cari " location / { " dengan server_name yang sesuai dengan domain, tambahkan di bawah kode dibawah : 
 
 `try_files $uri $uri/ /index.php;`
 
-save dan restart nginx anda
+Simpan dan restart nginx anda
 
 
 CONTOH : 
@@ -13,7 +12,7 @@ CONTOH :
 ```
 server {
     server_name yoursitename.com;
-    root /usr/share/nginx/www/flo2go/;
+    root /usr/share/nginx/www/;
     index index.php index.html index.htm;
     location / {
         try_files $uri $uri/ /index.php;
@@ -24,6 +23,10 @@ server {
     }
 
     location ~ \.php$ {
+        ...
+    }
+    ...
+}
 ```
 
 Saya pakai seperti ini bisa, copy paste + edit dari webnya nginx (https://github.com/OpenSID/OpenSID/issues/846#issuecomment-372101973)
