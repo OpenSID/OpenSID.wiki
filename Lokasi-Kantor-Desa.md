@@ -1,14 +1,8 @@
-Pada web desa, lokasi kantor desa ditampilkan di peta pada widget di sidebar.
-
-<img src="https://cloud.githubusercontent.com/assets/249563/17394645/e1a0c618-5a5c-11e6-98b3-47548c257217.jpg" width="80%">
-
-Lokasi kantor desa di peta itu dapat diubah melalui fungsi di laman _Identitas Desa_. Untuk menampilkan halaman _Identitas Desa_, klik _Info Desa > Identitas Desa_.
-
-Di Halaman _Identitas Desa_ klik tombol _Kantor Desa_ seperti terlihat di gambar di bawah.
-
-![ubah lokasi kantor desa](https://user-images.githubusercontent.com/35319600/45583345-4f792e80-b8ea-11e8-9ad5-0b7aa0b78831.png)
-
-Tombol itu akan menampilkan peta berisi penanda yang menunjukkan lokasi kantor desa. Geser penanda ke lokasi kantor desa yang diinginkan, dan klik Simpan.
-
-![lokasi kantor](https://user-images.githubusercontent.com/35319600/45583369-007fc900-b8eb-11e8-9e41-0da19e6f3c57.jpg)
-
+Lokasi Kantor Desa yang terdapat pada laman Identitas Desa dapat diubah dengan cara sebagai berikut.
+1. Klik tombol _Lokasi Kantor Desa_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97247319-04080d00-1832-11eb-861c-0cc013b7fb77.png" width="80%">
+2. Isikan titik koordinat kantor desa Anda, meliputi koordinat garis bujur (_Latitude_) dan garis lintang (_Longitude_).
+3. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97247475-577a5b00-1832-11eb-94af-c0d481c62070.png" width="80%">
+Lokasi Kantor Desa nantinya dapat Anda ditampilkan dalam widget website desa Anda seperti gambar di bawah ini.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97247577-88f32680-1832-11eb-9623-e58888eb9521.png" width="80%">
