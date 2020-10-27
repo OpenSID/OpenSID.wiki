@@ -15,7 +15,7 @@ Untuk melakukan penambahan dusun, ikuti langkah-langkah berikut.
 4. Klik _Simpan_.
 
 Untuk lebih jelasnya, langkah ke-2 s.d. ke-4 dapat dilihat pada gambar berikut ini.
-<br><br><img src="https://user-images.githubusercontent.com/39736008/97303533-16fbfb00-188d-11eb-895d-03f613b39143.png" width="80%"
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97303533-16fbfb00-188d-11eb-895d-03f613b39143.png" width="80%">
 
 
 ## Mengisi Peta Dusun
