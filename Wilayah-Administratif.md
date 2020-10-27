@@ -1,17 +1,8 @@
-Gunakan modul _Wilayah Administratif_ untuk mengelola data Dusun, RW dan RT. Data wilayah ini digunakan untuk menentukan tempat tinggal Keluarga dan Penduduk.
-![dusun](https://user-images.githubusercontent.com/51182125/90317425-ac0c7a80-df53-11ea-9f64-341df4d491ba.png)
+Setelah Anda mengimpor data penduduk, maka secara otomatis laman Wilayah Administratif akan terisi informasi tentang dusun, RW, dan RT. Selanjutnya, Anda dapat melakukan penambahan atau perubahan data-data tersebut.
 
-Struktur wilayah yang digunakan OpenSID adalah sebagai berikut:
+Untuk masuk ke laman wilayah administratif, silakan klik Info Desa > Wilayah Administratif.
 
-* desa terdiri dari beberapa dusun
-* dusun terdiri dari beberapa RW
-* RW terdiri dari beberapa RT
-
-Data wilayah ini akan terisi secara otomatis pada waktu mengimpor data penduduk menggunakan fitur di modul [[Database]].
-
-Modul _Wilayah Administratif_ ini bisa digunakan untuk mengubah data wilayah atau untuk menambahnya satu per satu.
-
-Sebutan untuk wilayah dusun dapat diubah di modul Pengaturan [[Aplikasi]] sesuai dengan sebutan yang digunakan di desa Anda. 
+<img src="https://user-images.githubusercontent.com/39736008/97302591-e071b080-188b-11eb-825f-dd9f485d6ea1.png" width="80%">
 
 ## Mengisi Data Dusun
 
