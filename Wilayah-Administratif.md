@@ -17,21 +17,28 @@ Untuk melakukan penambahan dusun, ikuti langkah-langkah berikut.
 Untuk lebih jelasnya, langkah ke-2 s.d. ke-4 dapat dilihat pada gambar berikut ini.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97303533-16fbfb00-188d-11eb-895d-03f613b39143.png" width="80%">
 
+### Mengubah Data Dusun
+Sebagaimana dijelaskan sebelumnya bahwa saat Anda mengimpor data penduduk, maka secara otomatis wilayah administratif akan terisi. Jika terjadi kesalahan atau perubahan nama dusun dan untuk melengkapi nama kepala dusunnya, ikuti langkah-langkahnya berikut ini.
+1. Klik tombol _Ubah_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97303956-ac978a80-188d-11eb-8ddf-24373516a529.png" width="80%">
+2. Ubah nama dusun jika diperlukan.
+3. Pilih nama Kepala Dusun.
+4. Klik Simpan.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97304096-df418300-188d-11eb-9f0b-97459106891d.png" width="80%">
 
-## Mengisi Peta Dusun
+### Menambahkan Lokasi Kantor Dusun
+1. Klik tombol _Peta_.
+2. Klik _Lokasi Kantor Dusun_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97304289-1d3ea700-188e-11eb-9925-674b7010b5c5.png" width="80%">
+3. Isikan titik koordinat lokasi Kantor Dusun.
+4. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97304464-5545ea00-188e-11eb-866c-eecf52936595.png" width="80%">
 
-Untuk menambah peta dusun, klik tombol _peta_ seperti di gambar berikut ini.
-
-![peta dusun](https://user-images.githubusercontent.com/51182125/90317672-402b1180-df55-11ea-8855-ced6e0056811.png)
-
-terdapat dua pilihan peta yaitu _peta lokasi kantor dusun_ dan _peta wilayah kantor dusun_, kedua peta ini akan ditampilkan pada petaSID baik di admin maupun di Website
-
-Pada peta yang ditampilkan, ubah peta dan klik tombol _Simpan_ untuk menyimpan data isian.
-
-atau bisa menggunakan Import file GPX KML ke Peta, panduannya ada di [[Import file GPX KML ke Peta]]
-![petadusun](https://user-images.githubusercontent.com/51182125/90318095-3f47af00-df58-11ea-8ce8-5ff41e610e1d.png)
-
-
+### Menambahkan Lokasi Kantor Dusun
+1. Klik tombol _Peta_.
+2. Klik _Peta Wilayah Dusun_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97304702-afdf4600-188e-11eb-85ea-71b6d4da0566.png" width="80%">
+3. Cara menggambar dan menyimpan peta wilayah dusun sama dengan cara menggambar .
 ## Mengisi Data RW
 
 
