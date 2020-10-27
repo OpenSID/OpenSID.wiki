@@ -4,7 +4,8 @@ Untuk masuk ke laman wilayah administratif, silakan klik Info Desa > Wilayah Adm
 
 <img src="https://user-images.githubusercontent.com/39736008/97302591-e071b080-188b-11eb-825f-dd9f485d6ea1.png" width="80%">
 
-## Mengisi Data Dusun
+## Wilayah Administratif Dusun
+### Menambah Data Dusun
 
 Untuk menambah dusun, klik tombol _Tambah Dusun_ seperti di gambar berikut ini.
 
