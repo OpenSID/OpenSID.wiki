@@ -9,11 +9,15 @@ Untuk masuk ke laman wilayah administratif, silakan klik Info Desa > Wilayah Adm
 
 Untuk melakukan penambahan dusun, ikuti langkah-langkah berikut.
 1. Klik tombol _Tambah Dusun_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97303209-b10f7380-188c-11eb-9e58-b91dea4d5ffa.png" width="80%">
 2. Ketikkan nama dusun.
 3. Pilih Kepala Dusun dari data penduduk.
-4. Klik Simpan
-Untuk lebih jelasnya, perhatikan gambar berikut ini.
-<br><br><img src="https://user-images.githubusercontent.com/39736008/97303209-b10f7380-188c-11eb-9e58-b91dea4d5ffa.png" width="80%">
+4. Klik _Simpan_.
+
+Untuk lebih jelasnya, langkah ke-2 s.d. ke-4 dapat dilihat pada gambar berikut ini.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97303533-16fbfb00-188d-11eb-895d-03f613b39143.png" width="80%"
+
+
 ## Mengisi Peta Dusun
 
 Untuk menambah peta dusun, klik tombol _peta_ seperti di gambar berikut ini.
