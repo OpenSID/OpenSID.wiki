@@ -38,7 +38,7 @@ Sebagaimana dijelaskan sebelumnya bahwa saat Anda mengimpor data penduduk, maka 
 1. Klik tombol _Peta_.
 2. Klik _Peta Wilayah Dusun_.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97304702-afdf4600-188e-11eb-85ea-71b6d4da0566.png" width="80%">
-3. Cara menggambar dan menyimpan peta wilayah dusun sama dengan cara menggambar .
+3. Cara menggambar dan menyimpan peta wilayah dusun sama dengan cara menggambar [Peta Wilayah Desa](https://github.com/OpenSID/OpenSID/wiki/Peta-Wilayah-Desa).
 ## Mengisi Data RW
 
 
