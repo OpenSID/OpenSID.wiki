@@ -18,8 +18,8 @@ e. Klik Simpan.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97396128-085b2580-1919-11eb-815b-77728ea3b446.png" width="80%">
 4. Jika Anda menambahkan data aparat dari warga luar desa, setelah Anda meng-klik tombol Tidak Terdata langkah selanjutnya adalah :
 
-* a. Isikan data aparat pada form yang tersedia
-* b. Tambahkan foto aparat
-* c. Klik Aktif
-* d. Klik Simpan
+a. Isikan data aparat pada form yang tersedia
+b. Tambahkan foto aparat
+c. Klik Aktif
+d. Klik Simpan
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97396278-4fe1b180-1919-11eb-9839-3cd659eebc6d.png" width="80%">
