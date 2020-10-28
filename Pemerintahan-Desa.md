@@ -5,20 +5,42 @@ Untuk masuk halaman Pemerintahan Desa caranya adalah klik Info Desa > Pemerintah
 
 ## Mengelola Data Aparat Pemeritah Desa
 ### Menambah Data Aparat Pemerintah Desa
-1. Klik tombol Tambah Aparat Pemerintah Desa seperti gambar berikut.
+1. Klik tombol _Tambah Aparat Pemerintah Desa_ seperti gambar berikut.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97395896-8a971a00-1918-11eb-88dd-c65a654d8a57.png" width="80%">
 2. Klik Dari Database Penduduk jika aparat berasal dari warga desa. Sedangkan jika aparat berasal dari warga luar desa, silakan klik Tidak Terdata. Perhatikan gambar berikut.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97395967-b31f1400-1918-11eb-8d97-80d0d73eed7d.png" width="80%">
 3. Jika Anda menambahkan data aparat dari database penduduk, langkah berikutnya adalah :
-a. Pilih aparat 
-b. Lengkapi data yang dibutuhkan
-c. Tambahkan foto aparat, 
-d. Klik Aktif 
-e. Klik Simpan.
+<br>a. Pilih aparat 
+<br>b. Lengkapi data yang dibutuhkan
+<br>c. Tambahkan foto aparat, 
+<br>d. Klik _Aktif _
+<br>e. Klik _Simpan_.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97396128-085b2580-1919-11eb-815b-77728ea3b446.png" width="80%">
 4. Jika Anda menambahkan data aparat dari warga luar desa, setelah Anda meng-klik tombol _Tidak Terdata_ langkah selanjutnya adalah :
 <br>a. Isikan data aparat pada form yang tersedia
-b. Tambahkan foto aparat
-c. Klik Aktif
-d. Klik Simpan
+<br>b. Tambahkan foto aparat
+<br>c. Klik _Aktif_
+<br>d. Klik _Simpan_
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97396278-4fe1b180-1919-11eb-9839-3cd659eebc6d.png" width="80%">
+
+### Mengubah Data Aparat Pemerintah Desa
+Untuk mengubah data aparat pemerintah desa caranya adalah sebagai berikut.
+1. Klik tombol _Ubah_ seperti gambar di bawah ini.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397167-380b2d00-191b-11eb-9bea-afe15125f918.png" width="80%">
+2. Di form yang ditampilkan, ubah data seperlunya.
+3. Klik tombol _Simpan_ untuk menyimpan perubahan yang telah dilakukan.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397254-6a1c8f00-191b-11eb-8977-d70ac3882613.png" width="80%">
+
+### Mengaktifkan/Menonaktifkan Aparat Pemerintah Desa
+Jika seorang aparat pemerintah desa sudah mencapai masa pensiun, maka perlu dilakukan perlu dilakukan penonaktifan. Tujuannya adalah supaya aparat yang bersangkutan tidak ditampilkan dalam widget aparat pemerintah desa maupun diberikan hak untuk penandatanganan surat maupun dokumen lainnya.
+
+Untuk mengkatifkan atau menonaktifkan aparat pemerintah desa, ada dua cara yang dapat dilakukan.
+1. Cara pertama
+<br>Klik tombol gembok. Jika gembok dalam posisi terbuka berarti aktif. Namun jika gembok dalam posisi tertutup/terkunci berarti tidak aktif. Perhatikan gambar berikut.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397395-b5cf3880-191b-11eb-91c2-749cbb7e45d3.png" width="80%">
+1. Cara kedua
+<br>a. Klik tombol _Ubah_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397167-380b2d00-191b-11eb-9bea-afe15125f918.png" width="80%">
+<br>b. Klik _Aktif / Tidak Aktif_.
+<br>c. Klik _Simpan_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397594-33934400-191c-11eb-80f2-817786d9e938.png" width="80%">
