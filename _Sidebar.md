@@ -1,4 +1,4 @@
-[[[https://github.com/eddieridwan/OpenSID/blob/3c89127040933c56ce763e2835eed7bf3a151e4f/desa-contoh/logo/opensid_logo.png|alt="Logo OpenSID"|height=100px|width=100px]]](https://github.com/eddieridwan/OpenSID)
+<h1 align="center">[[https://github.com/eddieridwan/OpenSID/blob/3c89127040933c56ce763e2835eed7bf3a151e4f/desa-contoh/logo/opensid_logo.png|alt="Logo OpenSID"|height=100px|width=100px]]</h1>
 
 Panduan OpenSID
 =====================
