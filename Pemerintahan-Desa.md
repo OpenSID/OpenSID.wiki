@@ -44,3 +44,33 @@ Untuk mengkatifkan atau menonaktifkan aparat pemerintah desa, ada dua cara yang 
 <br>b. Klik _Aktif / Tidak Aktif_.
 <br>c. Klik _Simpan_.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97397594-33934400-191c-11eb-80f2-817786d9e938.png" width="80%">
+
+### Menghapus Data Aparat Pemerintah Desa
+Untuk menghapus data aparat pemerintah desa caranya adalah :
+1. Klik tombol _Hapus_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397713-81a84780-191c-11eb-9752-d54a6a704d99.png" width="80%">
+2. Selanjutnya akan muncul kotak konfirmasi. Klik Hapus.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397776-a00e4300-191c-11eb-8743-e6053259bcb6.png" width="80%">
+Selain cara di atas, Anda juga dapat melakukan penghapusan beberapa data aparat pemerintah desa sekaligus. Caranya adalah sebagai berikut.
+1. Centang _checkbox_ pada aparat pemerintah desa yang ingin dihapus.
+2. Klik tombol _Hapus Data Terpilih_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397907-dea3fd80-191c-11eb-8d13-58c4cd61755b.png" width="80%">
+3. Selanjutnya akan muncul kotak konfirmasi. Klik _Hapus_.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97397776-a00e4300-191c-11eb-8743-e6053259bcb6.png" width="80%">
+
+### Mengatur Urutan Aparat Pemerintah Desa
+Untuk mengatur urutan/posisi aparat pemerintah desa, caranya adalah klik _tanda panah ke bawah_ untuk menurunkan urutan/posisi dan klik _tanda panah ke atas_ untuk menaikkan urutan/posisi. Perhatikan gambar berikut.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97398227-65f17100-191d-11eb-8e03-abc297a2c86d.png" width="80%">
+
+## Pengaturan Penandatangan Surat
+Dalam pembuatan surat, pengguna akan diberikan pilihan siapa yang akan menandatangani surat tersebut. Pengaturan penandatangan surat secara default dilakukan di halaman Pemerintahan Desa.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97398315-91745b80-191d-11eb-846c-514c00d513cb.png" width="80%">
+Dalam aturan tata naskah dinas, pejabat yang dapat menandatangani atas namanya sendiri hanyalah kepala (dalam lingkup desa adalah Kepala Desa). Jika dalam situasi kepala desa tidak berkedudukan di Kantor Desa, maka penandatangan surat harus menggunakan _atas nama (a.n.)_. Secara hierarki yang bisa menandatangani atas nama Kepala Desa adalah Sekretaris Desa.
+
+Lantas, bagaimana jika Kepala Desa dan Sekretaris Desa tidak berkedudukan di Kantor Desa? Jika kedua pejabat tersebut tidak berkedudukan di Kantor Desa, maka penandatangan surat menggunakan _untuk beliau (u.b.)_, yang nantinya akan ditandatangani oleh perangkat desa yang berkepentingan.
+
+Berdasarkan uraian di atas, maka pengaturan default untuk penandatangan surat adalah sebagai berikut.
+1. Klik _a.n._ pada jabatan Kepala Desa.
+2. Klik _u.b._ pada jabatan Sekretaris Desa.
+Untuk lebih jelasnya perhatikan gambar berikut.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97398386-bd8fdc80-191d-11eb-920a-7c183a6e7e11.png" width="80%">
