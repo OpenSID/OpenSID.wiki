@@ -65,6 +65,7 @@ Untuk mengatur urutan/posisi aparat pemerintah desa, caranya adalah klik _tanda 
 ## Pengaturan Penandatangan Surat
 Dalam pembuatan surat, pengguna akan diberikan pilihan siapa yang akan menandatangani surat tersebut. Pengaturan penandatangan surat secara default dilakukan di halaman Pemerintahan Desa.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97398315-91745b80-191d-11eb-846c-514c00d513cb.png" width="80%">
+
 Dalam aturan tata naskah dinas, pejabat yang dapat menandatangani atas namanya sendiri hanyalah kepala (dalam lingkup desa adalah Kepala Desa). Jika dalam situasi kepala desa tidak berkedudukan di Kantor Desa, maka penandatangan surat harus menggunakan _atas nama (a.n.)_. Secara hierarki yang bisa menandatangani atas nama Kepala Desa adalah Sekretaris Desa.
 
 Lantas, bagaimana jika Kepala Desa dan Sekretaris Desa tidak berkedudukan di Kantor Desa? Jika kedua pejabat tersebut tidak berkedudukan di Kantor Desa, maka penandatangan surat menggunakan _untuk beliau (u.b.)_, yang nantinya akan ditandatangani oleh perangkat desa yang berkepentingan.
