@@ -15,7 +15,7 @@ _Dua hari sebelum rilis:_
 
 _Pada hari rilis:_
 
-1. Ubah nomor versi sesuai format di atas pada file `opensid_helper.php`
+1. Ubah nomor versi (VERSION) sesuai format di atas pada file `opensid_helper.php`. Juga ubah VERSI_DATABASE menggunakan format YYYYMMDD<nomor-urut-dua-digit>. Sebagai contoh untuk rilis pada tanggal 1 November 2020, ubah menjadi 2020110101. Versi database digunakan untuk memungkinkan migrasi otomatis.
 1. Ubah nama file `catatan_rilis_[versi lama]_pasca.txt` menjadi `catatan_rilis_[versi baru].txt`. Lengkapi catatan rilis di file tersebut.
 1. Tambahkan baris migrasi untuk [versi baru] di array `$versionMigrate` di file `donjo-app/models/Database_model.php`, seperti contoh berikut: <br> `'19.05' => array('migrate' => NULL, 'nextVersion' => NULL)` 
 1. Hapus dan install ulang folder `desa` menggunakan `desa-contoh`. Ini untuk menjamin contoh data awal nanti tidak berisi data tidak terduga. 
