@@ -9,7 +9,7 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.11, pet
 3. Untuk Windows 32 Bit Unduh berkas installer melalui tautan [OpenSID_v20.11.exe](https://drive.google.com/file/d/14VSMNltQvjAdjQwn3S3Z4x_aPpd5l3qT/view?usp=drivesdk)
 4. Jalankan installer <em>[OpenSID_v20.11.exe]</em>
  
-atau bisa menggunakan script installer berikut [setup_opensid_20.10.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.10)
+atau bisa menggunakan script installer berikut [setup_opensid_20.11.zip](https://github.com/OpenSID/OpenSID/archive/v20.11.zip)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.09/README.md)
 
 Informasi tambahan :
