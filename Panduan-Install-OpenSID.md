@@ -2,14 +2,12 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.10, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.11, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer melalui tautan [setup_opensid_xampp_20.10.exe](https://drive.google.com/file/d/1--bzgwkW2jZFklMHznvCb6lK_WhAWdhT/view?usp=drivesdk)
-2. Jalankan installer <em>[OpenSID_xampp_v20.10.exe]</em>
-3. Unduh berkas installer melalui tautan [setup_opensid_laragon_20.10.exe](https://drive.google.com/file/d/1-3wgqcgRu4vvNHhEpZOTExwwiS4VDfYE/view?usp=drivesdk)
-4. Jalankan installer <em>[OpenSID_laragon_v20.10.exe]</em>
-5. Untuk Windows 32 Bit Unduh berkas installer melalui tautan [setup_opensid_x86_20.10.exe](https://drive.google.com/file/d/1-jWuBEK5z5CQZRUwHse24EwASeJmsp0n/view?usp=drivesdk)
-6. Jalankan installer <em>[OpenSID_x86_v20.10.exe]</em>
+1. Unduh berkas installer melalui tautan [setup_opensid_20.11.exe 64 bit](https://drive.google.com/file/d/14f3xNMgFPjDzxCHu0wO6JJs8LOK4lNiC/view?usp=drivesdk)
+2. Jalankan installer <em>[OpenSID_v20.11.exe 64 bit]</em>
+3. Untuk Windows 32 Bit Unduh berkas installer melalui tautan [[OpenSID_v20.11.exe](https://drive.google.com/file/d/14VSMNltQvjAdjQwn3S3Z4x_aPpd5l3qT/view?usp=drivesdk)
+4. Jalankan installer <em>[[OpenSID_v20.11.exe]</em>
  
 atau bisa menggunakan script installer berikut [setup_opensid_20.10.zip](https://github.com/OpenSID/OpenSID/releases/tag/v20.10)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.09/README.md)
