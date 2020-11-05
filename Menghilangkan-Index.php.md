@@ -1,9 +1,4 @@
-> Halaman ini JANGAN diubah. Semua isi halaman ini sedang dalam proses dipindahkan ke halaman lain sesuai struktur panduan yang baru. Isi yang masih ada di halaman ini perlu dipindahkan ke halaman yg baku.
-
-
-
-## Menghilangkan index.php dari URL OpenSID
-
+## **Menghilangkan index.php dari URL OpenSID**
 Di folder root (biasanya _htdocs_) disediakan berkas _htaccess.txt_. Jika server SID mengizinkan penggunaan _.htaccess_, ubah nama file _htaccess.txt_ menjadi _.htaccess_ untuk menghilangkan _index.php_ dari URL OpenSID. Setelah itu, misalnya, modul Web yang biasanya diakses menggunakan URL  _http://localhost/index.php/first_ sekarang bisa diakses dengan URL _http://localhost/first_. 
 
     Apabila server SID tidak mengizinkan penggunaan .htaccess, perubahan nama 
