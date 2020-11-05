@@ -22,11 +22,16 @@
 * [Migrasi DB](Panduan-Administrasi-Database)
 
 ## Modul Admin
-**[[Home SID]]**
+**[[Home SID]]**<br>
+
+**Info Desa**
+* [Identitas Desa](Identitas-Desa)
+* [Wilayah Administratif](Wilayah-Administratif)
+* [Pemerintah Desa](Pemerintah-Desa)
 
 **[Sekretariat](Daftar-Modul-Komponen-Administrasi)**
 * [Produk Hukum](Produk-Hukum)
-* [Informasi Publik](Informasi-Publik)
+* [Informasi Publik](Informasi-Publik)<br>
 
 **[Keuangan](Keuangan)**
 * [Import Data](Import-Data-Siskeudes)
