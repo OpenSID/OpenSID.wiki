@@ -1,5 +1,21 @@
-Setelah Anda mengimpor data penduduk, maka secara otomatis laman Wilayah Administratif akan terisi informasi tentang dusun, RW, dan RT. Selanjutnya, Anda dapat melakukan penambahan atau perubahan data-data tersebut.
+<h1 align="center">Wilayah Administratif</h1>
+![wilayah-administratif](https://user-images.githubusercontent.com/57283157/98266747-3c8bb180-1fbd-11eb-8dcd-3739aef07c10.JPG)
 
+Wilayah Administratif merupakan halaman yang digunakan untuk mengelola wilayah yang ada dalam sebuah desa/kelurahan/sebutan lainnya yang didalamnya terdapat dusun, RW dan RT. Adapun informasi yang di kelola pada modul ini yakni, sbb:
+* Tingkat Dusun : 
+  * Nama Dusun.
+  * Nama Kepala Dusun.
+  * Jumlah RW, RT, KK, Penduduk (Laki-laki, Perempuan, Jumlah) pd dusun tsb.
+* Tingkat RW : 
+  * Nama RW
+  * Nama Ketua RW 
+  * Jumlah RT, KK, Penduduk (Laki-laki, Perempuan, Jumlah) pd dusun tsb
+* Tingkat RT : 
+  * Nama RT.
+  * Nama Ketua RT.
+  * Jumlah KK, Penduduk (Laki-laki, Perempuan, Jumlah) pd dusun tsb.
+
+## Menggunakan Modul Wilayah Administratif
 Untuk masuk ke laman wilayah administratif, silakan klik Info Desa > Wilayah Administratif.
 
 <img src="https://user-images.githubusercontent.com/39736008/97302591-e071b080-188b-11eb-825f-dd9f485d6ea1.png" width="80%">
