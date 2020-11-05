@@ -9,7 +9,7 @@ Panduan OpenSID
 ### Install dan Update
 * [Persiapan Install OpenSID](Persiapan-Install-OpenSID)
 * [Install OpenSID](Panduan-Install-OpenSID)
-* [Konfigurasi Aplikasi](Panduan-Konfigurasi-Aplikasi)
+* [Menghilangkan Index.php](Menghilangkan-Index.php)
 * [Update OpenSID](Panduan-Update-OpenSID)
 * [Memasang jaringan lokal](Panduan-Memasang-Jaringan-Lokal)
 * [Install OpenSID online](Panduan-Menginstall-SID-di-Hosting-Web)
