@@ -1,4 +1,3 @@
-# Persiapan Install OpenSID
 Berikut ini adalah perkiraan persyaratan sistem yg dibutuhkan untuk menggunakan OpenSID. Jika anda memiliki kurang dari persyaratan minimum, anda tidak akan dapat menginstal OpenSID dengan benar.
 
 ## **Perangkat Lunak**
