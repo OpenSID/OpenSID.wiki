@@ -21,6 +21,16 @@
 * [Backup/Restore](Backup-dan-Restore)
 * [Migrasi DB](Panduan-Administrasi-Database)
 
+## Modul Admin
+[Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
+* [Produk Hukum](Produk-Hukum)
+* [Informasi Publik](Informasi-Publik)
+
+[Keuangan](Keuangan)<br>
+* [Import Data](Import-Data-Siskeudes)
+* [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
+* [Widget Transparansi](Widget-Transparansi)
+
 [[Admin Web]]<br>
 * [[Artikel]]
 * [Widget](Pengelolaan-Widget)
@@ -33,12 +43,3 @@
 * [Slider](Slider-Header)
 * [Teks Berjalan](Teks-Berjalan)
 * [Pengunjung](Pengunjung)
-
-[Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
-* [Produk Hukum](Produk-Hukum)
-* [Informasi Publik](Informasi-Publik)
-
-[Modul Keuangan](Keuangan)<br>
-* [Import Data](Import-Data-Siskeudes)
-* [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
-* [Widget Transparansi](Widget-Transparansi)
