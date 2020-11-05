@@ -2,17 +2,16 @@
 Berikut ini adalah perkiraan persyaratan sistem yg dibutuhkan untuk menggunakan OpenSID. Jika anda memiliki kurang dari persyaratan minimum, anda tidak akan dapat menginstal OpenSID dengan benar.
 
 ### **Perangkat Lunak**
-Untuk menjalankan aplikasi OpenSID diperlukan spesifikasi minimal perangkat lunak yakni sbb:
-* Minimal PHP 7.3 atau 7.x
-* Apache 2.x
-* Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi TIMESTAMP pada suatu tabel.
-
+Untuk menjalankan OpenSID diperlukan spesifikasi minimal perangkat lunak yakni sbb:
+- [x] Minimal PHP versi 7.3 dan extension yang diperlukan.
+- [x] Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi TIMESTAMP pada suatu tabel.
     > Untuk pengguna linux, install: php-gd
+- [x] Web Server (Apache, Nginx atau IIS)
 
 Untuk memudahkan, kebanyakan pengguna SID umumnya memakai XAMPP untuk menyiapkan server yang dibutuhkan.
 
 ### **PHP Extension**
-Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension sebelum atau sesudah menginstal OpenSID agar aplikasi berjalan normal. Adapun PHP Extension yg perlu diaktifkan yakni sbb :
+Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension sebelum atau sesudah menginstal OpenSID agar berjalan normal. Adapun PHP Extension yg perlu diaktifkan yakni sbb :
 - [x] curl
 - [x] fileinfo	
 - [x] gd	
@@ -28,3 +27,7 @@ Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension se
  
 Adapun PHP Extension yg perlu dinonaktifkan yakni sbb :
 - [x] sqllite3
+
+### **Lainnya**
+Pengaturan lain yg jg diperlukan untuk menggunakan OpenSID selain di atas yakni sbb:
+- [x] force https, pakai .htaccess bawaan OpenSID (versi online)
