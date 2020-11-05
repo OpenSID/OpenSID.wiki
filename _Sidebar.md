@@ -29,6 +29,19 @@
 * [Wilayah Administratif](Wilayah-Administratif)
 * [Pemerintah Desa](Pemerintah-Desa)
 
+**Kependudukan**
+* [Penduduk](Penduduk)
+* [Keluarga](Keluarga)
+* [Rumah Tangga](Rumah-Tangga)
+* [Kelompok](Kelompok)
+* [Data Suplement](Data-Suplement)
+* [Calon Pemilih](Calon-Pemilih)
+
+**Statistik**
+* [Statistik Kependudukan](Statistik-Kependudukan)
+* [Laporan Bulanan](Laporan-Bulanan)
+* [Laporan Kelompok Rentan](Laporan-Kelompok-Rentan)
+
 **[Sekretariat](Daftar-Modul-Komponen-Administrasi)**
 * [Produk Hukum](Produk-Hukum)
 * [Informasi Publik](Informasi-Publik)<br>
@@ -37,6 +50,8 @@
 * [Import Data](Import-Data-Siskeudes)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
 * [Widget Transparansi](Widget-Transparansi)
+
+**[[Program Bantuan]]**<br>
 
 **[[Admin Web]]**
 * [[Artikel]]
@@ -50,3 +65,6 @@
 * [Slider](Slider-Header)
 * [Teks Berjalan](Teks-Berjalan)
 * [Pengunjung](Pengunjung)
+
+**DLL**
+* [dll](dll)
