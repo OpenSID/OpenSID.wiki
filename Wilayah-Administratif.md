@@ -1,5 +1,6 @@
 <h1 align="center">Wilayah Administratif</h1>
-![wilayah-administratif](https://user-images.githubusercontent.com/57283157/98266747-3c8bb180-1fbd-11eb-8dcd-3739aef07c10.JPG)
+
+![Home SID](https://user-images.githubusercontent.com/57283157/98266747-3c8bb180-1fbd-11eb-8dcd-3739aef07c10.JPG)
 
 Wilayah Administratif merupakan halaman yang digunakan untuk mengelola wilayah yang ada dalam sebuah desa/kelurahan/sebutan lainnya yang didalamnya terdapat dusun, RW dan RT. Adapun informasi yang di kelola pada modul ini yakni, sbb:
 * Tingkat Dusun : 
