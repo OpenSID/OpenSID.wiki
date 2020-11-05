@@ -51,7 +51,7 @@
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
 * [Widget Transparansi](Widget-Transparansi)
 
-**[[Program Bantuan]]**<br>
+**[[Bantuan]]**<br>
 
 **[[Admin Web]]**
 * [[Artikel]]
