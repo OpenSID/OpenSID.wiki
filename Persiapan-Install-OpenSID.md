@@ -24,7 +24,7 @@ Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension se
 
 ![php-extension-cpanel](https://user-images.githubusercontent.com/57283157/98257461-49ef6e80-1fb2-11eb-8535-100248bfd225.JPG)
 
-Jika aplikasi sudah diinstal, untuk melihat PHP Extension yg tidak aktif dengan cara  yakni sbb :
+Jika aplikasi sudah terinstal, untuk melihat PHP Extension yg tidak aktif dengan cara  yakni sbb :
 1. Login / Masuk ke OpenSID
 2. Pilih menu Pengaturan > Info Sistem > Kebutuhan Sistem
 
