@@ -22,6 +22,8 @@
 * [Migrasi DB](Panduan-Administrasi-Database)
 
 ## Modul Admin
+**[[Home SID]]**
+
 **[Sekretariat](Daftar-Modul-Komponen-Administrasi)**
 * [Produk Hukum](Produk-Hukum)
 * [Informasi Publik](Informasi-Publik)
