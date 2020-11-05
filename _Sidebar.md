@@ -13,7 +13,7 @@
 * [Install OpenSID online](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
 
-[Database](Panduan-Administrasi-Database)<br>
+### [Database](Panduan-Administrasi-Database)
 * [Ekspor Database](Panduan-Administrasi-Database)
 * [Impor Data Kependudukan](Impor-Data-Kependudukan)
 * [Impor Pengelompokan Data Rumah Tangga](Impor-Pengelompokan-Data-Rumah-Tangga)
@@ -22,16 +22,16 @@
 * [Migrasi DB](Panduan-Administrasi-Database)
 
 ## Modul Admin
-[Sekretariat](Daftar-Modul-Komponen-Administrasi)<br>
+**[Sekretariat](Daftar-Modul-Komponen-Administrasi)**
 * [Produk Hukum](Produk-Hukum)
 * [Informasi Publik](Informasi-Publik)
 
-[Keuangan](Keuangan)<br>
+**[Keuangan](Keuangan)**
 * [Import Data](Import-Data-Siskeudes)
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
 * [Widget Transparansi](Widget-Transparansi)
 
-[[Admin Web]]<br>
+**[[Admin Web]]**
 * [[Artikel]]
 * [Widget](Pengelolaan-Widget)
 * Menu
