@@ -22,6 +22,10 @@
 * [Migrasi DB](Panduan-Administrasi-Database)
 
 ## Modul Admin
+**Siaga Covid-19**
+* [Pendataan](Pendataan)
+* [Pemantauan](Pemantauan)
+
 **[[Home SID]]**<br>
 
 **Info Desa**
@@ -42,9 +46,20 @@
 * [Laporan Bulanan](Laporan-Bulanan)
 * [Laporan Kelompok Rentan](Laporan-Kelompok-Rentan)
 
+**Layanan Surat**
+* [Pengaturan Surat](Pengaturan-Surat)
+* [Cetak Surat](Cetak-Surat)
+* [Arsip Layanan](Arsip-Layanan)
+* [Panduan](Panduan)
+* [Daftar Persyaratan](Daftar-Persyaratan)
+
 **[Sekretariat](Daftar-Modul-Komponen-Administrasi)**
+* [Surat Masuk](Surat-Masuk)
+* [Surat Keluar](Surat-Keluar)
 * [Produk Hukum](Produk-Hukum)
-* [Informasi Publik](Informasi-Publik)<br>
+* [Informasi Publik](Informasi-Publik)
+* [Inventaris](Inventaris)
+* [Klasifikasi Surat](Klasifikasi-Surat)
 
 **[Keuangan](Keuangan)**
 * [Import Data](Import-Data-Siskeudes)
@@ -81,6 +96,16 @@
 * [Slider](Slider-Header)
 * [Teks Berjalan](Teks-Berjalan)
 * [Pengunjung](Pengunjung)
+* [Pengaturan](Pengaturan)
 
-**DLL**
-* [dll](dll)
+**Layanan Mandiri**
+* [Permohonan Surat](Permohonan-Surat)
+* [Kotak Pesan](Kotak-Pesan)
+* [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
+
+** **
+* []()
+* []()
+* []()
+* []()
+* []()
