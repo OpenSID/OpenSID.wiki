@@ -66,8 +66,8 @@
 * [Aplikasi](Aplikasi)
 * [Pengguna](Pengguna)
 * [Database](Database)
-* [Info Sistem](Info Sistem)
-* [QR Code](QR Code)
+* [Info Sistem](Info-Sistem)
+* [QR Code](QR-Code)
 
 **[[Admin Web]]**
 * [[Artikel]]
