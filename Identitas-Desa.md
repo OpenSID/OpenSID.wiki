@@ -1,10 +1,15 @@
+<h1 align="center">Identitas Desa</h1>
+
+![Identitas-Desa](https://user-images.githubusercontent.com/57283157/98270215-3ac3ed00-1fc1-11eb-8a30-0c6984f51dd0.JPG)
+
 Identitas Desa yaitu tempat mengelola keterangan umum mengenai desa. Identitas Desa terdiri atas: 1) _Ubah Data Desa_; 2) _Lokasi Kantor Desa_, 3) _Peta Wilayah Desa_.
 
+## Menggunakan Modul Identitas Desa
 Untuk masuk ke laman Identitas Desa, silakan klik _Info Desa_ > _Identitas Desa_ seperti terlihat pada gambar berikut ini.
 
 <img src="https://user-images.githubusercontent.com/39736008/97192967-0d19bf80-17db-11eb-9426-696cf296907c.png" width="80%">
 
-### Ubah Data Desa
+## Ubah Data Desa
 Pada laman _Ubah Data Desa_, ada tiga bagian yang bisa Anda ubah, yaitu: 1) identitas desa yang meliputi nama desa, kode desa, dsb; 2) logo desa, 3) kantor desa. Secara garis besar, perubahan ketiga bagian tersebut dapat dilakukan dengan urutan sebagai berikut:
 1. Ubah identitas desa yang meliputi nama desa, dsb.
 2. Ubah logo desa
@@ -27,7 +32,7 @@ Menampilkan gambar kantor desa pada halaman awal identitas desa
 Untuk Mengubah Logo Desa ikuti Petunjuk di [[Editing gambar Kantor Desa]]
 
 
-### Lokasi Kantor Desa
+## Lokasi Kantor Desa
 
 Tombol _Lokasi Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web, perlu diingat bahwa peta lokasi ini akan di  tampilkan pada petaSID baik diadmin maupun di website. 
 
@@ -36,7 +41,7 @@ Tombol _Lokasi Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget
 
 untuk mengubah lokasi kantor desa di peta ikuti petunjuk di [Lokasi Kantor Desa](Lokasi-Kantor-Desa).
 
-### Wilayah Desa
+## Wilayah Desa
 
 Tombol _Wilayah Desa_ digunakan untuk membuat atau mengubah batas-batas wilayah desa yang ditampilkan di widget _Wilayah Desa_ di modul Web. perlu diingat bahwa peta wilayah desa ini akan di tampilkan pada petaSID baik diadmin maupun di website. 
 
