@@ -2,7 +2,7 @@
 
 ![Home SID](https://user-images.githubusercontent.com/57283157/98264403-6ee7df80-1fba-11eb-8d4a-6bee9baa471b.JPG)
 
-Home SID / Beranda merupakan tampilan awal yang ditampilkan setelah melakukan login ke aplikasi. Adapun fungsi dari modul ini adalah menampilkan data singkat dari beberapa modul yang ada seperti :
+Home SID / Beranda merupakan halaman awal yang ditampilkan setelah melakukan login ke aplikasi. Adapun fungsi dari modul ini adalah untuk menampilkan informasi singkat dari beberapa modul seperti :
 * Wilayah Administratif
 * Kependudukan > Penduduk (Jumlah Penduduk Hidup)
 * Kependudukan > Keluarga (Jumlah Keluarga Aktif)
