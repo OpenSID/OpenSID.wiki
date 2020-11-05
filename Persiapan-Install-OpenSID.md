@@ -23,7 +23,13 @@ Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension se
 - [x] tidy	
 - [x] zip
 
-![php-extension](https://user-images.githubusercontent.com/57283157/98254317-b9635f00-1fae-11eb-8e21-ea2c65b22f7a.JPG)
+![php-extension-cpanel](https://user-images.githubusercontent.com/57283157/98257461-49ef6e80-1fb2-11eb-8535-100248bfd225.JPG)
+
+Jika aplikasi sudah diinstal, untuk melihat PHP Extension yg tidak aktif dengan cara  yakni sbb :
+1. Login / Masuk ke OpenSID
+2. Pilih menu Pengaturan > Info Sistem > Kebutuhan Sistem
+
+![php-extension-opensid](https://user-images.githubusercontent.com/57283157/98254317-b9635f00-1fae-11eb-8e21-ea2c65b22f7a.JPG)
  
 Adapun PHP Extension yg perlu dinonaktifkan yakni sbb :
 - [x] sqllite3
