@@ -51,7 +51,23 @@
 * [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
 * [Widget Transparansi](Widget-Transparansi)
 
+**[[Analisis]]**<br>
+
 **[[Bantuan]]**<br>
+
+**[[Pertanahan]]**<br>
+
+**Pemetaan**
+* [Peta](Peta)
+* [Pengaturan Peta](Pengaturan-Peta)
+
+**Pengaturan**
+* [Modul](Modul)
+* [Aplikasi](Aplikasi)
+* [Pengguna](Pengguna)
+* [Database](Database)
+* [Info Sistem](Info Sistem)
+* [QR Code](QR Code)
 
 **[[Admin Web]]**
 * [[Artikel]]
