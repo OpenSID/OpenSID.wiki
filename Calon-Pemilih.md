@@ -25,3 +25,6 @@ Untuk mencetaknya, bisa dengan menekan tombol Ctrl + P pada keyboard, atau sesua
 
 Klik tombol _Unduh_ untuk mengunduh laporan cetak Daftar Calon Pemilih dalam format Excel.
 ![](https://user-images.githubusercontent.com/33612251/58256971-87ead980-7da2-11e9-961d-09050cadf1ab.png)
+
+## Video Tutorial
+Video tutorial OpenSID Modul Kependudukan > Suplemen dan Calon Pemilih : https://youtu.be/seLSN22YEmY
