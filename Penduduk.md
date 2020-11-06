@@ -183,3 +183,6 @@ Untuk pergi ke halaman Log Penduduk, klik Kependudukan > Penduduk > Pilih Aksi L
 ![tampilan log](https://user-images.githubusercontent.com/35319600/45924704-e9fff000-bf30-11e8-96fb-46652200c366.jpg)
 
 pembahasan Log penduduk Selengkapnya disa dibaca di [Log Penduduk](https://github.com/OpenSID/OpenSID/wiki/Log-Penduduk)
+
+## Video Tutorial
+Video tutorial OpenSID Modul Kependudukan > Penduduk : https://youtu.be/rRZvU6Vg458
