@@ -82,4 +82,4 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97398386-bd8fdc80-191d-11eb-920a-7c183a6e7e11.png" width="80%">
 
 ## Video Tutorial
-Video tutorial OpenSID Modul Wilayah Administratif : https://youtu.be/tbKpGjz3RYg
+Video tutorial OpenSID Modul Pemerintah Desa : https://youtu.be/tbKpGjz3RYg
