@@ -48,3 +48,6 @@ Tombol _Wilayah Desa_ digunakan untuk membuat atau mengubah batas-batas wilayah 
 ![wilayah desa](https://user-images.githubusercontent.com/51182125/90294575-fa1c7200-deb0-11ea-8642-ae5e4c3d1c6a.png)
 
 Petunjuk mengubah peta _Wilayah Desa_ ada di [[Widget Wilayah Desa]].
+
+## Video Tutorial
+Video tutorial OpenSID Modul Info Desa > Identitas Desa : https://youtu.be/ye9-8hbgjlY
