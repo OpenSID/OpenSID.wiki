@@ -86,3 +86,13 @@ Untuk menyesuaikan template _Export Doc_, ikuti [Panduan Mengubah Template Surat
 
 Untuk menyesuaikan form isian surat, ubah file form isian yang ada di folder <em>desa/surat/[url_surat]</em> dengan nama file <em>[url_surat].php</em>. Untuk melakukan perubahan ini, dibutuhkan pengetahuan PHP, HTML dan CSS.
 
+### Mengatur Masa Berlaku Surat
+
+Sekarang bisa ditentukan untuk masa berlaku di setiap jenis surat dalam masa jumlah hari, minggu, bulan, atau tahun.
+
+Login halaman Administrator, kemudian masuk Layanan SUrat -> Pengaturan Surat.
+
+Pada halaman Pengaturan Format Surat Desa, bisa lakukan penyesuaian seperti Kode/Klasifikasi Surat, Nama Layanan Surat, Keterangan Pengantar, Disediakan pada Layanan Mandiri dan Masa Berlaku Default.
+
+<img src="https://user-images.githubusercontent.com/46939846/99138746-74ea5a00-2665-11eb-9788-9c31c37f8efe.png" width="80%">
+
