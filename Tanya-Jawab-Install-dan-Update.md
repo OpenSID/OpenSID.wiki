@@ -1,7 +1,7 @@
 ## T: Web jadi berwarna putih (blank) ketika dibuka, baik untuk Halaman Depan maupun untuk Login
 
 **J: ** Berikut ini cara untuk menanggulangi layar putih ketika melakukan akses OpenSID, baik Web atau pun Admin
-1. Gunakan PHP 7.3 (kalau bisa 7.4) ---- EA (ea-php74)
+1. Gunakan PHP 7.3 (kalau bisa 7.4) ---- ALT (alt-php74)
 2. Dari pilihan default, Extension Tidy harus di centang/check
 3. Dan Extension Sqliite3 harus di nonaktifkan/uncheck
 4. Untuk file .htaccess, gunakan standard opensid, kalau setelah diaktifkan malah tidak bisa, berarti ada baris-baris perintah/code .htaccess yang tidak diperkenankan untuk digunakan. Dan ini adalah kebijakan masing-masing hosting. Bisa dikomunikasikan dengan hosting anda.
