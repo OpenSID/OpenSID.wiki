@@ -28,8 +28,9 @@ _Pada hari rilis:_
     1. Hapus file contoh data awal untuk [versi lama].
 1. Kecuali folder `desa/config` salin semua subfolder `desa` ke `desa-contoh` untuk menggantikan semua subfolder lainnya. Dengan langkah ini, semua file unggahan terkait data contoh awal akan ikut masuk ke `git` dan akan tersedia bagi pengguna.
 1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade dengan me-restore contoh data awal dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
-1. Kirim semua perubahan sebagai pull request supaya bisa digabungkan ke branch `master` oleh pengawas rilis.
-1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas.
+1. Kirim semua perubahan sebagai `pull request` supaya bisa digabungkan ke branch `master` oleh pengawas rilis.
+1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
+1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. 
 1. Publish rilis. Langkah ini hanya dilakukan setelah ada konfirmasi dari pengawas rilis bahwa langkah 8 telah selesai. Yaitu pull request persiapan rilis telah digabung ke branch `master` pada tanggal 1.
 1. Update situs demo http://demo.opensid.my.id dengan rilis baru
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
