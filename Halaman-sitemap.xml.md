@@ -1,0 +1,3 @@
+Sitemap merupakan sebuah halaman khusus pada sebuah website yang biasanya dibuat dengan format XML. Halaman ini memuat semua link di sebuah website yang tujuannya untuk mempermudah mesin pencari dalam melakukan proses index. Berisi juga metadata yang merupakan informasi mengenai kapan terakhir kali website diupdate, seberapa sering website diupdate, dan lain sebagainya. Informasi-informasi itu kemudian dikirim ke mesin pencari untuk ditelusuri hingga akhirnya website bersangkutan bisa ditemukan di mesin pencari.
+
+<img width="655" alt="2020-12-01_01h02_29" src="https://user-images.githubusercontent.com/46939846/100646695-eec25900-3370-11eb-9f82-4a170b80e51a.png">
