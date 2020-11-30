@@ -11,6 +11,9 @@ Secara garis besar, artikel dapat dibagi dua yaitu,
 1. Artikel Statis
 2. Artikel Dinamis
 
+> Sekarang sejak rilis v20.11-pasca, setiap membuka menu Admin Web akan otomatis membuka semua artikel dinamis.
+> <img width="563" alt="2020-12-01_00h53_54" src="https://user-images.githubusercontent.com/46939846/100646163-401e1880-3370-11eb-83cb-5301857fedb5.png">
+
 1. Artikel Statis adalah artikel yang jarang berganti. Artikel ini biasanya berisi informasi desa yang tetap, seperti Sejarah Desa, Batas Desa, atau, bisa juga berisi informasi tentang desa yang sifatnya jarang diganti, seperti, visi misi desa, struktur organisasi desa, data BPD, LPM, Karang taruna, Pkk, dll.
 
 2. Artikel dinamis adalah artikel yang sering berganti dan sifatnya mengandung informasi yang terus diperbaharui.
