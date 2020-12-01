@@ -4,9 +4,9 @@ Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/
 
 Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.12, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_opensid_20.12.exe 64 bit](https://drive.google.com/file/d/1_YEyWfAZHuJaBC_Gi2M1bjVnLrraIQv7/view?usp=sharing)
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_20.12.exe 64 bit](https://drive.google.com/file/d/1_YEyWfAZHuJaBC_Gi2M1bjVnLrraIQv7/view?usp=sharing)
 2. Jalankan installer <em>[Install_OpenSID_V20.12_64_bit.exe]</em>
-3. Unduh berkas installer untuk Windows 32 Bit melalui tautan [OpenSID_v20.12.exe 32 bit](https://drive.google.com/file/d/13wMab0hIxEjRyKJwTSimma75UUxfIVnf/view?usp=sharing)
+3. Unduh berkas installer untuk Windows 32 Bit melalui tautan [setup_OpenSID_v20.12.exe 32 bit](https://drive.google.com/file/d/13wMab0hIxEjRyKJwTSimma75UUxfIVnf/view?usp=sharing)
 4. Jalankan installer <em>[Install_OpenSID_v20.12_32 bit.exe]</em>
  
 atau bisa menggunakan script installer berikut [setup_opensid_20.12.zip](https://github.com/OpenSID/OpenSID/archive/v20.12.zip)
