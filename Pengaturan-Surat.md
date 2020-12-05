@@ -96,3 +96,15 @@ Pada halaman Pengaturan Format Surat Desa, bisa lakukan penyesuaian seperti Kode
 
 <img src="https://user-images.githubusercontent.com/46939846/99138746-74ea5a00-2665-11eb-9788-9c31c37f8efe.png" width="80%">
 
+### Menampilkan Foto Penduduk di Cetakan Surat Keterangan. 
+
+Sekarang bisa ditentukan untuk menampilkan foto di surat keterangan atau tidak, namun baru 4 jenis surat yang tersedia di Fitur Premium yaitu:
+
+1. Surat Keterangan Catatan Kriminal.
+2. Surat Keterangan KTP dalam Proses.
+3. Surat Keterangan Penduduk.
+4. Surat Keterangan Pengantar.
+
+Login halaman Administrator, kemudian masuk Layanan Surat -> Cetak Surat -> Pilih salah satu jenis surat di atas. Dan klik Ya atau Tidak pada pilihan "Tampilkan Foto Penduduk di Surat". Seperti gambar di bawah ini.
+
+<img width="960" alt="2020-12-05_23h41_51" src="https://user-images.githubusercontent.com/46939846/101258336-6b2fb000-3754-11eb-820b-55c6ffeee5eb.png">
