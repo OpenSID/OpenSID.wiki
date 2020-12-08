@@ -8,6 +8,8 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.12, pet
 2. Jalankan installer <em>[Install_OpenSID_V20.12_64_bit.exe]</em>
 3. Unduh berkas installer untuk Windows 32 Bit melalui tautan [setup_OpenSID_v20.12.exe 32 bit](https://drive.google.com/file/d/13wMab0hIxEjRyKJwTSimma75UUxfIVnf/view?usp=sharing)
 4. Jalankan installer <em>[Install_OpenSID_v20.12_32 bit.exe]</em>
+5. Unduh berkas installer laragon untuk Windows 64 Bit melalui tautan [Setup_OpenSID_Laragon_v20.12_x64.exe](https://drive.google.com/file/d/1aWPlBGtQbsVqhfFmdol-FKfWM6Bs_g_1/view?usp=sharing)
+6. Jalankan installer <em>[Setup_OpenSID_Laragon_v20.12_x64.exe]</em>
  
 atau bisa menggunakan script installer berikut [setup_opensid_20.12.zip](https://github.com/OpenSID/OpenSID/archive/v20.12.zip)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.12/README.md)
