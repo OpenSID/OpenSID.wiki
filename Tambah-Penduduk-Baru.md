@@ -4,12 +4,23 @@ Untuk pengisian penduduk baru / Penduduk Pindah Datang pada halaman Penduduk. Un
 
 ![biodata penduduk](https://user-images.githubusercontent.com/35319600/45914309-574a4d00-be6d-11e8-9733-9bed364b58a2.jpg)
 
-Isi alamat penduduk (Dusun/RW/RT) dan kemudian isi biodata penduduk sesuai Kartu Keluarga / Surat Pindah
+Isi alamat penduduk (Dusun/RW/RT) dan kemudian isi biodata penduduk sesuai Kartu Keluarga / Surat Pindah. Kolom yang wajib diisi adalah sebagai berikut:
 
 * NIK
 * Nama
 * Jenis Kelamin
 * Agama
+* Status Penduduk
+* Tempat Lahir
+* Tanggal Lahir
+* Pendidikan Dalam KK
+* Pekerjaan
+* Status Warga Negara
+* Nama Ayah
+* Nama Ibu
+* Agama
+* Dusun/RW/RT
+* Status Perkawinan
 * Golongan Darah
 
 Tabel berikut menjelaskan beberapa kolom isian di form ini.
