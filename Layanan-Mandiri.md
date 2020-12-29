@@ -4,6 +4,12 @@ Petunjuk penggunaan _Layanan Mandiri_ oleh pengunjung web ada di [[Layanan Mandi
 
 Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelola laporan dari penduduk ada di modul _Laporan_. Laman berikut ini memberi petunjuk pemakaian fitur ini.
 
+## Pengaturan Layanan Mandiri
+
+Sejak OpenSID v20.12-pasca, Layanan Mandiri dapat diatur apakah layanan mandiri ditampilkan atau tidak. Cukup memilik Ya/Tidak pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini:
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/46939846/103254129-b8e7b300-49b6-11eb-9cc1-c2aa4367427b.png">
+
 ## Widget Layanan Mandiri
 
 Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ di website desa. Setelah masuk ke Layanan Mandiri, warga dapat memeriksa data kependudukan mereka dan melaporkan perubahan data jika perlu.
