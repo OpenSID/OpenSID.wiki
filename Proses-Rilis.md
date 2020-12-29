@@ -32,7 +32,7 @@ _Pada hari rilis:_
 1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
 1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. 
 1. Publish rilis. Langkah ini hanya dilakukan setelah ada konfirmasi dari pengawas rilis bahwa langkah 8 telah selesai. Yaitu pull request persiapan rilis telah digabung ke branch `master` pada tanggal 1.
-1. Update situs demo http://demo.opensid.my.id dengan rilis baru
+1. Update situs demo https://demo.opensid.or.id, https://berputar.opensid.or.id dan https://demo.opendk.or.id dengan rilis baru. Petunjuk mengupdate website demo ini ada di [[Memasang Demo di VPS]].
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
 1. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru. Akan lebih mudah melengkapi panduan sambil jalan, setelah setiap pull request digabung ke `master`.
 1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
