@@ -1,0 +1,1 @@
+Aplikasi tambahan yang diperlukan untuk melakukan proses update dari GIT, yaitu PUTTY. Bisa di diunduh melalui : https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html, setelah terpasang/terinstall, langsung kita jalankan.
