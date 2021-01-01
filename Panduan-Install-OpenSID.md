@@ -14,7 +14,7 @@ petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenS
 
 Informasi tambahan :
 1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
-2. Web OpenSID akses ke http://localhost/index.php/first
+2. Web OpenSID akses ke http://localhost
 3. Akses halaman administrator OpenSID http://localhost/index.php/siteman
 4. Username : admin | Password : sid304 (digunakan di halaman administrator OpenSID).
 5. Jangah lupa ubah Password bawaan OpenSID, dengan mengisi 2 kolom pada saat login pertama kali.
