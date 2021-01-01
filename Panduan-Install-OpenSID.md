@@ -2,17 +2,15 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 20.12, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk 21.01, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_20.12.exe 64 bit](https://drive.google.com/file/d/1_YEyWfAZHuJaBC_Gi2M1bjVnLrraIQv7/view?usp=sharing)
-2. Jalankan installer <em>[Install_OpenSID_V20.12_64_bit.exe]</em>
-3. Unduh berkas installer untuk Windows 32 Bit melalui tautan [setup_OpenSID_v20.12.exe 32 bit](https://drive.google.com/file/d/13wMab0hIxEjRyKJwTSimma75UUxfIVnf/view?usp=sharing)
-4. Jalankan installer <em>[Install_OpenSID_v20.12_32 bit.exe]</em>
-5. Unduh berkas installer laragon untuk Windows 64 Bit melalui tautan [Setup_OpenSID_Laragon_v20.12_x64.exe](https://drive.google.com/file/d/1aWPlBGtQbsVqhfFmdol-FKfWM6Bs_g_1/view?usp=sharing)
-6. Jalankan installer <em>[Setup_OpenSID_Laragon_v20.12_x64.exe]</em>
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_21.01.exe 64 bit](https://drive.google.com/file/d/1515Ww7K4qt-6bXGFcBf0ca3z9XuNpTFf/view?usp=sharing)
+2. Jalankan installer <em>[Install_OpenSID_V21.01_64_bit.exe]</em>
+3. Unduh berkas installer untuk Windows 32 Bit melalui tautan [setup_OpenSID_v21.01.exe 32 bit](https://drive.google.com/file/d/19IPDx3j0DGL79PiX2xvH6bNXSVfg6s8W/view?usp=sharing)
+4. Jalankan installer <em>[Install_OpenSID_v21.01_32 bit.exe]</em>
  
-atau bisa menggunakan script installer berikut [setup_opensid_20.12.zip](https://github.com/OpenSID/OpenSID/archive/v20.12.zip)
-petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v20.12/README.md)
+atau bisa menggunakan script installer berikut [setup_opensid_21.01.zip](https://github.com/OpenSID/OpenSID/archive/v21.01.zip)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.01/README.md)
 
 Informasi tambahan :
 1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
