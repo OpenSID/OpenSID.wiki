@@ -8,7 +8,7 @@ Setelah klik OPEN, akan muncul jendela utama PUTTY yang berupa command shell, pa
 
 ![](https://user-images.githubusercontent.com/45786885/104056713-7d08e500-5223-11eb-81c0-14b322d31c20.png)
 
-Setelah kita masuk, langsung saja kita ketik perintan untuk melakukan PULL dalam satu baris perintah saja, yaitu :
+Setelah kita masuk, langsung saja kita ketik perintah untuk melakukan GIT PULL dalam satu baris perintah saja, yaitu :
 
 **`/bin/sh -c 'cd public_html && git checkout . && git pull'`** ---> [ENTER]
 
