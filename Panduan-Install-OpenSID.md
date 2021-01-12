@@ -8,7 +8,7 @@ Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 21.0
 2. Jalankan installer <em>[Install_OpenSID_V21.01_64_bit.exe]</em>
 3. Unduh berkas installer untuk Windows 32 Bit melalui tautan [setup_OpenSID_v21.01.exe 32 bit](https://drive.google.com/file/d/19IPDx3j0DGL79PiX2xvH6bNXSVfg6s8W/view?usp=sharing)
 4. Jalankan installer <em>[Install_OpenSID_v21.01_32 bit.exe]</em>
-5. Unduh berkas installer OpenSID Laragon untuk Windows 64 Bit melalui tautan [Setup_OpenSID_Laragon_v21.01.exe 64 bit](https://drive.google.com/file/d/1SDhn-yN9PUragemwGIMvQtGYRIi8C7Pe/view?usp=sharing)
+5. Unduh berkas installer OpenSID Laragon untuk Windows 64 Bit melalui tautan [Setup_OpenSID_Laragon_v21.01.exe 64 bit](https://drive.google.com/file/d/1WsHqVZHBavXdcDHgwhhF16ACzsbVfmj0/view?usp=sharing)
 6. Jalankan installer <em>[Setup_OpenSID_Laragon_v21.01_x64.exe]</em> 
 
 atau bisa menggunakan script installer berikut [setup_opensid_21.01.zip](https://github.com/OpenSID/OpenSID/archive/v21.01.zip)
