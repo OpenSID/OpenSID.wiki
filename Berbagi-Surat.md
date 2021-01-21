@@ -15,7 +15,7 @@ Sebagai contoh, unsur surat untuk Surat Keterangan Kelahiran terdaftar di tabel 
 |f-2.01.php| Script untuk membuat lampiran F-2.01 untuk Surat Keterangan Kelahiran|
 |get_data_lampiran.php| Script untuk menyiapkan data yang akan ditampilkan di lampiran F-2.01|
 |index.html| File ini bertujuan mencegah akses ke subfolder ini oleh pengunjung web|
-|print_surat_ket_kelahiran.php|Script untuk membuat surat dalam format _Cetak_ langsung|
+|print_surat_ket_kelahiran.php|Script untuk membuat surat dalam format _Cetak_ langsung. File ini sudah tidak digunakan lagi, karena fitur _Cetak_ langsung sudah dihapus.|
 |surat_ket_kelahiran.php| Script untuk menampilkan form isian Surat Keterangan Kelahiran|
 |surat_ket_kelahiran.rtf| Template untuk surat dalam format _Export Doc_ yang dapat di-edit menggunakan MS Word|
 
