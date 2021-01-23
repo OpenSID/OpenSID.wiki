@@ -1,6 +1,6 @@
 <h1 align="center">Layanan Mandiri</h1>
 
-![Layanan Mandiri WEB](https://user-images.githubusercontent.com/57283157/105609133-cf2c3780-5dd9-11eb-9ff3-180293bc9585.JPG)
+![layanan mandiri](https://user-images.githubusercontent.com/57283157/105610015-90997b80-5ddf-11eb-8577-b4649411f705.JPG)
 
 Layanan Mandiri merupakan halaman yang memungkinkan warga untuk mengakses data mereka sendiri (seperti biodata dan kartu keluarga), mengirimkan laporan/pesan ke kantor desa, membuat permohonan surat dan mengecek bantuan yg sedang diterma oleh pengguna.
 
