@@ -106,8 +106,8 @@
 * [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
 
 ## Halaman Layanan Mandiri
-**Login**
-**Beranda**
+**[[Login]]**<br>
+**[[Beranda]]**<br>
 * [Profil](Profil)
 * [Surat](Surat)
 * [Pesan](Pesan)
