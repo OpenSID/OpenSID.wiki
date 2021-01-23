@@ -106,7 +106,7 @@
 * [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
 
 ## Halaman Layanan Mandiri
-**[[Mandiri Login]]**<br>
+**[[Mandiri Beranda]]**<br>
 **[[Mandiri Profil]]**<br>
 **[[Mandiri Surat]]**<br>
 **[[Mandiri Pesan]]**<br>
