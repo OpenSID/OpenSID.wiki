@@ -21,7 +21,7 @@
 * [Backup/Restore](Backup-dan-Restore)
 * [Migrasi DB](Panduan-Administrasi-Database)
 
-## Modul Admin
+## Halaman Admin
 **Siaga Covid-19**
 * [Pendataan](Pendataan)
 * [Pemantauan](Pemantauan)
@@ -104,6 +104,14 @@
 * [Permohonan Surat](Permohonan-Surat)
 * [Kotak Pesan](Kotak-Pesan)
 * [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
+
+## Halaman Layanan Mandiri
+**Login**
+**Beranda**
+* [Profil](Profil)
+* [Surat](Surat)
+* [Pesan](Pesan)
+* [Bantuan](Bantuan)
 
 **DLL**
 * []()
