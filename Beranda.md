@@ -6,5 +6,5 @@ Layanan Mandiri merupakan halaman yang memungkinkan warga untuk mengakses data m
 
 Untuk menggunakan layanan mandiri ini diperlukan NIK dan PIN yang nantinya digunakan untuk masuk ke layanan mandiri tsb. Untuk mendapatkan NIK dan PIN bisa langsung menghubungi operator desa bersangkutan.
 
-Tampilan login layanan mandiri web :
+Untuk mengakses layanan mandiri bisa melalui url : nama_domain/layanan-mandiri/masuk. Maka akan ditampilan login layanan mandiri web seperti gambar berikut :
 ![Login Mandiri](https://user-images.githubusercontent.com/57283157/105608913-7ad48800-5dd8-11eb-91aa-30ce886237d1.JPG)
