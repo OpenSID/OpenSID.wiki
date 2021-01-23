@@ -106,12 +106,11 @@
 * [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
 
 ## Halaman Layanan Mandiri
-**[[Login]]**<br>
-**[[Beranda]]**<br>
-* [Profil](Profil)
-* [Surat](Surat)
-* [Pesan](Pesan)
-* [Bantuan](Bantuan)
+**[[Mandiri Login]]**<br>
+**[[Mandiri Profil]]**<br>
+**[[Mandiri Surat]]**<br>
+**[[Mandiri Pesan]]**<br>
+**[[Mandiri Bantuan]]**<br>
 
 **DLL**
 * []()
