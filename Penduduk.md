@@ -1,7 +1,8 @@
-Data Penduduk merupakan hal paling mendasar yang WAJIB diisi oleh Desa, dengan data penduduk sudah terisi desa dapat mengetahui perkembangan penduduk, memudahkan surat menyurat dan pengarsipan, mengetahui statistik penduduk desa, dll
+<h1 align="center">Penduduk</h1>
 
-Berikut tampilan tabel penduduk di Opensid
-![tampilan tabel penduduk](https://user-images.githubusercontent.com/35319600/45913805-742e5280-be64-11e8-8749-502b34e3be93.jpg)
+![penduduk](https://user-images.githubusercontent.com/57283157/105611570-ab242280-5de8-11eb-98de-60e20a4f32c0.JPG)
+
+Data Penduduk merupakan hal paling mendasar yang WAJIB diisi oleh Desa, dengan data penduduk sudah terisi desa dapat mengetahui perkembangan penduduk, memudahkan surat menyurat dan pengarsipan, mengetahui statistik penduduk desa, dll
 
 Pengisian data Penduduk dapat dilakukan dengan 3 cara yaitu :
 
@@ -26,6 +27,8 @@ Pilih Aksi Lainnya
 * Cetak 
 * Unduh
 * Pencarian Spesifik
+* Pencarian Program Bantuan
+* Pilihan Kumpulan NIK
 *Log Penduduk
 
 ![sekilas](https://user-images.githubusercontent.com/35319600/45923469-40f5cd00-bf11-11e8-9e6b-bbf922910443.jpg)
