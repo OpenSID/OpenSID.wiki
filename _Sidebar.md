@@ -21,6 +21,10 @@
 * [Backup/Restore](Backup-dan-Restore)
 * [Migrasi DB](Panduan-Administrasi-Database)
 
+## Halaman Website
+-
+-
+
 ## Halaman Admin
 **Siaga Covid-19**
 * [Pendataan](Pendataan)
@@ -98,12 +102,14 @@
 * [Slider](Slider-Header)
 * [Teks Berjalan](Teks-Berjalan)
 * [Pengunjung](Pengunjung)
-* [Pengaturan](Pengaturan)
+* [Pengaturan Web](Pengaturan-Web)
 
 **Layanan Mandiri**
 * [Permohonan Surat](Permohonan-Surat)
 * [Kotak Pesan](Kotak-Pesan)
 * [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
+* [Anjungan](Anjungan)
+* [Pengaturan Mandiri](Pengaturan-Mandiri)
 
 ## Halaman Layanan Mandiri
 **[[Mandiri Beranda]]**<br>
