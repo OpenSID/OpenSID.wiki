@@ -112,11 +112,11 @@
 * [Pengaturan Mandiri](Pengaturan-Mandiri)
 
 ## Halaman Layanan Mandiri
-**[[Mandiri Beranda]]**<br>
-**[[Mandiri Profil]]**<br>
-**[[Mandiri Surat]]**<br>
-**[[Mandiri Pesan]]**<br>
-**[[Mandiri Bantuan]]**<br>
+**[[Mandiri Beranda]]**<br><br>
+**[[Mandiri Profil]]**<br><br>
+**[[Mandiri Surat]]**<br><br>
+**[[Mandiri Pesan]]**<br><br>
+**[[Mandiri Bantuan]]**<br><br>
 
 **DLL**
 * []()
