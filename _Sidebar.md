@@ -19,7 +19,7 @@
 * [[Impor Pengelompokan Data Rumah Tangga]]
 * [[Impor BIP]]
 * [[Backup dan Restore]]
-* [[Migrasi DB]]
+* [Migrasi DB](Database)
 
 ## **[[Halaman Website]]**
 -
