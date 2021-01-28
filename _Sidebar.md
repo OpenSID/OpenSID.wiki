@@ -33,36 +33,36 @@
 **[[Home SID]]**<br>
 
 **Info Desa**
-* [Identitas Desa](Identitas-Desa)
-* [Wilayah Administratif](Wilayah-Administratif)
-* [Pemerintah Desa](Pemerintah-Desa)
-* [Status Desa](Status-Desa)
+* [[Identitas Desa]]
+* [[Wilayah Administratif]]
+* [[Pemerintah Desa]]
+* [[Status Desa]]
 
 **Kependudukan**
-* [Penduduk](Penduduk)
-* [Keluarga](Keluarga)
-* [Rumah Tangga](Rumah-Tangga)
-* [Kelompok](Kelompok)
-* [Data Suplement](Data-Suplement)
-* [Calon Pemilih](Calon-Pemilih)
+* [[Penduduk]]
+* [[Keluarga]]
+* [[Rumah Tangga]]
+* [[Kelompok]]
+* [[Data Suplement]]
+* [[Calon Pemilih]]
 
 **Statistik**
-* [Statistik Kependudukan](Statistik-Kependudukan)
-* [Laporan Bulanan](Laporan-Bulanan)
-* [Laporan Kelompok Rentan](Laporan-Kelompok-Rentan)
+* [[Statistik Kependudukan]]
+* [[Laporan Bulanan]]
+* [[Laporan Kelompok Rentan]]
 
 **Layanan Surat**
-* [Pengaturan Surat](Pengaturan-Surat)
-* [Cetak Surat](Cetak-Surat)
-* [Arsip Layanan](Arsip-Layanan)
-* [Panduan](Panduan)
-* [Daftar Persyaratan](Daftar-Persyaratan)
+* [[Pengaturan Surat]]
+* [[Cetak Surat]]
+* [[Arsip Layanan]]
+* [[Panduan]]
+* [[Daftar Persyaratan]]
 
 **Sekretariat**
-* [Produk Hukum](Produk-Hukum)
-* [Informasi Publik](Informasi-Publik)
-* [Inventaris](Inventaris)
-* [Klasifikasi Surat](Klasifikasi-Surat)
+* [[Produk Hukum]]
+* [[Informasi Publik]]
+* [[Inventaris]]
+* [[Klasifikasi Surat]]
 
 **[[Keuangan]]**
 * [[Import Data Keuangan]]
@@ -73,7 +73,7 @@
 * Administrasi Umum
     * [[Buku Peraturan Desa]]
     * [[Buku Keputusan Kepala Desa]]
-    * [[Buku Aparat Pemerintah Desa]]
+    * [Buku Aparat Pemerintah Desa](Pemerintah-Desa)
     * [[Buku Agenda - Surat Keluar]]
     * [[Buku Agenda - Surat Masuk]]
     * [[Buku Ekspedisi]]
