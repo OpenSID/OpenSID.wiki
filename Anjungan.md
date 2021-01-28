@@ -46,5 +46,5 @@ Langkah-langkah menggunakan Hapus Anjungan, sbb:
 ![hapus](https://user-images.githubusercontent.com/57283157/106185731-c79fd080-61d5-11eb-992d-1f8d3aab261f.png)
 2. Maka akan muncul modal konfirmasi.
 ![konfirmasi hapus](https://user-images.githubusercontent.com/57283157/106185732-c8386700-61d5-11eb-925c-ae598e8dde18.png)
-3. Tekan **Hapus **untuk melanjutkan menghapus data atau tekan **Tutup** untuk membatalkan dan menutup modal konfirmasi.
+3. Tekan **Hapus** untuk melanjutkan menghapus data atau tekan **Tutup** untuk membatalkan dan menutup modal konfirmasi.
 
