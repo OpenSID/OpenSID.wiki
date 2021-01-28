@@ -1,4 +1,4 @@
-## Surat Keputusan Kepala Desa (SK Kades)
+## Buku Keputusan Kepala Desa
 
 Modul ini berfungsi untuk menyimpan semua file SK Kades yang ada didesa. Selain sebagai tempat penyimpanan semua file SK Kades sehingga ada back up untuk file SK, dengan link dari file ini, bisa juga dijadikan acuan file unduhan terkait file-file SK yang ada didesa. 
 
