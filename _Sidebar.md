@@ -109,7 +109,7 @@
 * [Kotak Pesan](Kotak-Pesan)
 * [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
 * [Anjungan](Anjungan)
-* [Pengaturan Mandiri](Pengaturan-Mandiri)
+* [Pengaturan Layanan Mandiri](Pengaturan-Layanan-Mandiri)
 
 ## Halaman Layanan Mandiri
 **[[Mandiri Beranda]]**<br><br>
