@@ -8,12 +8,17 @@ Setelah klik OPEN, akan muncul jendela utama PUTTY yang berupa command shell, pa
 
 ![](https://user-images.githubusercontent.com/45786885/104056713-7d08e500-5223-11eb-81c0-14b322d31c20.png)
 
-Setelah kita masuk, langsung saja kita ketik perintah untuk melakukan GIT PULL dalam satu baris perintah saja, yaitu :
-
+Setelah kita masuk, langsung saja kita ketik perintah berikut. <br>
+**Contoh 1 (UMUM) :** untuk demo.opensid.or.id dengan repo yg digunakan adalah repo umum. Lakukan update dalam satu baris perintah saja, yaitu : <br>
 **`/bin/sh -c 'cd public_html && git checkout . && git pull'`** ---> [ENTER]
-
-![](https://user-images.githubusercontent.com/45786885/104058500-66b05880-5226-11eb-9dd9-8bd939054aaf.png)
-
 Tunggu hingga proses GIT PULL Selesai.
+**`EXIT`** ----> [ENTER] (untuk keluar dari PUTTY).
+![umum](https://user-images.githubusercontent.com/45786885/104058500-66b05880-5226-11eb-9dd9-8bd939054aaf.png)
 
-Kemudian setelah selesai, jangan lupa kita ketik **`EXIT`** ----> [ENTER], untuk keluar dari PUTTY
+**Contoh 2 (PREMIUM) :** untuk berputar.opensid.or.id dengan repo yg digunakan adalah repo premium. Lakukan update dengan perintah berikut, yaitu : <br>
+**`'cd public_html'`** ---> [ENTER] <br>
+**`'git fetch origin rilis'`** ---> [ENTER] <br> (anda akan diminta memasukkan user dan password github anda)
+**`'git reset --hard FETCH_HEAD'`** ---> [ENTER] <br>
+Tunggu hingga proses GIT PULL Selesai.
+**`EXIT`** ----> [ENTER] (untuk keluar dari PUTTY).
+![premium](https://user-images.githubusercontent.com/57283157/106180373-c7500700-61ce-11eb-8eec-b1f0fffb062e.JPG)
