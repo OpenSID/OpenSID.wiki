@@ -25,7 +25,7 @@
 -
 -
 
-## Halaman Admin
+## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
 * [Pendataan](Pendataan)
 * [Pemantauan](Pemantauan)
@@ -58,9 +58,7 @@
 * [Panduan](Panduan)
 * [Daftar Persyaratan](Daftar-Persyaratan)
 
-**[Sekretariat](Daftar-Modul-Komponen-Administrasi)**
-* [Surat Masuk](Surat-Masuk)
-* [Surat Keluar](Surat-Keluar)
+**Sekretariat**
 * [Produk Hukum](Produk-Hukum)
 * [Informasi Publik](Informasi-Publik)
 * [Inventaris](Inventaris)
