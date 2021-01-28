@@ -11,14 +11,14 @@ Setelah klik OPEN, akan muncul jendela utama PUTTY yang berupa command shell, pa
 Setelah kita masuk, langsung saja kita ketik perintah berikut. <br>
 **Contoh 1 (UMUM) :** untuk demo.opensid.or.id dengan repo yg digunakan adalah repo umum. Lakukan update dalam satu baris perintah saja, yaitu : <br>
 **`/bin/sh -c 'cd public_html && git checkout . && git pull'`** ---> [ENTER]
-Tunggu hingga proses GIT PULL Selesai.
-**`EXIT`** ----> [ENTER] (untuk keluar dari PUTTY).
+Tunggu hingga proses GIT PULL Selesai. <br>
+**`EXIT`** ----> [ENTER] (untuk keluar dari PUTTY). <br>
 ![umum](https://user-images.githubusercontent.com/45786885/104058500-66b05880-5226-11eb-9dd9-8bd939054aaf.png)
 
 **Contoh 2 (PREMIUM) :** untuk berputar.opensid.or.id dengan repo yg digunakan adalah repo premium. Lakukan update dengan perintah berikut, yaitu : <br>
 **`'cd public_html'`** ---> [ENTER] <br>
-**`'git fetch origin rilis'`** ---> [ENTER] <br> (anda akan diminta memasukkan user dan password github anda)
+**`'git fetch origin rilis'`** ---> [ENTER] (anda akan diminta memasukkan user dan password github anda). <br>
 **`'git reset --hard FETCH_HEAD'`** ---> [ENTER] <br>
-Tunggu hingga proses GIT PULL Selesai.
-**`EXIT`** ----> [ENTER] (untuk keluar dari PUTTY).
+Tunggu hingga proses GIT PULL Selesai. <br>
+**`EXIT`** ----> [ENTER] (untuk keluar dari PUTTY). <br>
 ![premium](https://user-images.githubusercontent.com/57283157/106180373-c7500700-61ce-11eb-8eec-b1f0fffb062e.JPG)
