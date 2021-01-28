@@ -21,7 +21,7 @@
 * [Backup/Restore](Backup-dan-Restore)
 * [Migrasi DB](Panduan-Administrasi-Database)
 
-## Halaman Website
+## **[[Halaman Website]]**
 -
 -
 
@@ -133,7 +133,7 @@
 * [[Anjungan]]
 * [[Pengaturan Layanan Mandiri]]
 
-## Halaman Layanan Mandiri
+## **Halaman Layanan Mandiri**
 **[[Mandiri Beranda]]**<br><br>
 **[[Mandiri Profil]]**<br><br>
 **[[Mandiri Surat]]**<br><br>
