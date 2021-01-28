@@ -72,26 +72,27 @@
 * [Widget Transparansi](Widget-Transparansi)
 
 **Buku Administrasi Desa**
-* [Administrasi Umum] 
-    * [Buku Peraturan Desa](Buku-Peraturan-Desa)
+* Administrasi Umum
+    * [[Buku Peraturan Desa]]
+    * [[akas]]
     * [Buku Keputusan Kepala Desa](Buku-Keputusan-Kepala Desa)
     * [Buku Aparat Pemerintah Desa](Buku-Aparat-Pemerintah Desa)
     * [Buku Agenda - Surat Keluar](Buku-Agenda-(Surat Keluar))
     * [Buku Agenda - Surat Masuk](Buku-Agenda-(Surat Masuk))
     * [Buku Ekspedisi](Buku-Ekspedisi)
     * [Buku Lembaran Desa & Berita Desa](Buku-Lembaran-Desa -&-Berita-Desa)
-* [Administrasi Penduduk] 
+* Administrasi Penduduk
     * [Buku Induk Penduduk](Buku Induk Penduduk)
     * [Buku Mutasi Penduduk](Buku Mutasi Penduduk)
     * [Buku Rekapitulasi Penduduk](Buku Rekapitulasi Penduduk)
     * [Buku Penduduk Sementara](Buku Penduduk Sementara)
     * [Buku KTP & KK](Buku-KTP-&-KK)
-* [Administrasi Keuangan] 
+* Administrasi Keuangan
     * [Buku Keuangan Desa](Buku-Keuangan-Desa)
-* [Administrasi Pembangunan] 
+* Administrasi Pembangunan
     * [Buku Tanan Di Desa](Buku-Tanan-Di-Desa)
     * [Buku Tanah Kas Desa](Buku-Tanah-Kas-Desa)
-* [Administrasi Lainnya](Administrasi Lainnya)
+* Administrasi Lainnya
     * [Buku Inventaris Dan Kekayaan Desa](Buku-Inventaris-Dan-Kekayaan-Desa)
 
 **[[Analisis]]**<br>
