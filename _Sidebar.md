@@ -81,18 +81,18 @@
     * [[Buku Ekspedisi]]
     * [[Buku Lembaran Desa & Berita Desa]]
 * Administrasi Penduduk
-    * [Buku Induk Penduduk](Buku Induk Penduduk)
-    * [Buku Mutasi Penduduk](Buku Mutasi Penduduk)
-    * [Buku Rekapitulasi Penduduk](Buku Rekapitulasi Penduduk)
-    * [Buku Penduduk Sementara](Buku Penduduk Sementara)
-    * [Buku KTP & KK](Buku-KTP-&-KK)
+    * [[Buku Induk Penduduk]]
+    * [[Buku Mutasi Penduduk]]
+    * [[Buku Rekapitulasi Penduduk]]
+    * [[Buku Penduduk Sementara]]
+    * [[Buku KTP & KK]]
 * Administrasi Keuangan
-    * [Buku Keuangan Desa](Buku-Keuangan-Desa)
+    * [[Buku Keuangan Desa]]
 * Administrasi Pembangunan
-    * [Buku Tanan Di Desa](Buku-Tanan-Di-Desa)
-    * [Buku Tanah Kas Desa](Buku-Tanah-Kas-Desa)
+    * [[Buku Tanan Di Desa]]
+    * [[Buku Tanah Kas Desa]]
 * Administrasi Lainnya
-    * [Buku Inventaris Dan Kekayaan Desa](Buku-Inventaris-Dan-Kekayaan-Desa)
+    * [[Buku Inventaris Dan Kekayaan Desa]]
 
 **[[Analisis]]**<br>
 
@@ -103,16 +103,16 @@
 **[[Pembangunan]]**<br>
 
 **Pemetaan**
-* [Peta](Peta)
-* [Pengaturan Peta](Pengaturan-Peta)
+* [[Peta]]
+* [[Pengaturan Peta]]
 
 **Pengaturan**
-* [Modul](Modul)
-* [Aplikasi](Aplikasi)
-* [Pengguna](Pengguna)
-* [Database](Database)
-* [Info Sistem](Info-Sistem)
-* [QR Code](QR-Code)
+* [Modul]
+* [[Aplikasi]]
+* [[Pengguna]]
+* [[Database]]
+* [[Info Sistem]]
+* [[QR Code]]
 
 **[[Admin Web]]**
 * [[Artikel]]
