@@ -1,4 +1,4 @@
-### Memutakhirkan OpenSID
+### Update OpenSID
 
 
     Persiapan
