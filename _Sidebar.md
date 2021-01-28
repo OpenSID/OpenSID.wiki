@@ -74,13 +74,12 @@
 **Buku Administrasi Desa**
 * Administrasi Umum
     * [[Buku Peraturan Desa]]
-    * [[akas]]
-    * [Buku Keputusan Kepala Desa](Buku-Keputusan-Kepala Desa)
-    * [Buku Aparat Pemerintah Desa](Buku-Aparat-Pemerintah Desa)
-    * [Buku Agenda - Surat Keluar](Buku-Agenda-(Surat Keluar))
-    * [Buku Agenda - Surat Masuk](Buku-Agenda-(Surat Masuk))
-    * [Buku Ekspedisi](Buku-Ekspedisi)
-    * [Buku Lembaran Desa & Berita Desa](Buku-Lembaran-Desa -&-Berita-Desa)
+    * [[Buku Keputusan Kepala Desa]]
+    * [[Buku Aparat Pemerintah Desa]]
+    * [[Buku Agenda - Surat Keluar]]
+    * [[Buku Agenda - Surat Masuk]]
+    * [[Buku Ekspedisi]]
+    * [[Buku Lembaran Desa & Berita Desa]]
 * Administrasi Penduduk
     * [Buku Induk Penduduk](Buku Induk Penduduk)
     * [Buku Mutasi Penduduk](Buku Mutasi Penduduk)
