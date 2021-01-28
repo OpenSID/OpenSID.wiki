@@ -147,4 +147,5 @@
 
 ## Lainnya
 **Dll**
-* []
+* [[Lainnya]]
+* [Lainnya](Lainya)
