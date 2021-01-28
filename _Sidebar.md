@@ -9,17 +9,17 @@
 * [[Install OpenSID]]
 * [[Update OpenSID]]
 * [[Pengaturan .htaccess]]
-* [Memasang jaringan lokal](Panduan-Memasang-Jaringan-Lokal)
-* [Install OpenSID online](Panduan-Menginstall-SID-di-Hosting-Web)
-* [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
+* [[Memasang Jaringan Lokal]]
+* [[Install OpenSID Online]]
+* [[Tanya Jawab Install dan Update]]
 
-### [Database](Panduan-Administrasi-Database)
-* [Ekspor Database](Panduan-Administrasi-Database)
-* [Impor Data Kependudukan](Impor-Data-Kependudukan)
-* [Impor Pengelompokan Data Rumah Tangga](Impor-Pengelompokan-Data-Rumah-Tangga)
-* [Impor BIP](Impor-Data-Buku-Induk-Penduduk)
-* [Backup/Restore](Backup-dan-Restore)
-* [Migrasi DB](Panduan-Administrasi-Database)
+### [[Database]]
+* [Ekspor Database](Database)
+* [[Impor Data Kependudukan]]
+* [[Impor Pengelompokan Data Rumah Tangga]]
+* [[Impor BIP]]
+* [[Backup dan Restore]]
+* [[Migrasi DB]]
 
 ## **[[Halaman Website]]**
 -
