@@ -12,3 +12,6 @@ Langkah-langkah menggunakan Pegaturan Layanan Mandiri, sbb:
 3. Sesuaikan pengaturan yg dibutuhkan
 4. Simpan
 
+![pengaturan 1](https://user-images.githubusercontent.com/57283157/106183779-45aea800-61d3-11eb-819f-5a4538093b76.png)
+
+_Catatan : tekan tombol **Batal** jika tidak ingin menyimpan perubahan_
