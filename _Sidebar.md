@@ -66,10 +66,10 @@
 * [Inventaris](Inventaris)
 * [Klasifikasi Surat](Klasifikasi-Surat)
 
-**[Keuangan](Keuangan)**
-* [Import Data](Import-Data-Siskeudes)
-* [Format Post Berita Transparansi Anggaran](Format-Post-Berita-Transparansi-Anggaran)
-* [Widget Transparansi](Widget-Transparansi)
+**[[Keuangan]]**
+* [[Import Data Keuangan]]
+* [[Format Post Berita Transparansi Anggaran]]
+* [[Widget Transparansi]]
 
 **Buku Administrasi Desa**
 * Administrasi Umum
@@ -107,7 +107,7 @@
 * [[Pengaturan Peta]]
 
 **Pengaturan**
-* [Modul]
+* [[Modul]]
 * [[Aplikasi]]
 * [[Pengguna]]
 * [[Database]]
@@ -116,24 +116,24 @@
 
 **[[Admin Web]]**
 * [[Artikel]]
-* [Widget](Pengelolaan-Widget)
+* [[Widget]]
 * Menu
-    * [Menu Statis](Menu-Statis)
-    * [Menu Dinamis](Menu-Dinamis)
-* [Komentar](Pengelolaan-Komentar)
-* [Galeri](Pengelolaan-Galeri)
-* [Media Sosial](Pengelolaan-Widget)
-* [Slider](Slider-Header)
-* [Teks Berjalan](Teks-Berjalan)
-* [Pengunjung](Pengunjung)
-* [Pengaturan Web](Pengaturan-Web)
+    * [[Menu Statis]]
+    * [[Menu Dinamis]]
+* [[Komentar]]
+* [[Galeri]]
+* [[Media Sosial]]
+* [[Slider]]
+* [[Teks Berjalan]]
+* [[Pengunjung]]
+* [[Pengaturan Web]]
 
 **Layanan Mandiri**
-* [Permohonan Surat](Permohonan-Surat)
-* [Kotak Pesan](Kotak-Pesan)
-* [Pendaftar Layanan Mandiri](Pendaftar-Layanan-Mandiri)
-* [Anjungan](Anjungan)
-* [Pengaturan Layanan Mandiri](Pengaturan-Layanan-Mandiri)
+* [[Permohonan Surat]]
+* [[Kotak Pesan]]
+* [[Pendaftar Layanan Mandiri]]
+* [[Anjungan]]
+* [[Pengaturan Layanan Mandiri]]
 
 ## Halaman Layanan Mandiri
 **[[Mandiri Beranda]]**<br><br>
@@ -144,5 +144,4 @@
 
 ## Lainnya
 **Dll**
-* []()
-* []()
+* []
