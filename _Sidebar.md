@@ -5,10 +5,10 @@
 - [[Tanya Jawab]]
 
 ### Install dan Update
-* [Persiapan Install OpenSID](Persiapan-Install-OpenSID)
-* [Install OpenSID](Panduan-Install-OpenSID)
-* [Update OpenSID](Panduan-Update-OpenSID)
-* [Pengaturan .htaccess](Pengaturan-.htaccess)
+* [[Persiapan Install OpenSID]]
+* [[Install OpenSID]]
+* [[Update OpenSID]]
+* [[Pengaturan .htaccess]]
 * [Memasang jaringan lokal](Panduan-Memasang-Jaringan-Lokal)
 * [Install OpenSID online](Panduan-Menginstall-SID-di-Hosting-Web)
 * [Tanya jawab install dan update](Tanya-Jawab-Install-dan-Update)
@@ -27,8 +27,8 @@
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
-* [Pendataan](Pendataan)
-* [Pemantauan](Pemantauan)
+* [[Pendataan]]
+* [[Pemantauan]]
 
 **[[Home SID]]**<br>
 
@@ -37,6 +37,7 @@
 * [[Wilayah Administratif]]
 * [[Pemerintah Desa]]
 * [[Status Desa]]
+* [[Layanan Pelanggan]]
 
 **Kependudukan**
 * [[Penduduk]]
@@ -103,6 +104,11 @@
 **Pemetaan**
 * [[Peta]]
 * [[Pengaturan Peta]]
+
+**SMS**
+* [[SMS]]
+* [[Daftar Kontak]]
+* [[Pengaturan SMS]]
 
 **Pengaturan**
 * [[Modul]]
