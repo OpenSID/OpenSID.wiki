@@ -1,4 +1,4 @@
-## Pengaturan Modul
+## Modul
 
 Di modul Admin, admin dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
 
