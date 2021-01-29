@@ -103,6 +103,11 @@ Untuk masuk ke laman Wilayah Administratif RT caranya adalah klik tombol _Rincia
 3. Klik _Simpan_.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97321604-a4e1e100-18a1-11eb-9023-c0db3021ab3d.png" width="80%">
 
+### Mengurutka Data Dusun/RW/RT
+* Klik tombol Pindah Posisi Ke Atas untuk menaikkan posisi data yg dipilih.
+* Klik tombol Pindah Posisi Ke Bawah untuk menurunkan posisi data yg dipilih.
+![posisi](https://user-images.githubusercontent.com/57283157/106244742-f9e51880-623d-11eb-88fd-58313000ecfd.png)
+
 ## Cetak Peta Wilayah Administratif (Premium)
 Khusus untuk OpenSID Premium saat ini ditambahkan fitur _cetak peta_. Untuk menggunakan fitur tersebut pada peta, baik peta desa maupun peta wilayah administratif (dusun, RW, dan RT) ikuti langkah-langkah berikut.
 1. Buka peta wilayah administratif yang akan dicetak. Misal: peta wilayah desa.
