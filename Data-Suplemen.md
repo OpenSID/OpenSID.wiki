@@ -69,3 +69,6 @@ Dijendela konfirmasi yang muncul, pilih hapus.
 ### Unduh Rincian Data Suplemen
 
    ![](https://user-images.githubusercontent.com/33612251/58252747-6802e800-7d99-11e9-9d5e-17fed1c4b2c4.png)
+
+### Video Tutorial
+Video tutorial OpenSID Modul Kependudukan > Suplemen dan Calon Pemilih : https://youtu.be/seLSN22YEmY
