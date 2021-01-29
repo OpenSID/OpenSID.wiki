@@ -1,4 +1,8 @@
-## Modul Data Suplemen
+<h1 align="center">Data Suplemen</h1>
+
+![data suplemen](https://user-images.githubusercontent.com/57283157/106243310-bc7f8b80-623b-11eb-9183-dfef0a1a30f5.png)
+
+## Data Suplemen
 Modul Data Suplemen digunakan untuk merekam data tambahan di desa. Data ini merupakan kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa) dan tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
 
 Data yg direkam pada modul ini diambil dari referensi data modul berkaitan sesuai dgn sasarannya masing-masing. Adapun sasaran yg tersedia untuk modul ini ada 2 pilihan, yakni :
@@ -11,38 +15,47 @@ Contoh penggunaan modul ini, yakni :
 
 ## Menggunakan Data Suplemen
 Cara menampilkan halaman Data Suplemen dengan melalui menu **Kependudukan > Data Suplemen**.
-
-
+![langkah suplemen](https://user-images.githubusercontent.com/57283157/106243347-d3be7900-623b-11eb-82b2-18049a657ed1.png)
 
 ## Menampilkan Daftar Data Suplemen
 Untuk menampilkan daftar suplemen, dibagian aksi, tekan tombol rincian data.
-
 ![](https://user-images.githubusercontent.com/33612251/58250552-389dac80-7d94-11e9-9757-6674e544d618.png)
 
-
 ## Tambah Data Suplemen Baru
+Untuk menambah data suplemen baru, tekan tombol tambah suplemen baru. Di jendela baru yang muncul, ketikkan sesuai gambar dibawah ini:
+![tambah suplemen](https://user-images.githubusercontent.com/57283157/106243463-0a948f00-623c-11eb-8abd-c4859de02760.png)
 
-    Untuk menambah data suplemen baru, tekan tombol tambah suplemen baru. Di jendela baru yang muncul, ketikkan sesuai gambar dibawah ini:
-![](https://user-images.githubusercontent.com/33612251/58251069-66372580-7d95-11e9-8358-c1b39f0e929d.png)
+Kemudian isi data yang dibutuhkan dan tekan simpan.
+![form tambah suplemen](https://user-images.githubusercontent.com/57283157/106243538-27c95d80-623c-11eb-8483-88bb6251bb91.png)
 
 ## Ubah Data Suplemen
+Untuk mengubah data suplemen yang anda buat, caranya dengan menekan tombol ubah data seperti gambar dibawah ini :
+![edit suplemen](https://user-images.githubusercontent.com/57283157/106243570-39ab0080-623c-11eb-89f2-9f4942c04515.png)
 
-    Untuk mengubah data suplemen yang anda buat, caranya dengan menekan tombol ubah data seperti gambar dibawah ini :
-![Ubah data suplemen](https://user-images.githubusercontent.com/33612251/58251321-ef4e5c80-7d95-11e9-9286-17d18cef721e.png)
-Setelah selesai melakukan perubahan, klik tombol simpan.
+Kemudian isi data yang dibutuhkan dan tekan simpan.
+![form tambah suplemen](https://user-images.githubusercontent.com/57283157/106243538-27c95d80-623c-11eb-8483-88bb6251bb91.png)
+
 ## Hapus Data Suplemen
+Untuk menghapus data suplemen, tekan hapus data seperti yang ada digambar dibawah ini:
+![hapus suplemen](https://user-images.githubusercontent.com/57283157/106243657-55aea200-623c-11eb-9244-c4046eba2566.png)
 
-    Untuk menghapus data suplemen, klik tombol hapus data seperti yang ada digambar dibawah ini:
-![Hapus data suplemen](https://user-images.githubusercontent.com/33612251/58251540-76033980-7d96-11e9-9cfc-486c702cadda.png)
 Di jendela konfirmasi yang muncul, pilih hapus untuk menghapus data suplemen seperti di gambar dibawah ini:
-![konfirmasi hapus](https://user-images.githubusercontent.com/33612251/58251731-e9a54680-7d96-11e9-8ea8-390bc3310b90.png)
+![konfirmasi hapus suplemen](https://user-images.githubusercontent.com/57283157/106243664-56dfcf00-623c-11eb-8409-264d417f84e3.png)
 Data suplemen tidak bisa dihapus jika masih terdapat penduduk/keluarga yang terdata
 ![2020-09-24_22h00_12](https://user-images.githubusercontent.com/48144047/94166273-51046680-feb5-11ea-8c83-92aa3eaea253.png)
 
-## Tampilkan Rincian Data Suplemen
+## Panduan
+Untuk menampilkan panduan mengenai data suplemen, tekan panduan seperti yang ada digambar dibawah ini:
+![panduan suplemen](https://user-images.githubusercontent.com/57283157/106243888-b3db8500-623c-11eb-85f0-503892450b1b.png)
 
-    Untuk menampilkan rincian data suplemen, klik tombol rincian data seperti dibawah ini:
-![](https://user-images.githubusercontent.com/33612251/58251658-ba8ed500-7d96-11e9-9cfe-ad1d90287f5f.png). Berikut ini tampilan rincian data suplemen:
+Maka akan tampil panduan singkat mengenaik data suplemen eperti yang ada digambar dibawah ini:
+![panduan 1](https://user-images.githubusercontent.com/57283157/106243883-b211c180-623c-11eb-9817-adc65097e3ee.png)
+
+## Tampilkan Rincian Data Suplemen
+Untuk menampilkan rincian data suplemen, klik tombol rincian data seperti dibawah ini:
+![rincian suplemen](https://user-images.githubusercontent.com/57283157/106243989-dcfc1580-623c-11eb-83a4-46d419460bc8.png)
+
+Berikut ini tampilan rincian data suplemen:
 ![](https://user-images.githubusercontent.com/33612251/58251809-2b35f180-7d97-11e9-968c-bec9fec78ca7.png)
 
 ### Tambah Warga Terdata Untuk Data Suplemen
