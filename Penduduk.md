@@ -48,8 +48,20 @@ fungsi  pada menu ini akan menampilkan biodata penduduk yang dipilih, cetak biod
 Untuk mengubah biodata seorang penduduk, klik tombol seperti terlihat di gambar berikut.
 
 ![ubah biodata](https://user-images.githubusercontent.com/35319600/45923642-d1cea780-bf15-11e8-93d7-ac82c013d222.jpg)
+![penduduk](https://user-images.githubusercontent.com/51182125/107854006-af71b780-6e4b-11eb-94b1-2a05c5b83e2a.jpg)
 
-![edit data](https://user-images.githubusercontent.com/35319600/45923785-70a8d300-bf19-11e8-8eb4-dde250b2c807.jpg)
+Untuk mengunggah foto atau langsung mengambil foto melalaui OpenSID klik tombol seperti terlihat pada gambar berikut.
+
+![unggah fto 1](https://user-images.githubusercontent.com/51182125/107855020-830d6980-6e52-11eb-9e32-a27dff1acf00.jpg)
+![unggah foto daduk](https://user-images.githubusercontent.com/51182125/107855111-22caf780-6e53-11eb-8740-74c97df1a6dc.jpg)
+
+untuk mengambil foto secara langsung, ikuti petunjuk berikut 
+![kamera](https://user-images.githubusercontent.com/51182125/107855658-43488100-6e56-11eb-8f9b-aab3729dc429.jpg)
+ada tiga pilihan kamera yaitu
+1. Kamera Depan
+2. Kamera Belakang
+3. Webcam
+![hasil foto](https://user-images.githubusercontent.com/51182125/107855669-4ba0bc00-6e56-11eb-8a7d-88e40fbc8f6d.jpg)
 
 ## Cari Lokasi Tempat Tinggal
 
