@@ -114,6 +114,8 @@ Cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti di
 
 #### Buat aplikasi **LibreOffice** standalone version: 
 
+> Catatan: petunjuk ini berlaku untuk Windows dan Linux. Tidak berlaku bagi Mac OSX
+
 1. Unduh **LibreOffice AppImage** di https://www.libreoffice.org/download/appimage/, pilih yg **Basic version** dan "**Download fresh**"
 2. Rename **LibreOffice-fresh.basic-x86_64.AppImage** menjadi **LibreOffice-fresh.basic-x86_64.zip**
 3. Buat folder "**libreoffice**" dan extract file L**ibreOffice-fresh.basic-x86_64.zip** di dalam folder ini
