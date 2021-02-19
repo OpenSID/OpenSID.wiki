@@ -118,12 +118,13 @@ Cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti di
 
 1. Unduh **LibreOffice AppImage** di https://www.libreoffice.org/download/appimage/, pilih yg **Basic version** dan "**Download fresh**"
 2. Rename **LibreOffice-fresh.basic-x86_64.AppImage** menjadi **LibreOffice-fresh.basic-x86_64.zip**
-3. Buat folder "**libreoffice**" dan extract file L**ibreOffice-fresh.basic-x86_64.zip** di dalam folder ini
-4. Salin file library **libXinerama.so.1.0.0** yg ada di folder **/usr/lib/x86_64-linux-gnu** (ubuntu distro) ke folder **/libreoffice/opt/libreoffice7.1/program/**
-5. Rename libXinerama.so.1.0.0 ke **libXinerama.so.1**
-6. Salin file **library libX11-xcb.so.1.0.0** yg ada di folder **/usr/lib/x86_64-linux-gnu** (ubuntu distro) ke folder **/libreoffice/opt/libreoffice7.1/program/**
-7. Rename libX11-xcb.so.1.0.0 ke **libX11-xcb.so.1**
-8. Compress folder libreoffice menjadi **libreoffice.zip**
+3. Buat folder "**libreoffice**" dan extract file **LibreOffice-fresh.basic-x86_64.zip** di dalam folder ini (di Windows extract file dengan [7-ZIP](https://www.7-zip.org/download.html))
+4. Ubah nama folder /libreoffice/opt/libreofficeX.X (misalnya: /libreoffice/opt/libreoffice7.1) menjadi /libreoffice/opt/libreoffice
+5. Salin file library **libXinerama.so.1.0.0** yg ada di folder **/usr/lib/x86_64-linux-gnu** (ubuntu distro) ke folder **/libreoffice/opt/libreoffice/program/**
+6. Rename libXinerama.so.1.0.0 ke **libXinerama.so.1**
+7. Salin file **library libX11-xcb.so.1.0.0** yg ada di folder **/usr/lib/x86_64-linux-gnu** (ubuntu distro) ke folder **/libreoffice/opt/libreoffice/program/**
+8. Rename libX11-xcb.so.1.0.0 ke **libX11-xcb.so.1**
+9. Compress folder libreoffice menjadi **libreoffice.zip**
 
 File libXinerama.so.1 dan libX11-xcb.so.1 bisa juga diunduh di : [libX.zip](https://github.com/OpenSID/premium/files/6010321/libX.zip)
 
