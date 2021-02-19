@@ -101,10 +101,10 @@ https://www.libreoffice.org/download/download/
 
 * Unduh font 'bookman old style' (dipakai di template RTF) dan install mengikuti langkah berikut:
     * Unduh font bookman-old-style, misalnya dari http://ufonts.com/fonts/bookman-old-style.html
-    * Sain font yang telah diunduh ke /usr/share/fonts atau ke subfolder
+    * Salin font yang telah diunduh ke /usr/share/fonts atau ke subfolder
     * Di terminal jalankan
       `$ sudo fc-cache -fv`
-* Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "sudo" (tanpa tanda petik)
+* Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "root" (tanpa tanda petik)
 
 ### Untuk Ubuntu kalau tidak memiliki root access
 
