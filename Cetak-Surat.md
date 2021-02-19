@@ -80,12 +80,12 @@ Untuk mengaktifkan fitur cetak PDF ini, ikuti langkah berikut:
 
 ### Untuk Windows
 
-* Install Libreoffice v4.2.8.2, dengan mengunduh https://downloadarchive.documentfoundation.org/libreoffice/old/4.2.8.2/win/x86/LibreOffice_4.2.8.2_Win_x86.msi
-* Setelah di-install, tambahkan baris di file desa/config/config.php yang berisi lokasi tempat program Libreoffice di-install, seperti contoh berikut:
+* Install Libreoffice (saat panduan ditulis versi v7.1.0), dengan mengunduh di 
+https://www.libreoffice.org/donate/dl/win-x86_64/7.1.0/en-US/LibreOffice_7.1.0_Win_x64.msi
+atau versi terbaru di :
+https://www.libreoffice.org/download/download/
 
-    `$config['libreoffice_path'] = "C:/Program Files (x86)\LibreOffice 4\program";`
-
-* Lihat contoh configurasi di _desa-contoh/config/config.php_.
+* Setelah di-install, isi path libreoffice di OpenSID pada Menu Pengaturan -> Aplikasi -> Libreoffice Path : "C:\Program Files\LibreOffice\program" atau path binary libreoffice yg diset ketika proses install.
 
 ### Untuk Ubuntu
 
