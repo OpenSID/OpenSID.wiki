@@ -87,7 +87,7 @@ https://www.libreoffice.org/download/download/
 
 * Setelah di-install, isi path libreoffice di OpenSID pada Menu Pengaturan -> Aplikasi -> Libreoffice Path : "C:\Program Files\LibreOffice\program" atau path binary libreoffice yg diset ketika proses install.
 
-### Untuk Ubuntu
+### Untuk Ubuntu kalau memiliki root access
 
 * Install Libreoffice mempergunakan command terminal berikut:
 
@@ -100,6 +100,32 @@ https://www.libreoffice.org/download/download/
 
 * Unduh font 'bookman old style' (dipakai di template RTF) dan install mengikuti langkah berikut:
     * Unduh font bookman-old-style, misalnya dari http://ufonts.com/fonts/bookman-old-style.html
-    * Copy font yang telah diunduh ke /usr/share/fonts or a subfolder
+    * Sain font yang telah diunduh ke /usr/share/fonts atau ke subfolder
     * Di terminal jalankan
       `$ sudo fc-cache -fv`
+
+### Untuk Ubuntu kalau tidak memiliki root access
+
+Instalasi LibreOffice (https://www.libreoffice.org/), cukup sulit khususnya karena harus bisa akses di Linux hosting server sebagai user root dan membutuhkan pengetahuan mendalam tentang instalasi aplikasi di server Linux (DEB/RPM). Ada beberapa opsi lain untuk install LibreOffice : Download, Portabel, Flatpak, Snap, dan AppImage, namun semua opsi itu tidak bisa dilakukan pada server Opensid Linux non root dan cukup rumit.
+
+#### Buat aplikasi **LibreOffice** standalone version: 
+
+1. Unduh **LibreOffice AppImage** di https://www.libreoffice.org/download/appimage/, pilih yg **Basic version** dan "**Download fresh**"
+2. Rename **LibreOffice-fresh.basic-x86_64.AppImage** menjadi **LibreOffice-fresh.basic-x86_64.zip**
+3. Buat folder "**libreoffice**" dan extract file L**ibreOffice-fresh.basic-x86_64.zip** di dalam folder ini
+4. Salin file library **libXinerama.so.1.0.0** yg ada di folder **/usr/lib/x86_64-linux-gnu** (ubuntu distro) ke folder **/libreoffice/opt/libreoffice7.1/program/**
+5. Rename libXinerama.so.1.0.0 ke **libXinerama.so.1**
+6. Salin file **library libX11-xcb.so.1.0.0** yg ada di folder **/usr/lib/x86_64-linux-gnu** (ubuntu distro) ke folder **/libreoffice/opt/libreoffice7.1/program/**
+7. Rename libX11-xcb.so.1.0.0 ke **libX11-xcb.so.1**
+8. Compress folder libreoffice menjadi **libreoffice.zip**
+
+Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1aOpGXyERCnLODWGkhPNZbXvqpHCgTC7E/view?usp=sharing).
+
+#### Pasang di server 
+
+1. Download LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1aOpGXyERCnLODWGkhPNZbXvqpHCgTC7E/view?usp=sharing), atau buat mengikuti petunjuk di atas. Dengan cara ini bisa dijalankan di server OpenSID tanpa keharusan rooting, tidak perlu X11/KDE/GNOME, kerumitan instalasi dan kekurangan dependencies. 
+2. Extract libreoffice.zip di OpenSID di bawah folder "vendor" (setelah di extract akan ada folder baru "libreoffice")
+3. Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "/" (tanpa tanda petik)
+
+File libreoffice tidak dimasukkan ke dalam rilis OpenSID karena ukuran filenya sangat besar (libreoffice.zip = 260 MB, di extract = 678 MB).
+
