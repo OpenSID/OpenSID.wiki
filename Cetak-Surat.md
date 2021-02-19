@@ -72,7 +72,7 @@ Berikut ini adalah contoh formulir lampiran PDF yang dihasilkan.
 
 Cetak surat memakai fitur _Ekspor Dok_ dapat menghasilkan surat dalam format PDF. Format PDF memberi kelebihan tidak bisa diubah, sehingga surat yang tersimpan di arsip surat SID bisa diyakini sama dengan surat yang diberikan kepada warga.
 
-Sesudah fitur cetak PDF ini diaktifkan, apabila memakai browser Firefox, suratnya akan langsung tampil di browser, seperti tampak di gambar berikut. Kalau pakai Chrome, suratnya akan terunduh dan akan dibuka secara otomatis sesuai dengan setting di Chrome.
+Sesudah fitur cetak PDF ini diaktifkan, apabila memakai browser Firefox, suratnya akan langsung tampil di browser, seperti tampak di gambar berikut. Kalau pakai Chrome, suratnya akan terunduh dan akan dibuka secara otomatis sesuai dengan setting di Chrome. Di Chrome perlu menggunakan add-on/extension seperti yg dapat diambil dari https://chrome.google.com/webstore/detail/docs-pdfpowerpoint-viewer/nnbmlagghjjcbdhgmkedmbmedengocbn?hl=en-US.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/21223265/ed617132-c2f8-11e6-99d1-1c5b8ee9f041.jpg" width="80%">
 
@@ -107,6 +107,8 @@ https://www.libreoffice.org/download/download/
 ### Untuk Ubuntu kalau tidak memiliki root access
 
 Instalasi LibreOffice (https://www.libreoffice.org/), cukup sulit khususnya karena harus bisa akses di Linux hosting server sebagai user root dan membutuhkan pengetahuan mendalam tentang instalasi aplikasi di server Linux (DEB/RPM). Ada beberapa opsi lain untuk install LibreOffice : Download, Portabel, Flatpak, Snap, dan AppImage, namun semua opsi itu tidak bisa dilakukan pada server Opensid Linux non root dan cukup rumit.
+
+Cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti dijelaskan di bawah.
 
 #### Buat aplikasi **LibreOffice** standalone version: 
 
