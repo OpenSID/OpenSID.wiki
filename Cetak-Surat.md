@@ -125,6 +125,8 @@ Cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti di
 7. Rename libX11-xcb.so.1.0.0 ke **libX11-xcb.so.1**
 8. Compress folder libreoffice menjadi **libreoffice.zip**
 
+File libXinerama.so.1 dan libX11-xcb.so.1 bisa juga diunduh di : [libX.zip](https://github.com/OpenSID/premium/files/6010321/libX.zip)
+
 Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1aOpGXyERCnLODWGkhPNZbXvqpHCgTC7E/view?usp=sharing).
 
 #### Pasang di server 
