@@ -91,8 +91,9 @@ https://www.libreoffice.org/download/download/
 
 * Install Libreoffice mempergunakan command terminal berikut:
 ```
-     $ sudo apt-get update
-     $ sudo apt-get install libreoffice
+* sudo add-apt-repository ppa:libreoffice/ppa
+* sudo apt update
+* sudo apt install libreoffice
 ```
 * Install Microsoft true font mempergunakan command terminal berikut:
 
@@ -107,7 +108,7 @@ https://www.libreoffice.org/download/download/
 
 ### Untuk Ubuntu kalau tidak memiliki root access
 
-Instalasi LibreOffice (https://www.libreoffice.org/), cukup sulit khususnya karena harus bisa akses di Linux hosting server sebagai user root dan membutuhkan pengetahuan mendalam tentang instalasi aplikasi di server Linux (DEB/RPM). Ada beberapa opsi lain untuk install LibreOffice : Download, Portabel, Flatpak, Snap, dan AppImage, namun semua opsi itu tidak bisa dilakukan pada server Opensid Linux non root dan cukup rumit.
+Instalasi LibreOffice (https://www.libreoffice.org/), cukup sulit karena harus bisa akses di Linux hosting server sebagai user root dan membutuhkan pengetahuan mendalam tentang instalasi aplikasi di server Linux (DEB/RPM). Ada beberapa opsi lain untuk install LibreOffice : Download, Portabel, Flatpak, Snap, dan AppImage, namun semua opsi itu tidak bisa dilakukan pada server Opensid Linux non root dan cukup rumit.
 
 Cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti dijelaskan di bawah.
 
