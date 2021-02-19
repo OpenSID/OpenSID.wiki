@@ -103,6 +103,7 @@ https://www.libreoffice.org/download/download/
     * Sain font yang telah diunduh ke /usr/share/fonts atau ke subfolder
     * Di terminal jalankan
       `$ sudo fc-cache -fv`
+* Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "sudo" (tanpa tanda petik)
 
 ### Untuk Ubuntu kalau tidak memiliki root access
 
