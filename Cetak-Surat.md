@@ -90,10 +90,10 @@ https://www.libreoffice.org/download/download/
 ### Untuk Ubuntu kalau memiliki root access
 
 * Install Libreoffice mempergunakan command terminal berikut:
-
-    `$ sudo apt-get install libreoffice`
-    `$ sudo apt-get upgrade`
-
+```
+     $ sudo apt-get update
+     $ sudo apt-get install libreoffice
+```
 * Install Microsoft true font mempergunakan command terminal berikut:
 
     `$ sudo apt-get install ttf-mscorefonts-installer`
