@@ -130,7 +130,7 @@ Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1a
 
 #### Pasang di server 
 
-1. Download LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1aOpGXyERCnLODWGkhPNZbXvqpHCgTC7E/view?usp=sharing), atau buat mengikuti petunjuk di atas. Dengan cara ini bisa dijalankan di server OpenSID tanpa keharusan rooting, tidak perlu X11/KDE/GNOME, kerumitan instalasi dan kekurangan dependencies. 
+1. Download LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1aOpGXyERCnLODWGkhPNZbXvqpHCgTC7E/view?usp=sharing), atau buat mengikuti petunjuk di atas. 
 2. Extract libreoffice.zip di OpenSID di bawah folder "vendor" (setelah di extract akan ada folder baru "libreoffice")
 3. Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "/" (tanpa tanda petik)
 
