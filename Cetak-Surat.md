@@ -108,9 +108,7 @@ https://www.libreoffice.org/download/download/
 
 ### Untuk Ubuntu kalau tidak memiliki root access
 
-Instalasi LibreOffice (https://www.libreoffice.org/), cukup sulit karena harus bisa akses di Linux hosting server sebagai user root dan membutuhkan pengetahuan mendalam tentang instalasi aplikasi di server Linux (DEB/RPM). Ada beberapa opsi lain untuk install LibreOffice : Download, Portabel, Flatpak, Snap, dan AppImage, namun semua opsi itu tidak bisa dilakukan pada server Opensid Linux non root dan cukup rumit.
-
-Cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti dijelaskan di bawah.
+Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting, cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti dijelaskan di bawah.
 
 #### Buat aplikasi **LibreOffice** standalone version: 
 
