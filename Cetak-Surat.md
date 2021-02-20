@@ -126,7 +126,7 @@ Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting
 
 File libXinerama.so.1 dan libX11-xcb.so.1 bisa juga diunduh di : [libX.zip](https://github.com/OpenSID/premium/files/6010321/libX.zip)
 
-Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1tPTLEaa39GmcmBOtDHQle0KWDPtamdwL/view?usp=sharing).
+Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1S1HdiwTFtmsJ8VRT9RYDZySCGI2hcQqF/view?usp=sharing).
 
 #### Pasang di server 
 
