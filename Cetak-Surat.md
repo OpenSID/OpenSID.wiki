@@ -108,7 +108,16 @@ https://www.libreoffice.org/download/download/
 
 ### Untuk Ubuntu kalau tidak memiliki root access
 
-Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting, cara alternatif adalah dengan membuat aplikasi LibreOffice standalone seperti dijelaskan di bawah.
+Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting, cara alternatif adalah : 
+
+1. Unduh LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1tPTLEaa39GmcmBOtDHQle0KWDPtamdwL/view?usp=sharing) 
+2. Upload ke server di bawah folder **vendor** dan Extract libreoffice.zip (setelah di extract akan ada folder baru "libreoffice")
+3. Ubah permission recusively ke 755 untuk folder **program** di bawah direktori **/vendor/libreoffice/opt/libreoffice**
+4. Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "/" (tanpa tanda petik)
+
+File libreoffice tidak dimasukkan ke dalam rilis OpenSID karena ukuran filenya sangat besar (libreoffice.zip = 260 MB, di extract = 678 MB).
+
+Atau dengan membuat aplikasi LibreOffice standalone sendiri seperti dijelaskan di bawah.
 
 #### Buat aplikasi **LibreOffice** standalone version: 
 
@@ -126,14 +135,5 @@ Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting
 
 File libXinerama.so.1 dan libX11-xcb.so.1 bisa juga diunduh di : [libX.zip](https://github.com/OpenSID/premium/files/6010321/libX.zip)
 
-Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1S1HdiwTFtmsJ8VRT9RYDZySCGI2hcQqF/view?usp=sharing).
-
-#### Pasang di server 
-
-1. Download LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1tPTLEaa39GmcmBOtDHQle0KWDPtamdwL/view?usp=sharing), atau buat mengikuti petunjuk di atas. 
-2. Extract libreoffice.zip di OpenSID di bawah folder **"vendor"** (setelah di extract akan ada folder baru "libreoffice")
-3. Ubah permission recusively ke 755 untuk folder **program** di bawah direktori **/vendor/libreoffice/opt/libreoffice**
-4. Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "/" (tanpa tanda petik)
-
-File libreoffice tidak dimasukkan ke dalam rilis OpenSID karena ukuran filenya sangat besar (libreoffice.zip = 260 MB, di extract = 678 MB).
+Contoh yg sdh dibuat ada di [liberoffice.zip](https://drive.google.com/file/d/1tPTLEaa39GmcmBOtDHQle0KWDPtamdwL/view?usp=sharing).
 
