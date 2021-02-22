@@ -97,7 +97,7 @@ https://www.libreoffice.org/download/download/
 ```
 * Install Microsoft true font mempergunakan command terminal berikut:
 
-    `$ sudo apt-get install ttf-mscorefonts-installer`
+    `$ sudo apt install ttf-mscorefonts-installer`
 
 * Unduh font 'bookman old style' (dipakai di template RTF) dan install mengikuti langkah berikut:
     * Unduh font bookman-old-style, misalnya dari http://ufonts.com/fonts/bookman-old-style.html
