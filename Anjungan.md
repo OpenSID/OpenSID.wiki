@@ -40,7 +40,7 @@ _Catatan :
 Untuk mengaktifkan anjungan tekan Aktifkan dan untuk menonaktifkan tekan Nonaktifkan. (Tombol Aktifkan/Nonaktifkan muncul bergantian sesuai status anjungan)
 ![aktif-nonaktif](https://user-images.githubusercontent.com/57283157/106185717-c40c4980-61d5-11eb-9d47-d534edac7b42.png)
 
-## Ubah Anjungan
+## Hapus Anjungan
 Langkah-langkah menggunakan Hapus Anjungan, sbb:
 1. Tekan **Hapus** pada anjungan yang akan dihapus.
 ![hapus](https://user-images.githubusercontent.com/57283157/106185731-c79fd080-61d5-11eb-992d-1f8d3aab261f.png)
