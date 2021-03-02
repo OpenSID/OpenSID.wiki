@@ -51,11 +51,11 @@ Beberapa penyedia hosting telah menyatakan kesediaan mereka untuk memberi donasi
 1. [OpenDesa](https://www.opendesa.id/mengonlinekan-opensid/) 
 2. Dll
 
-    Perhatian : OpenSID tidak memberikan rekomendasi hosting. Desa perlu melakukan evaluasi sendiri hosting mana 
+    Perhatian : OpenDesa tidak memberikan rekomendasi hosting. Desa perlu melakukan evaluasi sendiri hosting mana 
     yang cocok untuk kebutuhan masing-masing desa. Berikut ini diuraikan beberapa kriteria yang dapat digunakan untuk 
     memilih hosting yang tepat.
 
-Kriteria memilih hosting, antara lain:
+Kriteria memilih [Hosting](https://my.idcloudhost.com/aff.php?aff=6337), antara lain:
 
 1. _Reliability_, sejauh mana bisa dipercaya hosting itu selalu bisa diakses
 1. Kecepatan akses, mengunduh, mengunggah
