@@ -10,7 +10,7 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ## Masa Transisi dari jeda 3-bulan menjadi 6-bulan
 
-Pada Rilis Umum v21.03, telah digabung Rilis Premium v20.11-premium, berdasarkan jeda 3-bulan yang berlaku pada saat itu. Jeda dari Rilis Premium ke Rilis Umum telah diubah menjadi 6-bulan.
+Pada Rilis Umum v21.03, telah digabung Rilis Premium v20.11-premium, berdasarkan jeda 3-bulan yang berlaku pada saat itu. Jeda dari Rilis Premium ke Rilis Umum sekarang telah diubah menjadi 6-bulan.
 
 Rilis Umum v21.04: Tidak ada penambahan fitur, karena masa transisi dari jeda 3-bulan menjadi 6-bulan.
 
