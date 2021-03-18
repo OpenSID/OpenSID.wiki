@@ -147,5 +147,5 @@
 
 ## Lainnya
 **Dll**
-* [[Lainnya]]
+* [Perbandingan Rilis Umum dan Rilis Premium](Rilis-Umum-Yang-Akan-Datang)
 * [Lainnya](Lainya)
