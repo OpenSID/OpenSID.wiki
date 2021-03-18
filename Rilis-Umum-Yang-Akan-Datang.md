@@ -106,7 +106,7 @@ Di rilis ini, versi 21.03-premium melengkapi Buku Administrasi Desa > Buku Admin
 
 ### Rilis Umum v21.11 = v21.04-premium
 
-Rilis v21.04-premium masih dalam pengembangan. Fitur yang telah dirilis adalah sbb:
+Rilis v21.04-premium masih dalam pengembangan. Fitur yang siap ujicoba adalah sbb:
 
 1. #4040: Petugas yang pertama kali memasukkan data penduduk kembali ditampilkan. [bug-fix]
 2. #4041: Penambahan KK dan anggota keluarga baru sekarang normal kembali. [bug-fix]
