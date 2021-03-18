@@ -104,5 +104,19 @@ Di rilis ini, versi 21.03-premium melengkapi Buku Administrasi Desa > Buku Admin
 26. #2835: Sediakan Buku Administrasi Penduduk > Buku Kartu Tanda Penduduk dan Buku Kartu Keluarga.
 27. Perbaiki urut tabel data, seperti daftar penduduk, kembali menyeluruh dan tidak hanya per halaman. [bug-fix]
 
+### Rilis Umum v21.11 = v21.04-premium
+
+Rilis v21.04-premium masih dalam pengembangan. Fitur yang telah dirilis adalah sbb:
+
+1. #4040: Petugas yang pertama kali memasukkan data penduduk kembali ditampilkan. [bug-fix]
+2. #4041: Penambahan KK dan anggota keluarga baru sekarang normal kembali. [bug-fix]
+3. Tidak tampilkan kolom isian Tanggal Lapor di form ubah biodata penduduk. [bug-fix]
+4. Statistik > Laporan Bulanan di baris Kelahiran/Keluarga Baru sekarang dibatasi melaporkan keluarga baru yg dibentuk dari penduduk yang ada (mis. setelah pecah keluarga). [bug-fix]
+5. #3962: Sekarang bisa sisipkan QRCode di layanan surat berisi tautan untuk verifikasi keabsahan surat.
+6. #4036: Tampilkan notifikasi masa berlangganan layanan OpenDesa di header Admin.
+7. #790: Sediakan fitur impor/ekspor Data Suplemen.
+8. #4058: Sediakan fitur untuk membaca QR Code dari file atau dari kamera perangkat.
+9. #4057: Gunakan scan e-KTP untuk login layanan mandiri, cari penduduk dan pilih penduduk di form surat.
+10. ..... 
 
 
