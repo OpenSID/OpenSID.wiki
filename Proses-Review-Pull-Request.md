@@ -29,7 +29,7 @@ Tim Rilis OpenSID bertanggung jawab menjaga supaya script OpenSID mengikuti stan
 11. Mutakhirkan catatan rilis
 9. Commit perubahan yang dibuat oleh pe-review
 10. Gabungkan PR ke branch `master`
-12. Muat ke situs demo.opensid.my.id
+12. Muat ke situs demo.opensid.or.id
 
 ### Setiap PR perlu terkait suatu issue
 Setiap perubahan OpenSID yang berasal dari publik perlu terkait suatu kebutuhan yang jelas. Kebutuhan tersebut terrekam di issue di https://github.com/OpenSID/OpenSID/issues. Kalau ada PR yang tidak terkait issue, pengirim diminta untuk membuat issue dulu sebelum review dapat dilanjutkan.
