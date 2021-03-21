@@ -12,3 +12,4 @@ Pada Layanan Mandiri terdapat 2 metode login yang bisa digunakan, yakni :
 https://user-images.githubusercontent.com/57283157/111893381-f77c8f00-8a34-11eb-85db-b1e00436f7b4.png
 
 Jika melakukan kesalahan penginputan username maupun password saat login sebanyak 3 kali, maka sistem secara otomatis akan memberi jeda dengan waktu yang telah ditentuk untuk login selanjutnya.
+https://user-images.githubusercontent.com/57283157/111893679-f8aebb80-8a36-11eb-9edf-7d735471c5d8.png
