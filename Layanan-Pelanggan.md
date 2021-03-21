@@ -11,4 +11,5 @@ Hal yang perlu diperhatikan masa berlangganan yang ditampilkan dalam bentuk icon
 1. Jika icon baterai masih hijau full artinya masa berlangganan masih lama.
 ![langganan](https://user-images.githubusercontent.com/57283157/111893939-2bf24a00-8a39-11eb-8fb7-9374afe8cc3b.png)
 
-1. Jika icon baterai sudah kosong + warning artinya masa berlangganan hampir habis, silahkan hubungi pihak OpenDesa jika ingin melanjutkan/memperpanjang layanan.
+2. Jika icon baterai sudah kosong + warning artinya masa berlangganan hampir habis, silahkan hubungi pihak OpenDesa jika ingin melanjutkan/memperpanjang layanan.
+![](https://user-images.githubusercontent.com/57283157/111894077-68727580-8a3a-11eb-85af-ea582056ebdd.png)
