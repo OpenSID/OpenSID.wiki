@@ -26,3 +26,5 @@ Selanjutnya, klik _unduh_ agar QR Code tersebut dapat disisipkan di surat, artik
 ### QRCode Scanner
 
 QRCode Scanner digunakan untuk memudahkan para pengguna dalam mengakses informasi. Cukup dua langkah mudah yakni Scan QR Code dan lakukan aksi. Aksi disini bisa berupa membuka browser, masuk ke halaman website tertentu, melihat informasi, atau lainnya.
+
+![qr code scanner](https://user-images.githubusercontent.com/57283157/112782844-2ec3ef00-9078-11eb-9ee9-4cdfe14840c8.png)
