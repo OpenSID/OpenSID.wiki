@@ -43,7 +43,7 @@
 * [[Keluarga]]
 * [[Rumah Tangga]]
 * [[Kelompok]]
-* [[Data Suplement]]
+* [[Data Suplemen]]
 * [[Calon Pemilih]]
 
 **Statistik**
