@@ -84,13 +84,15 @@ Dijendela konfirmasi yang muncul, pilih hapus.
     Untuk menambahkan data warga terdata melalui proses impor data, klik tombol impor terdata seperti dibawah ini:
 ![impor](https://user-images.githubusercontent.com/57283157/111893163-44f7fc80-8a33-11eb-85fb-86c394ee4fa7.png)
 
+atau jika pada tampilan rincian : 
+![impor](https://user-images.githubusercontent.com/57283157/112783682-1523a700-907a-11eb-807b-029dc0d460f2.png)
+
 Maka akan tampil modal/form upload file impor, sbb: 
 ![impor](https://user-images.githubusercontent.com/57283157/111893165-46292980-8a33-11eb-8d6c-faa23831edb4.png)
 
-### Impor Data Suplemen
+### Ekspor Data Suplemen
 
-   ![](https://user-images.githubusercontent.com/33612251/58252747-6802e800-7d99-11e9-9d5e-17fed1c4b2c4.png)
-
+   ![ekspor](https://user-images.githubusercontent.com/57283157/112783545-c1b15900-9079-11eb-82c8-cd44615e1543.png)
 
 ### Unduh Rincian Data Suplemen
 
