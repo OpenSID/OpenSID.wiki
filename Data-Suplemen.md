@@ -56,7 +56,7 @@ Untuk menampilkan rincian data suplemen, klik tombol rincian data seperti dibawa
 ![rincian suplemen](https://user-images.githubusercontent.com/57283157/106243989-dcfc1580-623c-11eb-83a4-46d419460bc8.png)
 
 Berikut ini tampilan rincian data suplemen:
-![](https://user-images.githubusercontent.com/33612251/58251809-2b35f180-7d97-11e9-968c-bec9fec78ca7.png)
+![](https://user-images.githubusercontent.com/57283157/111893166-46c1c000-8a33-11eb-82b5-8399fdadb866.png)
 
 ### Tambah Warga Terdata Untuk Data Suplemen
 
@@ -86,6 +86,11 @@ Dijendela konfirmasi yang muncul, pilih hapus.
 
 Maka akan tampil modal/form upload file impor, sbb: 
 ![impor](https://user-images.githubusercontent.com/57283157/111893165-46292980-8a33-11eb-8d6c-faa23831edb4.png)
+
+### Impor Data Suplemen
+
+   ![](https://user-images.githubusercontent.com/33612251/58252747-6802e800-7d99-11e9-9d5e-17fed1c4b2c4.png)
+
 
 ### Unduh Rincian Data Suplemen
 
