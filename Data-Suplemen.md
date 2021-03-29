@@ -41,6 +41,7 @@ Untuk menghapus data suplemen, tekan hapus data seperti yang ada digambar dibawa
 
 Di jendela konfirmasi yang muncul, pilih hapus untuk menghapus data suplemen seperti di gambar dibawah ini:
 ![konfirmasi hapus suplemen](https://user-images.githubusercontent.com/57283157/106243664-56dfcf00-623c-11eb-8409-264d417f84e3.png)
+
 Data suplemen tidak bisa dihapus jika masih terdapat penduduk/keluarga yang terdata
 ![2020-09-24_22h00_12](https://user-images.githubusercontent.com/48144047/94166273-51046680-feb5-11ea-8c83-92aa3eaea253.png)
 
@@ -59,29 +60,28 @@ Berikut ini tampilan rincian data suplemen:
 ![](https://user-images.githubusercontent.com/57283157/111893166-46c1c000-8a33-11eb-82b5-8399fdadb866.png)
 
 ### Tambah Warga Terdata Untuk Data Suplemen
-
-   Klik tombol tambah data supelemn:
+Klik tombol tambah data supelemn:
 ![](https://user-images.githubusercontent.com/33612251/58251899-76e89b00-7d97-11e9-857a-a2ac6364cc2f.png)
+
 Di jendela baru yang muncul, isikan keterangan seperti dibawah ini:
 ![](https://user-images.githubusercontent.com/33612251/58252103-e494c700-7d97-11e9-9ce5-256d962d4eb8.png)
 
 ### Ubah Data Warga Terdata
-
-    Untuk mengubah data warga terdata di menu data suplemen ini, klik tombol ubah terdata seperti dibawah ini:
+Untuk mengubah data warga terdata di menu data suplemen ini, klik tombol ubah terdata seperti dibawah ini:
 ![Ubah Data Suplemen](https://user-images.githubusercontent.com/33612251/58252312-6389ff80-7d98-11e9-9f6f-fa8aab656d9f.png)
+
 Perlu diingat, perubahan yang bisa dilakukan hanya untuk mengubah keterangan dari data suplemen dimaksud seperti dibawah ini:
 ![](https://user-images.githubusercontent.com/33612251/58252459-bebbf200-7d98-11e9-9ce9-9adedfcd4849.png)
 
 ### Hapus Warga Terdata
-
-    Untuk menghapus warga terdata, silahkan klik tombol hapus data seperti dibawah ini:
+Untuk menghapus warga terdata, silahkan klik tombol hapus data seperti dibawah ini:
 ![]((https://user-images.githubusercontent.com/33612251/58252594-1195a980-7d99-11e9-811d-04f9068191a1.png)
+
 Dijendela konfirmasi yang muncul, pilih hapus.
 ![](https://user-images.githubusercontent.com/33612251/58252676-3f7aee00-7d99-11e9-88bd-b87fc9ed44c5.png)
 
 ### Impor Data Suplemen
-
-    Untuk menambahkan data warga terdata melalui proses impor data, klik tombol impor terdata seperti dibawah ini:
+Untuk menambahkan data warga terdata melalui proses impor data, klik tombol impor terdata seperti dibawah ini:
 ![impor](https://user-images.githubusercontent.com/57283157/111893163-44f7fc80-8a33-11eb-85fb-86c394ee4fa7.png)
 
 atau jika pada tampilan rincian : 
@@ -91,12 +91,10 @@ Maka akan tampil modal/form upload file impor, sbb:
 ![impor](https://user-images.githubusercontent.com/57283157/111893165-46292980-8a33-11eb-8d6c-faa23831edb4.png)
 
 ### Ekspor Data Suplemen
-
-   ![ekspor](https://user-images.githubusercontent.com/57283157/112783545-c1b15900-9079-11eb-82c8-cd44615e1543.png)
+![ekspor](https://user-images.githubusercontent.com/57283157/112783545-c1b15900-9079-11eb-82c8-cd44615e1543.png)
 
 ### Unduh Rincian Data Suplemen
-
-   ![](https://user-images.githubusercontent.com/33612251/58252747-6802e800-7d99-11e9-9d5e-17fed1c4b2c4.png)
+![](https://user-images.githubusercontent.com/33612251/58252747-6802e800-7d99-11e9-9d5e-17fed1c4b2c4.png)
 
 ### Video Tutorial
 Video tutorial OpenSID Modul Kependudukan > Suplemen dan Calon Pemilih : https://youtu.be/seLSN22YEmY
