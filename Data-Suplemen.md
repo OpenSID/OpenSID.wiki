@@ -1,6 +1,6 @@
 <h1 align="center">Data Suplemen</h1>
 
-![data suplemen](https://user-images.githubusercontent.com/57283157/106243310-bc7f8b80-623b-11eb-9183-dfef0a1a30f5.png)
+![data suplemen](https://user-images.githubusercontent.com/57283157/111893064-bdaa8900-8a32-11eb-993c-ff20f67608a2.png)
 
 ## Data Suplemen
 Modul Data Suplemen digunakan untuk merekam data tambahan di desa. Data ini merupakan kebutuhan spesifik desa yang bersangkutan (yaitu belum tentu berlaku umum bagi semua desa) dan tidak bersifat rinci atau mengandung banyak variabel (yang lebih cocok direkam menggunakan modul Analisis).
@@ -78,6 +78,14 @@ Perlu diingat, perubahan yang bisa dilakukan hanya untuk mengubah keterangan dar
 ![]((https://user-images.githubusercontent.com/33612251/58252594-1195a980-7d99-11e9-811d-04f9068191a1.png)
 Dijendela konfirmasi yang muncul, pilih hapus.
 ![](https://user-images.githubusercontent.com/33612251/58252676-3f7aee00-7d99-11e9-88bd-b87fc9ed44c5.png)
+
+### Impor Data Suplemen
+
+    Untuk menambahkan data warga terdata melalui proses impor data, klik tombol impor terdata seperti dibawah ini:
+![impor](https://user-images.githubusercontent.com/57283157/111893163-44f7fc80-8a33-11eb-85fb-86c394ee4fa7.png)
+
+Maka akan tampil modal/form upload file impor, sbb: 
+![impor](https://user-images.githubusercontent.com/57283157/111893165-46292980-8a33-11eb-8d6c-faa23831edb4.png)
 
 ### Unduh Rincian Data Suplemen
 
