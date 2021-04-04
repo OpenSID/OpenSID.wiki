@@ -5,6 +5,12 @@ Setiap kali mencetak surat _Export Dok_ (lihat [Panduan Mencetak Surat](Panduan-
 
 Daftar _Arsip Layanan_ berisi satu baris untuk setiap surat dengan atribut [nomer-surat] [jenis-surat][nama-penduduk][ditandatangani-oleh][tanggal][user] . Jika suatu surat dicetak berkali-kali (misalnya untuk memperbaiki isian data) maka jumlah baris surat di _Arsip Layanan_ tidak akan bertambah. Tetapi, apabila surat yang sama dicetak-ulang pada tanggal berbeda (misalnya esok harinya), maka pencetakan ini akan menghasilkan baris baru di daftar _Arsip Layanan_.
 
+## Filter Arsip Layanan
+
+Fitur filter digunakan untuk menampilkan data ditujukan untuk spesifik data yang ingin ditampilkan.
+
+<img src="https://user-images.githubusercontent.com/10989147/113505506-7f03eb00-9569-11eb-9667-9c105d9c595c.png" width="80%">
+
 ## Mengunduh Arsip Layanan
 
 Tabel Arsip Layanan terurut berdasarkan tanggal cetak surat, dengan yang terbaru di atas.
