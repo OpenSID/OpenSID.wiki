@@ -1,6 +1,29 @@
-## Modul
+## Pengaturan Server
 
-Di modul Admin, admin dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
+Di Pengaturan Server, admin dapat memilih setting sesuai penggunaan server. Setting server itu kemudian dapat digunakan untuk secara otomatis menentukan modul-modul default untuk server tersebut. Selain itu, admin juga dapat melakukan manipulasi data sesuai dengan jenis server. 
+
+Sebagai contoh, berikut dijelaskan penggunaan server sebagai web publik saja di hosting. Yaitu server yang tidak digunakan untuk mengelola data desa atau menyediakan layanan seperti surat-menyurat. Penggunaan server seperti ini diperlukan di kabupaten yang tidak memperbolehkan data penduduk tersimpan secara daring atau di mana desa tidak bersedia mengambil resiko ada pelanggaran privasi data penduduk.
+
+Gambar berikut menunjukkan setting untuk menentukan server hanya untuk web publik. Di langkah #4, setelah tombol tersebut di-klik, modul yg dapat dipakai hanya untuk Pengaturan dan Admin Web.
+
+![server-publik-1](https://user-images.githubusercontent.com/249563/114012282-7c76fd80-98a9-11eb-827e-27a8eca7834e.jpg)
+
+Untuk server web publik, disediakan fitur untuk menyamarkan data penduduk, supaya nama, NIK dan nomor Kartu Keluarga yang tersimpan bukan yang sebenarnya. Dengan demikian, di server ini tidak ada resiko pelanggaran privasi data penduduk.
+
+![server-publik-2](https://user-images.githubusercontent.com/249563/114012298-80a31b00-98a9-11eb-8272-1196ce9e1902.jpg)
+
+Untuk server web publik, juga disediakan tombol untuk memutakhirkan data penduduk dan keluarga dengan cara mengimpor data dari file. Proses impor tersebut tidak akan menyimpan nama, NIK atau nomor KK yang sebenarnya di server web publik. File yang diimpor perlu disiapkan dari server offline yang digunakan untuk mengelola data penduduk, dengan cara mengekspor dalam format CSV dan dipadatkan ke dalam file .zip.
+
+
+![server-publik-3](https://user-images.githubusercontent.com/249563/114012302-81d44800-98a9-11eb-8eaa-ecda42f23681.jpg)
+
+![server-publik-4](https://user-images.githubusercontent.com/249563/114012304-826cde80-98a9-11eb-9cdb-0e3f0423efdc.jpg)
+
+
+
+## Pengaturan Modul
+
+Di Pengaturan Modul, admin dapat menentukan modul-modul mana saja yang ditampilkan di menu utama. Misalnya, apabila desa belum melakukan pengelolaan tanah desa, modul _Persil_, _Plan_ dan _Peta_ bisa di-non-aktifkan supaya tidak membingungkan pengguna. 
 
 Setting modul dilakukan di halaman _Modul_. Untuk menampilkan halaman _Modul_, klik menu _Pengaturan_ > _Modul_ seperti terlihat di gambar berikut.
 
