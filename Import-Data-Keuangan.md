@@ -4,7 +4,9 @@ Adalah fitur untuk meng-_import_ data dari SISKEUDES ke dalam database OpenSID. 
 
 <img src="https://user-images.githubusercontent.com/39932698/63232503-347e0f80-c25b-11e9-8c18-f8463049210a.png" width="80%" alt="Contoh data hasil export dari SISKEUDES" />
 
-## Konversi data Siskeudes di Windows
+Setelah database SISKEUDES berupa format _.mde_ sudah ada, selanjutnya kita harus melakukan konversi terlebih dahulu. Berikut beberapa proses untuk konversi database siskeude format.mde ke format CSV :
+
+## 1. Konversi data Siskeudes di Windows
 
 Tautan di bawah program converter MDE ke CSV untuk Windows: 
 1. Extract ke drive C,
@@ -17,7 +19,38 @@ Tautan untuk Unduh (Download) ==> [mdb2csv.zip](https://github.com/OpenSID/OpenS
 
 Tautan Tutorial dalam bentuk video ==> [Video Tutorial](https://youtu.be/vlkHBsKJRg4)
 
-## Konversi data Siskeudes di www.rebasedata.com
+
+## 2. Konversi data Siskeudes di server sendiri
+
+Website konversi online di https://www.rebasedata.com/convert-mde-to-csv-online dilaporkan tidak berhasil melakukan konversi data Siskeudes 2019. 
+
+Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
+
+1. Install mdbtools di Ubuntu,
+    * buka `terminal`, dengan cara klik kanan desktop Ubuntu dan pilih (klik) `open terminal`
+![image](https://user-images.githubusercontent.com/45786885/73125225-01446700-3fd7-11ea-9506-7d91e2f99842.png)
+    * setelah jendela `terminal` terbuka, ketik : `sudo apt-get install mdbtools`
+    * enter saja dan pastikan terkoneksi internet, jika sudah terinstall lanjut ke langkah berikutnya
+![image](https://user-images.githubusercontent.com/45786885/73125071-5b442d00-3fd5-11ea-9920-5353a15b5d1f.png)
+2. Proses convert `mdb` ke `csv`
+    * untuk memudahkan, letakkan semua file yang dibutuhkan dalam satu folder `siskeudes`
+    * buat subfolder `csv` dalam folder `siskeudes` untuk tempat menyimpan hasil konversi
+    * salin file `mdb` ke dalam folder `siskeudes`
+    * buka terminal dan masuk ke direktori tempat `mdbconvert.sh`
+    * pastikan file `mdbconvert.sh` statusnya executable 
+        `sudo chmod +x mdbconvert.sh`
+    * lakukan konversi dengan instruksi terminal seperti contoh berikut:
+        `$ ./mdbconvert.sh siskeudes/DataAPBDES.mdb csv`
+    * jika sudah berhasil compress file dalam folder `csv` menjadi satu file zip    
+
+File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenSID/files/3895236/mdbconvert.sh.zip).
+
+Contoh file hasil konversi data Siskeudes 2019 ada di [siskeudes_2019.zip](https://github.com/OpenSID/OpenSID/files/3896145/siskeudes_2019.zip).
+
+# Konversi data Siskeudes .mdb dan impor
+   https://www.youtube.com/watch?v=q8_vlfYEH3g&feature=share
+
+## 3. Konversi data Siskeudes Secara Online di www.rebasedata.com
 Selanjutnya, klik _**[Link](https://www.rebasedata.com/convert-mde-to-csv-online)**_ berikut untuk mengkonversi file _.mde_ menjadi _.zip_ agar bisa digunakan untuk melakukan _import_. 
 
 <img src="https://user-images.githubusercontent.com/39932698/63232505-3516a600-c25b-11e9-94b5-2175b2029f4a.png" width="80%" alt="Website untuk konversi mde to zip" />
@@ -72,33 +105,3 @@ berikut contoh tabel yang sudah terisi, nantinya ini akan terisi otomatis berdas
 
 <img src="https://user-images.githubusercontent.com/39932698/64233079-e1c47900-cf25-11e9-9627-d0e85beea105.png" width="80%" alt="Tabel Terisi" />
 
-## Konversi data Siskeudes .mdb dan impor
-
-https://www.youtube.com/watch?v=q8_vlfYEH3g&feature=share
-
-## Konversi data Siskeudes di server sendiri
-
-Website konversi online di https://www.rebasedata.com/convert-mde-to-csv-online dilaporkan tidak berhasil melakukan konversi data Siskeudes 2019. 
-
-Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
-
-1. Install mdbtools di Ubuntu,
-    * buka `terminal`, dengan cara klik kanan desktop Ubuntu dan pilih (klik) `open terminal`
-![image](https://user-images.githubusercontent.com/45786885/73125225-01446700-3fd7-11ea-9506-7d91e2f99842.png)
-    * setelah jendela `terminal` terbuka, ketik : `sudo apt-get install mdbtools`
-    * enter saja dan pastikan terkoneksi internet, jika sudah terinstall lanjut ke langkah berikutnya
-![image](https://user-images.githubusercontent.com/45786885/73125071-5b442d00-3fd5-11ea-9920-5353a15b5d1f.png)
-2. Proses convert `mdb` ke `csv`
-    * untuk memudahkan, letakkan semua file yang dibutuhkan dalam satu folder `siskeudes`
-    * buat subfolder `csv` dalam folder `siskeudes` untuk tempat menyimpan hasil konversi
-    * salin file `mdb` ke dalam folder `siskeudes`
-    * buka terminal dan masuk ke direktori tempat `mdbconvert.sh`
-    * pastikan file `mdbconvert.sh` statusnya executable 
-        `sudo chmod +x mdbconvert.sh`
-    * lakukan konversi dengan instruksi terminal seperti contoh berikut:
-        `$ ./mdbconvert.sh siskeudes/DataAPBDES.mdb csv`
-    * jika sudah berhasil compress file dalam folder `csv` menjadi satu file zip    
-
-File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenSID/files/3895236/mdbconvert.sh.zip).
-
-Contoh file hasil konversi data Siskeudes 2019 ada di [siskeudes_2019.zip](https://github.com/OpenSID/OpenSID/files/3896145/siskeudes_2019.zip).
