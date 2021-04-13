@@ -4,7 +4,7 @@ Adalah fitur untuk meng-_import_ data dari SISKEUDES ke dalam database OpenSID. 
 
 <img src="https://user-images.githubusercontent.com/39932698/63232503-347e0f80-c25b-11e9-8c18-f8463049210a.png" width="80%" alt="Contoh data hasil export dari SISKEUDES" />
 
-Setelah database SISKEUDES berupa format _.mde_ sudah ada, selanjutnya kita harus melakukan konversi terlebih dahulu. Berikut beberapa proses untuk konversi database siskeude format.mde ke format CSV :
+Setelah database SISKEUDES berupa format _.mde_ sudah ada, selanjutnya kita harus melakukan konversi terlebih dahulu. Berikut beberapa proses untuk konversi database SISKEUDES format.mde ke format CSV :
 
 ## 1. Konversi data Siskeudes di Windows
 
