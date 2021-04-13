@@ -5,6 +5,18 @@ Adalah fitur untuk meng-_import_ data dari SISKEUDES ke dalam database OpenSID. 
 
 <img src="https://user-images.githubusercontent.com/39932698/63232503-347e0f80-c25b-11e9-8c18-f8463049210a.png" width="80%" alt="Contoh data hasil export dari SISKEUDES" />
 
+## Konversi data Siskeudes di Windows
+
+Tautan di bawah program converter MDE ke CSV untuk Windows: 
+1. Extract ke drive C,
+2. Perlu diperhatikan, untuk menghindari kegagalan proses import, apabila file MDE diletakkan dalam sebuah folder, maka folder dimaksud tidak diperkenankan menggunakan SPASI. Contoh nama folder yang menyebabkan kegagalan : **`c:\siskeudes 2020`**, dikarenakan ada SPASI pada penamaan folder. Yang benar adalah : **`c:\siskeudes2020`**
+3. Pastikan juga NAMA FILE .MDE nya tidak mengandung SPASI. Jika ada spasi, copy file .MDE ke drive C tempat converter ini berada lalu rename dan hapus spasinya atau diganti dengan _underscore_ ( **_** ). **( dicopy ke drive C agar tidak mengganggu koneksi database siskuedes karena perubahan nama tadi )**
+4. Jalankan **`opensid_mdb2csv.exe`**, pilih file MDE,
+5. Hasil konversi tersimpan di folder **`C:\mdb2csv\zip\opensid_data.zip`**
+
+Tautan untuk Unduh (Download) ==> [mdb2csv.zip](https://github.com/OpenSID/OpenSID/files/4086054/mdb2csv.zip)
+
+Tautan Tutorial dalam bentuk video ==> [Video Tutorial](https://youtu.be/vlkHBsKJRg4)
 
 Selanjutnya, klik _**[Link](https://www.rebasedata.com/convert-mde-to-csv-online)**_ berikut untuk mengkonversi file _.mde_ menjadi _.zip_ agar bisa digunakan untuk melakukan _import_. 
 
@@ -90,16 +102,3 @@ Cara lain adalah dengan menggunakan `mdbtools` di Ubuntu sbb:
 File `mdbconvert.sh` ada di [mdbconvert.sh.zip](https://github.com/OpenSID/OpenSID/files/3895236/mdbconvert.sh.zip).
 
 Contoh file hasil konversi data Siskeudes 2019 ada di [siskeudes_2019.zip](https://github.com/OpenSID/OpenSID/files/3896145/siskeudes_2019.zip).
-
-## Konversi data Siskeudes di Windows
-
-Tautan di bawah program converter MDE ke CSV untuk Windows: 
-1. Extract ke drive C,
-2. Perlu diperhatikan, untuk menghindari kegagalan proses import, apabila file MDE diletakkan dalam sebuah folder, maka folder dimaksud tidak diperkenankan menggunakan SPASI. Contoh nama folder yang menyebabkan kegagalan : **`c:\siskeudes 2020`**, dikarenakan ada SPASI pada penamaan folder. Yang benar adalah : **`c:\siskeudes2020`**
-3. Pastikan juga NAMA FILE .MDE nya tidak mengandung SPASI. Jika ada spasi, copy file .MDE ke drive C tempat converter ini berada lalu rename dan hapus spasinya atau diganti dengan _underscore_ ( **_** ). **( dicopy ke drive C agar tidak mengganggu koneksi database siskuedes karena perubahan nama tadi )**
-4. Jalankan **`opensid_mdb2csv.exe`**, pilih file MDE,
-5. Hasil konversi tersimpan di folder **`C:\mdb2csv\zip\opensid_data.zip`**
-
-Tautan untuk Unduh (Download) ==> [mdb2csv.zip](https://github.com/OpenSID/OpenSID/files/4086054/mdb2csv.zip)
-
-Tautan Tutorial dalam bentuk video ==> [Video Tutorial](https://youtu.be/vlkHBsKJRg4)
