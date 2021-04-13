@@ -66,7 +66,10 @@ Hasil konversi biasanya bernama _result.zip_, pastikan isi filenya seperti berik
 ###
 <img src="https://user-images.githubusercontent.com/39932698/63232506-3516a600-c25b-11e9-8019-5a4a48d7c689.png" width="80%" alt="Contoh data hasil konversi mde ke zip" />
 
-Setelah itu klik menu _Keuangan > Import Data_ kemudian klik tombol _Browse_ untuk memilih file _.zip_ hasil konversi tadi, kemudian klik tombol _Simpan_ untuk memproses _import_ data ke dalam database OpenSID. Maka hasil _import_ data akan tampil dalam tabel.
+
+## IMPORT HASIL KONVERSI KE OPENSID
+
+Setelah selesai melakukan konversi dengan cara diatas, selanjutnya klik menu _Keuangan > Import Data_ kemudian klik tombol _Browse_ untuk memilih file _.zip_ hasil konversi tadi, kemudian klik tombol _Simpan_ untuk memproses _import_ data ke dalam database OpenSID. Maka hasil _import_ data akan tampil dalam tabel.
 
 <img src="https://user-images.githubusercontent.com/39932698/63232502-347e0f80-c25b-11e9-9fd5-763b6eaa980b.png" width="80%" alt="Import Data Zip ke dalam OpenSID" />
 
