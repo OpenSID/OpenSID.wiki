@@ -72,8 +72,8 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
 ## Import Google Form
 ### Panduan (Teknis) Instalasi AppScript Fitur Import Google Form OpenSID
 Asset link:
-- https://github.com/OpenSID/OpenSID-Scripts/blob/main/GFormAnalisis.gs
-- https://developers.google.com/apps-script/api/quickstart/php
+* https://github.com/OpenSID/OpenSID-Scripts/blob/main/GFormAnalisis.gs
+* https://developers.google.com/apps-script/api/quickstart/php
 
 1. Buat project baru (atau dapat menggunakan yang sudah ada) di Google Cloud Platform dengan mengakses https://console.cloud.google.com/
 2. Anda akan diarahkan pada dashboard project default dari akun GCP Anda. Untuk membuat project, tekan panel dropdown di bagian kiri atas tampilan GCP Anda. <img src="https://user-images.githubusercontent.com/10989147/115205820-26fde480-a124-11eb-92f7-0bee1a358729.png" width="80%">
@@ -96,5 +96,25 @@ Asset link:
 16. Selanjutnya buat project Apps Script baru. Kunjungi https://www.google.com/script/start/ . Kemudian tekan Start Scripting. <img src="https://user-images.githubusercontent.com/10989147/115206605-f66a7a80-a124-11eb-91b3-cd97249cb5fa.png" width="80%">
 17. Pada halaman dashboard Apps Script, tekan New Project <img src="https://user-images.githubusercontent.com/10989147/115206231-9673d400-a124-11eb-956f-52516773c622.png" width="80%">
 18. Anda akan diarahkan pada halaman kerja untuk Project Apps Script yang baru. <img src="https://user-images.githubusercontent.com/10989147/115206182-86f48b00-a124-11eb-89b8-dfb8481d7930.png" width="80%">
+19. Ubah nama project dan nama file sesuai yang Anda inginkan.
+20. Akses Link Apps Script pada Asset 1. Kemudian copy pada halaman project baru Anda. Kemudian klik simpan.
+21. Pastikan script berjalan dengan baik dengan menjalankan scriptnya. Pilih method “main” pada dropdown di bagian atas untuk dijalankan. Kemudian tekan Run. <img src="https://user-images.githubusercontent.com/10989147/115206125-793f0580-a124-11eb-8fd1-9a8cd58bcf9f.png" width="80%">
+22. angkah selanjutnya adalah mendeploy kode Apps Script. Tekan Deploy -> Manage Deployment. <img src="https://user-images.githubusercontent.com/10989147/115206567-eeaad600-a124-11eb-8c2b-3893eeb72408.png" width="80%">
+23. Kemudian tekan Create deployment. <img src="https://user-images.githubusercontent.com/10989147/115206212-907df300-a124-11eb-8d86-dc62b4e449f8.png" width="80%">
+24. Selanjutnya pilih tipe deployment. Pilih API Executable. <img src="https://user-images.githubusercontent.com/10989147/115206320-ac819480-a124-11eb-98a1-a90044d13f3e.png" width="80%">
+25. Isikan bagian Description. Kemudian tekan Change project type. <img src="https://user-images.githubusercontent.com/10989147/115206350-b4413900-a124-11eb-8855-b23f5c4ebd29.png" width="80%">
+26. Pada bagian bawah, tekan Change Project. <img src="https://user-images.githubusercontent.com/10989147/115206278-a25f9600-a124-11eb-824f-e6a66a90b988.png" width="80%">
+27. Masukkan GCP project number (terdapat pada dashboard project GCP). Kemudian tekan Set Project. <img src="https://user-images.githubusercontent.com/10989147/115206245-9a9ff180-a124-11eb-9599-ef4f5e72e2e0.png" width="80%"> <img src="https://user-images.githubusercontent.com/10989147/115206404-c15e2800-a124-11eb-8dd9-258b7c385858.png" width="80%">
+28. Deployment telah terhubung dengan Project GCP Baru Anda. <img src="https://user-images.githubusercontent.com/10989147/115206278-a25f9600-a124-11eb-824f-e6a66a90b988.png" width="80%">
+29. Kemudian kembali pada panel Deploy -> Manage Deployment. <img src="https://user-images.githubusercontent.com/10989147/115206357-b6a39300-a124-11eb-948f-3c7844f777e3.png" width="80%">
+30. Pilih Create Deployment kembali. <img src="https://user-images.githubusercontent.com/10989147/115206212-907df300-a124-11eb-8d86-dc62b4e449f8.png" width="80%">
+31. Pilih tipe deployment API Executable. Kemudian akan tampil modal berikut. <img src="https://user-images.githubusercontent.com/10989147/115206382-bc997400-a124-11eb-8bce-81aa1df48997.png" width="80%">
+32. Isikan Description dan pilih hak akses dengan ‘Anyone with Google Account’. kemudian ketik Deploy. Tunggu beberapa saat. <img src="https://user-images.githubusercontent.com/10989147/115205863-311fe300-a124-11eb-900c-0415341f5485.png" width="80%">
+33. Langkah selanjutnya adalah mengubah script ID yang ada pada menu pengaturan aplikasi OpenSID. Untuk mendapatkan script ID dari API yang baru di deploy, tekan Deploy -> Manage Deployment.
+34. Pada bagian Deployment ID, tekan Copy. <img src="https://user-images.githubusercontent.com/10989147/115206111-75ab7e80-a124-11eb-9a5b-617586a74d39.png" width="80%">
+35. Tempelkan script ID pada variabel Api Gform id Script, lalu tekan simpan. <img src="https://user-images.githubusercontent.com/10989147/115254089-39dddc80-a157-11eb-9648-95e4d7357609.png" width="80%">
+36. Selanjutnya kembali pada halaman GCP Project Anda. Tekan API & Services -> Credentials. Kemudian unduh OAuth 2.0 yang tadi sudah disesuaikan redirect URIs nya. <img src="https://user-images.githubusercontent.com/10989147/115206371-b99e8380-a124-11eb-890c-82f7646a9369.png" width="80%">
+37. Buka file dengan ektensi .json hasil download tersebut dengan text editor, copy seluruh isinya, kemudian paste di menu pengaturan aplikasi pada variable Api Gform Credential, setelah di copy klik simpan. <img src="https://user-images.githubusercontent.com/10989147/115254089-39dddc80-a157-11eb-9648-95e4d7357609.png" width="80%">
+
 
 <img src="" width="80%">
