@@ -68,3 +68,33 @@ Bilangan Pembagi : diisi dengan angka contoh : 1
     Siapa yang dapat melengkapi ini?
 
 Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Rincian Analisis]].
+
+## Import Google Form
+### Panduan (Teknis) Instalasi AppScript Fitur Import Google Form OpenSID
+Asset link:
+- https://github.com/OpenSID/OpenSID-Scripts/blob/main/GFormAnalisis.gs
+- https://developers.google.com/apps-script/api/quickstart/php
+
+1. Buat project baru (atau dapat menggunakan yang sudah ada) di Google Cloud Platform dengan mengakses https://console.cloud.google.com/
+2. Anda akan diarahkan pada dashboard project default dari akun GCP Anda. Untuk membuat project, tekan panel dropdown di bagian kiri atas tampilan GCP Anda. <img src="https://user-images.githubusercontent.com/10989147/115205820-26fde480-a124-11eb-92f7-0bee1a358729.png" width="80%">
+3. Anda akan ditampilkan modal yang berisi daftar Project akun GCP Anda. Jika Anda ingin menggunakan project yang telah ada sebelumnya, pilih Project pada daftar Project. Jika Anda belum memiliki project, tekan New Project.
+4. Isikan nama dari Project Anda, kemudian tekan Create. <img src="https://user-images.githubusercontent.com/10989147/115206344-b1dedf00-a124-11eb-8325-bf7444a11636.png" width="80%">
+5. Tunggu beberapa saat hingga proses pembuatan project selesai. Setelah proses selesai, pada panel notifikasi Anda akan ditampilkan notifikasi berhasil. Pilih Project. <img src="https://user-images.githubusercontent.com/10989147/115205820-26fde480-a124-11eb-92f7-0bee1a358729.png" width="80%">
+6. Pastikan Anda berada pada project yang baru dibuat (atau yang Anda pilih sebagai project acuan) <img src="https://user-images.githubusercontent.com/10989147/115206195-89ef7b80-a124-11eb-97d8-bf1fc7a45421.png" width="80%">
+7. Kemudian pilih API & Services pada panel menu kiri, kemudian pilih credential. <img src="https://user-images.githubusercontent.com/10989147/115206410-c3c08200-a124-11eb-81f5-5f981031152e.png" width="80%">
+8. Langkah berikutnya adalah membuat OAuth 2.0 Client IDs. Anda dapat mengakses https://developers.google.com/apps-script/api/quickstart/php (Asset 2). Tekan Enable the Google Apps Script API. <img src="https://user-images.githubusercontent.com/10989147/115206330-af7c8500-a124-11eb-9291-7f4dd21d1cf6.png" width="80%">
+9. Anda akan ditampilkan modal untuk membuat project baru, tekan tombol BACK karena kita akan menggunakan project yang baru kita buat sebelumnya. <img src="https://user-images.githubusercontent.com/10989147/115205845-2d8c5c00-a124-11eb-84c0-5ac7b8918e9c.png" width="80%">
+10. Pilih Project yang baru Anda buat sebelumnya, kemudian klik NEXT. <img src="https://user-images.githubusercontent.com/10989147/115206428-c8853600-a124-11eb-84a3-fbd40d811a69.png" width="80%">
+11. Akan ditampilkan modal untuk memilih tipe aplikasi. Pilih web server. <img src="https://user-images.githubusercontent.com/10989147/115206295-a55a8680-a124-11eb-8887-c5086c11022c.png" width="80%">
+12. Anda akan diminta untuk mengisi redirect URIs. Untuk sementara, isikan http://localhost/opensid/index.php/first/get_form_info. Kemudian tekan CREATE <img src="https://user-images.githubusercontent.com/10989147/115206579-f10d3000-a124-11eb-9d23-b076c5100d7b.png" width="80%">
+13. Tunggu beberapa saat. Jika proses telah selesai Anda akan ditampilkan modal seperti gambar di bawah ini. Tekan DONE. <img src="https://user-images.githubusercontent.com/10989147/115206269-9f64a580-a124-11eb-9ffe-958de4f73836.png" width="80%">
+14. Selanjutnya kembali ke halaman GCP pada menu API & Services -> Credentials. Akan muncul OAuth 2.0 Client IDs yang baru saja kita buat. Langkah selanjutnya adalah menekan icon pencil untuk mengedit redirect URIs. <img src="https://user-images.githubusercontent.com/10989147/115206394-befbce00-a124-11eb-84cf-30abd7f16871.png" width="80%">
+15. Pada bagian Authorized redirect URIs, lengkapi redirect URIs dengan daftar URI berikut:
+    - https://nama-desa.desa.id/index.php/first/get_form_info
+    - http://berputar.opensid.my.id/first/get_form_info <img src="https://user-images.githubusercontent.com/10989147/115206143-7d6b2300-a124-11eb-8692-8eb8a662f7cc.png" width="80%">
+### Buat project script
+16. Selanjutnya buat project Apps Script baru. Kunjungi https://www.google.com/script/start/ . Kemudian tekan Start Scripting. <img src="https://user-images.githubusercontent.com/10989147/115206605-f66a7a80-a124-11eb-91b3-cd97249cb5fa.png" width="80%">
+17. Pada halaman dashboard Apps Script, tekan New Project <img src="https://user-images.githubusercontent.com/10989147/115206231-9673d400-a124-11eb-956f-52516773c622.png" width="80%">
+18. Anda akan diarahkan pada halaman kerja untuk Project Apps Script yang baru. <img src="https://user-images.githubusercontent.com/10989147/115206182-86f48b00-a124-11eb-89b8-dfb8481d7930.png" width="80%">
+
+<img src="" width="80%">
