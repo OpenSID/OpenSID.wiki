@@ -5,7 +5,7 @@ Untuk menjalankan OpenSID diperlukan spesifikasi minimal perangkat lunak yakni s
 - [x] Minimal PHP versi 7.3 dan extension yang diperlukan.
 - [x] Minimal MySQL 5.6.5 (2012-04-10, Milestone 8); diperlukan untuk memungkinkan adanya beberapa kolom berisi TIMESTAMP pada suatu tabel.
     > Untuk pengguna linux, install: php-gd
-- [x] Berjalan Optimal pada MySQL 5.7.x atau MariaDB 10.3.x (seperti situs https://demo.opensid.or.id dan https://berputar.opensid.or.id
+- [x] Berjalan Optimal pada MySQL 5.7.x atau MariaDB 10.3.x (seperti situs https://demo.opensid.or.id dan https://berputar.opensid.or.id)
 - [x] Web Server (Apache, Nginx, IIS, Litespeed)
 
 Untuk memudahkan, kebanyakan pengguna SID umumnya memakai XAMPP untuk menyiapkan server yang dibutuhkan.
