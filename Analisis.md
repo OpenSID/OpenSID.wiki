@@ -70,6 +70,12 @@ Bilangan Pembagi : diisi dengan angka contoh : 1
 Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Rincian Analisis]].
 
 ## Import Google Form
+### Panduan mendapatkan ID Google Form untuk Impor Analisis
+1. Anda dapat mendapatkan ID Google Form dari link URL Google Form Anda pada mode edit (bukan mode view/pratinjau). Selain itu, pastikan bahwa email yang Anda gunakan mendapatkan akses untuk mengedit Google Form tersebut. Sebagai contoh dapat digambarkan pada gambar berikut:
+Gambar di bawah menunjukkan bahwa ID Google Form tersebut adalah **10LS50kT95xj_L4NxJaiIdFWCu-pUzAummP1OlhBlA48** <img src="https://user-images.githubusercontent.com/10989147/115256076-1c117700-a159-11eb-9ddc-c4b7f0423f36.png" width="80%">
+2. Anda tidak dapat menggunakan ID Google Form pada mode view/pratinjau, seperti gambar di bawah ini. Kode **1FAIpQLSdBuc3X_qa91EKwhM7FEsVo2CBBjEKhevC2ZfkAOZW4czsMJA **bukan ID Google Form pada mode edit, sehingga kode tersebut tidak dapat digunakan. <img src="https://user-images.githubusercontent.com/10989147/115256043-1320a580-a159-11eb-9124-b614717a825b.png" width="80%">
+3. Masukkan ID Google Form mode edit Anda pada isian Modal Impor Analisis seperti gambar di bawah ini. Lanjutkan ke proses selanjutnya. <img src="https://user-images.githubusercontent.com/10989147/115256062-19af1d00-a159-11eb-8051-0fbfced05921.png" width="80%">
+
 ### Panduan (Teknis) Instalasi AppScript Fitur Import Google Form OpenSID
 Asset link:
 * https://github.com/OpenSID/OpenSID-Scripts/blob/main/GFormAnalisis.gs
@@ -109,12 +115,9 @@ Asset link:
 29. Kemudian kembali pada panel Deploy -> Manage Deployment. <img src="https://user-images.githubusercontent.com/10989147/115206357-b6a39300-a124-11eb-948f-3c7844f777e3.png" width="80%">
 30. Pilih Create Deployment kembali. <img src="https://user-images.githubusercontent.com/10989147/115206212-907df300-a124-11eb-8d86-dc62b4e449f8.png" width="80%">
 31. Pilih tipe deployment API Executable. Kemudian akan tampil modal berikut. <img src="https://user-images.githubusercontent.com/10989147/115206382-bc997400-a124-11eb-8bce-81aa1df48997.png" width="80%">
-32. Isikan Description dan pilih hak akses dengan ‘Anyone with Google Account’. kemudian ketik Deploy. Tunggu beberapa saat. <img src="https://user-images.githubusercontent.com/10989147/115205863-311fe300-a124-11eb-900c-0415341f5485.png" width="80%">
+32. Isikan Description dan pilih hak akses dengan ‘Anyone with Google Account’. kemudian ketik Deploy. <img src="https://user-images.githubusercontent.com/10989147/115205863-311fe300-a124-11eb-900c-0415341f5485.png" width="80%">
 33. Langkah selanjutnya adalah mengubah script ID yang ada pada menu pengaturan aplikasi OpenSID. Untuk mendapatkan script ID dari API yang baru di deploy, tekan Deploy -> Manage Deployment.
 34. Pada bagian Deployment ID, tekan Copy. <img src="https://user-images.githubusercontent.com/10989147/115206111-75ab7e80-a124-11eb-9a5b-617586a74d39.png" width="80%">
 35. Tempelkan script ID pada variabel Api Gform id Script, lalu tekan simpan. <img src="https://user-images.githubusercontent.com/10989147/115254089-39dddc80-a157-11eb-9648-95e4d7357609.png" width="80%">
 36. Selanjutnya kembali pada halaman GCP Project Anda. Tekan API & Services -> Credentials. Kemudian unduh OAuth 2.0 yang tadi sudah disesuaikan redirect URIs nya. <img src="https://user-images.githubusercontent.com/10989147/115206371-b99e8380-a124-11eb-890c-82f7646a9369.png" width="80%">
 37. Buka file dengan ektensi .json hasil download tersebut dengan text editor, copy seluruh isinya, kemudian paste di menu pengaturan aplikasi pada variable Api Gform Credential, setelah di copy klik simpan. <img src="https://user-images.githubusercontent.com/10989147/115254089-39dddc80-a157-11eb-9648-95e4d7357609.png" width="80%">
-
-
-<img src="" width="80%">
