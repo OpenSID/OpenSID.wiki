@@ -138,13 +138,13 @@
 * [[Anjungan]]
 * [[Pengaturan Layanan Mandiri]]
 
-## **Halaman Layanan Mandiri**
-**[[Mandiri Login]]**<br>
-**[[Mandiri Beranda]]**<br>
-**[[Mandiri Profil]]**<br>
-**[[Mandiri Surat]]**<br>
-**[[Mandiri Pesan]]**<br>
-**[[Mandiri Bantuan]]**<br>
+**Halaman Layanan Mandiri**
+* [[Mandiri Login]]
+* [[Mandiri Beranda]]
+* [[Mandiri Profil]]
+* [[Mandiri Surat]]
+* [[Mandiri Pesan]]
+* [[Mandiri Bantuan]]
 
 ## Lainnya
 **Dll**
