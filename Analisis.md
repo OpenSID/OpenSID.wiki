@@ -70,14 +70,19 @@ Bilangan Pembagi : diisi dengan angka contoh : 1
 Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Rincian Analisis]].
 
 ## Impor Data Survei Google Form Ke Master Analisis
+- [Tentang Impor Survei Google Form](#tentang-impor-survei-google-form)
+- [Panduan Mendapatkan id Google Form Untuk Impor Ananlisis](#panduan-mendapatkan-id-google-form-untuk-impor-analisis)
+- [Panduan Teknis Instalasi AppScript](#panduan-teknis-instalasi-appscript)
+
+### Tentang Impor Survei Google Form
 Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data SDGs yg sedang di lakukan desa. Contoh skenario penggunaan:
-1. Buat google form untuk survei
-2. Petugas mendatangi warga membawa tablet (atau HP) , supaya petugas bisa langsung wawancara warga dan mengisikan data survei ke google form
+1. Buat google form untuk survei.
+2. Petugas mendatangi warga membawa tablet (atau HP) , supaya petugas bisa langsung wawancara warga dan mengisikan data survei ke google form.
 3. Setelah semua survei terisi, impor google form tersebut ke master analisis OpenSID.
 
 Dengan skenario ini, penyiapan dan pengisian kertas fisik bisa dihindari. Form kertas tetap bisa digunakan sebagai backup atau kalau arsip fisik diperlukan.
 
-### Panduan mendapatkan ID Google Form untuk Impor Analisis
+### Panduan Mendapatkan id Google Form Untuk Impor Analisis
 <p align="center">
    <a href="https://www.youtube.com/watch?v=5zelKvrkKAg">
       <img width="460" height="300" src="https://img.youtube.com/vi/5zelKvrkKAg/0.jpg">
@@ -89,7 +94,7 @@ Gambar di bawah menunjukkan bahwa ID Google Form tersebut adalah **10LS50kT95xj_
 2. Anda tidak dapat menggunakan ID Google Form pada mode view/pratinjau, seperti gambar di bawah ini. Kode **1FAIpQLSdBuc3X_qa91EKwhM7FEsVo2CBBjEKhevC2ZfkAOZW4czsMJA **bukan ID Google Form pada mode edit, sehingga kode tersebut tidak dapat digunakan. <img src="https://user-images.githubusercontent.com/10989147/115256043-1320a580-a159-11eb-9124-b614717a825b.png" width="80%">
 3. Masukkan ID Google Form mode edit Anda pada isian Modal Impor Analisis seperti gambar di bawah ini. <img src="https://user-images.githubusercontent.com/10989147/115256062-19af1d00-a159-11eb-8051-0fbfced05921.png" width="80%">
 
-### Panduan (Teknis) Instalasi AppScript Fitur Import Google Form OpenSID
+### Panduan Teknis Instalasi AppScript
 Asset link:
 * https://github.com/OpenSID/OpenSID-Scripts/blob/main/GFormAnalisis.gs
 * https://developers.google.com/apps-script/api/quickstart/php
