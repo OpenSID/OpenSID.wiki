@@ -69,9 +69,20 @@ Bilangan Pembagi : diisi dengan angka contoh : 1
 
 Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Rincian Analisis]].
 
-## Import Google Form
+## Impor Data Survei Google Form Ke Master Analisis
+Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data SDGs yg sedang di lakukan desa. Contoh skenario penggunaan:
+1. Buat google form untuk survei
+2. Petugas mendatangi warga membawa tablet (atau HP) , supaya petugas bisa langsung wawancara warga dan mengisikan data survei ke google form
+3. Setelah semua survei terisi, impor google form tersebut ke master analisis OpenSID.
+
+Dengan skenario ini, penyiapan dan pengisian kertas fisik bisa dihindari. Form kertas tetap bisa digunakan sebagai backup atau kalau arsip fisik diperlukan.
+
 ### Panduan mendapatkan ID Google Form untuk Impor Analisis
-[![Tutorial Impor Survei Google Forms Ke Master Analisis](https://img.youtube.com/vi/5zelKvrkKAg/0.jpg)](https://www.youtube.com/watch?v=5zelKvrkKAg)
+<p align="center">
+   <a href="https://www.youtube.com/watch?v=5zelKvrkKAg">
+      <img width="460" height="300" src="https://img.youtube.com/vi/5zelKvrkKAg/0.jpg">
+   </a>
+</p>
 
 1. Anda dapat mendapatkan ID Google Form dari link URL Google Form Anda pada mode edit (bukan mode view/pratinjau). Selain itu, pastikan bahwa email yang Anda gunakan mendapatkan akses untuk mengedit Google Form tersebut. Sebagai contoh dapat digambarkan pada gambar berikut:
 Gambar di bawah menunjukkan bahwa ID Google Form tersebut adalah **10LS50kT95xj_L4NxJaiIdFWCu-pUzAummP1OlhBlA48** <img src="https://user-images.githubusercontent.com/10989147/115256076-1c117700-a159-11eb-9ddc-c4b7f0423f36.png" width="80%">
