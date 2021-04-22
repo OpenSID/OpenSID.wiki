@@ -73,8 +73,8 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
 - [Tentang Impor Survei Google Form](#tentang-impor-survei-google-form)
 - [Panduan Mendapatkan id Google Form Untuk Impor Ananlisis](#panduan-mendapatkan-id-google-form-untuk-impor-analisis)
 - [Panduan Teknis Membuat Credentials Google](#panduan-teknis-membuat-credentials-google)
-  - [Membuat Service Accout](#membuat-service-account)
-  - [Membuat Service Accout Key](#membuat-service-account-key)
+  - [Membuat Akun Layanan](#membuat-akun-layanan)
+  - [Membuat Kunci Akun Layanan](#membuat-kunci-akun-layanan)
 - [Panduan Teknis Instalasi AppScript](#panduan-teknis-instalasi-appscript)
 
 ### Tentang Impor Survei Google Form
@@ -102,10 +102,10 @@ Topik ini menunjukkan cara cepat mengautentikasi ke [Google Cloud API](https://c
 
 Sebelum melanjutkan, sebaiknya semua developer Google Cloud membaca topik [ringkasan Autentikasi](https://cloud.google.com/docs/authentication) terlebih dahulu untuk memahami cara kerja autentikasi di Google Cloud, termasuk [skenario dan strategi](https://cloud.google.com/docs/authentication#strategies) umum. Selain itu, sebelum menerapkan aplikasi ke lingkungan produksi, pastikan Anda telah membaca [Mengautentikasi sebagai akun layanan](https://cloud.google.com/docs/authentication/production).
 
-### Membuat Service Accout
-1. Di Cloud Console, silahkan pergi ke halaman [Create service account](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts/create?supportedpurview=project&_ga=2.195113132.1099661839.1618978197-225386009.1576098262&_gac=1.60153567.1618885602.Cj0KCQjw1PSDBhDbARIsAPeTqre7UmOfExSg64W4U6pMDAdhxebknRc8NA0eGYBmqb5rj_XpOxHLFesaAgshEALw_wcB)
+#### Membuat Akun Layanan
+1. Di Cloud Console, buka halaman [Buat akun layanan](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts/create?supportedpurview=project&_ga=2.195113132.1099661839.1618978197-225386009.1576098262&_gac=1.60153567.1618885602.Cj0KCQjw1PSDBhDbARIsAPeTqre7UmOfExSg64W4U6pMDAdhxebknRc8NA0eGYBmqb5rj_XpOxHLFesaAgshEALw_wcB)
 2. Pilih sebuah proyek
-3. Di **Service account name**, masukkan nama. Cloud cConsole mengisi bidang **Service account ID** berdasarkan nama ini.
+3. Di **Nama akun layanan**, masukkan nama. Cloud cConsole mengisi bidang **ID akun Layanan** berdasarkan nama ini.
 4. Klik buat.
 5. Klik bidang **Pilih peran** 
  Di bawah **Akses cepat**, klik **Dasar**, lalu klik **Pemilik**.
@@ -113,7 +113,7 @@ Sebelum melanjutkan, sebaiknya semua developer Google Cloud membaca topik [ringk
 6. Kilk **Lanjutkan**
 7. Klik **Selesai** untuk menyelesaikan pembuatan service account. Jangan tutup jendela browser Anda. Anda akan menggunakannya di langkah berikutnya.
 
-### Membuat Service Accout Key
+#### Membuat Kunci Akun Layanan
 1. Di Cloud Console, klik alamat email untuk akun layanan yang Anda buat.
 2. Klik **Tombol**.
 3. Klik **Tambahkan kunci**, lalu klik **Buat kunci baru**.
