@@ -71,13 +71,13 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
 
 ## Impor Data Survei Google Form Ke Master Analisis
 - [Tentang Impor Survei Google Form](#tentang-impor-survei-google-form)
-- [Panduan Mendapatkan id Google Form Untuk Impor Ananlisis](#panduan-mendapatkan-id-google-form-untuk-impor-analisis)
 - [Panduan Teknis Membuat Credentials Google](#panduan-teknis-membuat-credentials-google)
   - [Membuat Akun Layanan](#membuat-akun-layanan)
   - [Membuat Kunci Akun Layanan](#membuat-kunci-akun-layanan)
 - [Panduan Teknis Instalasi AppScript](#panduan-teknis-instalasi-appscript)
   - [Menyiapkan Script Untuk Impor Analisis](#menyiapkan-script-untuk-impor-analisis)
-- [Panduan Pengguna Impor Survei Google Form](#panduan-impor-survei-google-form)
+- [Panduan Pengguna Impor Survei Google Form](#panduan-pengguna-impor-survei-google-form)
+  - [Panduan Mendapatkan id Google Form Untuk Impor Ananlisis](#panduan-mendapatkan-id-google-form-untuk-impor-analisis)
 
 ### Tentang Impor Survei Google Form
 Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data SDGs yg sedang di lakukan desa. Contoh skenario penggunaan:
@@ -86,18 +86,6 @@ Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data S
 3. Setelah semua survei terisi, impor google form tersebut ke master analisis OpenSID.
 
 Dengan skenario ini, penyiapan dan pengisian kertas fisik bisa dihindari. Form kertas tetap bisa digunakan sebagai backup atau kalau arsip fisik diperlukan.
-
-### Panduan Mendapatkan id Google Form Untuk Impor Analisis
-<p align="center">
-   <a href="https://www.youtube.com/watch?v=5zelKvrkKAg">
-      <img width="460" height="300" src="https://img.youtube.com/vi/5zelKvrkKAg/0.jpg">
-   </a>
-</p>
-
-1. Anda dapat mendapatkan ID Google Form dari link URL Google Form Anda pada mode edit (bukan mode view/pratinjau). Selain itu, pastikan bahwa email yang Anda gunakan mendapatkan akses untuk mengedit Google Form tersebut. Sebagai contoh dapat digambarkan pada gambar berikut:
-Gambar di bawah menunjukkan bahwa ID Google Form tersebut adalah **10LS50kT95xj_L4NxJaiIdFWCu-pUzAummP1OlhBlA48** <img src="https://user-images.githubusercontent.com/10989147/115256076-1c117700-a159-11eb-9ddc-c4b7f0423f36.png" width="80%">
-2. Anda tidak dapat menggunakan ID Google Form pada mode view/pratinjau, seperti gambar di bawah ini. Kode **1FAIpQLSdBuc3X_qa91EKwhM7FEsVo2CBBjEKhevC2ZfkAOZW4czsMJA **bukan ID Google Form pada mode edit, sehingga kode tersebut tidak dapat digunakan. <img src="https://user-images.githubusercontent.com/10989147/115256043-1320a580-a159-11eb-9124-b614717a825b.png" width="80%">
-3. Masukkan ID Google Form mode edit Anda pada isian Modal Impor Analisis seperti gambar di bawah ini. <img src="https://user-images.githubusercontent.com/10989147/115256062-19af1d00-a159-11eb-8051-0fbfced05921.png" width="80%">
 
 ### Panduan Teknis Membuat Credentials Google
 Topik ini menunjukkan cara cepat mengautentikasi ke [Google Cloud API](https://cloud.google.com/apis) untuk tujuan pengujian. Ini tidak menunjukkan cara mengautentikasi ke non-Google Cloud API, seperti Google Maps Platform API. Untuk informasi tentang kunci API untuk Google Maps Platform API dan SDK.
@@ -153,4 +141,15 @@ Google Apps Script adalah platform pengembangan aplikasi cepat yang mempercepat 
 22. Buka file dengan ektensi .json hasil download tersebut dengan text editor, copy seluruh isinya, kemudian paste di menu pengaturan aplikasi pada variable Api Gform Credential, setelah di copy klik simpan.
 
 ### Panduan Pengguna Impor Survei Google Form
+### Panduan Mendapatkan id Google Form Untuk Impor Analisis
+<p align="center">
+   <a href="https://www.youtube.com/watch?v=5zelKvrkKAg">
+      <img width="460" height="300" src="https://img.youtube.com/vi/5zelKvrkKAg/0.jpg">
+   </a>
+</p>
+
+1. Anda dapat mendapatkan ID Google Form dari link URL Google Form Anda pada mode edit (bukan mode view/pratinjau). Selain itu, pastikan bahwa email yang Anda gunakan mendapatkan akses untuk mengedit Google Form tersebut. Sebagai contoh dapat digambarkan pada gambar berikut:
+Gambar di bawah menunjukkan bahwa ID Google Form tersebut adalah **10LS50kT95xj_L4NxJaiIdFWCu-pUzAummP1OlhBlA48** <img src="https://user-images.githubusercontent.com/10989147/115256076-1c117700-a159-11eb-9ddc-c4b7f0423f36.png" width="80%">
+2. Anda tidak dapat menggunakan ID Google Form pada mode view/pratinjau, seperti gambar di bawah ini. Kode **1FAIpQLSdBuc3X_qa91EKwhM7FEsVo2CBBjEKhevC2ZfkAOZW4czsMJA **bukan ID Google Form pada mode edit, sehingga kode tersebut tidak dapat digunakan. <img src="https://user-images.githubusercontent.com/10989147/115256043-1320a580-a159-11eb-9124-b614717a825b.png" width="80%">
+3. Masukkan ID Google Form mode edit Anda pada isian Modal Impor Analisis seperti gambar di bawah ini. <img src="https://user-images.githubusercontent.com/10989147/115256062-19af1d00-a159-11eb-8051-0fbfced05921.png" width="80%">
 
