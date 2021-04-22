@@ -77,6 +77,7 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
   - [Membuat Kunci Akun Layanan](#membuat-kunci-akun-layanan)
 - [Panduan Teknis Instalasi AppScript](#panduan-teknis-instalasi-appscript)
   - [Menyiapkan Script Untuk Impor Analisis](#menyiapkan-script-untuk-impor-analisis)
+- [Panduan Pengguna Impor Survei Google Form](#panduan-impor-survei-google-form)
 
 ### Tentang Impor Survei Google Form
 Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data SDGs yg sedang di lakukan desa. Contoh skenario penggunaan:
@@ -150,4 +151,6 @@ Google Apps Script adalah platform pengembangan aplikasi cepat yang mempercepat 
 20. Buka pengaturan aplikasi OpenSID Anda, kemudian tempelkan script ID pada variabel Api Gform id Script, lalu tekan simpan.
 21. Selanjutnya kembali pada halaman GCP Project Anda. Tekan API & Services -> Credentials. Kemudian unduh OAuth 2.0 yang tadi sudah disesuaikan redirect url-nya.
 22. Buka file dengan ektensi .json hasil download tersebut dengan text editor, copy seluruh isinya, kemudian paste di menu pengaturan aplikasi pada variable Api Gform Credential, setelah di copy klik simpan.
+
+### Panduan Pengguna Impor Survei Google Form
 
