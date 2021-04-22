@@ -76,6 +76,7 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
   - [Membuat Akun Layanan](#membuat-akun-layanan)
   - [Membuat Kunci Akun Layanan](#membuat-kunci-akun-layanan)
 - [Panduan Teknis Instalasi AppScript](#panduan-teknis-instalasi-appscript)
+  - [Menyiapkan Script Untuk Impor Analisis](#menyiapkan-script-untuk-impor-analisis)
 
 ### Tentang Impor Survei Google Form
 Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data SDGs yg sedang di lakukan desa. Contoh skenario penggunaan:
