@@ -102,6 +102,8 @@ Topik ini menunjukkan cara cepat mengautentikasi ke [Google Cloud API](https://c
 
 Sebelum melanjutkan, sebaiknya semua developer Google Cloud membaca topik [ringkasan Autentikasi](https://cloud.google.com/docs/authentication) terlebih dahulu untuk memahami cara kerja autentikasi di Google Cloud, termasuk [skenario dan strategi](https://cloud.google.com/docs/authentication#strategies) umum. Selain itu, sebelum menerapkan aplikasi ke lingkungan produksi, pastikan Anda telah membaca [Mengautentikasi sebagai akun layanan](https://cloud.google.com/docs/authentication/production).
 
+Pranala luar: https://cloud.google.com/docs/authentication/getting-started
+
 #### Membuat Akun Layanan
 1. Di Cloud Console, buka halaman [Buat akun layanan](https://console.cloud.google.com/projectselector/iam-admin/serviceaccounts/create?supportedpurview=project&_ga=2.195113132.1099661839.1618978197-225386009.1576098262&_gac=1.60153567.1618885602.Cj0KCQjw1PSDBhDbARIsAPeTqre7UmOfExSg64W4U6pMDAdhxebknRc8NA0eGYBmqb5rj_XpOxHLFesaAgshEALw_wcB)
 2. Pilih sebuah proyek
