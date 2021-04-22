@@ -109,7 +109,7 @@ Sebelum melanjutkan, sebaiknya semua developer Google Cloud membaca topik [ringk
 4. Klik buat.
 5. Klik bidang **Pilih peran** 
  Di bawah **Akses cepat**, klik **Dasar**, lalu klik **Pemilik**.
- > Catatan: Kolom **Peran mempengaruhi resource mana yang dapat diakses akun layanan di project Anda. Anda dapat mencabut peran ini atau memberikan peran tambahan nanti. Dalam lingkungan produksi, jangan berikan peran Pemilik, Editor, atau Penampil. Untuk informasi lebih lanjut, lihat [Memberikan, mengubah, dan mencabut akses ke sumber daya.](https://cloud.google.com/iam/docs/granting-changing-revoking-access)
+ > Catatan: Kolom **Peran** mempengaruhi resource mana yang dapat diakses akun layanan di project Anda. Anda dapat mencabut peran ini atau memberikan peran tambahan nanti. Dalam lingkungan produksi, jangan berikan peran Pemilik, Editor, atau Penampil. Untuk informasi lebih lanjut, lihat [Memberikan, mengubah, dan mencabut akses ke sumber daya.](https://cloud.google.com/iam/docs/granting-changing-revoking-access)
 6. Kilk **Lanjutkan**
 7. Klik **Selesai** untuk menyelesaikan pembuatan service account. Jangan tutup jendela browser Anda. Anda akan menggunakannya di langkah berikutnya.
 
