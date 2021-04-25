@@ -77,5 +77,38 @@ Sebagaimana dijelaskan sebelumnya, bahwa terdapat beberapa kategori pengguna. Ba
 
 Pengamanan online, anjuran pola kode sandi, perubahan dsbnya
 
+## Pengelolaan Group Pengguna
+Fitur group pengguna bertujuan membatasi akses dan menu yngg ditampilkan bagi petugas yngg diberikan tugas khusus, misalnya Petugas data entri SDGs. Petugas seperti itu cukup melihat menu tertentu saja sesuai tugas mereka. Selain mencegah akses ke menu lain, juga akan mengurangi kebingungan petugas kalau dihadapi dengan begitu banyak menu yg tidak relevan bagi mereka.
+
+### Menambah Group Pengguna
+Untuk menambahkan group pengguna, ikuti langkah-langkah berikut:
+1. Klik tombol **Tambah Grup Baru**.
+<br><br><img src="https://user-images.githubusercontent.com/10989147/115981856-1e445d00-a5c1-11eb-812c-396b816404dd.png" width="80%">
+
+2. Silahkan lakukan perubahan-perubahan yang diperlukan (_lihat keterangan pada penambahan data group pengguna_). Selanjutnya klik Simpan untuk menyimpan hasil perubahan.
+<br><br><img src="https://user-images.githubusercontent.com/10989147/115981848-18e71280-a5c1-11eb-89e0-74062deaaea6.png" width="80%">
+
+3. Klik Simpan untuk menyimpan data group pengguna.
+
+### Mengubah Data Group Pengguna
+Untuk melakukan perubahan data pengguna, ikuti langkah-langkah berikut:
+1. Klik tombol Ubah.
+<br><br><img src="https://user-images.githubusercontent.com/10989147/115981854-1d133000-a5c1-11eb-8695-548a6f2d3156.PNG" width="80%">
+
+2. Silakan lakukan perubahan-perubahan yang diperlukan (lihat keterangan pada penambahan data group pengguna). Selanjutnya klik Simpan untuk menyimpan hasil perubahan.
+<br><br><img src="https://user-images.githubusercontent.com/10989147/115981858-1f758a00-a5c1-11eb-9ee1-b2bf8a53c698.png" width="80%">
+
+3. Klik Simpan untuk menyimpan data group pengguna.
+
+### Menghapus Group Pengguna
+Untuk menghapus data group pengguna, ikuti langkah-langkah berikut:
+1. Pilih data pengguna yang ingin Anda hapus.
+<br><br><img src="https://user-images.githubusercontent.com/10989147/115981852-1be20300-a5c1-11eb-991e-c58a0123ee6e.PNG" width="80%">
+
+2. Selanjutnya akan muncul pop-up konfirmasi. Klik Hapus.
+<br><br><img src="https://user-images.githubusercontent.com/39736008/97139581-6b1fb600-178d-11eb-9560-a1d9ef15c64b.png" width="80%">
+
+<img src="" width="80%">
+
 #### Artikel terkait
 - [Tanya Jawab Pengaturan Pengguna](https://github.com/OpenSID/OpenSID/wiki/Tanya-Jawab-Pengaturan-Pengguna)
