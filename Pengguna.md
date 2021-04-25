@@ -78,7 +78,7 @@ Sebagaimana dijelaskan sebelumnya, bahwa terdapat beberapa kategori pengguna. Ba
 Pengamanan online, anjuran pola kode sandi, perubahan dsbnya
 
 ## Pengelolaan Group Pengguna
-Fitur group pengguna bertujuan membatasi akses dan menu yngg ditampilkan bagi petugas yngg diberikan tugas khusus, misalnya Petugas data entri SDGs. Petugas seperti itu cukup melihat menu tertentu saja sesuai tugas mereka. Selain mencegah akses ke menu lain, juga akan mengurangi kebingungan petugas kalau dihadapi dengan begitu banyak menu yg tidak relevan bagi mereka.
+Fitur group pengguna bertujuan untuk membatasi akses dan modul yang ditampilkan bagi petugas yngg diberikan tugas khusus, misalnya petugas data entri SDGs. Petugas seperti itu cukup melihat menu tertentu saja sesuai tugas mereka. Selain mencegah akses ke menu lain, juga akan mengurangi kebingungan petugas kalau dihadapi dengan begitu banyak menu yangg tidak relevan bagi mereka.
 
 ### Menambah Group Pengguna
 Untuk menambahkan group pengguna, ikuti langkah-langkah berikut:
