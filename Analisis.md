@@ -121,9 +121,9 @@ Dengan skenario ini, penyiapan dan pengisian survei menggunakan kertas fisik bis
 
 Setelah langkah ini, master analisis telah lengkap dan data respon sudah diimpor. Analisis tersebut sudah siap untuk digunakan menampilkan evaluasi data yang diperlukan.
 
-#### Mengimpor Data Susulan
+#### Mengimpor Respon Susulan
 
-Jika Google Form masih digunakan untuk mengumpulkan data survei susulan (misalnya ada warga yg terlambat mengisi), data susulan tersebut tetap dapat diimpor ke master analisis yg dihasilkan mengikuti petunjuk di atas.
+Jika Google Form masih digunakan untuk mengumpulkan data survei susulan (misalnya ada warga yg terlambat mengisi), respon susulan tersebut tetap dapat diimpor ke master analisis yg dihasilkan mengikuti petunjuk di atas.
 
 5. Sinkronasi google form digunakan untuk mengsinkronasi ketika ada penambahan data dari google form bertujuan untuk tidak mengulangi proses dari 1-4. Untuk melakukan sinkronasi klik sesuai gambar. <img src="https://user-images.githubusercontent.com/10989147/115979293-40cd7a80-a5af-11eb-9d58-ffb6b274f9f5.png" width="80%">
 
