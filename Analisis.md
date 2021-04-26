@@ -81,7 +81,7 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
 
 ### Tentang Impor Survei Google Form
 
-Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei yang mengumpulkan data dari warga. Penggunaan Google Form memungkinkan pengisian data dilakukan secara mandiri oleh warge melalui Internet atau juga untuk fasilitasi pengisian data oleh petugas yang terjun ke lapangan. 
+Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei yang mengumpulkan data dari warga. Penggunaan Google Form memungkinkan pengisian data dilakukan secara mandiri oleh warga melalui Internet atau juga untuk fasilitasi pengisian data oleh petugas yang terjun ke lapangan. 
 
 Contoh skenario penggunaan:
 
@@ -106,6 +106,9 @@ Dengan skenario ini, penyiapan dan pengisian survei menggunakan kertas fisik bis
 
 
 ### Panduan Pengguna Impor Survei Google Form
+
+#### Buat analisis baru dengan cara impor Google Form
+
 1. Klik **Tambah Analisis Baru** kemudian klik **Impor dari Google Form** sesuai gambar <img src="https://user-images.githubusercontent.com/10989147/115686213-2c0c9f00-a383-11eb-891a-185312cea60f.png" width="80%">
 
 2. Akan muncul dialog form untuk mengisi ID Google Form, kemudian Klik **Impor**. Di proses ini Anda akan diminta untuk login menggunakan akun Google Anda sebagai credential setelah selasai ikuti langkah selanjutnya.
@@ -116,15 +119,11 @@ Dengan skenario ini, penyiapan dan pengisian survei menggunakan kertas fisik bis
 
 4. Akan muncul modal form untuk mengisi jawaban, isikan data untuk entry nama analisis, tahun dan subjek analisis kemudian klik **Lanjutkan**. Sampai disini impor survei analisis dengan google form sudah selesai. <img src="https://user-images.githubusercontent.com/10989147/115686306-42b2f600-a383-11eb-84c1-5c00fed14842.png" width="80%">
 
+Setelah langkah ini, master analisis telah lengkap dan data respon sudah diimpor. Analisis tersebut sudah siap untuk digunakan menampilkan evaluasi data yang diperlukan.
+
+#### Mengimpor Data Susulan
+
+Jika Google Form masih digunakan untuk mengumpulkan data survei susulan (misalnya ada warga yg terlambat mengisi), data susulan tersebut tetap dapat diimpor ke master analisis yg dihasilkan mengikuti petunjuk di atas.
+
 5. Sinkronasi google form digunakan untuk mengsinkronasi ketika ada penambahan data dari google form bertujuan untuk tidak mengulangi proses dari 1-4. Untuk melakukan sinkronasi klik sesuai gambar. <img src="https://user-images.githubusercontent.com/10989147/115979293-40cd7a80-a5af-11eb-9d58-ffb6b274f9f5.png" width="80%">
 
-### Panduan Mendapatkan id Google Form Untuk Impor Analisis
-<p align="center">
-   <a href="https://www.youtube.com/watch?v=5zelKvrkKAg">
-      <img width="460" height="300" src="https://img.youtube.com/vi/5zelKvrkKAg/0.jpg">
-   </a>
-</p>
-
-1. Anda dapat mendapatkan ID Google Form dari link URL Google Form Anda pada mode edit (bukan mode view/pratinjau). Selain itu, pastikan bahwa email yang Anda gunakan mendapatkan akses untuk mengedit Google Form tersebut. Sebagai contoh dapat digambarkan pada gambar berikut:
-Gambar di bawah menunjukkan bahwa ID Google Form tersebut adalah **10LS50kT95xj_L4NxJaiIdFWCu-pUzAummP1OlhBlA48** <img src="https://user-images.githubusercontent.com/10989147/115256076-1c117700-a159-11eb-9ddc-c4b7f0423f36.png" width="80%">
-2. Anda tidak dapat menggunakan ID Google Form pada mode view/pratinjau, seperti gambar di bawah ini. Kode **1FAIpQLSdBuc3X_qa91EKwhM7FEsVo2CBBjEKhevC2ZfkAOZW4czsMJA **bukan ID Google Form pada mode edit, sehingga kode tersebut tidak dapat digunakan. <img src="https://user-images.githubusercontent.com/10989147/115256043-1320a580-a159-11eb-9124-b614717a825b.png" width="80%">
