@@ -42,7 +42,7 @@ Kemudian, pasang Credentials GCP Project di Pengaturan > Aplikasi.
 Untuk menjalankan Script impor google form, diperlukan akses ke aplikasi OpenSID yg berisi script terkait. Di pengaturan Credentials, URL aplikasi OpenSID yg akan digunakan (`redirect URL`) juga perlu tersimpan di setting Credentials. Di contoh berikut terlihat `redirect URL` yg digunakan adalah ["https://beta3.opensid.or.id/index.php/first/get_form_info","https://berputar.opensid.or.id/index.php/first/get_form_info"]. Untuk menjaga website tersebut tidak tersedia, tambahkan URL website OpenSID desa yg terpasang online.
 
 ```
-{"web":{"client_id":"2624631465442-rn8685tva754t8ub4eqhb4tttkulfs1v.apps.googleusercontent.com",
+{"web":{"client_id":"2624631465442-rn8685tva754t8ub4eqhb4tttkcontoh.apps.googleusercontent.com",
 "project_id":"gformimport-analisis","auth_uri":"https://accounts.google.com/o/oauth2/auth",
 "token_uri":"https://oauth2.googleapis.com/token","auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs",
 "client_secret":"Z6Y7yJ5SDemSM5XGfcontohSAja",
