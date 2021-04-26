@@ -80,17 +80,34 @@ Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Ri
   - [Panduan Mendapatkan id Google Form Untuk Impor Ananlisis](#panduan-mendapatkan-id-google-form-untuk-impor-analisis)
 
 ### Tentang Impor Survei Google Form
-Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei, seperti data SDGs yg sedang di lakukan desa. Contoh skenario penggunaan:
+
+Fitur ini akan bermanfaat bagi desa untuk memasukkan data survei yang mengumpulkan data dari warga. Penggunaan Google Form memungkinkan pengisian data dilakukan secara mandiri oleh warge melalui Internet atau juga untuk fasilitasi pengisian data oleh petugas yang terjun ke lapangan. 
+
+Contoh skenario penggunaan:
+
 1. Buat google form untuk survei.
 2. Petugas mendatangi warga membawa tablet (atau HP) , supaya petugas bisa langsung wawancara warga dan mengisikan data survei ke google form.
 3. Setelah semua survei terisi, impor google form tersebut ke master analisis OpenSID.
 
-Dengan skenario ini, penyiapan dan pengisian kertas fisik bisa dihindari. Form kertas tetap bisa digunakan sebagai backup atau kalau arsip fisik diperlukan.
+Dengan skenario ini, penyiapan dan pengisian survei menggunakan kertas fisik bisa dihindari. Form kertas tetap bisa digunakan sebagai backup atau kalau arsip fisik diperlukan.
+
+### Langkah Menggunakan Fitur Impor Google Form
+
+1. Proses impor Google Form (struktur dan respons) menggunakan fasilitas Google API. Untuk itu diperlukan akun Google dan pemasangan Google App Script di akun tersebut. Sebaiknya desa membuat akun Google khusus untuk keperluan ini. Petunjuk menyiapkan akun Google untuk tujuan impor Google Form ada di tautan berikut: [[Menyiapkan Akun Google Untuk Impor Google Form]].
+
+2. Setelah akun Google telah disiapkan, credentials/key untuk mengakses Google App Script yang telah dipasang perlu dimasukkan ke `Pengaturan > Aplikasi`. Cara memperoleh credentials tersebut dijelaskan di [[Memasang Credentials Google App Script]].
+
+3. Setelah langkah (1) dan (2) berhasil dilakukan, fitur Impor Google Form siap digunakan. Sebelum digunakan tentunya Google Form yg akan digunakan perlu disiapkan dulu, disebarkan kepada responden dan ditunggu sampai isinya telah lengkap dan siap diimpor. 
+
+4. Sebelum suatu Google Form dapat diimpor, diperlukan  ID dari Google Form tersebut. Untuk memperoleh ID Google Form, ikuti langkah di [[Memperoleh ID Google Form]].
+
+5. Langkah (1) s/d (4) memerlukan keterampilan teknis dan sebaiknya dilakukan oleh petugas yg kompeten. Kalau langkah (1) s/d (4) telah dijalankan, Google Form di langkah (4) sudah siap diimpor. Petunjuk mengimpor Google Form yg telah siap dapat lihat di bawah.
+
 
 ### Panduan Teknis Membuat Credentials Google
 Topik ini menunjukkan cara cepat mengautentikasi ke [Google Cloud API](https://cloud.google.com/apis) untuk tujuan pengujian. Ini tidak menunjukkan cara mengautentikasi ke non-Google Cloud API, seperti Google Maps Platform API. Untuk informasi tentang kunci API untuk Google Maps Platform API dan SDK.
 
-Sebelum melanjutkan, sebaiknya semua developer Google Cloud membaca topik [ringkasan Autentikasi](https://cloud.google.com/docs/authentication) terlebih dahulu untuk memahami cara kerja autentikasi di Google Cloud, termasuk [skenario dan strategi](https://cloud.google.com/docs/authentication#strategies) umum. Selain itu, sebelum menerapkan aplikasi ke lingkungan produksi, pastikan Anda telah membaca [Mengautentikasi sebagai akun layanan](https://cloud.google.com/docs/authentication/production).
+Sebelum /, sebaiknya semua developer Google Cloud membaca topik [ringkasan Autentikasi](https://cloud.google.com/docs/authentication) terlebih dahulu untuk memahami cara kerja autentikasi di Google Cloud, termasuk [skenario dan strategi](https://cloud.google.com/docs/authentication#strategies) umum. Selain itu, sebelum menerapkan aplikasi ke lingkungan produksi, pastikan Anda telah membaca [Mengautentikasi sebagai akun layanan](https://cloud.google.com/docs/authentication/production).
 
 Pranala luar: https://cloud.google.com/docs/authentication/getting-started
 
