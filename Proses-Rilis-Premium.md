@@ -1,0 +1,75 @@
+Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID versi Premium. Proses rilis untuk versi Umum ada di [[Proses Rilis Umum]].
+
+Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. 
+
+Pada versi Premium, sesudah rilis resmi, perubahan dikelola menggunakan dua branch, sbb:
+1. Branch `bug-fix` untuk perbaikan bugs/error yang ditemukan pada rilis resmi sebelumnya. Branch ini di-obfuscate ke branch `rilis-bug-fix`. Branch `rilis-bug-fix` ini yang diberikan kepada pelanggan Fitur Premium;
+2. Branch `rilis-dev` untuk penambahan fitur baru. Branch ini di-obfuscate ke branch `beta`. Branch `beta` ini disediakan bagi para tester untuk diujicoba.
+
+Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
+
+Langkah-langkah membuat rilis:
+
+Sistem penomoran versi OpenSID menggunakan [Calendar Versioning](https://calver.org) dengan format _vYY.MM_, di mana v adalah inisial dari kata Versi, _YY_ adalah Dua digit terakhir tahun rilis, dan _MM_ adalah bulan rilis (contoh _v18.06_ untuk rilis bulan Juni 2018)
+
+_Dua hari sebelum rilis:_
+
+1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan. Dua hari sebelum rilis, bekukan semua perubahan script, dan umumkan di https://www.facebook.com/groups/OpenSID/ mengajak seluruh komunitas untuk ikut melakukan testing. Hanya lakukan perbaikan apabila ada kesalahan fatal akibat perubahan sejak rilis sebelumnya. <br><br> Sebelum membuat posting, yakinkan https://demo.opensid.my.id sudah memuat versi pra-rilis terbaru siap untuk digunakan untuk testing.
+
+
+_Pada hari rilis:_
+
+1. Ubah nomor versi (VERSION) sesuai format di atas pada file `opensid_helper.php`. Juga ubah VERSI_DATABASE menggunakan format YYYYMMDD<nomor-urut-dua-digit>. Sebagai contoh untuk rilis pada tanggal 1 November 2020, ubah menjadi 2020110101. Versi database digunakan untuk memungkinkan migrasi otomatis.
+1. Ubah nama file `catatan_rilis_[versi lama]_pasca.txt` menjadi `catatan_rilis_[versi baru].txt`. Lengkapi catatan rilis di file tersebut.
+1. Di array `$versionMigrate` di file `donjo-app/models/Database_model.php` ubah baris migrasi terakhir mengarahkan ke [versi baru] . Misalnya ubah dari baris<br>`'19.04' => array('migrate' =>'migrasi_1904_ke_1905, 'nextVersion' => NULL)` menjadi <br>`'19.04' => array('migrate' =>'migrasi_1904_ke_1905, 'nextVersion' =>'19.05'),`<br>Tambahkan baris migrasi untuk [versi baru], seperti contoh berikut: <br> `'19.05' => array('migrate' => NULL, 'nextVersion' => NULL)` 
+1. Hapus dan install ulang folder `desa` menggunakan `desa-contoh`. Ini untuk menjamin contoh data awal nanti tidak berisi data tidak terduga. 
+1. Lengkapi contoh data awal menggunakan langkah berikut:
+    1. Restore database ke contoh data awal untuk [versi lama].
+    1. Jalankan _Database > Migrasi DB_.
+    1. Tambahkan contoh data untuk fitur baru yg ditambahkan di rilis ini.
+    1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi baru]. 
+    1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
+    1. Hapus file contoh data awal untuk [versi lama].
+1. Kecuali folder `desa/config` salin semua subfolder `desa` ke `desa-contoh` untuk menggantikan semua subfolder lainnya. Dengan langkah ini, semua file unggahan terkait data contoh awal akan ikut masuk ke `git` dan akan tersedia bagi pengguna.
+1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade dengan me-restore contoh data awal dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
+1. Kirim semua perubahan sebagai `pull request` supaya bisa digabungkan ke branch `master` oleh pengawas rilis.
+1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
+1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. 
+1. Publish rilis. Langkah ini hanya dilakukan setelah ada konfirmasi dari pengawas rilis bahwa langkah 8 telah selesai. Yaitu pull request persiapan rilis telah digabung ke branch `master` pada tanggal 1.
+1. Update situs demo https://demo.opensid.or.id, https://berputar.opensid.or.id dan https://demo.opendk.or.id dengan rilis baru. Petunjuk mengupdate website demo ini ada di [[Memasang Demo di VPS]].
+1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
+1. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru. Akan lebih mudah melengkapi panduan sambil jalan, setelah setiap pull request digabung ke `master`.
+1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
+
+## Testing
+
+Testing perlu melibatkan sebanyak mungkin pengguna. Selalu usahakan memuat versi pra-rilis terkini di situs demo, dan ajak semua anggota komunitas OpenSID di https://www.facebook.com/groups/OpenSID/ untuk ikut mengujicoba dan melaporkan masalah yang ditemukan.
+
+    [Masih dalam penulisan. Silakan bantu]
+
+## Lengkapi Contoh Data Awal
+
+Contoh data awal perlu dilengkapi untuk membantu menjelaskan perbaikan atau fitur baru yang ditambahkan di rilis.
+
+Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secara langsung):
+
+1. Restore data contoh awal menggunakan menu _Database > Backup/Restore_
+2. Kalau ada perubahan yg dilakukan melalui migrasi, jalankan _Database > Migrasi DB_
+3. Ubah/tambah data yang diperlukan melalui fitur aplikasi biasa
+4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
+5. Ubah nama berkas data contoh menggunakan tanggal waktu melakukan backup.
+
+## Lengkapi Panduan
+
+Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/OpenSID/wiki) sesuai dengan perubahan atau penambahan fitur yang dilakukan di rilis.
+
+Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
+
+## Pembuatan Installer
+
+Untuk setiap rilis versi resmi diusahakan adanya installer untuk Windows, supaya memudahkan pengguna pemula yang baru mulai menerapkan OpenSID. Installer yang dibuat umumnya disimpan di Google Drive, dan tautan ke installer tersebut ditambahkan pada masing-masing catatan rilis di https://github.com/OpenSID/OpenSID/releases.
+
+Berikut ini diberikan dua cara untuk membuat installer OpenSID untuk Windows. Silakan pilih cara yang diinginkan.
+
+* Petunjuk pembuatan installer untuk Windows menggunakan innosetup ada di [[Pembuatan Installer Menggunakan Innosetup]].
+* Petunjuk pembuatan installer untuk Windows menggunakan NSIS (Nullsoft Scriptable Install System) ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]].
