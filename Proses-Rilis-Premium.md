@@ -19,6 +19,8 @@ _Dua hari sebelum rilis:_
 
 _Pada hari rilis:_
 
+Lakukan menggunakan branch `rilis-dev`.
+
 1. Ubah nomor versi (VERSION) sesuai format di atas pada file `opensid_helper.php`. Juga ubah VERSI_DATABASE menggunakan format YYYYMMDD<nomor-urut-dua-digit>. Sebagai contoh untuk rilis pada tanggal 1 November 2020, ubah menjadi 2021060101. Versi database digunakan untuk memungkinkan migrasi otomatis.
 1. Lengkapi catatan rilis di file `catatan_rilis.md`.
 1. Di array `$versionMigrate` di file `donjo-app/models/Database_model.php` ubah baris migrasi terakhir mengarahkan ke [versi baru] . Misalnya ubah dari baris<br>`'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' => NULL)` menjadi <br>`'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' =>'21.06'),`<br>Tambahkan baris migrasi untuk [versi baru], seperti contoh berikut: <br> `'21.06' => array('migrate' => NULL, 'nextVersion' => NULL)` 
@@ -65,11 +67,3 @@ Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/Open
 
 Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
 
-## Pembuatan Installer
-
-Untuk setiap rilis versi resmi diusahakan adanya installer untuk Windows, supaya memudahkan pengguna pemula yang baru mulai menerapkan OpenSID. Installer yang dibuat umumnya disimpan di Google Drive, dan tautan ke installer tersebut ditambahkan pada masing-masing catatan rilis di https://github.com/OpenSID/OpenSID/releases.
-
-Berikut ini diberikan dua cara untuk membuat installer OpenSID untuk Windows. Silakan pilih cara yang diinginkan.
-
-* Petunjuk pembuatan installer untuk Windows menggunakan innosetup ada di [[Pembuatan Installer Menggunakan Innosetup]].
-* Petunjuk pembuatan installer untuk Windows menggunakan NSIS (Nullsoft Scriptable Install System) ada di [[Pembuatan-Installer-OpenSID-dengan-menggunakan-NSIS]].
