@@ -2,15 +2,15 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 21.04, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 21.05, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_21.04.exe 64 bit](https://drive.google.com/file/d/1eQsB-B0bUdrBuQ3EzW7Ne8qw9aSk_b4D/view?usp=sharing)
-2. Jalankan installer <em>[Install_OpenSID_V21.04_64_bit.exe]</em>
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_21.05.exe 64 bit](https://drive.google.com/file/d/1b5Oz0ZuGd9gKLwyuMu0r5cj_3aFCwYRY/view?usp=sharing)
+2. Jalankan installer <em>[Install_OpenSID_V21.05_64_bit.exe]</em>
 3. Unduh berkas installer OpenSID Laragon untuk Windows 64 Bit melalui tautan [Setup_OpenSID_Laragon_v21.03.exe 64 bit](https://drive.google.com/file/d/1NMIlTWubkpkg8OwiBEhjNvI0QkF8EbD9/view?usp=sharing)
 4. Jalankan installer <em>[Setup_OpenSID_Laragon_v21.03_x64.exe]</em> 
 
-atau bisa menggunakan script installer berikut [setup_opensid_21.04.zip](https://github.com/OpenSID/OpenSID/archive/v21.04.zip)
-petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.03/README.md)
+atau bisa menggunakan script installer berikut [setup_opensid_21.05.zip](https://github.com/OpenSID/OpenSID/archive/v21.05.zip)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.05/README.md)
 
 Informasi tambahan :
 1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
