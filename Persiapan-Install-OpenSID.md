@@ -8,7 +8,7 @@ Untuk menjalankan OpenSID diperlukan spesifikasi minimal perangkat lunak yakni s
 - [x] Berjalan Optimal pada MySQL 5.7.x atau MariaDB 10.3.x (seperti situs https://demo.opensid.or.id dan https://berputar.opensid.or.id)
 - [x] Web Server (Apache, Nginx, IIS, Litespeed)
 
-Untuk memudahkan, kebanyakan pengguna SID umumnya memakai XAMPP untuk menyiapkan server yang dibutuhkan.
+Untuk memudahkan, kebanyakan pengguna SID umumnya memakai [XAMPP](https://www.apachefriends.org/download.html) untuk menyiapkan server yang dibutuhkan.
 
 ## **PHP Extension**
 Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension sebelum atau sesudah menginstal OpenSID agar berjalan normal. Adapun PHP Extension yg perlu diaktifkan yakni sbb :
