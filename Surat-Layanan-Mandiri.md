@@ -10,7 +10,9 @@ Klik tombol `Ya` di pilihan `Sediakan di Layanan Mandiri`, dan pastikan telah me
 
 ### Surat Yang Tidak Cocok Untuk Layanan Mandiri
 
-Tidak semua surat cocok untuk disediakan melalui Layanan Mandiri. Khususnya, surat yang memerlukan data dari pihak selain warga pemohon (seperti data saksi atau pelapor), sebaiknya tidak disediakan, karena akan membuka celah pelanggaran privasi data. Untuk surat seperti itu, sebaiknya pemohon diharuskan datang langsung ke kantor desa. 
+Tidak semua surat cocok untuk disediakan melalui Layanan Mandiri. Khususnya, surat yang memerlukan data dari pihak selain warga pemohon (seperti data saksi atau pelapor), sebaiknya tidak disediakan, karena akan membuka celah pelanggaran privasi data. 
+
+Sebagai contoh, `Surat Keterangan Untuk Nikah (N-1 s/d N-7)` tidak cocok untuk disediakan melalui Layanan Mandiri. Untuk surat seperti itu, sebaiknya pemohon diharuskan datang langsung ke kantor desa. 
 
 ### Penyesuaian Teknis
 
