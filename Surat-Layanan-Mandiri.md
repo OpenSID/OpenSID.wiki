@@ -57,6 +57,8 @@ Surat bawaan sistem yang telah mengaktifkan keyboard virtual adalah sebagai beri
 * Keterangan Pengantar
 * Keterangan Pindah Penduduk
 
+Surat yang tidak ada kolom yang perlu diisi, seperti Biodata Penduduk, tidak perlu mengaktifkan keyboard virtual.
+
 Surat yang belum ada di daftar di atas perlu disesuaikan dulu sebelum keyboard virtual tersedia di Anjungan.
 
 
