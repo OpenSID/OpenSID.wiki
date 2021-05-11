@@ -46,9 +46,9 @@ Kalau anda membuat surat sendiri, sebaiknya sebagai dasarnya gunakan template fo
 
 ### Mengaktifkan Keyboard Virtual di Anjungan
 
-Keyboard virtual dapat disediakan otomatis pada pengisian form surat di penggunaan Layanan Mandiri di Anjungan. Untuk menyediakan fitur ini diperlukan penyesuaian form template surat, seperti di `surat/surat_ket_pengantar/surat_ket_pengantar.php`. Secara khusus, bagian surat untuk setiap kolom isian seperti terlihat di gambar berikut, harus mengikut sertakan class `<?= jecho($cek_anjungan['keyboard'] == 1, TRUE, 'kbvtext'); ?>`.
+Keyboard virtual dapat disediakan otomatis pada pengisian form surat di penggunaan Layanan Mandiri di Anjungan. Untuk menyediakan fitur ini diperlukan penyesuaian form template surat, seperti di `surat/surat_ket_pengantar/surat_ket_pengantar.php`. Secara khusus, bagian surat untuk setiap kolom isian berisi teks seperti terlihat di gambar berikut, harus mengikut sertakan class `<?= jecho($cek_anjungan['keyboard'] == 1, TRUE, 'kbvtext'); ?>`. Sedangkan untuk setiap kolom isian berisi bilangan, harus mengikut sertakan class `<?= jecho($cek_anjungan['keyboard'] == 1, TRUE, 'kbvnumber'); ?>`
 
-![anjungan-1](https://user-images.githubusercontent.com/249563/117742117-572e3400-b247-11eb-993b-335535d1274e.jpg)
+![anjungan-1](https://user-images.githubusercontent.com/249563/117870791-e8e98000-b2df-11eb-8fb6-9ec562c16af9.jpg)
 
 Surat bawaan sistem yang telah mengaktifkan keyboard virtual adalah sebagai berikut:
 
