@@ -88,13 +88,19 @@ Untuk menyesuaikan form isian surat, ubah file form isian yang ada di folder <em
 
 ### Mengatur Masa Berlaku Surat
 
-Sekarang bisa ditentukan untuk masa berlaku di setiap jenis surat dalam masa jumlah hari, minggu, bulan, atau tahun.
+Masa berlaku dapat ditentukan bagi setiap jenis surat dalam masa jumlah hari, minggu, bulan, atau tahun.
 
 Login halaman Administrator, kemudian masuk Layanan SUrat -> Pengaturan Surat.
 
 Pada halaman Pengaturan Format Surat Desa, bisa lakukan penyesuaian seperti Kode/Klasifikasi Surat, Nama Layanan Surat, Keterangan Pengantar, Disediakan pada Layanan Mandiri dan Masa Berlaku Default.
 
 <img src="https://user-images.githubusercontent.com/46939846/99138746-74ea5a00-2665-11eb-9788-9c31c37f8efe.png" width="80%">
+
+### Menyediakan Surat Pada Layanan Mandiri
+
+Untuk menyediakan suatu jenis surat yang dapat diminta warga melalui Layanan Mandiri, klik tombol `Ya` di pilihan `Sediakan di Layanan Mandiri`. Suatu jenis surat tidak otomatis siap digunakan di Layanan Mandiri. Surat yang akan disediakan untuk Layanan Mandiri perlu memenuhi beberapa syarat.
+
+Keterangan lebih lanjut mengenai penyiapan surat Layanan Mandiri ada di [[Surat-Layanan-Mandiri]].
 
 ### Menampilkan Foto Penduduk di Cetakan Surat Keterangan. 
 
