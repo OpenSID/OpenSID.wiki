@@ -20,4 +20,4 @@ Sekiranya anda mengambil langkah membuat usaha berbasis OpenSID, jangan lupa unt
 
 ### Tags
 
-komersialiasasi, jual-beli, jasa
+komersialisasi, jual-beli, jasa
