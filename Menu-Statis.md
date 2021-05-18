@@ -63,4 +63,8 @@ Seperti tampak pada gambar berikut:
 
 Proses untuk mengubah urutan menu atau sub menu sama seperti yang dijelaskan di atas.
 
+## Menu Statis Lainnya
+
+Pada panduan di atas, dijelaskan ada banyak pilihan jenis link yg bisa ditampilkan di Menu Statis. Salah satu pilihan adalah `Menu Statis Lainnya`. Untuk melihat Halaman Statis yg tersedia, klik tautan berikut: [[Halaman Statis Lainnya]].
+
 
