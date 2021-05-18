@@ -9,6 +9,8 @@ Untuk menampilkan Evaluasi SDGs Desa di Web ikuti langkah berikut :
 
 2. Klik Admin Web > Klik Menu > Klik Menu Statis > KlIk Sub Menu
 
+Perhatian: SDGs Desa bisa juga ditambahkan sebagai menu utama, tidak harus di sub menu. 
+
 ![sdgs-2](https://user-images.githubusercontent.com/249563/118609265-ec0fcf00-b7fd-11eb-940d-fc261f3110ae.jpg)
 
 3. Klik Tambah Sub Menu
