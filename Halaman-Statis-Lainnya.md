@@ -1,4 +1,4 @@
-Pada https://github.com/OpenSID/OpenSID/wiki/Menu-Statis, dijelaskan cara memilih jenis tautan untuk Menu Statis. Salah satu pilihan adalah `Halaman Statis Lainnya`.
+Pada [[Menu-Statis]], dijelaskan cara memilih jenis tautan untuk Menu Statis. Salah satu pilihan adalah `Halaman Statis Lainnya`.
 
 Halaman Statis Lainnya yang tersedia adalah sebagai berikut:
 
@@ -10,4 +10,4 @@ Halaman Statis Lainnya yang tersedia adalah sebagai berikut:
 | Informasi Publik | Menampilkan daftar dokumen informasi publik, seperti dijelaskan di [[Tampilkan-Informasi-Publik-di-Web]]|
 | Peta ||
 | Data Analisis ||
-| SDGs Desa | Menampilkan evaluasi SDGs Desa yang diambil dari portal Kemendesa|
+| SDGs Desa | Menampilkan evaluasi SDGs Desa yang diambil dari portal Kemendesa. Untuk penjelasan lebih lanjut klik [[SDGs]]|
