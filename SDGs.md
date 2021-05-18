@@ -4,16 +4,20 @@ Evaluasi SDGs Desa dapat ditampilkan di Web melalui [[Menu Statis]].
 
 Untuk menampilkan Evaluasi SDGs Desa di Web ikuti langkah berikut :
 1. Sesuaikan Kode Desa di Info Desa > Identitas Desa dengan kode desa pada [Permendagri No. 72 tahun 2019](https://www.kemendagri.go.id/files/2020/PMDN%2072%20TH%202019+lampiran.pdf)
-![2020-09-28_08h47_07](https://user-images.githubusercontent.com/48144047/94382655-c008e600-0167-11eb-84ff-47e51a548334.png)
+
+![sdgs-1](https://user-images.githubusercontent.com/249563/118609247-e74b1b00-b7fd-11eb-89d2-b840ca87d02e.jpg)
 
 2. Klik Admin Web > Klik Menu > Klik Menu Statis > KlIk Sub Menu
-![2020-09-28_09h00_10](https://user-images.githubusercontent.com/48144047/94384159-1710ba00-016c-11eb-9d4d-57d447871bfe.png)
+
+![sdgs-2](https://user-images.githubusercontent.com/249563/118609265-ec0fcf00-b7fd-11eb-940d-fc261f3110ae.jpg)
 
 3. Klik Tambah Sub Menu
-![2020-09-28_09h00_42](https://user-images.githubusercontent.com/48144047/94384170-1bd56e00-016c-11eb-8d72-ea044e92e296.png)\
+
+![sdgs-3](https://user-images.githubusercontent.com/249563/118609273-ed40fc00-b7fd-11eb-83ca-bcc7b508f315.jpg)
 
 4. Isi **Nama Sub Menu** dengan SDGs Desa > **Jenis Link** pilih Halaman Statis Lainnya > **Link** Pilih SDGs Desa > Klik Simpan
-![2020-09-28_09h02_24](https://user-images.githubusercontent.com/48144047/94384191-28f25d00-016c-11eb-92e0-5561c0adb34b.png)
+
+![sdgs-4](https://user-images.githubusercontent.com/249563/118609274-edd99280-b7fd-11eb-88b1-c094816fc21f.jpg)
 
 
 ## Melihat Evaluasi SDGs di Web
@@ -21,5 +25,6 @@ Untuk menampilkan Evaluasi SDGs Desa di Web ikuti langkah berikut :
 Setelah menyiapkan Menu Statis seperti dijelaskan di atas, Evaluasi SDGs Desa dapat dilihat di Web seperti dijelaskan berikut.
 
 1. Masuk ke halaman Web Desa > Klik Profil Desa > Klik SDGs Desa
-![2020-09-28_09h18_30](https://user-images.githubusercontent.com/48144047/94384359-9d2d0080-016c-11eb-8ccd-dd55f583f2c1.png)
+
+![sdgs-5](https://user-images.githubusercontent.com/249563/118609277-edd99280-b7fd-11eb-8ec0-92f57553ac6c.jpg)
 
