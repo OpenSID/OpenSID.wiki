@@ -6,22 +6,33 @@ Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perb
 
 Semua pengembangan fitur baru sejak v21.03 dilakukan di rilis Premium. Perubahan di rilis Umum sejak itu terbatas pada perbaikan bug/error yang mengakibatkan OpenSID tidak dapat digunakan semestinya.
 
-Terlihat di https://github.com/OpenSID/OpenSID/releases, bahwa setiap rilis Umum sampai dengan v21.02 berisi perubahan langsung di rilis Umum. 
+Di lain pihak, terlihat di https://github.com/OpenSID/OpenSID/releases, bahwa setiap rilis Umum sampai dengan v21.02 berisi perubahan langsung di rilis Umum. 
 
 Di [[Rilis-Umum-Yang-Akan-Datang]] dijelaskan isi setiap rilis Umum yang akan datang, termasuk versi Premium mana yang akan digabungkan. 
 
-Mulai v21.10 (1 Oktober 2021), rilis Umum akan beralih murni menjadi versi Premium enam bulan sebelumnya. Jadi v21.03 akan persis sama dengan v21.03-premium. Yaitu v21.10 cukup dibuat dengan mengarahkannya ke v21.03-premium.
+Mulai v21.10 (1 Oktober 2021), rilis Umum akan beralih murni menjadi versi Premium enam bulan sebelumnya. Jadi v21.10 akan persis sama dengan v21.03-premium. Yaitu v21.10 cukup dibuat dengan mengarahkannya ke v21.03-premium. Dan seterusnya.
 
-Tetapi semua rilis Umum sebelumnya, perlu dibuat dengan menggabungkan versi Premium terkait, tidak cukup dengan menggantikan saja. Proses penggabungan perlu dilakukan menggunakan git sbb:
+Tetapi semua rilis Umum sebelum v21.10 perlu dibuat dengan menggabungkan versi Premium terkait, tidak cukup dengan menggantikan saja. Proses penggabungan secara garis besar adalah sebagai berikut:
+
+1. Buat ke dalam satu commit lokal semua perubahan dari versi Premium terakhir yang telah digabung ke rilis Umum sampai dengan versi Premium yang akan digabung pada rilis Umum sekarang
+2. Gabungkan commit tersebut ke branch `master`
+
+Langkah git-nya adalah sebagai berikut:
 
 ```
+git checkout versi premium yg digabung pada rilis umum terakhir
+git checkout -b commit-untuk-digabung
+git merge --squash versi premium yang akan digabung
 git checkout master
-git merge --squash v21.03-premium
+## cari commit terakhir di branch commit-untuk-digabung
+git cherry-pick commit terakhir di commit-untuk-digabung
 ```
 
-Kemudian harus melakukan `conflict resolution`, karena biasanya akan ada banyak bentrok terkait perubahan yang dilakukan sebelumnya di rilis umum yang berbeda dengan perubahan yang dilakukan di rilis Premium.
+Setelah digabung harus melakukan `conflict resolution`, karena biasanya akan ada banyak bentrok terkait perubahan yang dilakukan sebelumnya di rilis umum yang berbeda dengan perubahan yang dilakukan di rilis Premium.
 
-Proses ini sangat rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demo.opensid.or.id supaya pengguna bisa juga ikut melakukan testing.
+Proses di atas bermaksud menghindari pengulangan conflict resolution penggabungan commit-commit sebelumnya, karena sudah dilakukan pada rilis Umum sebelumnya.
+
+Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demo.opensid.or.id supaya pengguna bisa juga ikut melakukan testing.
 
 ## Langkah-langkah membuat rilis
 
