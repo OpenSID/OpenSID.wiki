@@ -41,7 +41,7 @@ Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: ht
 * [Cara melakukan kustomisasi OpenSID](Panduan-Kustomisasi-OpenSID)
 * [Cara ikut mengembangkan OpenSID](Cara-Ikut-Mengembangkan-OpenSID)
 * [Cara mengirimkan hasil koding anda ke OpenSID](Panduan-mengirimkan-perubahan-repo-OpenSID)
-* [Proses rilis](proses-rilis)
+* [Proses rilis umum](proses-rilis-umum). [Proses rilis premium](proses-rilis-premium)
 * [Proses review pull request](proses-review-pull-request)
 
 ### Lain-Lain
