@@ -23,6 +23,8 @@ Langkah git-nya adalah sebagai berikut:
 git checkout versi premium yg digabung pada rilis umum terakhir
 git checkout -b commit-untuk-digabung
 git merge --squash versi premium yang akan digabung
+git add .
+git commit -m "commit untuk digabung"
 git checkout master
 ## cari commit terakhir di branch commit-untuk-digabung
 git cherry-pick commit terakhir di commit-untuk-digabung
