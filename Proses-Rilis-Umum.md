@@ -1,10 +1,31 @@
 Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID versi Umum. Proses rilis untuk versi Premium ada di [[Proses Rilis Premium]].
 
-Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Perubahan yang telah rampung langsung dimasukkan ke branch master sebagai versi pra-rilis yang dapat diunduh kapan saja.
+Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Perubahan yang telah rampung langsung dimasukkan ke branch `master` sebagai versi pra-rilis yang dapat diunduh kapan saja.
 
-Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
+## Penggabungan versi Premium ke rilis Umum
 
-Langkah-langkah membuat rilis:
+Semua pengembangan fitur baru sejak v21.03 dilakukan di rilis Premium. Perubahan di rilis Umum sejak itu terbatas pada perbaikan bug/error yang mengakibatkan OpenSID tidak dapat digunakan semestinya.
+
+Terlihat di https://github.com/OpenSID/OpenSID/releases, bahwa setiap rilis Umum sampai dengan v21.02 berisi perubahan langsung di rilis Umum. 
+
+Di [[Rilis-Umum-Yang-Akan-Datang]] dijelaskan isi setiap rilis Umum yang akan datang, termasuk versi Premium mana yang akan digabungkan. 
+
+Mulai v21.10 (1 Oktober 2021), rilis Umum akan beralih murni menjadi versi Premium enam bulan sebelumnya. Jadi v21.03 akan persis sama dengan v21.03-premium. Yaitu v21.10 cukup dibuat dengan mengarahkannya ke v21.03-premium.
+
+Tetapi semua rilis Umum sebelumnya, perlu dibuat dengan menggabungkan versi Premium terkait, tidak cukup dengan menggantikan saja. Proses penggabungan perlu dilakukan menggunakan git sbb:
+
+```
+git checkout master
+git merge --squash v21.03-premium
+```
+
+Kemudian harus melakukan `conflict resolution`, karena biasanya akan ada banyak bentrok terkait perubahan yang dilakukan sebelumnya di rilis umum yang berbeda dengan perubahan yang dilakukan di rilis Premium.
+
+Proses ini sangat rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demo.opensid.or.id supaya pengguna bisa juga ikut melakukan testing.
+
+## Langkah-langkah membuat rilis
+
+Lakukan langkah-langkah berikut setelah branch `master` sudah siap untuk dirilis.
 
 Sistem penomoran versi OpenSID menggunakan [Calendar Versioning](https://calver.org) dengan format _vYY.MM_, di mana v adalah inisial dari kata Versi, _YY_ adalah Dua digit terakhir tahun rilis, dan _MM_ adalah bulan rilis (contoh _v18.06_ untuk rilis bulan Juni 2018)
 
