@@ -4,7 +4,7 @@ Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perb
 
 Pada versi Premium, sesudah rilis resmi, perubahan dikelola menggunakan dua branch, sbb:
 1. Branch `bug-fix` untuk perbaikan bugs/error yang ditemukan pada rilis resmi sebelumnya. Branch ini di-obfuscate ke branch `rilis-bug-fix`. Branch `rilis-bug-fix` ini yang diberikan kepada pelanggan Fitur Premium;
-2. Branch `rilis-dev` untuk penambahan fitur baru. Semua perbaikan di `bug-fix` juga di-merge ke branch `rilis-dev`. Branch ini di-obfuscate ke branch `beta`. Branch `beta` ini disediakan bagi para tester untuk diujicoba.
+2. Branch `rilis-dev` untuk penambahan fitur baru. Semua perbaikan di `bug-fix` juga di-merge ke branch `rilis-dev`. Branch ini di-obfuscate ke branch `beta`. Branch `beta` ini disediakan bagi para tester untuk diujicoba dan dipasang di https://berputar.opensid.or.id.
 
 Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
@@ -67,3 +67,15 @@ Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/Open
 
 Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
 
+## Sesudah Rilis
+
+Sesudah rilis, hapus branch `bug-fix` yang lama, dan buat branch `bug-fix` baru yang mengarah ke `rilis-dev`:
+
+```
+git checkout rilis-dev
+git branch -D bug-fix
+git checkout -b bug-fix
+git push -uf premium bug-fix
+```
+
+Langkah ini dilakukan untuk memastikan branch `bug-fix` siap untuk melakukan bug-fix, jika diperlukan.
