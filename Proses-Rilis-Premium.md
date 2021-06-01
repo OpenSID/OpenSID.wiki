@@ -79,3 +79,9 @@ git push -uf premium bug-fix
 ```
 
 Langkah ini dilakukan untuk memastikan branch `bug-fix` siap untuk melakukan bug-fix, jika diperlukan.
+
+Obfuscate branch `bug-fix` ke branch `rilis-bug-fix`, menyiapkan branch yg diberikan kepada pengguna.
+
+Obfuscate branch `rilis-dev` ke branch `beta`, menyiapkan branch yg diberikan bagi tester.
+
+
