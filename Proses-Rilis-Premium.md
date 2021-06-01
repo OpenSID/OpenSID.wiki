@@ -80,8 +80,26 @@ git push -uf premium bug-fix
 
 Langkah ini dilakukan untuk memastikan branch `bug-fix` siap untuk melakukan bug-fix, jika diperlukan.
 
-Obfuscate branch `bug-fix` ke branch `rilis-bug-fix`, menyiapkan branch yg diberikan kepada pengguna.
+Obfuscate branch `bug-fix` ke branch `rilis-bug-fix`, menyiapkan branch yg diberikan kepada pengguna, sbb:
+```
+git checkout bug-fix
+git branch -D rilis-bug-fix
+git checkout -b rilis-bug-fix
+## Jalankan make_obfuscate.php
+git add .
+git commit -m "Obfuscate"
+git push -uf premium rilis-bug-fix
+```
 
 Obfuscate branch `rilis-dev` ke branch `beta`, menyiapkan branch yg diberikan bagi tester.
+```
+git checkout rilis-dev
+git branch -D beta
+git checkout -b beta
+## Jalankan make_obfuscate.php
+git add .
+git commit -m "Obfuscate"
+git push -uf premium beta
+```
 
 
