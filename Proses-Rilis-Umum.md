@@ -20,12 +20,11 @@ Tetapi semua rilis Umum sebelum v21.10 perlu dibuat dengan menggabungkan versi P
 Langkah git-nya adalah sebagai berikut:
 
 ```
-git checkout versi premium yg digabung pada rilis umum terakhir
-git checkout -b commit-untuk-digabung
-git merge --squash versi premium yang akan digabung
-git add .
+git checkout versi premium yg digabung pada rilis umum terakhir (pada commit terakhir sebelum obfuscate)
+git checkout -b commit-untuk-digabung 
+git merge --squash versi premium yang akan digabung (pada commit terakhir sebelum obfuscate)
 git commit -m "commit untuk digabung"
-git checkout master
+git checkout master (dari repo OpenSID)
 ## cari commit terakhir di branch commit-untuk-digabung
 git cherry-pick commit terakhir di commit-untuk-digabung
 ```
