@@ -20,6 +20,7 @@
 * [[Impor BIP]]
 * [[Backup dan Restore]]
 * [Migrasi DB](Database)
+* [Sinkronasi DB OpenDK](Sinkronasi-DB-OpenDK)
 
 ## **[[Halaman Website]]**
 -
