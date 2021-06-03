@@ -1,6 +1,15 @@
-_Salin info yang ada di https://github.com/OpenSID/premium/pull/37_
+## OpenDK
 
-Proses sinkronisasi ini akan otomatis menambah atau mengubah atau menghapus data penduduk di OpenDK sesuai dengan setiap perubahan data di OpenSID sehingga data penduduk di OpenDK akan selalu up-to-date dan persisten dgn data OpenSID.
+OpenDK (https://github.com/OpenSID/OpenDK) adalah aplikasi Dashboard Kecamatan, yang bertujuan mengumpulkan data OpenSID dari semua desa pada suatu kecamatan dan menampilkan statistik dan profil kecamatan berdasarkan data tersebut. 
+
+Proses pengumpulan data dari OpenSID desa dilakukan melalui pengiriman data dari OpenSID. Pengiriman data tersebut dapat dilakukan melalui proses ekspor/impor data melalui file, atau secara daring menggunakan API. Kendali pengiriman data ada pada OpenSID, yaitu pengelola OpenSID masing-masing desa yang menentukan kapan mengirim data. OpenDK tidak dapat mengambil data dari OpenSID, melainkan menyediakan fitur impor dan API supaya dapat menerima data kiriman OpenSID. 
+
+## Sinkronisasi Data
+
+Panduan ini menjelaskan proses untuk mengirim data dari OpenSID ke OpenDK secara daring, dengan mengakses API yang disediakan OpenDK.
+
+Proses sinkronisasi ini akan otomatis menambah atau mengubah atau menghapus data penduduk di OpenDK sesuai dengan setiap perubahan data di OpenSID sehingga data penduduk di OpenDK akan selalu sesuai dgn data OpenSID.
+
 Sinkronisasi ini bisa dilakukan secara rutin/berkala sesuai waktu yg dijadwalkan misalnya 2x seminggu ataupun setiap hari.
 
 ### 1. Persiapan (Dilakukan hanya di awal saja)
