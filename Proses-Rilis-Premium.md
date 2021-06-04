@@ -52,10 +52,10 @@ Pull request yang dikirim pelaksana rilis perlu diperiksa oleh pengawas rilis se
 4. Impor contoh data awal menggunakan phpmyadmin and pastikan normal.
 
 Setelah lolos pemeriksaan, gabung pull request tersebut dengan langkah sbb:
-1. Gabung ke branch `rilis-dev`.
+1. Gabung ke branch `rilis-dev` dan push ke repo.
 2. Buat tag versi berakhiran `-clear` untuk menandakan commit terkahir sebelum di-obfuscate. Contoh tag `v21.06-premium-clear`. Tag ini digunakan untuk memudahkan penggabungan rilis premium ke rilis umum.
 3. Hapus branch `rilis` lama dan buat baru, mengarah ke `rilis-dev` yang telah digabung.
-4. Obfuscate branch `rilis` dengan menjalankan `make_obfuscate.php`.
+4. Obfuscate branch `rilis` dengan menjalankan `make_obfuscate.php`. Push ke repo.
 
 Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan.
 
