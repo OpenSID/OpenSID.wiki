@@ -36,12 +36,28 @@ Lakukan menggunakan branch `rilis-dev`.
 1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade dengan me-restore contoh data awal dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
 1. Kirim semua perubahan sebagai `pull request` supaya bisa digabungkan ke branch `rilis-dev` oleh pengawas rilis.
 1. Siapkan draft rilis di https://github.com/OpenSID/premium/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
-1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. 
+1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. Proses review oleh pengawas rilis ada di bawah.
 1. Publish rilis. Langkah ini hanya dilakukan setelah ada konfirmasi dari pengawas rilis bahwa langkah 8 telah selesai. Yaitu pull request persiapan rilis telah digabung ke branch `rilis-dev` pada tanggal 1, dan telah diobfuscate ke branch `beta`.
 1. Update situs demo https://berputar.opensid.or.id dengan rilis baru. Petunjuk mengupdate website demo ini ada di [[Memasang Demo di VPS]].
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
 1. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru. Akan lebih mudah melengkapi panduan sambil jalan, setelah setiap pull request digabung ke `master`.
 1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
+
+### Review sebelum rilis
+
+Pull request yang dikirim pelaksana rilis perlu diperiksa oleh pengawas rilis sebelum digabung ke rilis. Proses review ini mencakup:
+1. Memeriksa setiap file yg diubah.
+2. Memasang dan menjalankan. Periksa migrasi berjalan semestinya dan versi yang ditampilkan benar.
+3. Restore database menggunakan contoh data awal dan pastikan normal.
+4. Impor contoh data awal menggunakan phpmyadmin and pastikan normal.
+
+Setelah lolos pemeriksaan, gabung pull request tersebut dengan langkah sbb:
+1. Gabung ke branch `rilis-dev`.
+2. Buat tag versi berakhiran `-clear` untuk menandakan commit terkahir sebelum di-obfuscate. Contoh tag `v21.06-premium-clear`. Tag ini digunakan untuk memudahkan penggabungan rilis premium ke rilis umum.
+3. Hapus branch `rilis` lama dan buat baru, mengarah ke `rilis-dev` yang telah digabung.
+4. Obfuscate branch `rilis` dengan menjalankan `make_obfuscate.php`.
+
+Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan.
 
 ## Testing
 
