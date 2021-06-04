@@ -8,16 +8,6 @@ Tapi kalau ingin ikut membantu mengembangkan OpenSID, sebagai desa yg komit pada
 
 Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yang akan digabung ke Rilis Umum yang akan datang.
 
-## Masa Transisi dari jeda 3-bulan menjadi 6-bulan
-
-Pada Rilis Umum v21.03, telah digabung Rilis Premium v20.11-premium, berdasarkan jeda 3-bulan yang berlaku pada saat itu. Jeda dari Rilis Premium ke Rilis Umum sekarang telah diubah menjadi 6-bulan.
-
-Rilis Umum v21.04: Tidak ada penambahan fitur, karena dalam masa transisi dari jeda 3-bulan menjadi 6-bulan.
-
-Rilis Umum v21.05: Tidak ada penambahan fitur, karena dalam masa transisi dari jeda 3-bulan menjadi 6-bulan.
-
-Rilis Umum v21.06: Tidak ada penambahan fitur, karena dalam masa transisi dari jeda 3-bulan menjadi 6-bulan.
-
 ## Rilis Selanjutnya
 
 ### Rilis Umum v21.07 = v20.12-premium
