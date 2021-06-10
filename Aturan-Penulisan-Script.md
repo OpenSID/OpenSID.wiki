@@ -181,3 +181,23 @@ Gunakan judul tombol di form modal sebagai berikut, dan letakkan semuanya di bag
 
 ### Penggunaan Style dari class CSS
 Sebaiknya jangan menggabungkan style ke dalam kode, usahakan penggunaan style menggunakan class yang mengarah ke file css
+
+### Penggunaan div class row dan col
+```
+<div class="box-body">
+   <div class="row">
+      <div class="col-sm-12">
+          <b>Contoh</b>
+      </div>
+   </div>
+</div>
+```
+
+Sama saja kalau di tulis : 
+```
+<div class="box-body">
+   <b>Contoh</b>
+</div>
+```
+
+Gunakan div row dan col jika dibutuhkan pembagian layout.
