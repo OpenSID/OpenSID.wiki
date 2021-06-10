@@ -201,3 +201,15 @@ Sama saja kalau di tulis :
 ```
 
 Gunakan div row dan col jika dibutuhkan pembagian layout.
+```
+<div class="box-body">
+   <div class="row">
+      <div class="col-sm-6">
+          <b>Kiri</b>
+      </div>
+      <div class="col-sm-6">
+          <b>Kanan</b>
+      </div>
+   </div>
+</div>
+```
