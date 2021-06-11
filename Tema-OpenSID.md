@@ -1,11 +1,11 @@
-Aplikasi OpenSID didukung oleh beberapa tema yang menarik bagi pengunjung website sistem informasi desa (SID). Beberapa tema mulai dari tema standar sampai tema yang paling populer yang bisa anda digunakan oleh pengguna OpenSID diantaranya : 
+Aplikasi OpenSID didukung oleh beberapa tema yang menarik bagi pengunjung website sistem informasi desa (SID). Beberapa tema mulai dari tema standar sampai tema yang paling populer yang bisa anda digunakan oleh pengguna OpenSID diantaranya: 
 
 # 1. TEMA KLASIK
 ![Tema Klasik](https://user-images.githubusercontent.com/57283157/121661714-1429df80-cad7-11eb-93f5-dfe0d42ffd68.png)
 
 INFO :
 - Responsive : 👎  
-- Free : Free 👍 
+- Versi: Free 👍 
 - Update : 👍 
   Selalu update sesuai dengan versi aplikasi OpenSID.
 - Demo : https://demo.opensid.or.id/
