@@ -60,3 +60,13 @@ INFO :
 - Update : 03 Januari 2021
 - Demo : -
 - Source : https://github.com/OpenSID/tema-hadakewa
+
+# 4. TEMA COSMO
+![Tema Cosmo](https://user-images.githubusercontent.com/57283157/121664615-3bce7700-cada-11eb-84b7-4d95e67a986b.png)
+
+INFO :
+- Responsive : 👍  
+- Versi : Free 👍 
+- Update : 👍
+- Demo : -
+- Source : https://github.com/dikisiswanto/cosmo
