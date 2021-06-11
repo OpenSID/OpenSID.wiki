@@ -11,6 +11,9 @@ INFO :
 - Demo : https://demo.opensid.or.id/
 - Source : https://github.com/OpenSID/OpenSID
 
+***
+
+
 # 2. TEMA NATRA
 ![Tema Natra](https://user-images.githubusercontent.com/57283157/121662178-9a462600-cad7-11eb-9123-3c866c0d84c8.png)
 
@@ -22,6 +25,10 @@ INFO :
 - Demo : https://demo.opensid.or.id/
 - Source : https://github.com/OpenSID/OpenSID atau https://github.com/OpenSID/tema-natra
 
+***
+
+
+
 # 3. TEMA DENATRA
 ![Tema Denatra](https://user-images.githubusercontent.com/57283157/121662411-e42f0c00-cad7-11eb-958e-adb3811cbdb0.png)
 
@@ -40,6 +47,10 @@ INFO :
 - Update : 👍 
 - Demo : https://www.natairaya.desa.id/
 - Source : Hubungi pengurus OpenDesa https://opendesa.id/kontak/
+
+***
+
+
 
 # 3. TEMA SILIR
 ![Tema Silir](https://user-images.githubusercontent.com/57283157/121663780-57854d80-cad9-11eb-8f6c-fcefb5ded434.png)
@@ -51,6 +62,10 @@ INFO :
 - Demo : https://preview.silirdev.com/
 - Source : Hubungi pengurus OpenDesa https://opendesa.id/kontak/
 
+***
+
+
+
 # 4. TEMA HADAKEWA
 ![Tema Hadakewa](https://user-images.githubusercontent.com/57283157/121664130-bcd93e80-cad9-11eb-814c-9eb1329829c9.png)
 
@@ -61,6 +76,10 @@ INFO :
 - Demo : -
 - Source : https://github.com/OpenSID/tema-hadakewa
 
+***
+
+
+
 # 4. TEMA COSMO
 ![Tema Cosmo](https://user-images.githubusercontent.com/57283157/121664615-3bce7700-cada-11eb-84b7-4d95e67a986b.png)
 
@@ -70,3 +89,7 @@ INFO :
 - Update : 👍
 - Demo : -
 - Source : https://github.com/dikisiswanto/cosmo
+
+***
+
+
