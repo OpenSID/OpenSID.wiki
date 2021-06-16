@@ -136,5 +136,11 @@ Perubahan yang dilakukan oleh pe-review perlu dicommit ke branch yang sedang dir
 ### Gabungkan PR ke branch `master`
 Sesudah semua perubahan telah dicommit, branch yang sedang direview perlu digabung ke `master`. Setelah digabung, branch `master` perlu dipush ke Github. Setelah dipush ke Github, hasil PR tersebut langsung tersedia untuk diunduh oleh siapa saja.
 
-### Muat ke situs demo.opensid.my.id
+### Push perubahan tema `natra`
+Tema natra dikelola di repo terpisah di https://github.com/OpenSID/tema-natra dan ditambahkan ke OpenSID menggunakan git subtree di folder `themes/natra`. Perubahan yang dilakukan pada tema natra secara langsung di repo OpenSID akan tersimpan di repo OpenSID. Tetapi juga perlu dipush ke repo natra supaya mengupdate script yang ada di situ. Caranya dengan menjalankan command terminal berikut di folder utama (root):
+```
+git subtree push --prefix themes/natra https://github.com/OpenSID/tema-natra.git master
+```
+
+### Muat ke situs demo.opensid.or.id
 Kita perlu selalu usahakan supaya situs demo di demo.opensid.or.id berisi pra-rilis terkini. Tujuannya supaya pengguna bisa ikut ujicoba, dan juga supaya pengguna yang berminat menggunakan perbaikan/tambahan baru dapat memeriksa dulu sebelum memutuskan apakah mereka akan update ke versi terkini.
