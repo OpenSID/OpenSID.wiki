@@ -1,4 +1,4 @@
-<h1 align="center">Mandiri Bantuan</h1>
+<h1 align="center">Mandiri Pendapat</h1>
 
 ![Mandiri Pendapat1](https://user-images.githubusercontent.com/57283157/122631598-3fc44f80-d0ff-11eb-9167-4f562a6edf83.png)
 
