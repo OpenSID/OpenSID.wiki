@@ -67,14 +67,21 @@
 
 **[[Keuangan]]**
 * [[Import Data Keuangan]]
-* [[Format Post Berita Transparansi Anggaran]]
-* [[Widget Transparansi]]
+* [[Laporan Keuangan]]
+* [[Manual Data Keuangan]]
+* [[Laporan Keuangan Manual]]
+* Lainnya : 
+    * [[Format Post Berita Transparansi Anggaran]]
+    * [[Widget Transparansi]]
 
 **Buku Administrasi Desa**
 * Administrasi Umum
     * [[Buku Peraturan Desa]]
     * [[Buku Keputusan Kepala Desa]]
+    * [[Buku Inventaris Dan Kekayaan Desa]]
     * [Buku Aparat Pemerintah Desa](Pemerintah-Desa)
+    * [[Buku Tanah Kas Desa]]
+    * [[Buku Tanan Di Desa]]
     * [[Buku Agenda - Surat Keluar]]
     * [[Buku Agenda - Surat Masuk]]
     * [[Buku Ekspedisi]]
@@ -86,12 +93,18 @@
     * [[Buku Penduduk Sementara]]
     * [[Buku KTP & KK]]
 * Administrasi Keuangan
-    * [[Buku Keuangan Desa]]
+    * [[Buku Anggaran Pendapatan & Belanja Desa]]
+    * [[Buku Rencana Anggaran Biaya]]
+    * [[Buku Kas Pembantu Kegiatan]]
+    * [[Buku Kas Umum]]
+    * [[Buku Kas Pembantu]]
+    * [[Buku Bank Desa]]
+
 * Administrasi Pembangunan
-    * [[Buku Tanan Di Desa]]
-    * [[Buku Tanah Kas Desa]]
-* Administrasi Lainnya
-    * [[Buku Inventaris Dan Kekayaan Desa]]
+    * [[Buku Rencana Kerja Pembangunan]]
+    * [[Buku Kegiatan Pembangunan]]
+    * [[Buku Inventaris Hasil-Hasil Pembangunan]]
+    * [[Buku Kader Pemberdayaan Masyarakat]]
 
 **[[Analisis]]**<br>
 
@@ -100,6 +113,8 @@
 **[[Pertanahan]]**<br>
 
 **[[Pembangunan]]**<br>
+
+**[[Lapak]]**<br>
 
 **Pemetaan**
 * [[Peta]]
@@ -137,6 +152,7 @@
 * [[Kotak Pesan]]
 * [[Pendaftar Layanan Mandiri]]
 * [[Anjungan]]
+* [[Pendapat]]
 * [[Pengaturan Layanan Mandiri]]
 
 **Halaman Layanan Mandiri**
@@ -146,6 +162,7 @@
 * [[Mandiri Surat]]
 * [[Mandiri Pesan]]
 * [[Mandiri Bantuan]]
+* [[Mandiri Pendapat]]
 
 ## Lainnya
 **Dll**
