@@ -54,7 +54,24 @@ makan akan muncul tampilan dialog berikut:
 Langkah2 sbb:
 1. Klik tombol Aktif/Nonaktifkan Kategori yang ingin diubah statusnya
 ![Tombol Status](https://user-images.githubusercontent.com/57283157/123129059-3bd95a00-d47e-11eb-91f5-49e4297b5f4f.png)
+Maka status kategori akan diubah sesuai dengan status yang di ingikan.
 
+### Hapus Data Kategori
+Langkah2 sbb:
+1. Klik tombol hapus data yang ingin dihapus pada halaman kategori,
+![Tombol Hapus](https://user-images.githubusercontent.com/57283157/123129756-c3bf6400-d47e-11eb-9158-465ac6bd003e.png)
+makan akan muncul tampilan dialog konfirmasi berikut:
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
+Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
+
+### Hapus Data Terpilih Kategori
+Langkah2 sbb:
+1. Pilih terlebih dahulu data yang ingin dihapus dengan cara mencentang data kategori tsb yang ada pada halaman kategori,
+2. Setelah tekan tombol Hapus Data Terpilih Yang Tampil, 
+![Tombol Hapus Data Terpilih](https://user-images.githubusercontent.com/57283157/123130395-552ed600-d47f-11eb-8f12-0810b6db1a43.png)
+makan akan muncul tampilan dialog konfirmasi berikut:
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
+Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
 
 ## 4. Pengaturan
 ![Pengaturan](https://user-images.githubusercontent.com/57283157/123118834-8f937580-d475-11eb-9f8b-73961ef3761f.png)
