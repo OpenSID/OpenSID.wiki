@@ -84,7 +84,7 @@ Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika 
 
 ### 6. Filter
 Langkah2 sbb:
-1. Tekan tombol filter dan tentukan salah satu pilihan yang ada.
+1. Tekan tombol filter yang disedikana (Filter : Status) dan tentukan salah satu pilihan yang ada.
 ![Filter](https://user-images.githubusercontent.com/57283157/123141920-7d243680-d48b-11eb-88a1-578ca3d880ed.png)
 
 ### 7. Pencarian
