@@ -18,12 +18,49 @@ Langkah-langkah menggunakan Modul Lapak, sbb:
 
 
 ## 3. Kategori
+![Kategori](https://user-images.githubusercontent.com/57283157/123118967-adf97100-d475-11eb-8509-814b5976e79f.png)
+Kategori (Kategori Produk) digunakan untuk melakukan pengelompokan produk sesuai dengan selera masing2.
+<br>
+Untuk menggunakan Kategori, tinggal menekan navigasi Kategori makan akan muncul tampilan berikut:
+![Tombol Kategori](https://user-images.githubusercontent.com/57283157/123118940-a934bd00-d475-11eb-8f5e-565bf7cd7ffc.png)
+Beberapa fungsi tombol yang dapat digunakan, sbb:
+1. Filter
+2. Tambah Data
+3. Ubah Data
+4. Hapus Data
+5. Hapus Data Terpilih
+6. Pencarian
+7. Pengurutan
+
+### Tambah Data Kategori
+Langkah2 sbb:
+1. Klik tombol Tambah Data pada halaman kategori,
+![Tombol Tambah Data](https://user-images.githubusercontent.com/57283157/123128041-637bf280-d47d-11eb-875e-f9af622a7788.png)
+makan akan muncul tampilan dialog berikut:
+![Tambah Data](https://user-images.githubusercontent.com/57283157/123118969-af2a9e00-d475-11eb-85ba-21b2c8aeea57.png)
+2. Masukkan nama kategori.
+3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
+
+### Ubah Data Kategori
+Langkah2 sbb:
+1. Klik tombol Ubah Data kategori yang ingin diubah pada halaman kategori,
+![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123128061-670f7980-d47d-11eb-9f6a-885f3e7d6925.png)
+makan akan muncul tampilan dialog berikut:
+![Ubah Data](https://user-images.githubusercontent.com/57283157/123118973-afc33480-d475-11eb-9642-706b0a97046b.png)
+2. Ubah nama kategori.
+3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
+
+### Status Kategori
+Langkah2 sbb:
+1. Klik tombol Aktif/Nonaktifkan Kategori yang ingin diubah statusnya
+![Tombol Status](https://user-images.githubusercontent.com/57283157/123129059-3bd95a00-d47e-11eb-91f5-49e4297b5f4f.png)
 
 
 ## 4. Pengaturan
 ![Pengaturan](https://user-images.githubusercontent.com/57283157/123118834-8f937580-d475-11eb-9f8b-73961ef3761f.png)
 Pengaturan digunakan untuk melakukan penyesuaian dari modul Lapak baik itu bagian Admin maupun yang ditampilkan di halaman website.
 <br>
+Untuk menggunakan Pengaturan, tinggal menekan navigasi pengaturan makan akan muncul tampilan dialog berikut:
 ![Ubah Pengaturan](https://user-images.githubusercontent.com/57283157/123118857-94f0c000-d475-11eb-884b-2e8af0316048.png)
 <br>
 Penyesuaian yang bisa dilakukan pada modul lapak, sbb : 
@@ -33,3 +70,5 @@ Penyesuaian yang bisa dilakukan pada modul lapak, sbb :
 |Jumlah Produk Perhalaman|Banyaknya produk yang ditampilkan setiap halaman di halaman website lapak|10|-|
 |Pesan Singkat Wa|Pesan yang akan ditampilkan setelah menekan tombol beli di halaman website lapak|Saya ingin membeli [nama_produk] yang anda tawarkan di Lapak Desa [link_web]|Ada 2 shortcut yang bisa digunakan, sbb : <br>- `[nama_produk]` = menggati sesuai nama produk yg dipilih <br>- `[link_web]` = mengganti sesuai alamat website lapak|
 |Tampilkan Lapak Web|Untuk menampilkan / menyembunyikan halaman website lapak agar bisa diakses pengunjung|YA|Jika modul lapak belum digunakan bisa disembunyikan terlebih dahulu|
+<br>
+Jika selesai menyesuaikan pengaturan yang diperlukan bisa menekan tombol Simpan atau jika ingin mengembalikan ke pengaturan semula bisa menekan tombol Batal kemudian Simpan.
