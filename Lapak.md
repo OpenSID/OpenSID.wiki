@@ -32,7 +32,7 @@ Beberapa fungsi tombol yang dapat digunakan, sbb:
 ### 1). Tambah Data
 Langkah2 sbb:
 1. Tekan tombol Tambah Data pada halaman Produk,
-![Tombol Tambah Data]()
+![Tombol Tambah Data](https://user-images.githubusercontent.com/57283157/123148549-f1160d00-d492-11eb-9e85-37ea9486cffd.png)
 makan akan muncul tampilan halaman berikut:
 ![Tambah Data](https://user-images.githubusercontent.com/57283157/123118173-fb291300-d474-11eb-983d-831a9bf9e1ab.png)
 2. Masukkan data2 Produk yang diperlukan.
