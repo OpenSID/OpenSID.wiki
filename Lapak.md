@@ -41,7 +41,7 @@ makan akan muncul tampilan halaman berikut:
 ### 2). Ubah Data
 Langkah2 sbb:
 1. Tekan tombol Ubah Data Produk yang ingin diubah pada halaman Produk,
-![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123148549-f1160d00-d492-11eb-9e85-37ea9486cffd.png)
+![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123148554-f2dfd080-d492-11eb-8f9f-2c5ed911ed79.png)
 makan akan muncul tampilan halaman berikut:
 ![Ubah Data](https://user-images.githubusercontent.com/57283157/123118647-683ca880-d475-11eb-81ba-92067c2f56f4.png)
 2. Ubah data2 Produk yang diperlukan.
