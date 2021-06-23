@@ -180,6 +180,13 @@ Langkah2 sbb:
 ![Pengurutan](https://user-images.githubusercontent.com/57283157/123144940-d80b5d00-d48e-11eb-95a5-95e23fed5b74.png)
 maka akan ditampilkan data sesuai pengurutan yang dipilih.
 
+> Tambahan :
+Halaman produk sering ditemui kasus berikut:
+1. Tidak bisa akses halaman produk jika data pelapak atau kategori kosong atau tidak ada yang aktif, maka akan diarahkan untuk mengisi data tsb terlebih dahulu.
+2. Pada saat menambah atau mengubah data produk, jika pilihan satuan tidak ada yang sesuai bisa ditambahkan sendiri dengan mengetiknya secara manual, lihat gambar dibawah.
+3. Pada saat menambah atau mengubah data produk, jika ingin menghapus gambar produk bisa dengan mencentang box yang ada dibawah gambar, lihat gambar dibawah.
+![Tambahan](https://user-images.githubusercontent.com/57283157/123150255-be6d1400-d494-11eb-884c-bcb6c41071cd.png)
+
 ***
 
 ## 3. KATEGORI
