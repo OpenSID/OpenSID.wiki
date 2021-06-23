@@ -12,20 +12,20 @@ Langkah-langkah menggunakan Modul Lapak, sbb:
 
 ***
 
-## 1. Produk
+## 1. PRODUK
 ![Produk](https://user-images.githubusercontent.com/57283157/123118167-f9f7e600-d474-11eb-8a23-ffce8d2e2ff7.png)
 <br>
 
 
 ***
 
-## 2. Pelapak
+## 2. PELAPAK
 <br>
 
 
 ***
 
-## 3. Kategori
+## 3. KATEGORI
 ![Kategori](https://user-images.githubusercontent.com/57283157/123118967-adf97100-d475-11eb-8509-814b5976e79f.png)
 Kategori (Kategori Produk) digunakan untuk melakukan pengelompokan produk sesuai dengan selera masing2.
 <br>
@@ -101,7 +101,7 @@ maka akan ditampilkan data sesuai pengurutan yang dipilih.
 
 ***
 
-## 4. Pengaturan
+## 4. PENGATURAN
 ![Pengaturan](https://user-images.githubusercontent.com/57283157/123118834-8f937580-d475-11eb-9f8b-73961ef3761f.png)
 Pengaturan digunakan untuk melakukan penyesuaian dari modul Lapak baik itu bagian Admin maupun yang ditampilkan di halaman website.
 <br>
