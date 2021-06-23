@@ -24,7 +24,7 @@
 
 ## **[[Halaman Website]]**
 **[[Utama]]**<br>
-**[[Lapak]]**<br>
+**[[Lapak Web]]**<br>
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
