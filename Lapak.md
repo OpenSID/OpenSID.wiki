@@ -26,17 +26,17 @@ Pelapak (Pelapak Produk) digunakan untuk melakukan pengelompokan produk sesuai d
 Untuk menggunakan Pelapak, tinggal menekan navigasi Pelapak makan akan muncul tampilan berikut:
 ![Tombol Pelapak](https://user-images.githubusercontent.com/57283157/123119054-c2d60480-d475-11eb-83f6-249fd74e4e3e.png)
 Beberapa fungsi tombol yang dapat digunakan, sbb:
-1. Tambah Data
-2. Ubah Data
-3. Hapus Data
-4. Ubah Status
-5. Hapus Data Terpilih
-6. Lokasi
-7. Filter
-8. Pencarian
-9. Pengurutan
+1). Tambah Data
+2). Ubah Data
+3). Hapus Data
+4). Ubah Status
+5). Hapus Data Terpilih
+6). Lokasi
+7). Filter
+8). Pencarian
+9). Pengurutan
 
-### 1. Tambah Data
+### 1). Tambah Data
 Langkah2 sbb:
 1. Tekan tombol Tambah Data pada halaman Pelapak,
 ![Tombol Tambah Data](https://user-images.githubusercontent.com/57283157/123144953-dc377a80-d48e-11eb-8121-5738350e072f.png)
@@ -45,7 +45,7 @@ makan akan muncul tampilan dialog berikut:
 2. Pilih nama Pelapak yang tersedia (nama pelapak diambil dari penduduk hidup) dan masukkan nomer telepon jika diperlukan. Nomer telepon akan tersi otomatis jika di data penduduk sudah tersisi. 
 3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
 
-### 2. Ubah Data
+### 2). Ubah Data
 Langkah2 sbb:
 1. Tekan tombol Ubah Data Pelapak yang ingin diubah pada halaman Pelapak,
 ![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123144961-de013e00-d48e-11eb-8287-c1a05cafbfb6.png)
@@ -54,13 +54,13 @@ makan akan muncul tampilan dialog berikut:
 2. Ubah Pelapak dengan memilih data yang tersedia dan ubah juga nomer telepon jika diperlukan.
 3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
 
-### 3. Ubah Status
+### 3). Ubah Status
 Langkah2 sbb:
 1. Tekan tombol Aktif/Nonaktifkan Pelapak yang ingin diubah statusnya
 ![Tombol Status](https://user-images.githubusercontent.com/57283157/123144946-d9d52080-d48e-11eb-8349-c0b5b3d62c79.png)
 Maka status Pelapak akan diubah sesuai dengan status yang di ingikan.
 
-### 4. Hapus Data
+### 4). Hapus Data
 Langkah2 sbb:
 1. Tekan tombol hapus data yang ingin dihapus pada halaman Pelapak,
 ![Tombol Hapus](https://user-images.githubusercontent.com/57283157/123144923-d2157c00-d48e-11eb-9ccc-a359b434b414.png)
@@ -68,7 +68,7 @@ makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123119070-c79ab880-d475-11eb-81c5-25003685039d.png)
 Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
 
-### 5. Hapus Data Terpilih
+### 5). Hapus Data Terpilih
 Langkah2 sbb:
 1. Pilih terlebih dahulu data yang ingin dihapus dengan cara mencentang data Pelapak tsb yang ada pada halaman Pelapak,
 2. Setelah tekan tombol Hapus Data Terpilih Yang Tampil, 
@@ -77,7 +77,7 @@ makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123119070-c79ab880-d475-11eb-81c5-25003685039d.png)
 Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
 
-### 6. Peta
+### 6). Peta
 Langkah2 sbb:
 1. Tekan tombol peta lokasi yang ingin diubah pada halaman Pelapak,
 ![Lokasi](https://user-images.githubusercontent.com/57283157/123144931-d3df3f80-d48e-11eb-864b-0c34604c31e4.png)
@@ -86,18 +86,18 @@ Langkah2 sbb:
 3. Sesuaikan lokasi pelapak dengan cara menggeser simbol atau dengan memasukkan lat/lng secara manual.
 4. Tekan simpan jika sudah selesai.
 
-### 6. Filter
+### 6). Filter
 Langkah2 sbb:
 1. Tekan tombol filter yang disedikana (Filter : Status) dan tentukan salah satu pilihan yang ada.
 ![Filter](https://user-images.githubusercontent.com/57283157/123144890-c75ae700-d48e-11eb-9978-52f5284f5277.png)
 
-### 7. Pencarian
+### 7). Pencarian
 Langkah2 sbb:
 1. Masukkan kata yang ingin di cari pada pencarian,
 ![Pencarian](https://user-images.githubusercontent.com/57283157/123144933-d6419980-d48e-11eb-9981-08b7a1fdaa68.png)
 maka kata yang dicari akan ditampilkan secara otomatis.
 
-### 8. Pengurutan
+### 8). Pengurutan
 Langkah2 sbb:
 1. Tekan tombol Pengurutan yang ada pada judul table yang akan di urutkan (baik itu dari AZ atau ZA),
 ![Pengurutan](https://user-images.githubusercontent.com/57283157/123144940-d80b5d00-d48e-11eb-95a5-95e23fed5b74.png)
@@ -112,16 +112,16 @@ Kategori (Kategori Produk) digunakan untuk melakukan pengelompokan produk sesuai
 Untuk menggunakan Kategori, tinggal menekan navigasi Kategori makan akan muncul tampilan berikut:
 ![Tombol Kategori](https://user-images.githubusercontent.com/57283157/123118940-a934bd00-d475-11eb-8f5e-565bf7cd7ffc.png)
 Beberapa fungsi tombol yang dapat digunakan, sbb:
-1. Tambah Data
-2. Ubah Data
-3. Hapus Data
-4. Ubah Status
-5. Hapus Data Terpilih
-6. Filter
-7. Pencarian
-8. Pengurutan
+1). Tambah Data
+2). Ubah Data
+3). Hapus Data
+4). Ubah Status
+5). Hapus Data Terpilih
+6). Filter
+7). Pencarian
+8). Pengurutan
 
-### 1. Tambah Data
+### 1). Tambah Data
 Langkah2 sbb:
 1. Tekan tombol Tambah Data pada halaman kategori,
 ![Tombol Tambah Data](https://user-images.githubusercontent.com/57283157/123128041-637bf280-d47d-11eb-875e-f9af622a7788.png)
@@ -130,7 +130,7 @@ makan akan muncul tampilan dialog berikut:
 2. Masukkan nama kategori.
 3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
 
-### 2. Ubah Data
+### 2). Ubah Data
 Langkah2 sbb:
 1. Tekan tombol Ubah Data kategori yang ingin diubah pada halaman kategori,
 ![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123128061-670f7980-d47d-11eb-9f6a-885f3e7d6925.png)
@@ -139,13 +139,13 @@ makan akan muncul tampilan dialog berikut:
 2. Ubah nama kategori.
 3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
 
-### 3. Ubah Status
+### 3). Ubah Status
 Langkah2 sbb:
 1. Tekan tombol Aktif/Nonaktifkan Kategori yang ingin diubah statusnya
 ![Tombol Status](https://user-images.githubusercontent.com/57283157/123129059-3bd95a00-d47e-11eb-91f5-49e4297b5f4f.png)
 Maka status kategori akan diubah sesuai dengan status yang di ingikan.
 
-### 4. Hapus Data
+### 4). Hapus Data
 Langkah2 sbb:
 1. Tekan tombol hapus data yang ingin dihapus pada halaman kategori,
 ![Tombol Hapus](https://user-images.githubusercontent.com/57283157/123129756-c3bf6400-d47e-11eb-9158-465ac6bd003e.png)
@@ -153,7 +153,7 @@ makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
 Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
 
-### 5. Hapus Data Terpilih
+### 5). Hapus Data Terpilih
 Langkah2 sbb:
 1. Pilih terlebih dahulu data yang ingin dihapus dengan cara mencentang data kategori tsb yang ada pada halaman kategori,
 2. Setelah tekan tombol Hapus Data Terpilih Yang Tampil, 
@@ -162,18 +162,18 @@ makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
 Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
 
-### 6. Filter
+### 6). Filter
 Langkah2 sbb:
 1. Tekan tombol filter yang disedikana (Filter : Status) dan tentukan salah satu pilihan yang ada.
 ![Filter](https://user-images.githubusercontent.com/57283157/123141920-7d243680-d48b-11eb-88a1-578ca3d880ed.png)
 
-### 7. Pencarian
+### 7). Pencarian
 Langkah2 sbb:
 1. Masukkan kata yang ingin di cari pada pencarian,
 ![Pencarian](https://user-images.githubusercontent.com/57283157/123142335-e7d57200-d48b-11eb-8576-e18652ffdb38.png)
 maka kata yang dicari akan ditampilkan secara otomatis.
 
-### 8. Pengurutan
+### 8). Pengurutan
 Langkah2 sbb:
 1. Tekan tombol Pengurutan yang ada pada judul table yang akan di urutkan (baik itu dari AZ atau ZA),
 ![Pengurutan](https://user-images.githubusercontent.com/57283157/123142745-574b6180-d48c-11eb-8319-8a0e99de3a03.png)
