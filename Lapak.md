@@ -26,4 +26,9 @@ Pengaturan digunakan untuk melakukan penyesuaian dari modul Lapak baik itu bagia
 
 ![Ubah Pengaturan](https://user-images.githubusercontent.com/57283157/123118857-94f0c000-d475-11eb-884b-2e8af0316048.png)
 Penyesuaian yang bisa dilakukan pada modul lapak, sbb : 
-1. Banyak Foto Tiap Produk, 
+|Setting|Fungsi|Default|Keterangan|
+| --- | --- | --- | --- |
+|Banyak Foto Tiap Produk|Banyaknya foto yang akan di ungah tiap produk|3|Sebaiknya di atur 1 kali saja|
+|Jumlah Produk Perhalaman|Banyaknya produk yang ditampilkan setiap halaman lapak di tampilan website|10|-|
+|Pesan Singkat Wa| --- | --- | --- |
+| --- | --- | --- | --- |
