@@ -43,7 +43,7 @@ Beberapa fungsi tombol yang dapat digunakan, sbb:
 
 ### 1. Tambah Data
 Langkah2 sbb:
-1. Klik tombol Tambah Data pada halaman kategori,
+1. Tekan tombol Tambah Data pada halaman kategori,
 ![Tombol Tambah Data](https://user-images.githubusercontent.com/57283157/123128041-637bf280-d47d-11eb-875e-f9af622a7788.png)
 makan akan muncul tampilan dialog berikut:
 ![Tambah Data](https://user-images.githubusercontent.com/57283157/123118969-af2a9e00-d475-11eb-85ba-21b2c8aeea57.png)
@@ -52,7 +52,7 @@ makan akan muncul tampilan dialog berikut:
 
 ### 2. Ubah Data
 Langkah2 sbb:
-1. Klik tombol Ubah Data kategori yang ingin diubah pada halaman kategori,
+1. Tekan tombol Ubah Data kategori yang ingin diubah pada halaman kategori,
 ![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123128061-670f7980-d47d-11eb-9f6a-885f3e7d6925.png)
 makan akan muncul tampilan dialog berikut:
 ![Ubah Data](https://user-images.githubusercontent.com/57283157/123118973-afc33480-d475-11eb-9642-706b0a97046b.png)
@@ -61,13 +61,13 @@ makan akan muncul tampilan dialog berikut:
 
 ### 3. Ubah Status
 Langkah2 sbb:
-1. Klik tombol Aktif/Nonaktifkan Kategori yang ingin diubah statusnya
+1. Tekan tombol Aktif/Nonaktifkan Kategori yang ingin diubah statusnya
 ![Tombol Status](https://user-images.githubusercontent.com/57283157/123129059-3bd95a00-d47e-11eb-91f5-49e4297b5f4f.png)
 Maka status kategori akan diubah sesuai dengan status yang di ingikan.
 
 ### 4. Hapus Data
 Langkah2 sbb:
-1. Klik tombol hapus data yang ingin dihapus pada halaman kategori,
+1. Tekan tombol hapus data yang ingin dihapus pada halaman kategori,
 ![Tombol Hapus](https://user-images.githubusercontent.com/57283157/123129756-c3bf6400-d47e-11eb-9158-465ac6bd003e.png)
 makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
