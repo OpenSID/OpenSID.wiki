@@ -14,14 +14,91 @@ Langkah-langkah menggunakan Modul Lapak, sbb:
 
 ## 1. PRODUK
 ![Produk](https://user-images.githubusercontent.com/57283157/123118167-f9f7e600-d474-11eb-8a23-ffce8d2e2ff7.png)
+Produk (Produk) digunakan untuk mendata produk2 yang akan ditampilkan ke website lapak.
 <br>
+Untuk menggunakan Produk, tinggal menekan navigasi Produk makan akan muncul tampilan berikut:
+![Tombol Produk](https://user-images.githubusercontent.com/57283157/123118160-f82e2280-d474-11eb-91e4-7255aa4854fd.png)
+Beberapa fungsi tombol yang dapat digunakan, sbb:
+1). Tambah Data
+2). Ubah Data
+3). Hapus Data
+4). Ubah Status
+5). Hapus Data Terpilih
+6). Tampilkan Data
+7). Filter
+8). Pencarian
+9). Pengurutan
 
+### 1). Tambah Data
+Langkah2 sbb:
+1. Tekan tombol Tambah Data pada halaman Produk,
+![Tombol Tambah Data]()
+makan akan muncul tampilan halaman berikut:
+![Tambah Data](https://user-images.githubusercontent.com/57283157/123118173-fb291300-d474-11eb-983d-831a9bf9e1ab.png)
+2. Masukkan data2 Produk yang diperlukan.
+3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
+
+### 2). Ubah Data
+Langkah2 sbb:
+1. Tekan tombol Ubah Data Produk yang ingin diubah pada halaman Produk,
+![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123148549-f1160d00-d492-11eb-9e85-37ea9486cffd.png)
+makan akan muncul tampilan halaman berikut:
+![Ubah Data](https://user-images.githubusercontent.com/57283157/123118647-683ca880-d475-11eb-81ba-92067c2f56f4.png)
+2. Ubah data2 Produk yang diperlukan.
+3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
+
+### 3). Ubah Status
+Langkah2 sbb:
+1. Tekan tombol Aktif/Nonaktifkan Produk yang ingin diubah statusnya
+![Tombol Status](https://user-images.githubusercontent.com/57283157/123148542-efe4e000-d492-11eb-8bc6-2d8fe57105de.png)
+Maka status Produk akan diubah sesuai dengan status yang di ingikan.
+
+### 4). Hapus Data
+Langkah2 sbb:
+1. Tekan tombol hapus data yang ingin dihapus pada halaman Produk,
+![Tombol Hapus](https://user-images.githubusercontent.com/57283157/123148517-e9eeff00-d492-11eb-8c32-e111a1f4a476.png)
+makan akan muncul tampilan dialog konfirmasi berikut:
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118165-f95f4f80-d474-11eb-9222-3acef19e6620.png)
+Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
+
+### 5). Hapus Data Terpilih
+Langkah2 sbb:
+1. Pilih terlebih dahulu data yang ingin dihapus dengan cara mencentang data Produk tsb yang ada pada halaman Produk,
+2. Setelah tekan tombol Hapus Data Terpilih Yang Tampil, 
+![Tombol Hapus Data Terpilih](https://user-images.githubusercontent.com/57283157/123148511-e78ca500-d492-11eb-9832-e7bab24a6a67.png)
+makan akan muncul tampilan dialog konfirmasi berikut:
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118165-f95f4f80-d474-11eb-9222-3acef19e6620.png)
+Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
+
+### 6). Tampilkan Data
+Langkah2 sbb:
+1. Tekan tombol tampilkan data yang ingin dilihat pada halaman Produk,
+![Tampilkan](https://user-images.githubusercontent.com/57283157/123148524-eb202c00-d492-11eb-86b5-b0f5fee6466e.png)
+maka akan ditampilkan dialog sbb:
+![Tampil Data](https://user-images.githubusercontent.com/57283157/123118133-f2384180-d474-11eb-89d5-fd9350683063.png)
+
+### 7). Filter
+Langkah2 sbb:
+1. Tekan tombol filter yang disedikana (Filter : Status, Pelapak dan Kategori) dan tentukan salah satu pilihan yang ada.
+![Filter](https://user-images.githubusercontent.com/57283157/123148499-e3f91e00-d492-11eb-9123-684db58e6ad2.png)
+
+### 8). Pencarian
+Langkah2 sbb:
+1. Masukkan kata yang ingin di cari pada pencarian,
+![Pencarian](https://user-images.githubusercontent.com/57283157/123148529-ece9ef80-d492-11eb-937e-ed9c7b6610d2.png)
+maka kata yang dicari akan ditampilkan secara otomatis.
+
+### 9). Pengurutan
+Langkah2 sbb:
+1. Tekan tombol Pengurutan yang ada pada judul table yang akan di urutkan (baik itu dari AZ atau ZA),
+![Pengurutan](https://user-images.githubusercontent.com/57283157/123148533-ee1b1c80-d492-11eb-808e-3bc5779906f6.png)
+maka akan ditampilkan data sesuai pengurutan yang dipilih.
 
 ***
 
 ## 2. PELAPAK
 ![Pelapak](https://user-images.githubusercontent.com/57283157/123119084-cbc6d600-d475-11eb-8f01-6f943170fc72.png)
-Pelapak (Pelapak Produk) digunakan untuk melakukan pengelompokan produk sesuai dengan selera masing2.
+Pelapak (Pelapak Produk) digunakan untuk mendata pengguna yang akan menambahkan produknya di website lapak.
 <br>
 Untuk menggunakan Pelapak, tinggal menekan navigasi Pelapak makan akan muncul tampilan berikut:
 ![Tombol Pelapak](https://user-images.githubusercontent.com/57283157/123119054-c2d60480-d475-11eb-83f6-249fd74e4e3e.png)
