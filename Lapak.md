@@ -10,12 +10,20 @@ Langkah-langkah menggunakan Modul Lapak, sbb:
 <br>
 ![Langkah](https://user-images.githubusercontent.com/57283157/123121343-acc94380-d477-11eb-8051-da328c8ad7e1.png)
 
+***
+
 ## 1. Produk
 ![Produk](https://user-images.githubusercontent.com/57283157/123118167-f9f7e600-d474-11eb-8a23-ffce8d2e2ff7.png)
 <br>
 
-## 2. Pelapak
 
+***
+
+## 2. Pelapak
+<br>
+
+
+***
 
 ## 3. Kategori
 ![Kategori](https://user-images.githubusercontent.com/57283157/123118967-adf97100-d475-11eb-8509-814b5976e79f.png)
@@ -24,15 +32,16 @@ Kategori (Kategori Produk) digunakan untuk melakukan pengelompokan produk sesuai
 Untuk menggunakan Kategori, tinggal menekan navigasi Kategori makan akan muncul tampilan berikut:
 ![Tombol Kategori](https://user-images.githubusercontent.com/57283157/123118940-a934bd00-d475-11eb-8f5e-565bf7cd7ffc.png)
 Beberapa fungsi tombol yang dapat digunakan, sbb:
-1. Filter
-2. Tambah Data
-3. Ubah Data
-4. Hapus Data
+1. Tambah Data
+2. Ubah Data
+3. Hapus Data
+4. Ubah Status
 5. Hapus Data Terpilih
-6. Pencarian
-7. Pengurutan
+6. Filter
+7. Pencarian
+8. Pengurutan
 
-### Tambah Data Kategori
+### 1. Tambah Data
 Langkah2 sbb:
 1. Klik tombol Tambah Data pada halaman kategori,
 ![Tombol Tambah Data](https://user-images.githubusercontent.com/57283157/123128041-637bf280-d47d-11eb-875e-f9af622a7788.png)
@@ -41,7 +50,7 @@ makan akan muncul tampilan dialog berikut:
 2. Masukkan nama kategori.
 3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
 
-### Ubah Data Kategori
+### 2. Ubah Data
 Langkah2 sbb:
 1. Klik tombol Ubah Data kategori yang ingin diubah pada halaman kategori,
 ![Tombol Ubah Data](https://user-images.githubusercontent.com/57283157/123128061-670f7980-d47d-11eb-9f6a-885f3e7d6925.png)
@@ -50,13 +59,13 @@ makan akan muncul tampilan dialog berikut:
 2. Ubah nama kategori.
 3. Jika selesai bisa menekan tombol Simpan atau menekan tombol Batal untuk mengulangi Input Data.
 
-### Status Kategori
+### 3. Ubah Status
 Langkah2 sbb:
 1. Klik tombol Aktif/Nonaktifkan Kategori yang ingin diubah statusnya
 ![Tombol Status](https://user-images.githubusercontent.com/57283157/123129059-3bd95a00-d47e-11eb-91f5-49e4297b5f4f.png)
 Maka status kategori akan diubah sesuai dengan status yang di ingikan.
 
-### Hapus Data Kategori
+### 4. Hapus Data
 Langkah2 sbb:
 1. Klik tombol hapus data yang ingin dihapus pada halaman kategori,
 ![Tombol Hapus](https://user-images.githubusercontent.com/57283157/123129756-c3bf6400-d47e-11eb-9158-465ac6bd003e.png)
@@ -64,7 +73,7 @@ makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
 Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
 
-### Hapus Data Terpilih Kategori
+### 5. Hapus Data Terpilih
 Langkah2 sbb:
 1. Pilih terlebih dahulu data yang ingin dihapus dengan cara mencentang data kategori tsb yang ada pada halaman kategori,
 2. Setelah tekan tombol Hapus Data Terpilih Yang Tampil, 
@@ -72,6 +81,25 @@ Langkah2 sbb:
 makan akan muncul tampilan dialog konfirmasi berikut:
 ![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/123118960-acc84400-d475-11eb-983d-acfde82b1cdb.png)
 Jika ingin tetap melanjutkan menghapus data bisa menekan tombol Hapus atau jika ingin membatalkan bisa menekan tombol Tutup.
+
+### 6. Filter
+Langkah2 sbb:
+1. Tekan tombol filter dan tentukan salah satu pilihan yang ada.
+![Filter](https://user-images.githubusercontent.com/57283157/123141920-7d243680-d48b-11eb-88a1-578ca3d880ed.png)
+
+### 7. Pencarian
+Langkah2 sbb:
+1. Masukkan kata yang ingin di cari pada pencarian,
+![Pencarian](https://user-images.githubusercontent.com/57283157/123142335-e7d57200-d48b-11eb-8576-e18652ffdb38.png)
+maka kata yang dicari akan ditampilkan secara otomatis.
+
+### 8. Pengurutan
+Langkah2 sbb:
+1. Tekan tombol Pengurutan yang ada pada judul table yang akan di urutkan (baik itu dari AZ atau ZA),
+![Pengurutan](https://user-images.githubusercontent.com/57283157/123142745-574b6180-d48c-11eb-8319-8a0e99de3a03.png)
+maka akan ditampilkan data sesuai pengurutan yang dipilih.
+
+***
 
 ## 4. Pengaturan
 ![Pengaturan](https://user-images.githubusercontent.com/57283157/123118834-8f937580-d475-11eb-9f8b-73961ef3761f.png)
