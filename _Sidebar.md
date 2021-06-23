@@ -23,7 +23,8 @@
 * [Sinkronasi DB OpenDK](Sinkronasi-DB-OpenDK)
 
 ## **[[Halaman Website]]**
--
+**[[Utama]]**<br>
+**[[Lapak]]**<br>
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
