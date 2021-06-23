@@ -29,6 +29,6 @@ Penyesuaian yang bisa dilakukan pada modul lapak, sbb :
 |Setting|Fungsi|Default|Keterangan|
 | --- | --- | --- | --- |
 |Banyak Foto Tiap Produk|Banyaknya foto yang akan di ungah tiap produk|3|Sebaiknya di atur 1 kali saja|
-|Jumlah Produk Perhalaman|Banyaknya produk yang ditampilkan setiap halaman lapak di tampilan website|10|-|
-|Pesan Singkat Wa| --- | --- | --- |
-| --- | --- | --- | --- |
+|Jumlah Produk Perhalaman|Banyaknya produk yang ditampilkan setiap halaman di halaman website lapak|10|-|
+|Pesan Singkat Wa|Pesan yang akan ditampilkan setelah menekan tombol beli di halaman website lapak|Saya ingin membeli [nama_produk] yang anda tawarkan di Lapak Desa [link_web]|Ada 2 shortcut yang bisa digunakan, sbb : <br>- `[nama_produk]` = menggati sesuai nama produk yg dipilih <br>- `[link_web]` = mengganti sesuai alamat website lapak|
+|Tampilkan Lapak Web|Untuk menampilkan / menyembunyikan halaman website lapak agar bisa diakses pengunjung|YA|Jika modul lapak belum digunakan bisa disembunyikan terlebih dahulu|
