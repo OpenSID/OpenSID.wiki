@@ -33,7 +33,7 @@ Cara ini hanya berlaku pada versi OpenSID 21.06-premium-pasca atau versi di atas
 Kedua cara di atas digunakan untuk mengosongkan wilyah, sehingga wilayah yang sebelumnya sudah dibuat akan kembali kosong. Jika sudah melakukan pemetaan secara rinci pada identitas desa maupun wilayah administratif sebaiknya tidak dikosongkan, lebih baik diperbaiki scr manual dengan menyesuaikan format yg seharusnya.
 
 Format Peta biasanya:
-1. Untuk Peta Wilayah Desa dan Dusun menggunakan multipolygon:
+1. Untuk Peta Wilayah Desa dan Dusun menggunakan multipolygon (berlaku pada versi OpenSID 21.06-premium-pasca atau versi di atasnya):
 > Contoh:
 > `[[[[-0.xxxxxxxxxxxxxx,117.xxxxxxxxxxxxxx],[-0.xxxxxxxxxxxxxx,117.xxxxxxxxxxxxxx],[-0.xxxxxxxxxxxxxx,117.xxxxxxxxxxxxxx], [x.xxxxxxxxxxxxxx,x.xxxxxxxxxxxxxx]]]]`
 
