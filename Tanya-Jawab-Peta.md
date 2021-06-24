@@ -7,7 +7,7 @@
 **SOLUSI :**<br>
 **1) CARA MANUAL (HAPUS DENGAN BUKA DATABASE)**
 1. Cari terlebih dahulu map yang bermasalah tsb, biasanya ada pada map identitas desa atau wilayah administrasi.
-2. Jika sudah ditemukan menemukan map yang bermasalah tsb.
+2. Jika sudah ditemukan map yang bermasalah tsb.
 3. Buka database website anda lewat phpmyadmin, heidisql atau tools lainnya. Dan buka tabel sesuai sumber masalahnya.
 4. (a) Jika yang sumber masalah ada pada identitas desa,
 > Contoh : 
