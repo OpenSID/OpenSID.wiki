@@ -3,11 +3,11 @@
 ![Modul Lapak](https://user-images.githubusercontent.com/57283157/123118009-d896fa00-d474-11eb-8a8d-6f3c369eaba5.png)
 
 Lapak merupakan modul yang dapat dimanfaatkan sebagai media promosi dan penjualan produk unggulan desa. Pada modul ini ada 4 navigasi yang akan membatu dalam mengelola Lapak ini yakni : Produk, Pelapak, Kategori dan Pengaturan.
-<br>
+
 Langkah-langkah menggunakan Modul Lapak, sbb:
 1. Masuk Ke Admin
 2. Pilih Lapak pd bagian navigasi.
-<br>
+
 ![Langkah](https://user-images.githubusercontent.com/57283157/123121343-acc94380-d477-11eb-8051-da328c8ad7e1.png)
 
 ***
