@@ -19,7 +19,7 @@ Unduh digunakan untuk mengunduh / mengambil data Buku Penduduk Sementara berupa 
 
 ### 3. Bersihkan
 Bersihkan digunakan untuk menghapus semua session baik itu filter, pengurutan maupun pencarian agar kembali normal.
-![Bersihkan](https://user-images.githubusercontent.com/57283157/123555605-503c9000-d7b9-11eb-8395-b37439afa386.png)
+![Bersihkan](https://user-images.githubusercontent.com/57283157/123556860-3a7e9900-d7c0-11eb-9825-6016c770fea2.png)
 
 ### 4. Filter
 Filter digunakan untuk menyaring data penduduk berdasarkan pilihan yang disediakan. Pada modul ini disediakan filter tahun dan bulan.
