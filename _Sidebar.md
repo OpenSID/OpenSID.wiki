@@ -92,7 +92,7 @@
     * [[Buku Mutasi Penduduk]]
     * [[Buku Rekapitulasi Penduduk]]
     * [[Buku Penduduk Sementara]]
-    * [[Buku KTP & KK]]
+    * [[Buku KTP dan KK]]
 * Administrasi Keuangan
     * [[Buku Anggaran Pendapatan & Belanja Desa]]
     * [[Buku Rencana Anggaran Biaya]]
