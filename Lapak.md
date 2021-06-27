@@ -186,6 +186,7 @@ Halaman produk sering ditemui kasus berikut:
 2. Pada saat menambah atau mengubah data produk, jika pilihan satuan tidak ada yang sesuai bisa ditambahkan sendiri dengan mengetiknya secara manual, lihat gambar dibawah.
 3. Pada saat menambah atau mengubah data produk, jika ingin menghapus gambar produk bisa dengan mencentang box yang ada dibawah gambar, lihat gambar dibawah.
 ![Tambahan](https://user-images.githubusercontent.com/57283157/123150255-be6d1400-d494-11eb-884c-bcb6c41071cd.png)
+4. Untuk menghapus data pelapak pastikan terlebih dahulu tidak ada produk dari pelapak tersebut.
 
 ***
 
@@ -262,6 +263,7 @@ Langkah2 sbb:
 1. Tekan tombol Pengurutan yang ada pada judul table yang akan di urutkan (baik itu dari AZ atau ZA),
 ![Pengurutan](https://user-images.githubusercontent.com/57283157/123142745-574b6180-d48c-11eb-8319-8a0e99de3a03.png)
 maka akan ditampilkan data sesuai pengurutan yang dipilih.
+2. Untuk menghapus data kategori pastikan terlebih dahulu tidak ada produk dari kategori tersebut.
 
 ***
 
