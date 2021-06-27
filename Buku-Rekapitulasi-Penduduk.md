@@ -23,7 +23,7 @@ Bersihkan digunakan untuk menghapus semua session baik itu filter, pengurutan ma
 
 ### 4. Filter
 Filter digunakan untuk menyaring data penduduk berdasarkan pilihan yang disediakan. Pada modul ini disediakan filter tahun dan bulan.
-![Filter](https://user-images.githubusercontent.com/57283157/123555610-53378080-d7b9-11eb-94f0-a853bd2f320c.png)
+![Filter](https://user-images.githubusercontent.com/57283157/123556612-b11a9700-d7be-11eb-8664-00d7775d59f3.png)
 
 ### 5. Pencarian
 Pencarian digunakan untuk melakukan pencarian data penduduk  berupa nama penduduk.
