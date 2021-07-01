@@ -2,13 +2,13 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 21.06, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 21.07, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_21.06.exe 64 bit](https://drive.google.com/file/d/11zChgw-7J9pit85q8BuhSB4eicQcR74c/view?usp=sharing)
-2. Jalankan installer <em>[Install_OpenSID_V21.06_64_bit.exe]</em>
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [setup_openSID_21.07.exe 64 bit](https://drive.google.com/file/d/1RWw6PH4X5rcv3ZnEiIkb4ej5fWU9yxch/view?usp=sharing)
+2. Jalankan installer <em>[Install_OpenSID_V21.07_64_bit.exe]</em>
 
-atau bisa menggunakan script installer berikut [setup_opensid_21.06.zip](https://github.com/OpenSID/OpenSID/archive/v21.06.zip)
-petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.06/README.md)
+atau bisa menggunakan script installer berikut [setup_opensid_21.07.zip](https://github.com/OpenSID/OpenSID/archive/v21.07.zip)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.07/README.md)
 
 Informasi tambahan :
 1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
