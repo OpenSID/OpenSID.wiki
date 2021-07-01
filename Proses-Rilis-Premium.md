@@ -83,6 +83,18 @@ Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/Open
 
 Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
 
+## Rilis
+Obfuscate branch `rilis-dev` ke branch `beta`, menyiapkan branch yg diberikan bagi tester.
+```
+git checkout rilis-dev
+git branch -D rilis
+git checkout -b rilis
+## Jalankan make_obfuscate.php
+git add .
+git commit -m "Obfuscate"
+git push -uf premium rilis
+```
+
 ## Sesudah Rilis
 
 Sesudah rilis, hapus branch `bug-fix` yang lama, dan buat branch `bug-fix` baru yang mengarah ke `rilis-dev`:
@@ -109,12 +121,8 @@ git push -uf premium rilis-bug-fix
 
 Obfuscate branch `rilis-dev` ke branch `beta`, menyiapkan branch yg diberikan bagi tester.
 ```
-git checkout rilis-dev
+git checkout rilis
 git branch -D beta
-git checkout -b beta
-## Jalankan make_obfuscate.php
-git add .
-git commit -m "Obfuscate"
 git push -uf premium beta
 ```
 
