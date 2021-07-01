@@ -84,7 +84,7 @@ Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/Open
 Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
 
 ## Rilis
-Obfuscate branch `rilis-dev` ke branch `beta`, menyiapkan branch yg diberikan bagi tester.
+Obfuscate branch `rilis-dev` ke branch `rilis`, menyiapkan branch yg rilis.
 ```
 git checkout rilis-dev
 git branch -D rilis
