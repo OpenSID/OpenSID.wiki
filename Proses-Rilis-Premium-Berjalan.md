@@ -87,4 +87,4 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git merge perbaikan
     git push
     ```
-Kemudian lanjutan menggunakan langkah 8 s/d 12 di bagian Perbaikan Error/Bugs di atas.
+Kemudian lanjutan menggunakan langkah 9 s/d 12 di bagian Perbaikan Error/Bugs di atas.
