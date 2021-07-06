@@ -87,9 +87,4 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git merge perbaikan
     git push
     ```
-
-
-
-1. Gunakan branch `rilis-dev`
-1. Obfuscate ke branch `beta`
-1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn], di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta02`.
+Kemudian lanjutan menggunakan langkah 8 s/d 12 di bagian Perbaikan Error/Bugs di atas.
