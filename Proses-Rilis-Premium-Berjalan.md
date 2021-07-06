@@ -36,7 +36,7 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git commit -m "Obfuscate"
     git push -uf premium rilis-bug-fix
     ```
-1. Beri tag pada branch `rilis-bug-fix` dengan nama tag `v[versi]-premium-rev[nn], di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-rev01`.
+1. Beri tag pada branch `rilis-bug-fix` dengan nama tag `v[versi]-premium-rev[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-rev01`.
     ```
     git tag -a v21.07-premium-rev01
     git push --tags
@@ -63,7 +63,7 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git commit -m "Obfuscate"
     git push -uf premium beta
     ```
-1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn], di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta02`.
+1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta02`.
     ```
     git tag -a v21.07-premium-beta02
     git push --tags
