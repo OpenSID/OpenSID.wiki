@@ -1,6 +1,8 @@
 
 ## Perbaikan Error/Bugs
 
+Proses berikut untuk memperbaiki error yg ditemukan di rilis resmi pada tgl 1 setiap bulan. Yaitu bukan untuk error yg ditemukan terkait penambahan fitur baru. 
+
 Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, kirim sebagai pull request ke branch `bug-fix`. Minta programmer yg bukan anda untuk melakukan review. Setelah lolos review, programmer yg melakukan review perlu menggabungkan ke rilis. Proses penggabungan adalah sebagai berikut:
 
 1. Pastikan nomor versi sudah benar di `donjo-app/helpers/opensid_helper.php`. Nomor versi yg benar menggunakan format `v[versi]-premium-rev[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-rev01`. Gunakan nomor urut pada bug-fix sebelumnya plus 1. Kalau ini perbaikan pertama setelah rilis resmi pada tgl 1, gunakan nomor urut 01. 
