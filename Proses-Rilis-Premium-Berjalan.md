@@ -1,4 +1,4 @@
-Pada versi Premium, sesudah rilis resmi, perubahan dikelola menggunakan dua branch, sbb:
+Pada versi Premium, sesudah rilis resmi pada tgl 1 setiap bulan, perubahan dikelola menggunakan dua branch, sbb:
 1. Branch `bug-fix` untuk perbaikan bugs/error yang ditemukan pada rilis resmi sebelumnya. Branch ini di-obfuscate ke branch `rilis-bug-fix`. Branch `rilis-bug-fix` ini yang diberikan kepada pelanggan Fitur Premium;
 2. Branch `rilis-dev` untuk penambahan fitur baru. Semua perbaikan di `bug-fix` juga di-merge ke branch `rilis-dev`. Branch ini di-obfuscate ke branch `beta`. Branch `beta` ini disediakan bagi para tester untuk diujicoba dan dipasang di https://berputar.opensid.or.id.
 
