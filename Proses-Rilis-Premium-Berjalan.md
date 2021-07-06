@@ -1,12 +1,55 @@
 
 ## Perbaikan Error/Bugs
 
-1. Gunakan branch `bug-fix`
-1. Obfuscate 'bug-fix' ke branch `rilis-bug-fix`
+Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, kirim sebagai pull request ke branch `bug-fix`. Minta programmer yg bukan anda untuk melakukan review. Setelah lolos review, programmer yg melakukan review perlu menggabungkan ke rilis. Proses penggabungan adalah sebagai berikut:
+
+1. Merge branch `perbaikan` ke branch `bug-fix`
+```
+git checkout bug-fix
+git merge perbaikan
+```
+1. Hapus branch `rilis-bug-fix` di lokal anda
+```
+git branch -D rilis-bug-fix
+```
+1. Buat ulang branch `rilis-bug-fix`
+```
+git checkout -b rilis-bug-fix
+```
+1. Obfuscate branch `rilis-bug-fix`
+```
+php make_obfuscate.php
+git add .
+git commit -m "Obfuscate"
+```
 1. Beri tag pada branch `rilis-bug-fix` dengan nama tag `v[versi]-premium-rev[nn], di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-rev01`.
+```
+git tag -a v21.07-premium-rev01
+```
 1. Merge `bug-fix` ke branch `rilis-dev`
-1. Obfuscate `rilis-dev` ke branch `beta`
+```
+git checkout rilis-dev
+git pull
+git merge bug-fix
+```
+1. Hapus branch `beta` di lokal anda
+```
+git branch -D beta
+```
+1. Buat ulang branch `beta`
+```
+git checkout -b beta
+```
+1. Obfuscate `branch `beta`
+```
+php make_obfuscate.php
+git add .
+git commit -m "Obfuscate"
+```
 1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn], di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta02`.
+```
+git tag -a v21.07-premium-beta02
+```
 
 
 ## Fitur baru
