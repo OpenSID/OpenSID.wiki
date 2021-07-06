@@ -1,6 +1,6 @@
 Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID versi Premium. Proses rilis untuk versi Umum ada di [[Proses Rilis Umum]].
 
-Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. 
+Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Proses rilis berjalan dijelaskan di [[Proses Rilis Premium Berjalan]].
 
 Pada versi Premium, sesudah rilis resmi, perubahan dikelola menggunakan dua branch, sbb:
 1. Branch `bug-fix` untuk perbaikan bugs/error yang ditemukan pada rilis resmi sebelumnya. Branch ini di-obfuscate ke branch `rilis-bug-fix`. Branch `rilis-bug-fix` ini yang diberikan kepada pelanggan Fitur Premium;
