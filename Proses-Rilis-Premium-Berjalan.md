@@ -5,6 +5,8 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
 
 1. Pastikan nomor versi sudah benar di `donjo-app/helpers/opensid_helper.php`. Nomor versi yg benar menggunakan format `v[versi]-premium-rev[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-rev01`. Gunakan nomor urut pada bug-fix sebelumnya plus 1. Kalau ini perbaikan pertama setelah rilis resmi pada tgl 1, gunakan nomor urut 01. 
 
+1. Kalau perbaikannya menambah migrasi baru, pastikan versi database di `donjo-app/helpers/opensid_helper.php` sudah benar, dan penamaan method terkait di file migrasi menggunakan versi database tersebut. Versi database menggunakan format `[yyyymmdd][nomor urut dua digit]`. Nomor urut rilis bug-fix mulai dari 41. Naikkan nomor urut setiap kali mengubah struktur database.
+
 1. Merge branch `perbaikan` ke branch `bug-fix`
     ```
     git checkout bug-fix
