@@ -64,11 +64,9 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di http://demo.opensid.my.id Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
+Demo aplikasi OpenSID dapat dilihat di https://demo.opensid.or.id (untuk rilis umum) atau https://berputar.opensid.or.id (untuk rilis premium). Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
 
-Untuk demo versi beta, yang berisi perubahan terakhir sebelum dirilis, bisa dilihat di http://beta.opensid.my.id/
-
-Modul administrasi OpenSID dapat diaskses pada http://demo.opensid.my.id/index.php/siteman. Masukkan Username = admin dan Password = sid304.
+Modul administrasi OpenSID dapat diaskses pada https://demo.opensid.or.id/siteman (untuk rilis umum) atau https://berputar.opensid.or.id/siteman (untuk rilis premium). Masukkan Username = admin dan Password = sid304.
 
 ### Forum
 
@@ -85,5 +83,7 @@ SID CRI dibangun dan dikembangkan pada awalnya oleh COMBINE Resource Institution
 Apakah OpenSID dapat dikomersialkan? Jawabannya ada di sini: [[Bolehkan OpenSID Dikomersialkan?]]
 
 ### Grafik Penggunaan
+
+Untuk mengecek pengguna OpenSID bisa di cek di http://pantau.opensid.my.id/
 
 ![powered-by-opensid](http://bit.ly/2i8L9Wj)
