@@ -26,6 +26,6 @@ Setelah itu, tampil rincian data suplemen dan Anda dapat menambahkan Warga Terda
 
 <img width="904" alt="2020-12-06_19h04_17" src="https://user-images.githubusercontent.com/46939846/101279889-35dc9e00-37f8-11eb-8ef4-11f43dbd05ff.png">
 
-4. Untuk menampilkan ke Halaman Statis di Website, Pilih Admin Web -> Menu, Kemudian Tambahkan Menu Baru dan Pilih Jenis Link (Data Suplemen) dan pada Kolol Link, pilih Data Supleme yang sudah Anda buat.
+4. Untuk menampilkan ke Halaman Statis di Website, Pilih Admin Web -> Menu, Kemudian Tambahkan Menu Baru dan Pilih Jenis Link (Data Suplemen) dan pada Kolom Link, pilih Data Suplemen yang sudah Anda buat.
 
 <img width="960" alt="2020-12-06_19h06_09" src="https://user-images.githubusercontent.com/46939846/101279895-455be700-37f8-11eb-90bc-055fc9c88f60.png">
