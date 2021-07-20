@@ -151,6 +151,9 @@
 **Layanan Mandiri**
 * [[Permohonan Surat]]
 * [[Kotak Pesan]]
+    * [[Tulis Pesan]]
+    * [[Kotak Masuk]]
+    * [[Kotak Keluar]]
 * [[Pendaftar Layanan Mandiri]]
 * [[Anjungan]]
 * [[Pendapat]]
