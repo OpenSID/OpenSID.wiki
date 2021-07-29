@@ -40,8 +40,8 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git push
     ```
 
-## Rilis Beta dan Bug-Fix
-Proses rilis beta dan bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 21) jika ada perubahan di branch rilis-dev dan bug-fix. Sehingga akan ada 3 rilis susulan baik itu rilis beta maupun rilis bug-fix. Namun kasus tertentu, jika setelah dirilis terdapat error yang mendesak dan tdk bisa menunggu, maka bisa langsung membuat perbaikan dihari selanjutnya.
+## Rilis Beta dan Rilis Bug-Fix
+Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 21) jika ada perubahan di branch rilis-dev dan bug-fix. Sehingga akan ada 3 rilis susulan baik itu rilis beta maupun rilis bug-fix. Namun kasus tertentu, jika setelah dirilis terdapat error yang sangat mendesak dan tdk bisa menunggu, maka bisa langsung membuat perbaikan secepat mungkin.
 ### - Rilis Beta (untuk pengguna tester)
 1. Hapus branch `rilis-bug-fix` di lokal anda
     ```
