@@ -21,6 +21,28 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git merge perbaikan
     git push
     ```
+
+## Fitur baru
+
+Proses berikut adalah untuk menambah fitur baru di rilis resmi pada tgl 1 setiap bulan. Juga gunakan proses ini untuk error yg ditemukan terkait penambahan fitur baru tersebut.
+
+Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, kirim sebagai pull request ke branch `rilis-dev`. Minta programmer yg bukan anda untuk melakukan review. Setelah lolos review, programmer yg melakukan review perlu menggabungkan ke rilis. Proses penggabungan adalah sebagai berikut:
+
+1. Pastikan nomor versi sudah benar di `donjo-app/helpers/opensid_helper.php`. Nomor versi yg benar menggunakan format `v[versi]-premium-beta[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta01`. Gunakan nomor urut pada bug-fix sebelumnya plus 1. Kalau ini penambahan fitur pertama setelah rilis resmi pada tgl 1, gunakan nomor urut 01. 
+
+1. Kalau perbaikannya menambah migrasi baru, pastikan versi database di `donjo-app/helpers/opensid_helper.php` sudah benar, dan penamaan method terkait di file migrasi menggunakan versi database tersebut. Versi database menggunakan format `[yyyymmdd][nomor urut dua digit]`. Nomor urut rilis rilis-dev mulai dari 71. Naikkan nomor urut setiap kali mengubah struktur database.
+
+1. Merge branch `perbaikan` ke branch `rilis-dev`
+    ```
+    git checkout rilis-dev
+    git pull
+    git merge perbaikan
+    git push
+    ```
+
+## Rilis Beta dan Bug-Fix
+Proses rilis beta dan bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 21) jika ada perubahan di branch rilis-dev dan bug-fix. Sehingga akan ada 3 rilis susulan baik itu rilis beta maupun rilis bug-fix. Namun kasus tertentu, jika setelah dirilis terdapat error yang mendesak dan tdk bisa menunggu, maka bisa langsung membuat perbaikan dihari selanjutnya.
+### - Rilis Beta (untuk pengguna tester)
 1. Hapus branch `rilis-bug-fix` di lokal anda
     ```
     git branch -D rilis-bug-fix
@@ -41,13 +63,8 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git tag -a v21.07-premium-rev01
     git push --tags
     ```
-1. Merge `bug-fix` ke branch `rilis-dev`
-    ```
-    git checkout rilis-dev
-    git pull
-    git merge bug-fix
-    git push
-    ```
+
+### - Rilis Bug-Fix
 1. Hapus branch `beta` di lokal anda
     ```
     git branch -D beta
@@ -56,35 +73,15 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     ```
     git checkout -b beta
     ```
-1. Obfuscate `branch `beta`
+1. Obfuscate branch `beta`
     ```
     php make_obfuscate.php
     git add .
     git commit -m "Obfuscate"
     git push -uf premium beta
     ```
-1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta02`.
+1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta01`.
     ```
-    git tag -a v21.07-premium-beta02
+    git tag -a v21.07-premium-beta01
     git push --tags
     ```
-
-
-## Fitur baru
-
-Proses berikut adalah untuk menambah fitur baru di rilis resmi pada tgl 1 setiap bulan. Juga gunakan proses ini untuk error yg ditemukan terkait penambahan fitur baru tersebut.
-
-Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, kirim sebagai pull request ke branch `rilis-dev`. Minta programmer yg bukan anda untuk melakukan review. Setelah lolos review, programmer yg melakukan review perlu menggabungkan ke rilis. Proses penggabungan adalah sebagai berikut:
-
-1. Pastikan nomor versi sudah benar di `donjo-app/helpers/opensid_helper.php`. Nomor versi yg benar menggunakan format `v[versi]-premium-beta[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta01`. Gunakan nomor urut pada bug-fix sebelumnya plus 1. Kalau ini penambahan fitur pertama setelah rilis resmi pada tgl 1, gunakan nomor urut 01. 
-
-1. Kalau perbaikannya menambah migrasi baru, pastikan versi database di `donjo-app/helpers/opensid_helper.php` sudah benar, dan penamaan method terkait di file migrasi menggunakan versi database tersebut. Versi database menggunakan format `[yyyymmdd][nomor urut dua digit]`. Nomor urut rilis rilis-dev mulai dari 71. Naikkan nomor urut setiap kali mengubah struktur database.
-
-1. Merge branch `perbaikan` ke branch `rilis-dev`
-    ```
-    git checkout rilis-dev
-    git pull
-    git merge perbaikan
-    git push
-    ```
-Kemudian lanjutan menggunakan langkah 9 s/d 12 di bagian Perbaikan Error/Bugs di atas.
