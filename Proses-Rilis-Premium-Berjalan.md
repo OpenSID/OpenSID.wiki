@@ -47,7 +47,7 @@ Proses rilis beta dan bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 21) ji
     ```
     git branch -D rilis-bug-fix
     ```
-1. Buat ulang branch `rilis-bug-fix`
+1. Buat ulang branch `rilis-bug-fix` menggunakan branch `bug-fix` terbaru (lakukan pull terlebih dahulu)
     ```
     git checkout -b rilis-bug-fix
     ```
@@ -69,7 +69,7 @@ Proses rilis beta dan bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 21) ji
     ```
     git branch -D beta
     ```
-1. Buat ulang branch `beta`
+1. Buat ulang branch `beta` menggunakan branch `rilis-dev` terbaru (lakukan pull terlebih dahulu)
     ```
     git checkout -b beta
     ```
