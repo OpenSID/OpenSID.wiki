@@ -71,6 +71,7 @@
 * [[Laporan Keuangan]]
 * [[Manual Data Keuangan]]
 * [[Laporan Keuangan Manual]]
+* [[Laporan APBDes]]
 * Lainnya : 
     * [[Format Post Berita Transparansi Anggaran]]
     * [[Widget Transparansi]]
