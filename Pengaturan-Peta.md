@@ -24,10 +24,15 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 ![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
 Tambah
+
 Ubah
+
 Hapus
+
 Buat lokasi untuk tipe lokasi
+
 Lihat lokasi untuk tipe lokasi 
+
 dstnya....
 
 #### Memasukkan Pemetaan Lokasi Desa
