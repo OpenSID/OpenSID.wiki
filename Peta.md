@@ -1,13 +1,15 @@
-Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita perlu memahami pengertian _peta_. Secara sederhana peta merupakan gambaran permukaan bumi yang diwakili oleh 3 tipologi. Tipologi peta tersebut meliputi ;
+Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam OpenSID, kita perlu memahami pengertian _peta_. Secara sederhana peta merupakan gambaran permukaan bumi yang diwakili oleh 3 tipologi. Tipologi peta tersebut meliputi ;
 1. point (titik) biasanya mewakili informasi suatu tempat misal : kantor kelurahan, sekolah , tempat ibadah. 
 2. polyline (garis) merupakan titik-titik yang saling terhubung membentuk suatu garis, mewakili informasi : jalan, sungai, batas wilayah dll
 3. polygon ( luasan ) bentuk dari garis yang tertutup membentuk suatu luasan, mewakili informasi : persil lahan, guna lahan, kawasan dsb
 
 ## Modul Peta
 
-    Siapa yang dapat melengkapi petunjuk ini?
+Untuk menampilkan peta, klik menu seperti terlihat di gambar berikut:
 
-Menampilkan peta, di mana berbagai elemen geospasial yang telah dimasukkan dapat ditunjukkan.
+![peta](https://user-images.githubusercontent.com/249563/128131296-7bec900b-e68e-4da8-bb7d-8c568039184e.jpg)
+
+Peta digunakan untuk menampilkan berbagai elemen geospasial yang telah dimasukkan sebelumnya.
 
 Peta dasar yang digunakan adalah peta dari OpenStreetMaps, fasilitas pemetaan sumber terbuka yang merupakan alternatif dari Google Maps yang bersifat berbayar.
 
@@ -23,7 +25,7 @@ Cara menampilkan setiap unsur di atas dijelaskan berikut ini.
 
 ### Menampilkan Lokasi Penduduk
 
-Lokasi penduduk dapat ditampilkan di peta. Lokasi tempat tinggal penduduk dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal).
+Lokasi tempat tinggal penduduk dapat ditampilkan di peta. Lokasi tempat tinggal penduduk dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal).
 
 #### Menampilkan Lokasi Semua Penduduk
 
@@ -53,15 +55,39 @@ Lokasi tempat tinggal penduduk yang berstatus kepala keluarga.
 
 #### Menampilkan wilayah desa
 Di mana dimasukkan
+Menampilkan data desa
 
 #### Menampilkan wilayah dusun
 Di mana dimasukkan
-
+Menampilkan data dusun
 
 #### Menampilkan wilayah RW
 Di mana dimasukkan
+Menampilkan data RW
 
 #### Menampilkan wilayah RT 
 Di mana dimasukkan
+Menampilkan data RT
 
-### dan seterusnya....
+### Menampilkan Lokasi Pembangunan
+Di mana dimasukkan
+Menampilkan data pembangunan
+
+### Menampilkan Lokasi Pertanahan
+Di mana dimasukkan
+
+### Menampilkan Unsur Geospasial Lainnya
+Di mana dimasukkan
+Lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya
+
+#### Menampilkan Semua Unsur Geospasial
+
+#### Menampilkan Semua Unsur Titik
+Di mana dimasukkan
+
+#### Menampilkan Semua Unsur Garis
+Di mana dimasukkan
+
+#### Menampilkan Semua Unsur Luasan
+Di mana dimasukkan
+
