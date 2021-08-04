@@ -19,7 +19,7 @@ Jika simbol belum tersedia, tambahkan dengan menyalin simbol bawaan sistem seper
 
 Untuk menambah simbol lainnya, klik tombol seperti terlihat di langkah #4 di gambar di atas. 
 
-Atur tipe lokasi di menu seperti terlihat di gambar.
+Setelah kumpulan simbol sudah siap, attur tipe lokasi di menu seperti terlihat di gambar.
 
 ![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
