@@ -7,16 +7,23 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita
 
     Siapa yang dapat melengkapi petunjuk ini?
 
+Menampilkan peta, di mana berbagai elemen geospasial yang telah dimasukkan dapat ditunjukkan.
+
+Peta dasar yang digunakan adalah peta dari OpenStreetMaps, fasilitas pemetaan sumber terbuka yang merupakan alternatif dari Google Maps yang bersifat berbayar.
+
+Unsur geospasial yang dapat ditampilkan termasuk:
+1. Lokasi tempat tinggal penduduk
+2. Lokasi tempat tinggal keluarga
+3. Wilayah desa, dusun, RW dan RT
+4. Lokasi pembangunan
+5. Lokasi pertanahan
+6. Lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya
+
+Cara menampilkan setiap unsur di atas dijelaskan berikut ini.
+
 ### Menampilkan Lokasi Penduduk
 
-#### Mengubah Lokasi Penduduk
-
-<img width="1359" alt="lokasi-penduduk" src="https://user-images.githubusercontent.com/249563/43673688-60b4c6ec-980a-11e8-8abe-598d30c2d973.png">
-<ol>
-<li>Masuk Halaman Admin</li>
-<li>Klik menu penduduk</li>
-<li>Lokasi penduduk melekat di setiap penduduk</li>
-</ol>
+Lokasi penduduk dapat ditampilkan di peta. Lokasi tempat tinggal penduduk dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal).
 
 #### Menampilkan Lokasi Semua Penduduk
 
@@ -27,6 +34,8 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita
     Siapa yang dapat melengkapi petunjuk ini?
 
 ### Menampilkan Lokasi Keluarga
+
+Lokasi tempat tinggal penduduk yang berstatus kepala keluarga.
 
 #### Mengubah Lokasi Penduduk
 
@@ -40,3 +49,19 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam opensid, kita
 
     Siapa yang dapat melengkapi petunjuk ini?
 
+### Menampilkan wilayah di desa
+
+#### Menampilkan wilayah desa
+Di mana dimasukkan
+
+#### Menampilkan wilayah dusun
+Di mana dimasukkan
+
+
+#### Menampilkan wilayah RW
+Di mana dimasukkan
+
+#### Menampilkan wilayah RT 
+Di mana dimasukkan
+
+### dan seterusnya....
