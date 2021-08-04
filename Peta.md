@@ -77,8 +77,8 @@ Menampilkan data pembangunan
 Di mana dimasukkan
 
 ### Menampilkan Unsur Geospasial Lainnya
-Di mana dimasukkan
-Lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya
+
+Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya. Cara memasukannya dijelaskan di [[Pengaturan Peta]].
 
 #### Menampilkan Semua Unsur Geospasial
 
