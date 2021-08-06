@@ -37,7 +37,7 @@ dstnya....
 
 #### Memasukkan Pemetaan Lokasi Desa
 
-Setelah tipe lokasi dibuat, pemetaan sarana yang bersifat `titik` di peta dapat dilakukan. Pemetaan sarana tersebut dapat dilakukan pada menu yang terlihat di gambar.
+Setelah tipe lokasi dibuat, pemetaan sarana yang bersifat `titik` di peta (seperti sarana pendidikan, sarana kesehatan, tempat ibadah, dll) dapat dilakukan. Pemetaan sarana tersebut dapat dilakukan pada menu yang terlihat di gambar.
 
 ![peta-4](https://user-images.githubusercontent.com/249563/128469997-0f2c496e-e356-41f7-b99b-d9e9ed22c9fa.jpg)
 
