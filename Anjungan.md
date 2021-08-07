@@ -1,14 +1,48 @@
 <h1 align="center">Anjungan</h1>
 
-![anjungan list](https://user-images.githubusercontent.com/57283157/106183999-8c040700-61d3-11eb-9f57-56bb144a2433.JPG)
+Pengaturan Anjungan digunakan untuk menyesuaikan penggunaan Layanan Mandiri pada gawai anjungan. Anjungan Layanan Mandiri biasanya berlokasi di kantor desa dan dimaksudkan agar warga dapat mengakses layanan secara langsung tanpa menunggu petugas. Sebagai contoh, menggunakan Anjungan Layanan Mandiri di kantor desa, warga dapat memasukkan permohonan layanan surat secara mandiri.
 
-Selain membatasi penguaan dengan melakukan [pengaturan layanan mandiri](https://github.com/OpenSID/OpenSID/wiki/Pengaturan-Layanan-Mandiri) dapat juga dilakukan dengan menggunakan Anjungan. Anjungan dimaksudkan untuk menyesuaikan akses dari penggunaan layanan mandiri.
+Layanan Mandiri pada anjungan memiliki kemudahan antara lain sebagai berikut, yang belum tentu tersedia jika mengakses di luar anjungan:
 
-Langkah-langkah menggunakan Pegaturan Layanan Mandiri, sbb:
+* umumnya tersedia layar sentuh
+* tersedia keyboard virtual untuk pengisian form
+* tersedia pilihan bisa membawa dokumen persyaratan surat secara fisik
+* bisa login menggunakan eKTP, jika tersedia gawai scanner
+* biasanya diberi prioritas oleh petugas desa
+
+Untuk menggunakan suatu gawai sebagai anjungan, gawai tersebut perlu terdaftar dulu. 
+
+Langkah-langkah mengatur Anjungan Layanan Mandiri adalah sbb:
 1. Pilih modul Layanan Mandiri
 2. Pilih Anjungan
 
 ![anjungan](https://user-images.githubusercontent.com/57283157/106185722-c5d60d00-61d5-11eb-9a68-68778e367737.png)
+
+## Pengenalan Anjungan
+
+Untuk mengenali suatu gawai sebagai anjungan, diperlukan salah satu dari atribut gawai tersebut sebagai berikut:
+
+* `IP Address` gawai. IP Address yang diperlukan adalah yang bersifat statis, yaitu yang tidak dinamis berubah setiap kali gawai dimati-hidupkan. Penggunaan IP Address cocok untuk penggunaan di mana server OpenSID ada di jaringan lokal di kantor desa, sehingga IP Address masing-masing gawai dapat dibuat statis pada router yang digunakan. Kalau menggunakan server OpenSID online di hosting terpisah, IP Address yang digunakan harus yang berupa IP Address publik, yang dapat terlihat oleh server OpenSID. Jika IP Address publik ini berubah, maka pengaturan anjungan juga harus disesuiakan. 
+* `MAC Address` gawai. MAC Address merupakan atribut perangkat keras gawai yang lebih stabil dan tidak tergantung router atau jaringan. MAC Address cocok digunakan untuk kasus di mana server OpenSID ada di hosting (tidak di jaringan lokal). 
+
+Cara untuk mendaftarkan IP Address dan MAC Address anjungan dijelaskan di bawah. 
+
+Pengenalan IP Address suatu gawai terdeteksi otomatis oleh OpenSID. Dengan demikian, akses pada Anjungan Layanan Mandiri akan otomatis terdeteksi jika IP Address gawai tersebut sudah terdaftar sebagai anjungan.
+
+Tetapi MAC Address suatu gawai tidak terdeteksi otomatis oleh OpenSID dan perlu dikirim secara khusus pada pemanggilan OpenSID. Cara pengiriman adalah dengan menambah informasi pada url login layanan mandiri OpenSID, sebagai berikut:
+
+```
+https://[domain-OpenSID]/layanan-mandiri/masuk?mac_address=[mac_address]&token_layanan=[token_layanan_opendesa]
+```
+
+Token Layanan OpenDesa diperlukan sebagai faktor keamanan, supaya memastikan pengirim adalah yang berhak. Saat ini fitur pengenalan MAC Address hanya tersedia bagi pengguna yang menggunakan layanan OpenDesa dan telah memperoleh Token Layanan OpenDesa.
+
+Berikut contoh login layanan mandiri untuk anjungan yang MAC Address-nya telah terdaftar:
+
+```
+https://berputar.opensid.or.id/layanan-mandiri/masuk?mac_address=00:1B:44:11:3A:B7&token_layanan=eyJ0eXAiOiCVK2LQiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6bnVsbCwidGltZXN0YW1wIjoxNjAzNDY2MjM5fQ.HVCNnMLokF2tgHwjQhSIYo6-2GNXB4-Kf28FSIeXnZw
+```
+
 
 ## Tambah Anjungan
 Langkah-langkah menggunakan Tambah Anjungan, sbb:
@@ -24,7 +58,7 @@ _Catatan :
 2. tekan **Kembai Ke daftar Anjungan** jika ingin kembali ke tampilan awal Anjungan_
 
 ## Ubah Anjungan
-Langkah-langkah menggunakan Tambah Anjungan hampir sama dengan saat melakukan tambah anjungan, sbb:
+Langkah-langkah mengubah Anjungan hampir sama dengan saat melakukan tambah anjungan, sbb:
 1. Tekan **Ubah**
 ![ubah](https://user-images.githubusercontent.com/57283157/106185737-c9699400-61d5-11eb-95b0-c8acd7fb150f.png)
 akan muncul form sbb:
@@ -36,7 +70,7 @@ _Catatan :
 1. tekan **Batal** jika tidak ingin menyimpan perubahan
 2. tekan **Kembai Ke daftar Anjungan** jika ingin kembali ke tampilan awal Anjungan_
 
-## Ubah Anjungan
+## Aktifkan Anjungan
 Untuk mengaktifkan anjungan tekan Aktifkan dan untuk menonaktifkan tekan Nonaktifkan. (Tombol Aktifkan/Nonaktifkan muncul bergantian sesuai status anjungan)
 ![aktif-nonaktif](https://user-images.githubusercontent.com/57283157/106185717-c40c4980-61d5-11eb-9d47-d534edac7b42.png)
 
