@@ -41,6 +41,7 @@ Berikut contoh login layanan mandiri untuk anjungan yang MAC Address-nya telah t
 https://berputar.opensid.or.id/layanan-mandiri/masuk?mac_address=00:1B:44:11:3A:B7&token_layanan=eyJ0eXAiOiCVK2LQiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6bnVsbCwidGltZXN0YW1wIjoxNjAzNDY2MjM5fQ.HVCNnMLokF2tgHwjQhSIYo6-2GNXB4-Kf28FSIeXnZw
 ```
 
+URL yang digunakan dapat dibuatkan shortcut yang kemudian dapat dipasang di desktop gawai. Dengan cara ini, login Anjungan Layanan Mandiri dapat diakses cukup dengan membuka shortcut tersebut, dan tidak harus mengetik ulang setiap kali. Informasi cara membuat shortcut suatu website dapat ditemukan dengan mudah di Internet.
 
 ## Tambah Anjungan
 Langkah-langkah menggunakan Tambah Anjungan, sbb:
