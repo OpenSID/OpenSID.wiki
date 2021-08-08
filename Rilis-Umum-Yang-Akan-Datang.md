@@ -10,18 +10,6 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ## Rilis Selanjutnya
 
-### Rilis Umum v21.07 = v20.12-premium
-
-Di rilis ini, versi 20.12-premium tersedia perbaikan proses permohonan surat di anjungan layanan mandiri. 
-
-1. #3680: Di Identitas Desa, ambil kode dan nama wilayah dari TrackSID
-2. Tampilkan lokasi desa pengguna OpenSID di Peta web
-3. #3614: Sekarang di anjungan mandiri, pemohon surat dapat memilih membawa bukti syarat secara fisik ke kantor desa.
-4. Rapikan dan hapus script tidak digunakan di halaman statis peta di web. [teknis]
-5. #3750: Sekarang jenis kelamin tampil benar di daftar anggota kelompok di halaman statis web. [bug-fix]
-6. #3748: Sediakan pengaturan tampilkan/sembunyikan keyboard virtual di anjungan layanan mandiri.
-7. Di Layanan Mandiri, tampilkan notifikasi surat permohonan yang perlu perhatian. Beri warna status surat yang perlu perhatian.
-
 ### Rilis Umum v21.08 = v21.01-premium
 
 Di rilis ini, versi 21.01-premium tersedia sinkronisasi data penduduk ke OpenDK menggunakan API. 
