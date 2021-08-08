@@ -74,7 +74,11 @@ Di mana dimasukkan
 Menampilkan data pembangunan
 
 ### Menampilkan Lokasi Pertanahan
-Di mana dimasukkan
+untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
+
+![module pertanahan](https://i.ibb.co/2njB2Dm/Screen-Shot-2021-08-08-at-13-32-29.png)
+
+
 
 ### Menampilkan Unsur Geospasial Lainnya
 
