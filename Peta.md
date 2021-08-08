@@ -7,7 +7,7 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam OpenSID, kita
 
 Untuk menampilkan peta, klik menu seperti terlihat di gambar berikut:
 
-![peta](https://i.ibb.co/Vjv8y7r/Screen-Shot-2021-08-08-at-13-32-29.png)
+![peta](https://user-images.githubusercontent.com/249563/128131296-7bec900b-e68e-4da8-bb7d-8c568039184e.jpg)
 
 Peta digunakan untuk menampilkan berbagai elemen geospasial yang telah dimasukkan sebelumnya.
 
@@ -74,7 +74,7 @@ Di mana dimasukkan
 Menampilkan data pembangunan
 
 ### Menampilkan Lokasi Pertanahan
-untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
+untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu Pertanahan, informasi selengkapnya bisa di akses pada halaman[Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
 
 
 <img src="https://i.ibb.co/2njB2Dm/Screen-Shot-2021-08-08-at-13-32-29.png" alt="drawing" style="width:90%;"/>
