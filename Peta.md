@@ -54,8 +54,8 @@ Lokasi tempat tinggal penduduk yang berstatus kepala keluarga.
 ### Menampilkan wilayah di desa
 
 #### Menampilkan wilayah desa
-Di mana dimasukkan
-Menampilkan data desa
+Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah desa dapat di input pada modul Identitas Desa seperti dijelaskan di [Identitas Desa](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal). bagian wilayah desa.
+![wilayah desa](https://user-images.githubusercontent.com/51182125/90294575-fa1c7200-deb0-11ea-8642-ae5e4c3d1c6a.png)
 
 #### Menampilkan wilayah dusun
 Di mana dimasukkan
