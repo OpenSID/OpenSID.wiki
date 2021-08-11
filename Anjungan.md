@@ -57,11 +57,12 @@ Langkah untuk menggunakan Aplikasi Pembuka Anjungan:
 2. Sematkan short-cut aplikasi tersebut ke Task Bar atau Desktop
 3. Jalankan aplikasi tersebut. Secara default aplikasi akan membuka website https://berputar.opensid.or.id
 4. Di folder tempat menyimpan Aplikasi Pembuka Anjungan akan dihasilkan file bernama `configAnjungan`. Edit file tersebut, misalnya menggunakan Notepad.
-5. Di file tersebut, ubah baris-sebagai berikut:
+5. Di file tersebut, ubah baris-baris sebagai berikut:
+![image](https://user-images.githubusercontent.com/249563/128970899-56ab2361-c2ce-4b8d-86ba-30edaf3191f5.png)
 6. Simpan file tersebut.
 7. Di OpenSID, daftarkan anjungan dengan MAC Address sesuai dengan yang ada di file `configAnjungan`.
 
-Setelah itu, Aplikasi Pembuka Anjungan siap dipakai. Aplikasi itu akan membuka server OpenSID yang diisi di file `configAnjungan`dan akan membuka halaman login Layanan Mandiri di mana gawai akan otomotis terdeteksi sebagai anjungan. 
+Setelah itu, Aplikasi Pembuka Anjungan siap dipakai.Aplikasi itu akan membuka server OpenSID yang diisi di file `configAnjungan`dan akan membuka halaman login Layanan Mandiri di mana gawai akan otomotis terdeteksi sebagai anjungan. 
 
 ## Tambah Anjungan
 Langkah-langkah menggunakan Tambah Anjungan, sbb:
