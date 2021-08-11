@@ -45,6 +45,24 @@ https://berputar.opensid.or.id/layanan-mandiri/masuk?mac_address=00:1B:44:11:3A:
 
 URL yang digunakan dapat dibuatkan shortcut yang kemudian dapat dipasang di desktop gawai. Dengan cara ini, login Anjungan Layanan Mandiri dapat diakses cukup dengan membuka shortcut tersebut, dan tidak harus mengetik ulang setiap kali. Informasi cara membuat shortcut suatu website dapat ditemukan dengan mudah di Internet, misalnya: https://winpoin.com/cara-membuat-shortcut-desktop-dengan-mudah-di-windows-10/
 
+### Aplikasi Pembuka Anjungan
+
+Untuk mengambil MAC Address gawai secara otomatis dan membuka Layanan Mandiri Anjungan, juga disediakan aplikasi Pembuka Anjungan. Aplikasi ini khusus untuk Windows dan dapat diunduh dari tautan berikut: [Aplikasi Pembuka Anjungan](https://drive.google.com/file/d/1mWzsDHRVsUYTdYDRtxiOT6ZUeMkXApEw/view?usp=sharing).
+
+Aplikasi ini akan memudahkan pembukaan halaman login Layanan Mandiri di Anjungan, karena tidak perlu lagi mengingat URL OpenSID ataupun mengisi MAC Address gawai.
+
+Langkah untuk menggunakan Aplikasi Pembuka Anjungan:
+
+1. Ùnduh Aplikasi Pembuka Anjungan ke folder tersendiri
+2. Sematkan short-cut aplikasi tersebut ke Task Bar atau Desktop
+3. Jalankan aplikasi tersebut. Secara default aplikasi akan membuka website https://berputar.opensid.or.id
+4. Di folder tempat menyimpan Aplikasi Pembuka Anjungan akan dihasilkan file bernama `configAnjungan`. Edit file tersebut, misalnya menggunakan Notepad.
+5. Di file tersebut, ubah baris-sebagai berikut:
+6. Simpan file tersebut.
+7. Di OpenSID, daftarkan anjungan dengan MAC Address sesuai dengan yang ada di file `configAnjungan`.
+
+Setelah itu, Aplikasi Pembuka Anjungan siap dipakai. Aplikasi itu akan membuka server OpenSID yang diisi di file `configAnjungan`dan akan membuka halaman login Layanan Mandiri di mana gawai akan otomotis terdeteksi sebagai anjungan. 
+
 ## Tambah Anjungan
 Langkah-langkah menggunakan Tambah Anjungan, sbb:
 1. Tekan **Tambah**
