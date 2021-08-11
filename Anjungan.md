@@ -33,6 +33,8 @@ Tetapi MAC Address suatu gawai tidak terdeteksi otomatis oleh OpenSID dan perlu 
 https://[domain-OpenSID]/layanan-mandiri/masuk?mac_address=[mac_address]&token_layanan=[token_layanan_opendesa]
 ```
 
+Cara mendapatkan MAC Address dapat ditemukan di Internet. Salah satu cara untuk melihat MAC Address di Windows dapat dilihat di https://gadgetren.com/2018/09/17/cara-melihat-mac-address-windows/.
+
 Token Layanan OpenDesa diperlukan sebagai faktor keamanan, supaya memastikan pengirim adalah yang berhak. Saat ini fitur pengenalan MAC Address hanya tersedia bagi pengguna yang menggunakan layanan OpenDesa dan telah memperoleh Token Layanan OpenDesa.
 
 Berikut contoh login layanan mandiri untuk anjungan yang MAC Address-nya telah terdaftar:
