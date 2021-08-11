@@ -27,13 +27,13 @@ Cara untuk mendaftarkan IP Address dan MAC Address anjungan dijelaskan di bawah.
 
 Pengenalan IP Address suatu gawai terdeteksi otomatis oleh OpenSID. Dengan demikian, akses pada Anjungan Layanan Mandiri akan otomatis terdeteksi jika IP Address gawai tersebut sudah terdaftar sebagai anjungan.
 
-Tetapi MAC Address suatu gawai tidak terdeteksi otomatis oleh OpenSID dan perlu dikirim secara khusus pada pemanggilan OpenSID. Cara pengiriman adalah dengan menambah informasi pada url login layanan mandiri OpenSID, sebagai berikut:
+Tetapi MAC Address suatu gawai tidak terdeteksi otomatis oleh OpenSID dan perlu dikirim secara khusus pada pemanggilan OpenSID. Cara mendapatkan MAC Address dapat ditemukan di Internet. Salah satu cara untuk melihat MAC Address di Windows dapat dilihat di https://gadgetren.com/2018/09/17/cara-melihat-mac-address-windows/.
+
+Cara pengiriman MAC Address ke OpenSID adalah dengan menambah informasi pada url login layanan mandiri OpenSID, sebagai berikut:
 
 ```
 https://[domain-OpenSID]/layanan-mandiri/masuk?mac_address=[mac_address]&token_layanan=[token_layanan_opendesa]
 ```
-
-Cara mendapatkan MAC Address dapat ditemukan di Internet. Salah satu cara untuk melihat MAC Address di Windows dapat dilihat di https://gadgetren.com/2018/09/17/cara-melihat-mac-address-windows/.
 
 Token Layanan OpenDesa diperlukan sebagai faktor keamanan, supaya memastikan pengirim adalah yang berhak. Saat ini fitur pengenalan MAC Address hanya tersedia bagi pengguna yang menggunakan layanan OpenDesa dan telah memperoleh Token Layanan OpenDesa.
 
