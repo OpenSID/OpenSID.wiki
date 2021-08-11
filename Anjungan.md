@@ -62,7 +62,7 @@ Langkah untuk menggunakan Aplikasi Pembuka Anjungan:
 6. Simpan file tersebut.
 7. Di OpenSID, daftarkan anjungan dengan MAC Address sesuai dengan yang ada di file `configAnjungan`.
 
-Setelah itu, Aplikasi Pembuka Anjungan siap dipakai.Aplikasi itu akan membuka server OpenSID yang diisi di file `configAnjungan`dan akan membuka halaman login Layanan Mandiri di mana gawai akan otomotis terdeteksi sebagai anjungan. 
+Setelah itu, Aplikasi Pembuka Anjungan siap dipakai. Aplikasi itu akan membuka server OpenSID yang diisi di file `configAnjungan`dan akan membuka halaman login Layanan Mandiri di mana gawai akan otomotis terdeteksi sebagai anjungan. 
 
 ## Tambah Anjungan
 Langkah-langkah menggunakan Tambah Anjungan, sbb:
