@@ -47,14 +47,16 @@ URL yang digunakan dapat dibuatkan shortcut yang kemudian dapat dipasang di desk
 
 ### Aplikasi Pembuka Anjungan
 
-Untuk mengambil MAC Address gawai secara otomatis dan membuka Layanan Mandiri Anjungan, juga disediakan aplikasi Pembuka Anjungan. Aplikasi ini khusus untuk Windows dan dapat diunduh dari tautan berikut: [Aplikasi Pembuka Anjungan](https://drive.google.com/file/d/1mWzsDHRVsUYTdYDRtxiOT6ZUeMkXApEw/view?usp=sharing).
+Untuk mengambil MAC Address gawai secara otomatis dan membuka Layanan Mandiri Anjungan, juga disediakan aplikasi Pembuka Anjungan. Aplikasi ini khusus untuk Windows dan dapat diunduh dari tautan berikut: [Aplikasi Pembuka Anjungan](https://drive.google.com/file/d/1lzkOXNegFb8c33uSrezuqDBCaFg164Sx/view?usp=sharing).
 
 Aplikasi ini akan memudahkan pembukaan halaman login Layanan Mandiri di Anjungan, karena tidak perlu lagi mengingat URL OpenSID ataupun mengisi MAC Address gawai.
 
 Langkah untuk menggunakan Aplikasi Pembuka Anjungan:
 
-1. Ùnduh Aplikasi Pembuka Anjungan ke folder tersendiri
-2. Sematkan short-cut aplikasi tersebut ke Task Bar atau Desktop
+1. Ùnduh Aplikasi Pembuka Anjungan, dalam format `.zip`
+2. Unzip file tersebut, yang akan menghasilkan folder bernama `anjungan`
+2. Di folder `anjungan` itu, temukan file aplikasi `anjungan.exe`
+3. Sematkan short-cut aplikasi tersebut ke Task Bar atau Desktop
 3. Jalankan aplikasi tersebut. Secara default aplikasi akan membuka website https://berputar.opensid.or.id
 4. Di folder tempat menyimpan Aplikasi Pembuka Anjungan akan dihasilkan file bernama `configAnjungan`. Edit file tersebut, misalnya menggunakan Notepad.
 5. Di file tersebut, ubah baris-baris sebagai berikut:
