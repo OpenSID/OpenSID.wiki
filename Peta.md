@@ -25,7 +25,7 @@ Cara menampilkan setiap unsur di atas dijelaskan berikut ini.
 
 ### Menampilkan Lokasi Penduduk
 
-Lokasi tempat tinggal penduduk dapat ditampilkan di peta. Lokasi tempat tinggal penduduk dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal). lalu untuk menampilkan data penduduk silahkan centang pilihan penduduk pada peta seperti gambar dibawah ini :
+Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal) dapat ditampilkan pada peta. lalu untuk menampilkan data penduduk silahkan centang pilihan penduduk pada peta seperti gambar dibawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129139454-5f1492fd-ed90-429f-9bbd-e32ba4124eaa.jpg" width="80%" border="1">
 
@@ -34,8 +34,9 @@ Lokasi tempat tinggal penduduk dapat ditampilkan di peta. Lokasi tempat tinggal 
     Siapa yang dapat melengkapi petunjuk ini?
 
 #### Menampilkan Lokasi Penduduk Tertentu
+untuk menampilkan lokasi penduduk tertentu pada peta, silahkan akses menu penduduk lalu klik tombol pilih aksi pada penduduk yang ingin anda pilih, kemudian akan muncul tampilan menu seperti dibawah ini, kemudian pilih lihat lokasi tempat tinggal seperti ditunjukan pada gambar dibawah ini :
 
-    Siapa yang dapat melengkapi petunjuk ini?
+<img src="https://user-images.githubusercontent.com/5483330/129238862-f23641a2-de7a-4c38-b8cf-72059b6e14dd.jpg" width="80%">
 
 ### Menampilkan Lokasi Keluarga
 
@@ -61,30 +62,27 @@ Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah
 <img src="https://user-images.githubusercontent.com/5483330/129140374-9aef64d9-b60e-453d-8244-db692d22ecd9.jpg" width="80%" border="1">
 
 #### Menampilkan wilayah dusun
-Di mana dimasukkan
-Menampilkan data dusun
+Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, silahkan klik checkbox pada peta wilayah Dusun seperti dibawah ini .
 
-![Screen Shot 2021-08-12 at 12 06 29](https://user-images.githubusercontent.com/5483330/129141127-7d07e4f8-be9b-4f79-ac87-a1bbfdd43dc8.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129141127-7d07e4f8-be9b-4f79-ac87-a1bbfdd43dc8.jpg" width="80%">
 
 #### Menampilkan wilayah RW
-Di mana dimasukkan
-Menampilkan data RW
+Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, silahkan klik checkbox pada peta wilayah RW seperti dibawah ini .
 
-![Screen Shot 2021-08-12 at 12 11 34](https://user-images.githubusercontent.com/5483330/129141665-40a1b50e-7d3a-42ac-bf13-9b46e53be30f.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129141665-40a1b50e-7d3a-42ac-bf13-9b46e53be30f.jpg" width="80%">
 
 #### Menampilkan wilayah RT 
-Di mana dimasukkan
-Menampilkan data RT
+Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, silahkan klik checkbox pada peta wilayah RT seperti dibawah ini .
 
-![Screen Shot 2021-08-12 at 12 19 14](https://user-images.githubusercontent.com/5483330/129142404-c0adc7ef-96cf-48d0-a508-bce984893d94.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129142404-c0adc7ef-96cf-48d0-a508-bce984893d94.jpg" width="80%">
 
 ### Menampilkan Lokasi Pembangunan
-Di mana dimasukkan
-Menampilkan data pembangunan
+untuk menampilkan lokasi pembangunan pada peta, silahkan ceklist pilihan infrastruktur lokasi pembangunan seperti dibawah ini 👍 
+
+<img src="https://user-images.githubusercontent.com/5483330/129242200-bbb223fc-75ba-460d-95dc-b0c0c3ee0c47.jpg" width="80%">
 
 ### Menampilkan Lokasi Pertanahan
 untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu Pertanahan, informasi selengkapnya bisa di akses pada halaman[Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
-
 
 <img src="https://i.ibb.co/2njB2Dm/Screen-Shot-2021-08-08-at-13-32-29.png" alt="drawing" style="width:90%;"/>
 
