@@ -95,18 +95,21 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 #### Menampilkan Semua Unsur Geospasial
 
 #### Menampilkan Semua Unsur Titik
-Di mana dimasukkan semua unsur titik silahkan 
+Di mana dimasukkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
 
-![Screen Shot 2021-08-13 at 10 26 20](https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg" width="80%">
+
 
 #### Menampilkan Semua Unsur Garis
 Di mana dimasukkan
 
-![Screen Shot 2021-08-13 at 10 35 24](https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg" width="80%">
+
+
 
 #### Menampilkan Semua Unsur Luasan
 Di mana dimasukkan
 
-![Screen Shot 2021-08-13 at 10 42 02](https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg" width="80%">
 
 
