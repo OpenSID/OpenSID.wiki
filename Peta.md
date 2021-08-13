@@ -84,7 +84,7 @@ untuk menampilkan lokasi pembangunan pada peta, silahkan ceklist pilihan infrast
 ### Menampilkan Lokasi Pertanahan
 untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu Pertanahan, informasi selengkapnya bisa di akses pada halaman[Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
 
-<img src="https://i.ibb.co/2njB2Dm/Screen-Shot-2021-08-08-at-13-32-29.png" alt="drawing" style="width:90%;"/>
+<img src="https://i.ibb.co/2njB2Dm/Screen-Shot-2021-08-08-at-13-32-29.png" alt="drawing" style="width:80%;"/>
 
 
 
