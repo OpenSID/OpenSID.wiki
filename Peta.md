@@ -95,7 +95,7 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 #### Menampilkan Semua Unsur Geospasial
 
 #### Menampilkan Semua Unsur Titik
-Di mana dimasukkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
+untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
 
 <img src="https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg" width="80%">
 
