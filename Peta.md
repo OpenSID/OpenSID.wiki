@@ -107,3 +107,6 @@ Di mana dimasukkan
 #### Menampilkan Semua Unsur Luasan
 Di mana dimasukkan
 
+![Screen Shot 2021-08-13 at 10 42 02](https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg)
+
+
