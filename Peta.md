@@ -95,20 +95,19 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 #### Menampilkan Semua Unsur Geospasial
 
 #### Menampilkan Semua Unsur Titik
-untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
+unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
 
 <img src="https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg" width="80%">
 
 
 #### Menampilkan Semua Unsur Garis
-untuk menampilkan semua unsur garis silahkan pilih cheklist pada infrastuktur garis seperti pada gambar di bawah ini 
+unsur garis menggunakan type line untuk menandai informasi, biaanya digunakan untuk jalan, sungai atau entitas lain yang berbentuk garis, untuk menampilkan semua unsur garis silahkan pilih cheklist pada infrastuktur garis seperti pada gambar di bawah ini 
 
 <img src="https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg" width="80%">
 
 
-
 #### Menampilkan Semua Unsur Luasan
-Untuk menampilkan semua unsur luasan silahkan pilih cheklist pada infrastuktur area seperti pada gambar di bawah ini
+Unsur luasan menggunakan jenis type area untuk memberikan informasi, biasanya untuk menandai sebuah wilayah, untuk menampilkan semua unsur luasan yang sudah di input silahkan pilih cheklist pada infrastuktur area seperti pada gambar di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg" width="80%">
 
