@@ -101,14 +101,14 @@ untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi sepert
 
 
 #### Menampilkan Semua Unsur Garis
-Di mana dimasukkan
+untuk menampilkan semua unsur garis silahkan pilih cheklist pada infrastuktur garis seperti pada gambar di bawah ini 
 
 <img src="https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg" width="80%">
 
 
 
 #### Menampilkan Semua Unsur Luasan
-Di mana dimasukkan
+Untuk menampilkan semua unsur luasan silahkan pilih cheklist pada infrastuktur area seperti pada gambar di bawah ini
 
 <img src="https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg" width="80%">
 
