@@ -96,10 +96,13 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 
 #### Menampilkan Semua Unsur Titik
 Di mana dimasukkan
-(![Screen Shot 2021-08-13 at 10 26 20](https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg))
+
+![Screen Shot 2021-08-13 at 10 26 20](https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg)
 
 #### Menampilkan Semua Unsur Garis
 Di mana dimasukkan
+
+![Screen Shot 2021-08-13 at 10 35 24](https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg)
 
 #### Menampilkan Semua Unsur Luasan
 Di mana dimasukkan
