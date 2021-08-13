@@ -56,8 +56,13 @@ Filter/cari
 
 
 ### Memasukkan Garis 
+Konsep garis biasanya digunakan untuk menampilkan informasi seperti jalan, sungai, dan semisalnya, untuk memasukan informasi unsur garis pada peta maka perlu dipersiapkan beberapa hal sebagai berikut : 
+1. tentukan type garis yang akan digunakan
+2. memasukan informasi yang menggunakan untuk garis pada peta.
 
 #### Memasukkan Tipe Garis
+Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan type garis yang akan digunakan nantinya, masih pada penu pengaturan peta kemudian silahkan klik menu Type Garis seperti dibawah ini :
+<img src="https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg" width="80%">
 
 #### Memasukkan Pemetaan Garis Desa
 
@@ -66,6 +71,7 @@ Filter/cari
 ### Memasukkan Luasan (Area)
 
 #### Memasukkan Tipe Area
+<img src="https://user-images.githubusercontent.com/5483330/129304714-ba596138-3347-429b-acf5-1ae05307591a.jpg" width="80%">
 
 #### Memasukkan Pemetaan Area Desa
 
