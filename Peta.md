@@ -25,9 +25,10 @@ Cara menampilkan setiap unsur di atas dijelaskan berikut ini.
 
 ### Menampilkan Lokasi Penduduk
 
-Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal) dapat ditampilkan pada peta. lalu untuk menampilkan data penduduk silahkan centang pilihan penduduk pada peta seperti gambar dibawah ini :
+Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal) dapat ditampilkan pada peta. lalu untuk menampilkan data penduduk silahkan pilih menu pemetaan pilih peta,  seperti gambar dibawah ini :
+<img src="(https://user-images.githubusercontent.com/5483330/129433714-edef2a2e-3fdb-46c3-b78e-7864ce0e404d.jpg" width="80%">
+<img src="(https://user-images.githubusercontent.com/5483330/129433877-2526d32a-ea7a-4c5a-8543-b64f327151ff.jpg" width="80%">
 
-<img src="https://user-images.githubusercontent.com/5483330/129139454-5f1492fd-ed90-429f-9bbd-e32ba4124eaa.jpg" width="80%" border="1">
 
 #### Menampilkan Lokasi Semua Penduduk
 
