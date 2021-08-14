@@ -25,23 +25,24 @@ Cara menampilkan setiap unsur di atas dijelaskan berikut ini.
 
 ### Menampilkan Lokasi Penduduk
 
-Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal) dapat ditampilkan pada peta. lalu untuk menampilkan data penduduk silahkan pilih menu pemetaan pilih peta,  seperti gambar dibawah ini :
-<img src="(https://user-images.githubusercontent.com/5483330/129433714-edef2a2e-3fdb-46c3-b78e-7864ce0e404d.jpg" width="80%">
-<img src="(https://user-images.githubusercontent.com/5483330/129433877-2526d32a-ea7a-4c5a-8543-b64f327151ff.jpg" width="80%">
-
+Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal) dapat ditampilkan pada peta. 
 
 #### Menampilkan Lokasi Semua Penduduk
+untuk menampilkan data semua  penduduk  pilih menu pemetaan pilih peta, pada menu legenda pilih penduduk seperti gambar dibawah ini :
 
-    Siapa yang dapat melengkapi petunjuk ini?
+<img src="https://user-images.githubusercontent.com/5483330/129435633-1cac0c5a-24d9-44ef-b985-99c2fcc26438.jpg" width="80%">
 
+   
 #### Menampilkan Lokasi Penduduk Tertentu
-untuk menampilkan lokasi penduduk tertentu pada peta, silahkan akses menu penduduk lalu klik tombol pilih aksi pada penduduk yang ingin anda pilih, kemudian akan muncul tampilan menu seperti dibawah ini, kemudian pilih lihat lokasi tempat tinggal seperti ditunjukan pada gambar dibawah ini :
+untuk menampilkan lokasi penduduk tertentu pada peta, silahkan akses menu pemetaan pilih peta, kemudian klik menu legeda pilih penduduk, klik bagian atas menu kontrol panel masukan nama penduduk yang  diinginkan ,seperti ambar di bawah  :
 
-<img src="https://user-images.githubusercontent.com/5483330/129238862-f23641a2-de7a-4c38-b8cf-72059b6e14dd.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129435633-1cac0c5a-24d9-44ef-b985-99c2fcc26438.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129434734-91126cc6-4f26-4a24-8fb0-fb7d0ffd8510.jpg" width="80%">
+
 
 ### Menampilkan Lokasi Keluarga
 
-Lokasi tempat tinggal penduduk yang berstatus kepala keluarga.
+
 
 #### Mengubah Lokasi Penduduk
 
@@ -49,11 +50,17 @@ Lokasi tempat tinggal penduduk yang berstatus kepala keluarga.
 
 #### Menampilkan Lokasi Semua Keluarga
 
-    Siapa yang dapat melengkapi petunjuk ini?
+untuk menampilkan lokasi  tempat tinggal keluarga  yang berstatus kepala keluarga pada pemetaan ,silahkan akses menu pemetaan pilih peta, kemudian pilih  menu legenda,cheklist keluarga seperti pada gambar di bawah ini 
+
+  ![menampilkan kelurga copy](https://user-images.githubusercontent.com/5483330/129437892-8727ab1a-da00-4f77-9772-fea10572c430.jpg)
 
 #### Menampilkan Lokasi Keluarga Tertentu
 
-    Siapa yang dapat melengkapi petunjuk ini?
+untuk menampilkan data lokasi keluarga tertentu pada peta yaitu dengan mengakses menu pemetaan kemudian pilih peta, pada menu legenda pilih keluarga seperti gambar di atas, pada bagian atas pilih kontrol panel, masukan nama keluarga yang di cari pada kolom pencarian ,bisa di lihat pada gamabr di bawah 
+
+ ![control panel keluarga tertentu copy](https://user-images.githubusercontent.com/5483330/129437672-346268d3-1b13-46f4-80f0-14bde8d24d8c.jpg)
+
+ 
 
 ### Menampilkan wilayah di desa
 
