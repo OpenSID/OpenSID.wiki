@@ -10,3 +10,4 @@ Selamat datang di halaman **Tanya Jawab**!
 - [Tanya Jawab Setting Gambar Utama Pada Artikel](Tanya-Jawab-Setting-Gambar-Utama-Pada-Artikel)
 - [Tanya Jawab Data Statistik](Tanya-Jawab-Data-Statistik)
 - [Tanya Jawab Peta](Tanya-Jawab-Peta)
+- [Tanya Jawab Artikel](Tanya-Jawab-Artikel)
