@@ -71,8 +71,10 @@ Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan t
 ### Memasukkan Luasan (Area)
 
 #### Memasukkan Tipe Area
+Area luasan yang akan ditampilkan pada peta bisa bisa dibuat kategori atau tipe area nya, misalnya sawah, tambak, permukiman atau lain lain, untuk memasukan type area silahkan klik type area dan klik tambah jenis type area baru seperti dibawah ini
+
 <img src="https://user-images.githubusercontent.com/5483330/129304714-ba596138-3347-429b-acf5-1ae05307591a.jpg" width="80%">
 
-#### Memasukkan Pemetaan Area Desa
+setelah itu akan muncul formulir untuk melakukan input data tipe area, silahkan isikan dan klik tombol simpan untuk menyelesaian proses input.
 
-
+<img src="https://user-images.githubusercontent.com/5483330/129470040-81628571-8926-4398-9161-33668fab5eed.jpg" width="80%">
