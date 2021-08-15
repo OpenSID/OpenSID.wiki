@@ -38,7 +38,7 @@ Untuk menampilkan lokasi tempat tinggal semua penduduk, klik tombol Legenda, kem
 #### Menampilkan Lokasi Penduduk Tertentu
 Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah di atas untuk menampilkan lokasi semua penduduk. Sesudah itu, klik tombol #1 seperti terlihat di gambar berikut untuk menampilkan form pencarian penduduk. Di form tersebut, pilih dan isi kriteria pencarian penduduk yang  diinginkan, seperti terlihat di gambar di bawah:
 
-[beri angka #1 dan #2 di gambar berikut untuk menunjukkan urutan apa yg diklik/diisi]
+[beri angka #1, #2 dan #3 (Pencarian Spesifik) di gambar berikut untuk menunjukkan urutan apa yg diklik/diisi]
 
 [perhatikan bahwa pencarian penduduk bukan berdasarkan nama saja, tapi bisa menggunakan semua filter yg disediakan, termasuk jenis kelamin dan wilayah]
 
