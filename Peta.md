@@ -30,13 +30,13 @@ Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti d
 #### Menampilkan Lokasi Semua Penduduk
 Untuk menampilkan lokasi tempat tinggal semua penduduk, klik tombol Legenda, kemudian di menu Legenda centang pilihan penduduk seperti terlihat di gambar berikut:
 
-[beri angka #1 dan #2 di gambar berikut untuk menunjukkan urutan apa yg diklik]
-
-<img src="https://user-images.githubusercontent.com/5483330/129435633-1cac0c5a-24d9-44ef-b985-99c2fcc26438.jpg" width="80%">
-
+![Screen Shot 2021-08-15 at 20 28 09](https://user-images.githubusercontent.com/5483330/129480264-ae6db82f-624b-4f1d-9967-a9280152e9c4.jpg)
    
 #### Menampilkan Lokasi Penduduk Tertentu
-Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah di atas untuk menampilkan lokasi semua penduduk. Sesudah itu, klik tombol #1 seperti terlihat di gambar berikut untuk menampilkan form pencarian penduduk. Di form tersebut, pilih dan isi kriteria pencarian penduduk yang  diinginkan, seperti terlihat di gambar di bawah:
+Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua penduduk, kemudian kita bisa melakukan filter secara spesifik dengan melakukan klik icon gear seperti dijelaskan pada gambar berikut ini 👍 
+
+![Screen Shot 2021-08-15 at 20 36 30](https://user-images.githubusercontent.com/5483330/129480507-5d765738-3c5d-4a4f-86b2-484bbcfb20e4.jpg)
+
 
 [beri angka #1, #2 dan #3 (Pencarian Spesifik) di gambar berikut untuk menunjukkan urutan apa yg diklik/diisi]
 
