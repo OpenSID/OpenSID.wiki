@@ -90,3 +90,9 @@ setelah itu form edit akan muncul, silahkan sesuaikan informasi yang akan diubah
 Data type area yang sudah di input juga bisa dihapus, caranya silahkan klik button hapus seperti dibawah ini : 
 
 <img src="https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg" width="80%">
+
+#### Melihat Category Type Area
+isi disini
+
+#### Menambah Category Type
+isi disini
