@@ -55,24 +55,24 @@ Anda juga bisa menampilkan data keluarga secara lebih spesifik, silakan aktifkan
 
 ![Screen Shot 2021-08-15 at 21 17 49](https://user-images.githubusercontent.com/5483330/129481532-f6f0283a-0293-4ad9-93ee-5cddebed58e7.jpg)
 
-### Menampilkan wilayah di desa
+### Menampilkan Wilayah Desa
 
-#### Menampilkan wilayah desa
+#### Menampilkan Wilayah Desa
 Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah desa dapat di input pada modul Identitas Desa seperti dijelaskan di [Identitas Desa](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal). bagian wilayah desa, sedangkan untuk melihat informasi wilayah peta pada maps, silakan pilih peta wilayah desa seperti pada gambar di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129140374-9aef64d9-b60e-453d-8244-db692d22ecd9.jpg" width="80%" border="1">
 
-#### Menampilkan wilayah dusun
+#### Menampilkan Wilayah Dusun
 Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah Dusun seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129141127-7d07e4f8-be9b-4f79-ac87-a1bbfdd43dc8.jpg" width="80%">
 
-#### Menampilkan wilayah RW
+#### Menampilkan Wilayah RW
 Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RW seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129141665-40a1b50e-7d3a-42ac-bf13-9b46e53be30f.jpg" width="80%">
 
-#### Menampilkan wilayah RT 
+#### Menampilkan Wilayah RT 
 Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RT seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129142404-c0adc7ef-96cf-48d0-a508-bce984893d94.jpg" width="80%">
