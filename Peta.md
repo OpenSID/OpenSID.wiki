@@ -42,11 +42,11 @@ Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pen
 ![Screen Shot 2021-08-15 at 20 57 22](https://user-images.githubusercontent.com/5483330/129480958-ec7bcb61-0972-415a-9d1f-e6f1e1b8e199.png)
 
 ### Menampilkan Lokasi Keluarga
-Data keluarga yang sudah di input pada module [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun hanya keluarga tertentu saja.
+Data keluarga yang sudah di input pada module [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun berdasarkan kriteria tertentu yang sudah disediakan.
 
 #### Menampilkan Lokasi Semua Keluarga
 
-Untuk menampilkan semua lokasi  tempat tinggal keluarga, silakan checklist keluarga pada filter legenda seperti dibawah ini :
+Untuk menampilkan semua lokasi keluarga, silakan checklist keluarga pada filter legenda seperti di bawah ini :
 
 ![Screen Shot 2021-08-15 at 21 11 00](https://user-images.githubusercontent.com/5483330/129481348-bbbc8377-894f-428a-8c43-393f941fce79.jpg)
 
@@ -58,40 +58,39 @@ Anda juga bisa menampilkan data keluarga secara lebih spesifik, silakan aktifkan
 ### Menampilkan wilayah di desa
 
 #### Menampilkan wilayah desa
-Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah desa dapat di input pada modul Identitas Desa seperti dijelaskan di [Identitas Desa](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal). bagian wilayah desa, sedangkan untuk melihat informasi wilayah peta pada maps, silakan pilih peta wilayah desa seperti pada gambar dibawah ini :
+Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah desa dapat di input pada modul Identitas Desa seperti dijelaskan di [Identitas Desa](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal). bagian wilayah desa, sedangkan untuk melihat informasi wilayah peta pada maps, silakan pilih peta wilayah desa seperti pada gambar di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129140374-9aef64d9-b60e-453d-8244-db692d22ecd9.jpg" width="80%" border="1">
 
 #### Menampilkan wilayah dusun
-Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah Dusun seperti dibawah ini .
+Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah Dusun seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129141127-7d07e4f8-be9b-4f79-ac87-a1bbfdd43dc8.jpg" width="80%">
 
 #### Menampilkan wilayah RW
-Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RW seperti dibawah ini .
+Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RW seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129141665-40a1b50e-7d3a-42ac-bf13-9b46e53be30f.jpg" width="80%">
 
 #### Menampilkan wilayah RT 
-Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RT seperti dibawah ini .
+Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RT seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129142404-c0adc7ef-96cf-48d0-a508-bce984893d94.jpg" width="80%">
 
 ### Menampilkan Lokasi Pembangunan
-Data pembangunan yang sudah di input pada module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan) juga bisa ditampilkan pada peta,caranya dengan melakukan cheklist infrastruktur lokasi pembangunan seperti dibawah ini :
+Data pembangunan yang sudah di input pada module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan) juga bisa ditampilkan pada peta,caranya dengan melakukan cheklist infrastruktur lokasi pembangunan seperti di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129242200-bbb223fc-75ba-460d-95dc-b0c0c3ee0c47.jpg" width="80%">
 
 ### Menampilkan Lokasi Pertanahan
-Untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu Pertanahan, informasi selengkapnya bisa di akses pada halaman [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
+Data pertanahan yang sudah di input pada modul [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan) bisa ditampilkan dengan cara melakukan checklist Letter-C desa seperti di bawah ini :
 
-<img src="https://user-images.githubusercontent.com/5483330/129438102-733fe61c-eaaa-42a0-9013-abbddf895200.jpg" width="80%">
-
+![Screen Shot 2021-08-15 at 22 00 12](https://user-images.githubusercontent.com/5483330/129482903-cdcebcbc-9419-4c5e-87b9-555936f1dfa1.jpg)
 
 
 ### Menampilkan Unsur Geospasial Lainnya
 
-Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya. Cara memasukannya dijelaskan di [[Pengaturan Peta]].
+Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya. Cara memasukannya sudah dijelaskan pada [[Pengaturan Peta]].
 
 #### Menampilkan Semua Unsur Titik
 Unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
@@ -100,7 +99,7 @@ Unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibada
 
 
 #### Menampilkan Semua Unsur Garis
-Unsur garis menggunakan type line untuk menandai informasi, biaanya digunakan untuk jalan, sungai atau entitas lain yang berbentuk garis, untuk menampilkan semua unsur garis silahkan pilih cheklist pada infrastuktur garis seperti pada gambar di bawah ini 
+Unsur garis menggunakan type line untuk menandai informasi, biasanya digunakan untuk jalan, sungai atau entitas lain yang berbentuk garis, untuk menampilkan semua unsur garis silahkan pilih cheklist pada infrastuktur garis seperti pada gambar di bawah ini 
 
 <img src="https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg" width="80%">
 
