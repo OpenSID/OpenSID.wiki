@@ -80,12 +80,12 @@ Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administrati
 <img src="https://user-images.githubusercontent.com/5483330/129142404-c0adc7ef-96cf-48d0-a508-bce984893d94.jpg" width="80%">
 
 ### Menampilkan Lokasi Pembangunan
-untuk menampilkan lokasi pembangunan pada peta, silahkan ceklist pilihan infrastruktur lokasi pembangunan seperti dibawah ini 👍 
+Data pembangunan yang sudah di input pada module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan) juga bisa ditampilkan pada peta,caranya dengan melakukan cheklist infrastruktur lokasi pembangunan seperti dibawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129242200-bbb223fc-75ba-460d-95dc-b0c0c3ee0c47.jpg" width="80%">
 
 ### Menampilkan Lokasi Pertanahan
-untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu Pertanahan, informasi selengkapnya bisa di akses pada halaman[Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
+untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan cara mengakses menu Pertanahan, informasi selengkapnya bisa di akses pada halaman [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan).
 
 <img src="https://user-images.githubusercontent.com/5483330/129438102-733fe61c-eaaa-42a0-9013-abbddf895200.jpg" width="80%">
 
@@ -94,8 +94,6 @@ untuk mengelola informasi pertanahan yang ada pada desa, bisa dilakukan dengan c
 ### Menampilkan Unsur Geospasial Lainnya
 
 Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya. Cara memasukannya dijelaskan di [[Pengaturan Peta]].
-
-#### Menampilkan Semua Unsur Geospasial
 
 #### Menampilkan Semua Unsur Titik
 unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
