@@ -78,3 +78,15 @@ Area luasan yang akan ditampilkan pada peta bisa bisa dibuat kategori atau tipe 
 setelah itu akan muncul formulir untuk melakukan input data tipe area, silahkan isikan dan klik tombol simpan untuk menyelesaian proses input.
 
 <img src="https://user-images.githubusercontent.com/5483330/129470040-81628571-8926-4398-9161-33668fab5eed.jpg" width="80%">
+
+#### Mengedit Tipe Area
+untuk mengedit data type area yang sudah di input sebelumnya bisa dilakukan dengan melakukan klik button ubah seperti dibawah ini :
+
+<img src="https://user-images.githubusercontent.com/5483330/129470295-9084299d-b44a-40b8-9af2-acd0fedde0fa.jpg" width="80%">
+
+setelah itu form edit akan muncul, silahkan sesuaikan informasi yang akan diubah dan klik button simpan.
+
+#### Menghapus Type Area
+Data type area yang sudah di input juga bisa dihapus, caranya silahkan klik button hapus seperti dibawah ini : 
+
+<img src="https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg" width="80%">
