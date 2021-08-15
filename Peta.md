@@ -28,17 +28,25 @@ Cara menampilkan setiap unsur di atas dijelaskan berikut ini.
 Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti dijelaskan di [Lokasi Tempat Tinggal](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal) dapat ditampilkan pada peta. 
 
 #### Menampilkan Lokasi Semua Penduduk
-untuk menampilkan data semua  penduduk  pilih menu pemetaan pilih peta, pada menu legenda pilih penduduk seperti gambar dibawah ini :
+Untuk menampilkan lokasi tempat tinggal semua penduduk, klik tombol Legenda, kemudian di menu Legenda centang pilihan penduduk seperti terlihat di gambar berikut:
+
+[beri angka #1 dan #2 di gambar berikut untuk menunjukkan urutan apa yg diklik]
 
 <img src="https://user-images.githubusercontent.com/5483330/129435633-1cac0c5a-24d9-44ef-b985-99c2fcc26438.jpg" width="80%">
 
    
 #### Menampilkan Lokasi Penduduk Tertentu
-untuk menampilkan lokasi penduduk tertentu pada peta, silahkan akses menu pemetaan pilih peta, kemudian klik menu legeda pilih penduduk, klik bagian atas menu kontrol panel masukan nama penduduk yang  diinginkan ,seperti ambar di bawah  :
+Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah di atas untuk menampilkan lokasi semua penduduk. Sesudah itu, klik tombol #1 seperti terlihat di gambar berikut untuk menampilkan form pencarian penduduk. Di form tersebut, pilih dan isi kriteria pencarian penduduk yang  diinginkan, seperti terlihat di gambar di bawah:
 
-<img src="https://user-images.githubusercontent.com/5483330/129435633-1cac0c5a-24d9-44ef-b985-99c2fcc26438.jpg" width="80%">
+[beri angka #1 dan #2 di gambar berikut untuk menunjukkan urutan apa yg diklik/diisi]
+
+[perhatikan bahwa pencarian penduduk bukan berdasarkan nama saja, tapi bisa menggunakan semua filter yg disediakan, termasuk jenis kelamin dan wilayah]
+
 <img src="https://user-images.githubusercontent.com/5483330/129434734-91126cc6-4f26-4a24-8fb0-fb7d0ffd8510.jpg" width="80%">
 
+Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di gambar di atas. Form Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
+
+[tangkapan layar Pencarian Spesifik]
 
 ### Menampilkan Lokasi Keluarga
 Data keluarga yang sudah di input pada module [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun hanya keluarga tertentu saja.
