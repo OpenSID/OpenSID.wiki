@@ -62,7 +62,8 @@ Konsep garis biasanya digunakan untuk menampilkan informasi seperti jalan, sunga
 
 #### Memasukkan Tipe Garis
 Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan type garis yang akan digunakan nantinya, masih pada penu pengaturan peta kemudian silahkan klik menu Type Garis seperti dibawah ini :
-<img src="https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg" width="80%">
+
+![peta-1](https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg)
 
 #### Memasukkan Pemetaan Garis Desa
 
@@ -73,23 +74,24 @@ Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan t
 #### Memasukkan Tipe Area
 Area luasan yang akan ditampilkan pada peta bisa bisa dibuat kategori atau tipe area nya, misalnya sawah, tambak, permukiman atau lain lain, untuk memasukan type area silahkan klik type area dan klik tambah jenis type area baru seperti dibawah ini
 
-<img src="https://user-images.githubusercontent.com/5483330/129304714-ba596138-3347-429b-acf5-1ae05307591a.jpg" width="80%">
+![peta-1](https://user-images.githubusercontent.com/5483330/129304714-ba596138-3347-429b-acf5-1ae05307591a.jpg)
 
 setelah itu akan muncul formulir untuk melakukan input data tipe area, silahkan isikan dan klik tombol simpan untuk menyelesaian proses input.
 
-<img src="https://user-images.githubusercontent.com/5483330/129470040-81628571-8926-4398-9161-33668fab5eed.jpg" width="80%">
+![peta-1](https://user-images.githubusercontent.com/5483330/129470040-81628571-8926-4398-9161-33668fab5eed.jpg)
 
 #### Mengedit Tipe Area
 untuk mengedit data type area yang sudah di input sebelumnya bisa dilakukan dengan melakukan klik button ubah seperti dibawah ini :
 
-<img src="https://user-images.githubusercontent.com/5483330/129470295-9084299d-b44a-40b8-9af2-acd0fedde0fa.jpg" width="80%">
+![peta-1](https://user-images.githubusercontent.com/5483330/129470295-9084299d-b44a-40b8-9af2-acd0fedde0fa.jpg)
 
 setelah itu form edit akan muncul, silahkan sesuaikan informasi yang akan diubah dan klik button simpan.
 
 #### Menghapus Type Area
 Data type area yang sudah di input juga bisa dihapus, caranya silahkan klik button hapus seperti dibawah ini : 
 
-<img src="https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg" width="80%">
+
+![peta-1](https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg)
 
 #### Melihat Category Type Area
 isi disini
