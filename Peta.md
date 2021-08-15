@@ -41,22 +41,17 @@ untuk menampilkan lokasi penduduk tertentu pada peta, silahkan akses menu pemeta
 
 
 ### Menampilkan Lokasi Keluarga
-
-
-
-#### Mengubah Lokasi Penduduk
-
-    Siapa yang dapat melengkapi petunjuk ini?
+Data keluarga yang sudah di input pada module [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun hanya keluarga tertentu saja.
 
 #### Menampilkan Lokasi Semua Keluarga
 
-untuk menampilkan lokasi  tempat tinggal keluarga  yang berstatus kepala keluarga pada pemetaan ,silahkan akses menu pemetaan pilih peta, kemudian pilih  menu legenda,cheklist keluarga seperti pada gambar di bawah ini 
+untuk menampilkan lokasi  tempat tinggal keluarga  yang berstatus kepala keluarga pada pemetaan ,silahkan akses menu pemetaan pilih peta, kemudian pilih  menu legenda, cheklist keluarga seperti pada gambar di bawah ini 
 
   ![menampilkan kelurga copy](https://user-images.githubusercontent.com/5483330/129437892-8727ab1a-da00-4f77-9772-fea10572c430.jpg)
 
 #### Menampilkan Lokasi Keluarga Tertentu
 
-untuk menampilkan data lokasi keluarga tertentu pada peta yaitu dengan mengakses menu pemetaan kemudian pilih peta, pada menu legenda pilih keluarga seperti gambar di atas, pada bagian atas pilih kontrol panel, masukan nama keluarga yang di cari pada kolom pencarian ,bisa di lihat pada gamabr di bawah 
+kita juga bisa membatasi data keluarga yang muncul dengan melakukan filter berdasarkan kriteria yang sudah disediakan oleh OpenSID, untuk menampilkan keluarga berdasarkan nama misalnya bisa dengan memasukan nama keluarga pada kolom inputan seperti dibawah ini :
 
  ![control panel keluarga tertentu copy](https://user-images.githubusercontent.com/5483330/129437672-346268d3-1b13-46f4-80f0-14bde8d24d8c.jpg)
 
