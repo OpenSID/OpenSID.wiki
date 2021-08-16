@@ -8,6 +8,7 @@ Konsep `titik` digunakan untuk menampilkan lokasi sarana seperti SMP, puskesmas,
 Langkah untuk memasukkan sarana berupa titik:
 1. Buat dulu tipe lokasi yang diperlukan, misalnya sarana pendidikan, sarana kesehatan, tempat ibadah, dll
 2. Tambahkan lokasi untuk tipe lokasi yang diinginkan, seperti SMP I, Mesjid Al Mukmin, dll
+
 untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,seperti pada gambar dibawah.
 ![menampilkan lokasi](https://user-images.githubusercontent.com/5483330/129509906-3c6b93b2-b9ad-435b-aceb-90db3b117744.jpg)
 
@@ -19,14 +20,21 @@ untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,
 menambahkan titik(Lokasi) pada peta, silahkan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
 
 ![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
+
 setelah itu akan muncul formulir untuk melakukan input data Lokasi, silahkan isikan nama lokasi, kategori (seperti masjid,SMP, Kuil sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
+
 ![form tambah data](https://user-images.githubusercontent.com/5483330/129510743-491d34f5-d03b-4491-8422-bb3aa40a0daa.jpg)
 
-Mengubah Titik (Lokasi)
+##Mengubah Titik (Lokasi)##
+
+
 untuk mengubah Lokasi yang sudah di input, silahkan pilih tombol ubah ,setelah itu akan muncul formulir ubah data , isikan data yang akan di ubah dan klik tombol simpan.
+
 ![ubah lokasi](https://user-images.githubusercontent.com/5483330/129511151-94dbec21-eded-4071-8f84-11540c2faaee.jpg)
 
-Menghapus  Titik(Lokasi)
+##Menghapus  Titik(Lokasi)##
+
+
 data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silahkan klik tombol hapus, seperti gambar di bawah
 ![hapus lokasi](https://user-images.githubusercontent.com/5483330/129511469-4ad1c9ec-946f-4f9e-8157-34cb6871a13d.jpg)
 
