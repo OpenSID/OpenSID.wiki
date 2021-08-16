@@ -16,7 +16,6 @@ untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,
 
 #### Menambahkan Titik(Lokasi )
 
-
 Menambahkan titik(Lokasi) pada peta, silakan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
 
 ![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
@@ -40,7 +39,7 @@ Data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , carany
 
 
 
-#### Memasukkan Tipe Lokasi
+### Memasukkan Tipe Lokasi
 
 Setiap tipe lokasi dapat diberikan simbol yang memudahkan pengenalan tipe lokasi yang bersangkutan. Misalnya, tipe lokasi sarana pendidikan dapat diberikan simbol gedung sekolah. Untuk mengatur simbol yang akan digunakan, lakukan di menu seperti terlihat di gambar.
 
@@ -54,7 +53,7 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 
 ![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
-### Menambah Tipe Lokasi 
+#### Menambah Tipe Lokasi 
 
 
 Untuk Menambah tipe lokasi pada peta,silakan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
@@ -66,7 +65,7 @@ Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru,
 ![formulir tambah tipe area](https://user-images.githubusercontent.com/5483330/129503246-07fddd35-771f-4cae-8909-ac440a1a1b4a.jpg)
 
 
-## Mengubah Tipe Lokasi
+#### Mengubah Tipe Lokasi
 
 
 Untuk mengubah data tipe Lokasi yang sudah di input sebelumnya bisa dilakukan dengan cara klik tombol ubah, seperti dibawah ini 
@@ -76,20 +75,19 @@ Untuk mengubah data tipe Lokasi yang sudah di input sebelumnya bisa dilakukan de
 Setelah itu akan muncul formulir ubah data, silakan ubah nama Tipe lokasi yang di inginkan dan klik tombol simpan 
 
 
-## Menghapus Tipe Lokasi
+#### Menghapus Tipe Lokasi
 
 
 Untuk menghapus tipe lokasi yang sudah di input, bisa dengan cara klik tombol hapus, seperti di bawah ini 
 ![hapus tipe lokasi](https://user-images.githubusercontent.com/5483330/129504635-139e48fe-4ad9-4882-b7cc-2b73b326e401.jpg)
 
-Buat lokasi untuk tipe lokasi
-
+#### Buat lokasi untuk tipe lokasi
 
 membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, isikan nama tipe lokasi pada formulir tambah jenis lokasi pilih simbol dan klik tombol simpan.
 
 ![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
 
-Lihat lokasi untuk tipe lokasi
+#### Lihat lokasi untuk tipe lokasi
 
 
 untuk melihat lokasi tipe lokasi dapat dilihat gambar di bawah ini
@@ -150,8 +148,7 @@ Garis yang pernah di input sebelumnya dapat di hapus dengan cara klik hapus pada
 ![hapus garis](https://user-images.githubusercontent.com/5483330/129515948-caf5f92f-cddc-4a42-add1-7fed0b2d04ea.jpg)
 
 
-
-#### Memasukkan Tipe Garis
+### Memasukkan Tipe Garis
 Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan type garis yang akan digunakan nantinya, silakan klik menu Type Garis dan klik button tambah jenis garis baru seperti dibawah ini :
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg)
