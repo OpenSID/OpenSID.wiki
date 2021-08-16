@@ -24,8 +24,17 @@ Setelah itu akan muncul formulir untuk melakukan input data Lokasi, silakan isik
 
 ![form tambah data](https://user-images.githubusercontent.com/5483330/129510743-491d34f5-d03b-4491-8422-bb3aa40a0daa.jpg)
 
-#### Mengubah Titik (Lokasi)
+#### Menambahkan Peta Lokasi
+Setelah menambahkan lokasi, kita harus menentukan titik yang akan ditampilkan, cara nya silahkan klik ico peta warna hijau seperti dibawah ini : 
 
+![Screen Shot 2021-08-16 at 14 52 09](https://user-images.githubusercontent.com/5483330/129530486-572cec17-2e6f-4c80-8b66-9cade2e70e60.jpg)
+
+Lalu tentukan titik sesuai dengan informasi yang ingin ditampilkan pada peta, jika sudah sesuai klik simpan
+
+![Screen Shot 2021-08-16 at 14 57 27](https://user-images.githubusercontent.com/5483330/129530907-c1600f01-422e-42a0-a97a-04492f7b2a54.jpg)
+
+
+#### Mengubah Titik (Lokasi)
 
 Untuk mengubah Lokasi yang sudah di input, silakan pilih tombol ubah ,setelah itu akan muncul formulir ubah data , isikan data yang akan di ubah dan klik tombol simpan.
 
@@ -33,11 +42,13 @@ Untuk mengubah Lokasi yang sudah di input, silakan pilih tombol ubah ,setelah it
 
 #### Menghapus  Titik(Lokasi)
 
-
 Data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silakan klik tombol hapus, seperti gambar di bawah
 ![hapus lokasi](https://user-images.githubusercontent.com/5483330/129511469-4ad1c9ec-946f-4f9e-8157-34cb6871a13d.jpg)
 
+#### Mengaktifkan/ Menonaktifkan Lokasi
+Lokasi yang sudah di input juga bisa di ubah status nya apakah mau ditampilkan atau tidak pada peta, cara nya silahkan klik tombol dengan icon gembok seperti dibawah ini :
 
+![Screen Shot 2021-08-16 at 15 01 12](https://user-images.githubusercontent.com/5483330/129531229-da6ead93-5726-4066-b607-b33cf1784f76.jpg)
 
 ### Memasukkan Tipe Lokasi
 
@@ -81,9 +92,9 @@ Setelah itu akan muncul formulir ubah data, silakan ubah nama Tipe lokasi yang d
 Untuk menghapus tipe lokasi yang sudah di input, bisa dengan cara klik tombol hapus, seperti di bawah ini 
 ![hapus tipe lokasi](https://user-images.githubusercontent.com/5483330/129504635-139e48fe-4ad9-4882-b7cc-2b73b326e401.jpg)
 
-#### Buat lokasi untuk tipe lokasi
+#### Menambahkan Lokasi Untuk Tipe Lokasi
 
-membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, isikan nama tipe lokasi pada formulir tambah jenis lokasi pilih simbol dan klik tombol simpan.
+Membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, isikan nama tipe lokasi pada formulir tambah jenis lokasi pilih simbol dan klik tombol simpan.
 
 ![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
 
@@ -95,25 +106,6 @@ untuk melihat lokasi tipe lokasi dapat dilihat gambar di bawah ini
 ![lihat lokasi](https://user-images.githubusercontent.com/5483330/129506353-7465eebe-aca3-4165-8927-2074ac606c20.jpg)
 
 dstnya....
-
-#### Memasukkan Pemetaan Lokasi Desa
-
-Setelah tipe lokasi dibuat, pemetaan sarana yang bersifat `titik` di peta (seperti sarana pendidikan, sarana kesehatan, tempat ibadah, dll) dapat dilakukan. Pemetaan sarana tersebut dapat dilakukan pada menu yang terlihat di gambar.
-
-![peta-4](https://user-images.githubusercontent.com/249563/128469997-0f2c496e-e356-41f7-b99b-d9e9ed22c9fa.jpg)
-
-Tambah
-
-Ubah
-
-Hapus
-
-Pasang lokasi sarana di peta
-
-Aktif/non-aktifkan
-
-Filter/cari
-
 
 
 ### Memasukkan Garis 
