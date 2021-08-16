@@ -143,15 +143,23 @@ untuk mengubah garis, silahkan pilih tombol ubah, setelah itu akan muncul formul
 
 ![ubah garis](https://user-images.githubusercontent.com/5483330/129513819-3f6e12ec-4e23-485e-a313-4bc2b145d83b.jpg)
 
-Menghapus garis 
+Menghapus Garis 
 
-![ubah garis](https://user-images.githubusercontent.com/5483330/129513819-3f6e12ec-4e23-485e-a313-4bc2b145d83b.jpg)
+garis yang pernah di input sebelumnya dapat di hapus dengan cara klik hapus pada tombol hapus, seperti gambar di bawah 
+
+![hapus garis](https://user-images.githubusercontent.com/5483330/129515948-caf5f92f-cddc-4a42-add1-7fed0b2d04ea.jpg)
+
 
 
 #### Memasukkan Tipe Garis
 Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan type garis yang akan digunakan nantinya, masih pada menu pengaturan peta kemudian silahkan klik menu Type Garis seperti dibawah ini :
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg)
+
+setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silahkan isikan nama jenis garis kemudian pilih warna dan klik tombol simpan 
+
+![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
+
 
 #### Memasukkan Pemetaan Garis Desa
 
