@@ -8,12 +8,15 @@ Konsep `titik` digunakan untuk menampilkan lokasi sarana seperti SMP, puskesmas,
 Langkah untuk memasukkan sarana berupa titik:
 1. Buat dulu tipe lokasi yang diperlukan, misalnya sarana pendidikan, sarana kesehatan, tempat ibadah, dll
 2. Tambahkan lokasi untuk tipe lokasi yang diinginkan, seperti SMP I, Mesjid Al Mukmin, dll
+untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,seperti pada gambar dibawah.
 ![menampilkan lokasi](https://user-images.githubusercontent.com/5483330/129509906-3c6b93b2-b9ad-435b-aceb-90db3b117744.jpg)
 
-untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,seperti pada gambar di atas.
 
-Menambahkan Titik(Lokasi )
-menambahkan titik(Lokasi) pada peta, pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
+
+##Menambahkan Titik(Lokasi )
+
+
+menambahkan titik(Lokasi) pada peta, silahkan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
 
 ![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
 setelah itu akan muncul formulir untuk melakukan input data Lokasi, silahkan isikan nama lokasi, kategori (seperti masjid,SMP, Kuil sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
