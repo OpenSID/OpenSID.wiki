@@ -17,25 +17,25 @@ untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,
 ## Menambahkan Titik(Lokasi )
 
 
-Menambahkan titik(Lokasi) pada peta, silahkan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
+Menambahkan titik(Lokasi) pada peta, silakan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
 
 ![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
 
-Setelah itu akan muncul formulir untuk melakukan input data Lokasi, silahkan isikan nama lokasi, kategori (seperti masjid,SMP, Kuil sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
+Setelah itu akan muncul formulir untuk melakukan input data Lokasi, silakan isikan nama lokasi, kategori (seperti masjid,SMP, Kuil sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
 
 ![form tambah data](https://user-images.githubusercontent.com/5483330/129510743-491d34f5-d03b-4491-8422-bb3aa40a0daa.jpg)
 
 ## Mengubah Titik (Lokasi)##
 
 
-Untuk mengubah Lokasi yang sudah di input, silahkan pilih tombol ubah ,setelah itu akan muncul formulir ubah data , isikan data yang akan di ubah dan klik tombol simpan.
+Untuk mengubah Lokasi yang sudah di input, silakan pilih tombol ubah ,setelah itu akan muncul formulir ubah data , isikan data yang akan di ubah dan klik tombol simpan.
 
 ![ubah lokasi](https://user-images.githubusercontent.com/5483330/129511151-94dbec21-eded-4071-8f84-11540c2faaee.jpg)
 
 ## Menghapus  Titik(Lokasi)##
 
 
-Data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silahkan klik tombol hapus, seperti gambar di bawah
+Data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silakan klik tombol hapus, seperti gambar di bawah
 ![hapus lokasi](https://user-images.githubusercontent.com/5483330/129511469-4ad1c9ec-946f-4f9e-8157-34cb6871a13d.jpg)
 
 
@@ -57,11 +57,11 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 ## Menambah Tipe Lokasi 
 
 
-Untuk Menambah tipe lokasi pada peta,silahkan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
+Untuk Menambah tipe lokasi pada peta,silakan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
 
 ![menambah tipe lokasi1](https://user-images.githubusercontent.com/5483330/129502909-898f16d8-ecd0-4390-beee-7898d6e13629.jpg)
 
-Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silahkan isikan datalokasi baru dan klik tombol simpan 
+Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silakan isikan datalokasi baru dan klik tombol simpan 
 
 ![formulir tambah tipe area](https://user-images.githubusercontent.com/5483330/129503246-07fddd35-771f-4cae-8909-ac440a1a1b4a.jpg)
 
@@ -73,7 +73,7 @@ Untuk mengubah data tipe Lokasi yang sudah di input sebelumnya bisa dilakukan de
 
 ![ubah tipe lokasi](https://user-images.githubusercontent.com/5483330/129503996-874e5e7d-1c17-4292-8e3e-b4745f0a3a9b.jpg)
 
-Setelah itu akan muncul formulir ubah data, silahkan ubah nama Tipe lokasi yang di inginkan dan klik tombol simpan 
+Setelah itu akan muncul formulir ubah data, silakan ubah nama Tipe lokasi yang di inginkan dan klik tombol simpan 
 
 
 ## Menghapus Tipe Lokasi
@@ -120,59 +120,59 @@ Filter/cari
 
 ### Memasukkan Garis 
 Konsep garis biasanya digunakan untuk menampilkan informasi seperti jalan, sungai, dan semisalnya, untuk memasukan informasi unsur garis pada peta maka perlu dipersiapkan beberapa hal sebagai berikut : 
-1. tentukan type garis yang akan digunakan
-2. memasukan informasi yang menggunakan untuk garis pada peta.
+1. Tentukan type garis yang akan digunakan
+2. Memasukan informasi yang menggunakan untuk garis pada peta.
 
-untuk menampilkan Garis silahkan pilih pengaturan peta pada pemetaan, kemudian pilih garis, seperti pada gambar dibawah
+untuk menampilkan Garis silakan pilih pengaturan peta pada pemetaan, kemudian pilih garis, seperti pada gambar dibawah
 ![menampilakn garis baru](https://user-images.githubusercontent.com/5483330/129512897-4c4722b7-a877-4856-9a06-f9a0b3ec31d6.jpg)
 
-Menambahkan Garis 
+#### Menambahkan Garis 
 
-untuk menambahkan garis pada peta, silahkan klik tombol tambah, seperti pada gambar di bawah
+Untuk menambahkan garis pada peta, silakan klik tombol tambah, seperti pada gambar di bawah
 
 ![tambah garis](https://user-images.githubusercontent.com/5483330/129513130-92d4a803-e08e-480a-a9a0-8326ede7af54.jpg)
 
-setlah itu akan muncul formulir tambah garis, silahkan  isikan nama garis, kategori seperti ( jalan desa, jalan kampung, selokan dll),klik status aktif atau tidak aktif dan klik tombol simpan, seperti pada gambar di bawah 
+Setelah itu akan muncul formulir tambah garis, silakan  isikan nama garis, kategori seperti : jalan desa, jalan kampung, selokan dll, klik status aktif atau tidak aktif dan klik tombol simpan, seperti pada gambar di bawah 
 
 ![form tambah garis](https://user-images.githubusercontent.com/5483330/129513536-8b829611-ea9d-4f2a-aa67-7e10fb9ed0ab.jpg)
 
-Mengubah Garis 
+#### Mengubah Garis 
 
 
-untuk mengubah garis, silahkan pilih tombol ubah, setelah itu akan muncul formulir ubah, isikan data yang akan di ubah dan klik tombol simpan, seperti pada gambar di bawah 
+Untuk mengubah garis, silakan pilih tombol ubah, setelah itu akan muncul formulir ubah, isikan data yang akan di ubah dan klik tombol simpan, seperti pada gambar di bawah 
 
 ![ubah garis](https://user-images.githubusercontent.com/5483330/129513819-3f6e12ec-4e23-485e-a313-4bc2b145d83b.jpg)
 
-Menghapus Garis 
+##### Menghapus Garis 
 
-garis yang pernah di input sebelumnya dapat di hapus dengan cara klik hapus pada tombol hapus, seperti gambar di bawah 
+Garis yang pernah di input sebelumnya dapat di hapus dengan cara klik hapus pada tombol hapus, seperti gambar di bawah 
 
 ![hapus garis](https://user-images.githubusercontent.com/5483330/129515948-caf5f92f-cddc-4a42-add1-7fed0b2d04ea.jpg)
 
 
 
 #### Memasukkan Tipe Garis
-Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan type garis yang akan digunakan nantinya, masih pada menu pengaturan peta kemudian silahkan klik menu Type Garis seperti dibawah ini :
+Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan type garis yang akan digunakan nantinya, silakan klik menu Type Garis dan klik button tambah jenis garis baru seperti dibawah ini :
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg)
 
-setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silahkan isikan nama jenis garis kemudian pilih warna dan klik tombol simpan 
+Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan isikan nama jenis garis kemudian pilih warna dan klik tombol simpan 
 
 ![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
 
 
-#### Memasukkan Pemetaan Garis Desa
+# Memasukkan Pemetaan Garis Desa
 
 
 
 ### Memasukkan Luasan (Area)
 
 #### Memasukkan Tipe Area
-Area luasan yang akan ditampilkan pada peta bisa bisa dibuat kategori atau tipe area nya, misalnya sawah, tambak, permukiman atau lain lain, untuk memasukan type area silahkan klik type area dan klik tambah jenis type area baru seperti dibawah ini
+Area luasan yang akan ditampilkan pada peta bisa bisa dibuat kategori atau tipe area nya, misalnya sawah, tambak, permukiman atau lain lain, untuk memasukan type area silakan klik type area dan klik tambah jenis type area baru seperti dibawah ini
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129304714-ba596138-3347-429b-acf5-1ae05307591a.jpg)
 
-setelah itu akan muncul formulir untuk melakukan input data tipe area, silahkan isikan dan klik tombol simpan untuk menyelesaian proses input.
+Setelah itu akan muncul formulir untuk melakukan input data tipe area, silakan isikan dan klik tombol simpan untuk menyelesaian proses input.
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129470040-81628571-8926-4398-9161-33668fab5eed.jpg)
 
@@ -181,16 +181,10 @@ untuk mengedit data type area yang sudah di input sebelumnya bisa dilakukan deng
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129470295-9084299d-b44a-40b8-9af2-acd0fedde0fa.jpg)
 
-setelah itu form edit akan muncul, silahkan sesuaikan informasi yang akan diubah dan klik button simpan.
+Setelah itu form edit akan muncul, silakan sesuaikan informasi yang akan diubah dan klik button simpan.
 
 #### Menghapus Type Area
-Data type area yang sudah di input juga bisa dihapus, caranya silahkan klik button hapus seperti dibawah ini : 
+Data type area yang sudah di input juga bisa dihapus, caranya silakan klik button hapus seperti dibawah ini : 
 
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg)
-
-#### Melihat Category Type Area
-isi disini
-
-#### Menambah Category Type
-isi disini
