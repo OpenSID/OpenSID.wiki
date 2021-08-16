@@ -14,7 +14,7 @@ untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,
 
 
 
-## Menambahkan Titik(Lokasi )
+#### Menambahkan Titik(Lokasi )
 
 
 Menambahkan titik(Lokasi) pada peta, silakan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
@@ -25,14 +25,14 @@ Setelah itu akan muncul formulir untuk melakukan input data Lokasi, silakan isik
 
 ![form tambah data](https://user-images.githubusercontent.com/5483330/129510743-491d34f5-d03b-4491-8422-bb3aa40a0daa.jpg)
 
-## Mengubah Titik (Lokasi)##
+#### Mengubah Titik (Lokasi)
 
 
 Untuk mengubah Lokasi yang sudah di input, silakan pilih tombol ubah ,setelah itu akan muncul formulir ubah data , isikan data yang akan di ubah dan klik tombol simpan.
 
 ![ubah lokasi](https://user-images.githubusercontent.com/5483330/129511151-94dbec21-eded-4071-8f84-11540c2faaee.jpg)
 
-## Menghapus  Titik(Lokasi)##
+#### Menghapus  Titik(Lokasi)
 
 
 Data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silakan klik tombol hapus, seperti gambar di bawah
@@ -54,7 +54,7 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 
 ![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
-## Menambah Tipe Lokasi 
+### Menambah Tipe Lokasi 
 
 
 Untuk Menambah tipe lokasi pada peta,silakan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
