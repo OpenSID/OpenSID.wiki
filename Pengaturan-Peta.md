@@ -8,6 +8,26 @@ Konsep `titik` digunakan untuk menampilkan lokasi sarana seperti SMP, puskesmas,
 Langkah untuk memasukkan sarana berupa titik:
 1. Buat dulu tipe lokasi yang diperlukan, misalnya sarana pendidikan, sarana kesehatan, tempat ibadah, dll
 2. Tambahkan lokasi untuk tipe lokasi yang diinginkan, seperti SMP I, Mesjid Al Mukmin, dll
+![menampilkan lokasi](https://user-images.githubusercontent.com/5483330/129509906-3c6b93b2-b9ad-435b-aceb-90db3b117744.jpg)
+
+untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,seperti pada gambar di atas.
+
+Menambahkan Titik(Lokasi )
+menambahkan titik(Lokasi) pada peta, pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
+
+![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
+setelah itu akan muncul formulir untuk melakukan input data Lokasi, silahkan isikan nama lokasi, kategori (seperti masjid,SMP, Kuil sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
+![form tambah data](https://user-images.githubusercontent.com/5483330/129510743-491d34f5-d03b-4491-8422-bb3aa40a0daa.jpg)
+
+Mengubah Titik (Lokasi)
+untuk mengubah Lokasi yang sudah di input, silahkan pilih tombol ubah ,setelah itu akan muncul formulir ubah data , isikan data yang akan di ubah dan klik tombol simpan.
+![ubah lokasi](https://user-images.githubusercontent.com/5483330/129511151-94dbec21-eded-4071-8f84-11540c2faaee.jpg)
+
+Menghapus  Titik(Lokasi)
+data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silahkan klik tombol hapus, seperti gambar di bawah
+![hapus lokasi](https://user-images.githubusercontent.com/5483330/129511469-4ad1c9ec-946f-4f9e-8157-34cb6871a13d.jpg)
+
+
 
 #### Memasukkan Tipe Lokasi
 
@@ -23,7 +43,7 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 
 ![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
-Tambah
+Menambah Tipe Lokasi 
 untuk Menambah tipe lokasi pada peta,silahkan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
 
 ![menambah tipe lokasi1](https://user-images.githubusercontent.com/5483330/129502909-898f16d8-ecd0-4390-beee-7898d6e13629.jpg)
@@ -42,12 +62,10 @@ setelah itu akan muncul formulir ubah data, silahkan ubah nama Tipe lokasi yang 
 
 
 Menghapus Tipe Lokasi
-
 untuk menghapus tipe lokasi yang sudah di input, bisa dengan cara klik tombol hapus, seperti di bawah ini 
 ![hapus tipe lokasi](https://user-images.githubusercontent.com/5483330/129504635-139e48fe-4ad9-4882-b7cc-2b73b326e401.jpg)
 
 Buat lokasi untuk tipe lokasi
-
 membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, isikan nama tipe lokasi pada formulir tambah jenis lokasi pilih simbol dan klik tombol simpan.
 
 ![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
