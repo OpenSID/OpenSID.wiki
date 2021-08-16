@@ -24,14 +24,38 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 ![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
 Tambah
+untuk Menambah tipe lokasi pada peta,silahkan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
 
-Ubah
+![menambah tipe lokasi1](https://user-images.githubusercontent.com/5483330/129502909-898f16d8-ecd0-4390-beee-7898d6e13629.jpg)
 
-Hapus
+setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silahkan isikan datalokasi baru dan klik tombol simpan 
+
+![formulir tambah tipe area](https://user-images.githubusercontent.com/5483330/129503246-07fddd35-771f-4cae-8909-ac440a1a1b4a.jpg)
+
+
+Mengubah Tipe Lokasi
+untuk mengubah data tipe Lokasi yang sudah di input sebelumnya bisa dilakukan dengan cara klik tombol ubah, seperti dibawah ini 
+
+![ubah tipe lokasi](https://user-images.githubusercontent.com/5483330/129503996-874e5e7d-1c17-4292-8e3e-b4745f0a3a9b.jpg)
+
+setelah itu akan muncul formulir ubah data, silahkan ubah nama Tipe lokasi yang di inginkan dan klik tombol simpan 
+
+
+Menghapus Tipe Lokasi
+
+untuk menghapus tipe lokasi yang sudah di input, bisa dengan cara klik tombol hapus, seperti di bawah ini 
+![hapus tipe lokasi](https://user-images.githubusercontent.com/5483330/129504635-139e48fe-4ad9-4882-b7cc-2b73b326e401.jpg)
 
 Buat lokasi untuk tipe lokasi
 
-Lihat lokasi untuk tipe lokasi 
+membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, isikan nama tipe lokasi pada formulir tambah jenis lokasi pilih simbol dan klik tombol simpan.
+
+![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
+
+Lihat lokasi untuk tipe lokasi
+untuk melihat lokasi tipe lokasi dapat dilihat gambar di bawah ini
+ 
+![lihat lokasi](https://user-images.githubusercontent.com/5483330/129506353-7465eebe-aca3-4165-8927-2074ac606c20.jpg)
 
 dstnya....
 
