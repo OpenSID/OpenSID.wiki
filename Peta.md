@@ -51,7 +51,8 @@ Data keluarga yang sudah di input pada modul [Keluarga](https://github.com/OpenS
 
 Untuk menampilkan lokasi semua kepala keluarga, klik tombol Legenda, kemudian di menu Legenda centang pilihan keluarga seperti terlihat di gambar berikut:
 
-[tambahkan langkah tekan tombol untuk menampilkan Legenda]
+![Screen Shot 2021-08-17 at 14 47 05](https://user-images.githubusercontent.com/5483330/129685805-7db4a85b-a299-4553-9e31-b63da0b741a8.jpg)
+
 ![Screen Shot 2021-08-15 at 21 11 00](https://user-images.githubusercontent.com/5483330/129481348-bbbc8377-894f-428a-8c43-393f941fce79.jpg)
 
 #### Menampilkan Lokasi Keluarga Tertentu
