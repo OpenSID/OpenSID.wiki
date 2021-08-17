@@ -288,3 +288,7 @@ Jika selesai menyesuaikan pengaturan yang diperlukan bisa menekan tombol Simpan 
 data yang sudah di input melalui halaman admin akan tampil pada halaman depan website dengan mengakses halaman lapak, untuk melihat informasi produk pada peta silahkan klik icon peta seperti dibawah ini :
 
 ![Screen Shot 2021-08-17 at 10 48 35](https://user-images.githubusercontent.com/5483330/129660700-74fac1a0-2385-46b8-8b6d-75e51697c6f7.jpg)
+
+Lalu akan muncul tampilan lokasi produk pada peta seperti ini 
+
+![Screen Shot 2021-08-17 at 10 48 46](https://user-images.githubusercontent.com/5483330/129660720-66d38fb1-51f8-4b7e-899d-5d4e7baae4cc.png)
