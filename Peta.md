@@ -115,4 +115,10 @@ Unsur luasan menggunakan jenis type area untuk memberikan informasi, biasanya un
 
 <img src="https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg" width="80%">
 
+## Peta Pada Halaman Depan
+
+### Peta Sebaran Covid
+Peta sebaran Covid 19 merupakan informasi sebaran covid yang bisa di akses secara umum dengan mencentang pilihan 'Peta Sebaran Covid 19 seperti dibawah ini'
+![Screen Shot 2021-08-17 at 09 54 41](https://user-images.githubusercontent.com/5483330/129656608-626db1d0-501e-44a0-8fb9-e3272238ff8e.jpg)
+
 
