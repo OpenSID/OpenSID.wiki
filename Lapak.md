@@ -283,3 +283,8 @@ Penyesuaian yang bisa dilakukan pada modul lapak, sbb :
 |Tampilkan Lapak Web|Untuk menampilkan / menyembunyikan halaman website lapak agar bisa diakses pengunjung|YA|Jika modul lapak belum digunakan bisa disembunyikan terlebih dahulu|
 <br>
 Jika selesai menyesuaikan pengaturan yang diperlukan bisa menekan tombol Simpan atau jika ingin mengembalikan ke pengaturan semula bisa menekan tombol Batal kemudian Simpan.
+
+### Melihat Data Produk Pada Halaman Lapak
+data yang sudah di input melalui halaman admin akan tampil pada halaman depan website dengan mengakses halaman lapak, untuk melihat informasi produk pada peta silahkan klik icon peta seperti dibawah ini :
+
+![Screen Shot 2021-08-17 at 10 48 35](https://user-images.githubusercontent.com/5483330/129660700-74fac1a0-2385-46b8-8b6d-75e51697c6f7.jpg)
