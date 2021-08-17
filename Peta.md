@@ -137,3 +137,8 @@ Pada halaman lapak, pengunjung bisa melihat lokasi produk yang dijual dengan car
 Lalu akan muncul tampilan lokasi produk pada peta seperti ini 
 
 ![Screen Shot 2021-08-17 at 10 48 46](https://user-images.githubusercontent.com/5483330/129660720-66d38fb1-51f8-4b7e-899d-5d4e7baae4cc.png)
+
+### Infografis Statistik Penduduk, Aparatur Desa dan Grafik Laporan Keuangan
+untuk melihat informasi ini, silahkan centang Peta Wilayah Desa, lalu arahkan kursos mouse pada wilayah desa dan akan muncul informasi seperti dibawah ini :
+![Screen Shot 2021-08-17 at 11 45 14](https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png)
+
