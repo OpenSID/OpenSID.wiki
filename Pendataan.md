@@ -13,3 +13,9 @@ Untuk melakukan pendataan klik _Tambah Warga Pemudik_, didalam form pendataan te
 
 2. Pendataan Penduduk Non Domisili yaitu pendataan pemudik yang bukan berasal dari penduduk setempat sehingga data penduduk tidak terdapat pada database.
 ![nondomisili](https://user-images.githubusercontent.com/51182125/90313656-7dcd7180-df38-11ea-857b-36a5e52fde04.png)
+
+
+
+## Melihat Peta Sebaran Covid
+Untuk melihat peta sebaran covid pada halaman depan, silahkan centang peta sebaran covid seperti dibawah ini 
+![Screen Shot 2021-08-17 at 09 54 41](https://user-images.githubusercontent.com/5483330/129656608-626db1d0-501e-44a0-8fb9-e3272238ff8e.jpg)
