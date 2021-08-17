@@ -30,30 +30,36 @@ Lokasi tempat tinggal penduduk yang sudah dimasukkan di modul Penduduk seperti d
 #### Menampilkan Lokasi Semua Penduduk
 Untuk menampilkan lokasi semua penduduk, klik tombol Legenda, kemudian di menu Legenda centang pilihan penduduk seperti terlihat di gambar berikut:
 
+[tambahkan langkah tekan tombol untuk menampilkan Legenda]
 ![Screen Shot 2021-08-15 at 20 28 09](https://user-images.githubusercontent.com/5483330/129480264-ae6db82f-624b-4f1d-9967-a9280152e9c4.jpg)
    
 #### Menampilkan Lokasi Penduduk Tertentu
-Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua penduduk, kemudian selanjutnya anda bisa melakukan filter secara spesifik dengan melakukan klik icon gear seperti dijelaskan pada gambar berikut ini :
+Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua penduduk. Setelah itu buka form pencarian penduduk dengan menekan tombol di langkah #1 di gambar di bawah. Pilih/isi kriteria pencarian di form yang ditunjukkan di langkah #2 di gambar berikut. Penduduk yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
 
+[tambahkan langkah #1, #2, #3 sesuai teks. Pastikan peta tampil dengan benar]
 ![Screen Shot 2021-08-15 at 20 36 30](https://user-images.githubusercontent.com/5483330/129480507-5d765738-3c5d-4a4f-86b2-484bbcfb20e4.jpg)
 
-Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di gambar di atas. Form Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
+Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di langkah #3 di gambar di atas. Form Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
 
 ![Screen Shot 2021-08-15 at 20 57 22](https://user-images.githubusercontent.com/5483330/129480958-ec7bcb61-0972-415a-9d1f-e6f1e1b8e199.png)
 
 ### Menampilkan Lokasi Keluarga
-Data keluarga yang sudah di input pada module [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun berdasarkan kriteria tertentu yang sudah disediakan.
+Data keluarga yang sudah di input pada modul [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun berdasarkan kriteria tertentu yang sudah disediakan.
 
 #### Menampilkan Lokasi Semua Keluarga
 
-Untuk menampilkan semua lokasi keluarga, silakan checklist keluarga pada filter legenda seperti di bawah ini :
+Untuk menampilkan lokasi semua kepala keluarga, klik tombol Legenda, kemudian di menu Legenda centang pilihan keluarga seperti terlihat di gambar berikut:
 
+[tambahkan langkah tekan tombol untuk menampilkan Legenda]
 ![Screen Shot 2021-08-15 at 21 11 00](https://user-images.githubusercontent.com/5483330/129481348-bbbc8377-894f-428a-8c43-393f941fce79.jpg)
 
 #### Menampilkan Lokasi Keluarga Tertentu
-Anda juga bisa menampilkan data keluarga secara lebih spesifik, silakan aktifkan filter keluarga seperti pada tahap Menampilkan Lokasi Semua Keluarga kemudian klik gear untuk menampilkan filter secara lebih spesifik.
+Untuk menampilkan lokasi kepala keluarga tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua keluarga. Setelah itu buka form pencarian penduduk dengan menekan tombol di langkah #1 di gambar di bawah. Pilih/isi kriteria pencarian di form yang ditunjukkan di langkah #2 di gambar berikut. Kepala keluarga yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
 
+[tambahkan langkah #1, #2, #3 sesuai teks]
 ![Screen Shot 2021-08-15 at 21 17 49](https://user-images.githubusercontent.com/5483330/129481532-f6f0283a-0293-4ad9-93ee-5cddebed58e7.jpg)
+
+Jika memerlukan kriteria pencarian keluarga yang lebih spesifik, klik tombol Pencarian Spesifik seperti dijelaskan di [[Peta#menampilkan-lokasi-penduduk-tertentu]]
 
 ### Menampilkan Wilayah Desa
 
