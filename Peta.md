@@ -103,17 +103,21 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 #### Menampilkan Semua Unsur Titik
 Unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
 
+
 <img src="https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg" width="80%">
 
 
 #### Menampilkan Semua Unsur Garis
-Unsur garis menggunakan type line untuk menandai informasi, biasanya digunakan untuk jalan, sungai atau entitas lain yang berbentuk garis, untuk menampilkan semua unsur garis silahkan pilih cheklist pada infrastuktur garis seperti pada gambar di bawah ini 
+Unsur garis menggunakan tipe line untuk menandai informasi, biasanya digunakan untuk jalan, sungai atau entitas lain yang berbentuk garis, untuk menampilkan semua unsur garis silakan centang pilihan pada infrastuktur garis seperti pada gambar di bawah ini
+ 
 
-<img src="https://user-images.githubusercontent.com/5483330/129301767-19761441-d39d-461d-ab0c-ac28d2eb9514.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129710247-7c3d4c19-7e66-4e3f-9daa-31d2e2aa96b3.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129712574-34864205-0bf3-41dc-af6c-f175fca8359d.jpg" width="80%">
+
 
 
 #### Menampilkan Semua Unsur Luasan
-Unsur luasan menggunakan jenis type area untuk memberikan informasi, biasanya untuk menandai sebuah wilayah, untuk menampilkan semua unsur luasan yang sudah di input silahkan pilih cheklist pada infrastuktur area seperti pada gambar di bawah ini :
+Unsur luasan menggunakan jenis tipe area untuk memberikan informasi, biasanya untuk menandai sebuah wilayah, untuk menampilkan semua unsur luasan yang sudah di input silahkan centang pilihan  pada infrastuktur area seperti pada gambar di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg" width="80%">
 
