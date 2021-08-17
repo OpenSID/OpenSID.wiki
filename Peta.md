@@ -118,7 +118,22 @@ Unsur luasan menggunakan jenis type area untuk memberikan informasi, biasanya un
 ## Peta Pada Halaman Depan
 
 ### Peta Sebaran Covid
-Peta sebaran Covid 19 merupakan informasi sebaran covid yang bisa di akses secara umum dengan mencentang pilihan 'Peta Sebaran Covid 19 seperti dibawah ini'
+Peta sebaran Covid 19 merupakan informasi sebaran covid yang bisa di akses secara umum dengan mencentang pilihan Peta Sebaran Covid 19 seperti dibawah ini
 ![Screen Shot 2021-08-17 at 09 54 41](https://user-images.githubusercontent.com/5483330/129656608-626db1d0-501e-44a0-8fb9-e3272238ff8e.jpg)
 
+### Desa Pengguna OpenSID
+Sebaran informasi pengguna OpenSID juga bisa dilihat melalui peta dengan cara mencentang pilihan Desa Pengguna OpenSID sebagai berikut :
+![Screen Shot 2021-08-17 at 10 02 18](https://user-images.githubusercontent.com/5483330/129657416-aa641ff9-8639-4df0-a843-bd9c2dbf1659.jpg)
 
+### Cetak Peta
+Anda juga bisa mencetak peta sesuai dengan tampilan yang muncul pada peta, cara nya silahkan klik icon printer seperti dibawah ini
+![Screen Shot 2021-08-17 at 10 45 06](https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg)
+
+### Peta Produk Pada Halaman Lapak
+Pada halaman lapak, pengunjung bisa melihat lokasi produk yang dijual dengan cara melakukan klik icon peta seperti dibawah ini
+
+![Screen Shot 2021-08-17 at 10 48 35](https://user-images.githubusercontent.com/5483330/129660700-74fac1a0-2385-46b8-8b6d-75e51697c6f7.jpg)
+
+Lalu akan muncul tampilan lokasi produk pada peta seperti ini 
+
+![Screen Shot 2021-08-17 at 10 48 46](https://user-images.githubusercontent.com/5483330/129660720-66d38fb1-51f8-4b7e-899d-5d4e7baae4cc.png)
