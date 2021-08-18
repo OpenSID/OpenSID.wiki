@@ -41,6 +41,7 @@ Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dije
 <img src="https://user-images.githubusercontent.com/5483330/129848307-86b8b04d-cffb-4eff-b7db-42d49bc81c0a.jpg" width="80%">
 
 Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di langkah #3 gambar di atas. Formulir Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
+
 <img src="https://user-images.githubusercontent.com/5483330/129480958-ec7bcb61-0972-415a-9d1f-e6f1e1b8e199.png" width="80%">
 
 ### Menampilkan Lokasi Keluarga
