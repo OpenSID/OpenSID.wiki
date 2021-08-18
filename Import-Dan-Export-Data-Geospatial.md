@@ -1,5 +1,3 @@
-
-# Import Dan Export Data Geospatial
 OpenSID sudah mendukung proses import dan export data spesial dalam format GPX dan SHP.
 
 ## Import Data GPX
