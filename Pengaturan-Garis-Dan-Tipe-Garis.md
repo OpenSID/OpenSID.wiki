@@ -2,7 +2,7 @@ Konsep garis biasanya digunakan untuk menampilkan informasi seperti jalan, sunga
 1. Tentukan tipe garis yang akan digunakan
 2. Memasukan informasi yang menggunakan untuk garis pada peta.
 
-untuk menampilkan Garis silakan pilih pengaturan peta pada pemetaan, kemudian pilih garis, seperti pada gambar di bawah
+untuk menampilkan Garis silakan pilih #1 pengaturan peta pada pemetaan, #2 pilih garis, seperti pada gambar di bawah
 ![menampilakn garis baru](https://user-images.githubusercontent.com/5483330/129512897-4c4722b7-a877-4856-9a06-f9a0b3ec31d6.jpg)
 
 Garis adalah elemen dalam Geospatial yang bisanya digunakan untuk menandai jalan, sungai dan sebagainya.
@@ -12,7 +12,7 @@ Untuk menambahkan garis pada peta, silakan klik tombol tambah, seperti pada gamb
 
 ![tambah garis](https://user-images.githubusercontent.com/5483330/129513130-92d4a803-e08e-480a-a9a0-8326ede7af54.jpg)
 
-Setelah itu akan muncul formulir tambah garis, silakan  isikan nama garis, kategori seperti : jalan desa, jalan kampung, selokan dll, klik status aktif atau tidak aktif dan klik tombol simpan, seperti pada gambar di bawah 
+Setelah itu akan muncul formulir tambah garis, silakan  isikan #1 nama garis, #2 kategori seperti : jalan desa, jalan kampung, selokan dll, #3 pilih status aktif atau tidak aktif dan #4 klik tombol simpan, seperti pada gambar di bawah 
 
 ![form tambah garis](https://user-images.githubusercontent.com/5483330/129513536-8b829611-ea9d-4f2a-aa67-7e10fb9ed0ab.jpg)
 
@@ -31,11 +31,12 @@ Garis yang pernah di input sebelumnya dapat di hapus dengan cara klik hapus pada
 
 
 ### Memasukkan Tipe Garis
-Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan tipe garis yang akan digunakan nantinya, silakan klik menu Tipe Garis dan klik button tambah jenis garis baru seperti di bawah ini :
+Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan tipe garis yang akan digunakan nantinya, silakan#1 Pilih Pengaturan peta, #2 pilih menu Tipe Garis,#3 pilih tombol tambah jenis garis baru seperti di bawah ini :
 
-![peta-1](https://user-images.githubusercontent.com/5483330/129300243-c40cfcba-d117-4911-aa3b-fdca19d7c839.jpg)
+![pengaturan tipe garis](https://user-images.githubusercontent.com/5483330/129858815-f3d1c87b-e992-4f06-a30f-d2a798950a07.jpg)
 
-Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan isikan nama jenis garis kemudian pilih warna dan klik tombol simpan 
+
+Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan #1 isikan nama jenis garis,#2 pilih warna garis dan #3 pilih tombol simpan 
 
 ![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
 
