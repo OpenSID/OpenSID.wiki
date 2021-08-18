@@ -5,7 +5,6 @@ Konsep garis biasanya digunakan untuk menampilkan informasi seperti jalan, sunga
 untuk menampilkan Garis silakan pilih #1 pengaturan peta pada pemetaan, #2 pilih garis, seperti pada gambar di bawah
 ![menampilakn garis baru](https://user-images.githubusercontent.com/5483330/129512897-4c4722b7-a877-4856-9a06-f9a0b3ec31d6.jpg)
 
-Garis adalah elemen dalam Geospatial yang bisanya digunakan untuk menandai jalan, sungai dan sebagainya.
 ### Cara Menambahkan Garis 
 
 Untuk menambahkan garis pada peta, silakan klik tombol tambah, seperti pada gambar di bawah
@@ -19,16 +18,18 @@ Setelah itu akan muncul formulir tambah garis, silakan  isikan #1 nama garis, #2
 ### Mengubah Garis 
 
 
-Untuk mengubah garis, silakan pilih tombol ubah, setelah itu akan muncul formulir ubah, isikan data yang akan di ubah dan klik tombol simpan, seperti pada gambar di bawah 
+Untuk mengubah garis, silakan pilih tombol ubah pada data yang ingin anda ubah, setelah itu akan muncul formulir ubah, isikan data yang akan di ubah dan klik tombol simpan, seperti pada gambar di bawah 
 
 ![ubah garis](https://user-images.githubusercontent.com/5483330/129513819-3f6e12ec-4e23-485e-a313-4bc2b145d83b.jpg)
 
 ### Menghapus Garis 
 
-Garis yang pernah di input sebelumnya dapat di hapus dengan cara klik hapus pada tombol hapus, seperti gambar di bawah 
+Garis yang pernah di input sebelumnya dapat di hapus dengan cara melakukan klik tombol hapus pada data yang ingin dihapus seperti dibawah ini
 
 ![hapus garis](https://user-images.githubusercontent.com/5483330/129515948-caf5f92f-cddc-4a42-add1-7fed0b2d04ea.jpg)
 
+## Tipe Garis
+Konsep Tipe garis digunakan untuk mengkategorikan elemen garis berdasarkan jenis, misalnya singai, jalan, jalur evakuasi dan sebagainya.
 
 ### Memasukkan Tipe Garis
 Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan tipe garis yang akan digunakan nantinya, silakan#1 Pilih Pengaturan peta, #2 pilih menu Tipe Garis,#3 pilih tombol tambah jenis garis baru seperti di bawah ini :
@@ -40,3 +41,7 @@ Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan #1 
 
 ![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
 
+### Mengubah Tipe Garis
+isikan disini .....
+### Menghapus Tipe Garis
+Isikan Disini
