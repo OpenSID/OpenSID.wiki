@@ -68,32 +68,47 @@ Jika memerlukan kriteria pencarian keluarga yang lebih spesifik, klik tombol Pen
 #### Menampilkan Wilayah Desa
 Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah desa dapat di input pada modul Identitas Desa seperti dijelaskan di [Identitas Desa](https://github.com/OpenSID/OpenSID/wiki/Penduduk#cari-lokasi-tempat-tinggal). bagian wilayah desa, sedangkan untuk melihat informasi wilayah peta pada maps, silakan pilih peta wilayah desa seperti pada gambar di bawah ini :
 
-<img src="https://user-images.githubusercontent.com/5483330/129140374-9aef64d9-b60e-453d-8244-db692d22ecd9.jpg" width="80%" border="1">
+<img src="https://user-images.githubusercontent.com/5483330/129841003-18306853-5ff0-421e-be65-fe22159a3285.jpg" width="80%" border="1">
+<img src="https://user-images.githubusercontent.com/5483330/129838790-a92bf969-fabd-4b1c-b76a-8883acd31c0f.jpg" width="80%" border="1">
+
 
 #### Menampilkan Wilayah Dusun
 Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah Dusun seperti di bawah ini .
 
-<img src="https://user-images.githubusercontent.com/5483330/129141127-7d07e4f8-be9b-4f79-ac87-a1bbfdd43dc8.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129840904-1931c8c9-2ee2-4110-958b-3d369812a981.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129839275-f717d1bf-47a9-462b-b584-0c89c3632eac.jpg" width="80%">
+
+
+
 
 #### Menampilkan Wilayah RW
 Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RW seperti di bawah ini .
 
-<img src="https://user-images.githubusercontent.com/5483330/129141665-40a1b50e-7d3a-42ac-bf13-9b46e53be30f.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129840733-36763709-c78e-4a5f-bb8c-0a13b669947f.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129839717-6eeff5b7-c753-4d2b-9e44-268aa400356f.jpg" width="80%">
+
 
 #### Menampilkan Wilayah RT 
 Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RT seperti di bawah ini .
 
-<img src="https://user-images.githubusercontent.com/5483330/129142404-c0adc7ef-96cf-48d0-a508-bce984893d94.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129840602-fbb97760-792b-4d47-b1e6-1b4829d65c6f.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129840228-8f5d07a6-3703-43f0-816e-a7dbe3d5e3a2.jpg" width="80%">
+
 
 ### Menampilkan Lokasi Pembangunan
 Data pembangunan yang sudah di input pada module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan) juga bisa ditampilkan pada peta,caranya dengan melakukan cheklist infrastruktur lokasi pembangunan seperti di bawah ini :
 
-<img src="https://user-images.githubusercontent.com/5483330/129242200-bbb223fc-75ba-460d-95dc-b0c0c3ee0c47.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129841298-2db6101f-8177-4232-a1b0-02551acf3f2e.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129841544-a6c689ec-8893-4b20-8416-7e869f55b270.jpg" width="80%">
+
 
 ### Menampilkan Lokasi Pertanahan
 Data pertanahan yang sudah di input pada modul [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan) bisa ditampilkan dengan cara melakukan checklist Letter-C desa seperti di bawah ini :
 
-![Screen Shot 2021-08-15 at 22 00 12](https://user-images.githubusercontent.com/5483330/129482903-cdcebcbc-9419-4c5e-87b9-555936f1dfa1.jpg)
+<img src="https://user-images.githubusercontent.com/5483330/129841695-97103400-ede3-4cd7-9295-895f94c8f032" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129841896-6be6d8bf-aafb-4ae4-9db4-9d309138a774.jpg" width="80%">
+
+
 
 
 ### Menampilkan Unsur Geospasial Lainnya
