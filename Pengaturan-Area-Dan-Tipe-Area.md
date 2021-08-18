@@ -1,5 +1,4 @@
-Area adalah elemen dalam Geospastial yang biasanya digunakan untuk mengambarkan luasan sebuah bidang.
-### Memasukkan Luasan (Area)
+Area adalah salah satu elemen dalam Geospasial yang biasanya digunakan untuk mengambarkan luasan sebuah bidang. untuk memasukan area terlebih dahulu dengan memasukan tipe area terlebih dahulu.
 
 ### Memasukkan Tipe Area
 Area luasan yang akan ditampilkan pada peta bisa bisa dibuat kategori atau tipe area nya, misalnya sawah, tambak, permukiman atau lain lain, untuk memasukan tipe area silakan #1 pilih pengaturan peta, #2 klik tipe area dan #3 klik tombol tambah jenis tipe area baru seperti di bawah ini
@@ -21,3 +20,16 @@ Setelah itu formulir edit akan muncul, silakan sesuaikan informasi yang akan diu
 Data tipe area yang sudah di input juga bisa dihapus, caranya silakan klik tombol hapus seperti di bawah ini : 
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg)
+
+### Area ( Luasan )
+
+### Memasukan Area
+Isi Disini
+### Menentukan Luasan Area Pada Peta
+Isi Disini
+### Mengubah Area
+Isi Disini
+### Menghapus Area
+Isi Disini
+### Mengaktifkan/ Menon Aktifkan Area
+Isi Disini
