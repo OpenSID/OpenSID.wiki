@@ -45,12 +45,12 @@ Lokasi yang sudah di input juga bisa di ubah status nya apakah mau ditampilkan a
 
 
 ## Tipe Lokasi
-
+Tipe lokasi digunakan untuk melakukan pengelompokan titik lokasi berdasarkan kesamaan fungsi nya, misalnya sekolah, sarana pendidikan, tempat ibadah dan sebagainya.
 
 ### Menambah Tipe Lokasi 
 
 
-Untuk Menambah tipe lokasi pada peta, silakan #1 pengaturan peta, #2 klik tipe lokasi dan #3 klik tambah jenis lokasi baru seperti di bawah ini 
+Untuk Menambah tipe lokasi pada peta, silakan klik pengaturan peta #1, klik tipe lokasi dan #2 dan klik tambah jenis lokasi baru #3 seperti di bawah ini 
 
 ![menambah tipe lokasi1](https://user-images.githubusercontent.com/5483330/129502909-898f16d8-ecd0-4390-beee-7898d6e13629.jpg)
 
@@ -75,16 +75,9 @@ Setelah itu akan muncul formulir ubah data, silakan ubah nama Tipe lokasi yang d
 Untuk menghapus tipe lokasi yang sudah di input, bisa dengan cara klik tombol hapus, seperti di bawah ini 
 ![hapus tipe lokasi](https://user-images.githubusercontent.com/5483330/129504635-139e48fe-4ad9-4882-b7cc-2b73b326e401.jpg)
 
-### Menambahkan Lokasi Untuk Tipe Lokasi
-
-Membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, #1 isikan nama tipe lokasi pada formulir tambah jenis lokasi, #2 pilih simbol dan #3 klik tombol simpan.
-
-![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
-
-
-
 
 ## Simbol Lokasi
+Konsep simbol lokasi digunakan untuk memudahkan penandaan sebuah titik berdasarkan gambar yang mewakili sebuah lokasi, misalnya simbol rumah ibadah, sarana pendidikan, ATM dan sebagainya.
 ### Memasukkan Simbol Lokasi
 
 Setiap tipe lokasi dapat diberikan simbol yang memudahkan pengenalan tipe lokasi yang bersangkutan. Misalnya, tipe lokasi sarana pendidikan dapat diberikan simbol gedung sekolah. Untuk mengatur simbol yang akan digunakan, lakukan di menu seperti terlihat di gambar.
