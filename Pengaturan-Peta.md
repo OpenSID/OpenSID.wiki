@@ -50,13 +50,6 @@ Lokasi yang sudah di input juga bisa di ubah status nya apakah mau ditampilkan a
 
 ![Screen Shot 2021-08-16 at 15 01 12](https://user-images.githubusercontent.com/5483330/129531229-da6ead93-5726-4066-b607-b33cf1784f76.jpg)
 
-#### Import Data GPX
-GPX, atau GPS Exchange Format, adalah skema XML yang dirancang sebagai format data GPS umum untuk aplikasi perangkat lunak. Ini dapat digunakan untuk menggambarkan titik arah, trek, dan rute. Formatnya terbuka dan dapat digunakan tanpa perlu membayar biaya lisensi.
-Untuk melakukan import data GPX ke aplikasi OpenSID silahkan klik icon GPX #1, kemudian pilih file GPX yang akan di import #2, dan klik open #3, jika sudah sesuai klik simpan #4.
-
-![Screen Shot 2021-08-18 at 07 05 12](https://user-images.githubusercontent.com/5483330/129816513-58e24216-275c-4865-9cfd-4d31affb98f8.jpg)
-
-![Screen Shot 2021-08-18 at 07 12 31 copy](https://user-images.githubusercontent.com/5483330/129816762-1b1ee1df-9d3b-4e08-8597-24446f082599.png)
 
 ![Screen Shot 2021-08-18 at 07 16 29](https://user-images.githubusercontent.com/5483330/129817089-4ce61067-25e1-4ea7-a0d8-c14aac46522d.jpg)
 
@@ -188,3 +181,14 @@ Data tipe area yang sudah di input juga bisa dihapus, caranya silakan klik tombo
 
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg)
+
+
+#### Import Data GPX
+GPX, atau GPS Exchange Format, adalah skema XML yang dirancang sebagai format data GPS umum untuk aplikasi perangkat lunak. Ini dapat digunakan untuk menggambarkan titik arah, trek, dan rute. Formatnya terbuka dan dapat digunakan tanpa perlu membayar biaya lisensi.
+Anda bisa melakukan import data GPX ini pada beberapa tempat seperti Lokasi, Garis Dan Area, untuk melakukan import data GPX ke aplikasi OpenSID silahkan klik icon GPX #1, kemudian pilih file GPX yang akan di import #2, dan klik open #3, jika sudah sesuai klik simpan #4.
+
+![Screen Shot 2021-08-18 at 07 05 12](https://user-images.githubusercontent.com/5483330/129816513-58e24216-275c-4865-9cfd-4d31affb98f8.jpg)
+
+![Screen Shot 2021-08-18 at 07 12 31 copy](https://user-images.githubusercontent.com/5483330/129816762-1b1ee1df-9d3b-4e08-8597-24446f082599.png)
+
+Untuk contoh data GPX yang bisa anda gunakan untuk di import bisa anda dapatkan  [disini](https://github.com/OpenSID/OpenSID/files/7003696/OpenSID.gpx.zip)
