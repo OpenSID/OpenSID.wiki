@@ -46,19 +46,6 @@ Lokasi yang sudah di input juga bisa di ubah status nya apakah mau ditampilkan a
 
 ## Tipe Lokasi
 
-### Memasukkan Tipe Lokasi
-
-Setiap tipe lokasi dapat diberikan simbol yang memudahkan pengenalan tipe lokasi yang bersangkutan. Misalnya, tipe lokasi sarana pendidikan dapat diberikan simbol gedung sekolah. Untuk mengatur simbol yang akan digunakan, lakukan di menu seperti terlihat di gambar.
-
-![peta-2](https://user-images.githubusercontent.com/249563/128178638-98dab8ac-914c-4c27-9a9f-c6f856597f17.jpg)
-
-Jika simbol belum tersedia, tambahkan dengan menyalin simbol bawaan sistem seperti terlihat di langkah #3 di gambar di atas. 
-
-Untuk menambah simbol lainnya, klik tombol seperti terlihat di langkah #4 di gambar di atas. 
-
-Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di gambar.
-
-![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
 
 ### Menambah Tipe Lokasi 
 
@@ -100,3 +87,20 @@ Membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokas
 untuk melihat lokasi tipe lokasi dapat dilihat gambar di bawah ini
  
 ![lihat lokasi](https://user-images.githubusercontent.com/5483330/129506353-7465eebe-aca3-4165-8927-2074ac606c20.jpg)
+
+
+## Simbol Lokasi
+### Memasukkan Simbol Lokasi
+
+Setiap tipe lokasi dapat diberikan simbol yang memudahkan pengenalan tipe lokasi yang bersangkutan. Misalnya, tipe lokasi sarana pendidikan dapat diberikan simbol gedung sekolah. Untuk mengatur simbol yang akan digunakan, lakukan di menu seperti terlihat di gambar.
+
+![peta-2](https://user-images.githubusercontent.com/249563/128178638-98dab8ac-914c-4c27-9a9f-c6f856597f17.jpg)
+
+Jika simbol belum tersedia, tambahkan dengan menyalin simbol bawaan sistem seperti terlihat di langkah #3 di gambar di atas. 
+
+Untuk menambah simbol lainnya, klik tombol seperti terlihat di langkah #4 di gambar di atas. 
+
+Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di gambar.
+
+![peta-3](https://user-images.githubusercontent.com/249563/128180164-9f05988b-72db-48ee-a708-094c777742ca.jpg)
+
