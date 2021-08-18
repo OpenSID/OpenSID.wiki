@@ -36,12 +36,11 @@ Untuk menampilkan lokasi semua penduduk, klik tombol Legenda, kemudian di menu L
 
    
 #### Menampilkan Lokasi Penduduk Tertentu
-Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua penduduk. Setelah itu buka formulir pencarian penduduk dengan menekan tombol di langkah #1 di gambar di bawah. Pilih/isi kriteria pencarian di form yang ditunjukkan di langkah #2 di gambar berikut. Penduduk yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
+Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua penduduk. Setelah itu buka formulir pencarian penduduk dengan menekan tombol di langkah #1 seperti gambar di bawah. Pilih/isi kriteria pencarian di formulir yang ditunjukkan di langkah #2,seperti gambar di bawah. Penduduk yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
 
-[tambahkan langkah #1, #2, #3 sesuai teks. Pastikan peta tampil dengan benar]
-<img src="https://user-images.githubusercontent.com/5483330/129480507-5d765738-3c5d-4a4f-86b2-484bbcfb20e4.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129848307-86b8b04d-cffb-4eff-b7db-42d49bc81c0a.jpg" width="80%">
 
-Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di langkah #3 di gambar di atas. Form Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
+Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di langkah #3 gambar di atas. Formulir Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
 <img src="https://user-images.githubusercontent.com/5483330/129480958-ec7bcb61-0972-415a-9d1f-e6f1e1b8e199.png" width="80%">
 
 ### Menampilkan Lokasi Keluarga
