@@ -3,13 +3,13 @@ Langkah untuk memasukkan sarana berupa titik:
 1. Buat dulu tipe lokasi yang diperlukan, misalnya sarana pendidikan, sarana kesehatan, tempat ibadah, dll
 2. Tambahkan lokasi untuk tipe lokasi yang diinginkan, seperti SMP I, Mesjid Al Mukmin, dll
 
-untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,seperti pada gambar dibawah.
+untuk menampilkan titik(Lokasi) bisa dengan cara #1 pilih pemetaan,#2 klik Lokasi,seperti pada gambar dibawah.
 ![menampilkan lokasi](https://user-images.githubusercontent.com/5483330/129509906-3c6b93b2-b9ad-435b-aceb-90db3b117744.jpg)
 
 
 ### Menambahkan Titik (Lokasi )
 
-Menambahkan titik(Lokasi) pada peta, silakan pilih Lokasi dan klik tombol Tambah #2, seperti pada gambar di bawah
+Menambahkan titik(Lokasi) pada peta, silakan #1 pilih Lokasi dan #2 klik tombol Tambah , seperti pada gambar di bawah
 
 ![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
 
@@ -50,11 +50,11 @@ Lokasi yang sudah di input juga bisa di ubah status nya apakah mau ditampilkan a
 ### Menambah Tipe Lokasi 
 
 
-Untuk Menambah tipe lokasi pada peta, silakan klik tipe lokasi #2 dan klik tambah jenis lokasi baru #3 seperti dibawah ini 
+Untuk Menambah tipe lokasi pada peta, silakan #1 pengaturan peta, #2 klik tipe lokasi dan #3 klik tambah jenis lokasi baru seperti di bawah ini 
 
 ![menambah tipe lokasi1](https://user-images.githubusercontent.com/5483330/129502909-898f16d8-ecd0-4390-beee-7898d6e13629.jpg)
 
-Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silakan isikan data lokasi baru #1 dan klik tombol simpan #2 
+Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silakan #1 isikan data lokasi baru dan #2 klik tombol simpan
 
 ![formulir tambah tipe area](https://user-images.githubusercontent.com/5483330/129503246-07fddd35-771f-4cae-8909-ac440a1a1b4a.jpg)
 
@@ -77,7 +77,7 @@ Untuk menghapus tipe lokasi yang sudah di input, bisa dengan cara klik tombol ha
 
 ### Menambahkan Lokasi Untuk Tipe Lokasi
 
-Membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, isikan nama tipe lokasi pada formulir tambah jenis lokasi pilih simbol dan klik tombol simpan.
+Membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokasi baru, #1 isikan nama tipe lokasi pada formulir tambah jenis lokasi, #2 pilih simbol dan #3 klik tombol simpan.
 
 ![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
 
@@ -91,9 +91,9 @@ Setiap tipe lokasi dapat diberikan simbol yang memudahkan pengenalan tipe lokasi
 
 ![peta-2](https://user-images.githubusercontent.com/249563/128178638-98dab8ac-914c-4c27-9a9f-c6f856597f17.jpg)
 
-Jika simbol belum tersedia, tambahkan dengan menyalin simbol bawaan sistem seperti terlihat di langkah #3 di gambar di atas. 
+Jika simbol belum tersedia, tambahkan dengan menyalin simbol bawaan sistem seperti terlihat di langkah #3 pada gambar di atas. 
 
-Untuk menambah simbol lainnya, klik tombol seperti terlihat di langkah #4 di gambar di atas. 
+Untuk menambah simbol lainnya, klik tombol seperti terlihat di langkah #4 gambar di atas. 
 
 Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di gambar.
 
