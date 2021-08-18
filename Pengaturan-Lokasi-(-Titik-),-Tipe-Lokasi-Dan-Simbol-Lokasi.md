@@ -81,12 +81,7 @@ Membuat lokasi untuk tipe lokasi bisa dengan cara klik tombol tambah jenis lokas
 
 ![bri](https://user-images.githubusercontent.com/5483330/129506152-c7462bdb-25af-4807-a885-7df499594517.jpg)
 
-### Lihat lokasi untuk tipe lokasi
 
-
-untuk melihat lokasi tipe lokasi dapat dilihat gambar di bawah ini
- 
-![lihat lokasi](https://user-images.githubusercontent.com/5483330/129506353-7465eebe-aca3-4165-8927-2074ac606c20.jpg)
 
 
 ## Simbol Lokasi
