@@ -55,9 +55,9 @@ Untuk menampilkan lokasi semua kepala keluarga, klik tombol Legenda, kemudian di
 
 
 #### Menampilkan Lokasi Keluarga Tertentu
-Untuk menampilkan lokasi kepala keluarga tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua keluarga. Setelah itu buka form pencarian penduduk dengan menekan tombol di langkah #1 di gambar di bawah. Pilih/isi kriteria pencarian di form yang ditunjukkan di langkah #2 di gambar berikut. Kepala keluarga yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
+Untuk menampilkan lokasi kepala keluarga tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua keluarga. Setelah itu buka formulir pencarian penduduk dengan menekan tombol di langkah #1 pada gambar di bawah. Pilih/isi kriteria pencarian di formulir yang ditunjukkan di langkah #2 pada gambar berikut. Kepala keluarga yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
 
-[tambahkan langkah #1, #2, #3 sesuai teks]
+
 <img src="<img src="https://user-images.githubusercontent.com/5483330/129481348-bbbc8377-894f-428a-8c43-393f941fce79.jpg" width="80%">" 
 
 Jika memerlukan kriteria pencarian keluarga yang lebih spesifik, klik tombol Pencarian Spesifik seperti dijelaskan di [[Peta#menampilkan-lokasi-penduduk-tertentu]]
@@ -72,7 +72,7 @@ Lokasi wilayah desa dapat ditampilkan di peta. untuk memasukan informasi wilayah
 
 
 #### Menampilkan Wilayah Dusun
-Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah Dusun seperti di bawah ini .
+Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, centang pilihan pada peta wilayah Dusun seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129840904-1931c8c9-2ee2-4110-958b-3d369812a981.jpg" width="80%">
 <img src="https://user-images.githubusercontent.com/5483330/129839275-f717d1bf-47a9-462b-b584-0c89c3632eac.jpg" width="80%">
@@ -81,28 +81,28 @@ Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administrati
 
 
 #### Menampilkan Wilayah RW
-Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RW seperti di bawah ini .
+Untuk menampilkan wilayah RW yang sudah di input pada modul wilayah administratif,centang pilihan pada peta wilayah RW seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129840733-36763709-c78e-4a5f-bb8c-0a13b669947f.jpg" width="80%">
 <img src="https://user-images.githubusercontent.com/5483330/129839717-6eeff5b7-c753-4d2b-9e44-268aa400356f.jpg" width="80%">
 
 
 #### Menampilkan Wilayah RT 
-Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, klik checkbox pada peta wilayah RT seperti di bawah ini .
+Untuk menampilkan wilayah RT yang sudah di input pada modul wilayah administratif, centang pilihan  pada peta wilayah RT seperti di bawah ini .
 
 <img src="https://user-images.githubusercontent.com/5483330/129840602-fbb97760-792b-4d47-b1e6-1b4829d65c6f.jpg" width="80%">
 <img src="https://user-images.githubusercontent.com/5483330/129840228-8f5d07a6-3703-43f0-816e-a7dbe3d5e3a2.jpg" width="80%">
 
 
 ### Menampilkan Lokasi Pembangunan
-Data pembangunan yang sudah di input pada module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan) juga bisa ditampilkan pada peta,caranya dengan melakukan cheklist infrastruktur lokasi pembangunan seperti di bawah ini :
+Data pembangunan yang sudah di input pada module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan) juga bisa ditampilkan pada peta,caranya dengan centang pilihan infrastruktur lokasi pembangunan seperti di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129841298-2db6101f-8177-4232-a1b0-02551acf3f2e.jpg" width="80%">
 <img src="https://user-images.githubusercontent.com/5483330/129841544-a6c689ec-8893-4b20-8416-7e869f55b270.jpg" width="80%">
 
 
 ### Menampilkan Lokasi Pertanahan
-Data pertanahan yang sudah di input pada modul [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan) bisa ditampilkan dengan cara melakukan checklist Letter-C desa seperti di bawah ini :
+Data pertanahan yang sudah di input pada modul [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan) bisa ditampilkan dengan cara centang pilihan Letter-C desa seperti di bawah ini :
 
 <img src="https://user-images.githubusercontent.com/5483330/129843882-71e9bc2a-9f04-4ef1-bf84-716bdc01c30e.jpg" width="80%">
 <img src="https://user-images.githubusercontent.com/5483330/129841896-6be6d8bf-aafb-4ae4-9db4-9d309138a774.jpg" width="80%">
@@ -115,7 +115,7 @@ Data pertanahan yang sudah di input pada modul [Pertanahan](https://github.com/O
 Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukkan untuk sarana, prasarana dan fitur geospasial desa lainnya. Cara memasukannya sudah dijelaskan pada [[Pengaturan Peta]].
 
 #### Menampilkan Semua Unsur Titik
-Unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
+Unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silakan centang pilihan infrastuktur lokasi seperti pada gambar di bawah ini 
 
 
 <img src="https://user-images.githubusercontent.com/5483330/129844615-e56c8af6-1649-4bed-9ac7-28c634a394a4.jpg" width="80%">
@@ -134,7 +134,7 @@ Unsur garis menggunakan tipe line untuk menandai informasi, biasanya digunakan u
 
 
 #### Menampilkan Semua Unsur Luasan
-Unsur luasan menggunakan jenis tipe area untuk memberikan informasi, biasanya untuk menandai sebuah wilayah, untuk menampilkan semua unsur luasan yang sudah di input silahkan centang pilihan  pada infrastuktur area seperti pada gambar di bawah ini :
+Unsur luasan menggunakan jenis tipe area untuk memberikan informasi, biasanya untuk menandai sebuah wilayah, untuk menampilkan semua unsur luasan yang sudah di input silakan centang pilihan  pada infrastuktur area seperti pada gambar di bawah ini :
 
 <img src="(https://user-images.githubusercontent.com/5483330/129845562-04c0f6f7-cb34-4a88-b117-c295586e78c9.jpg" width="80%">
 <img src="(https://user-images.githubusercontent.com/5483330/129845894-2b2be4e2-2b2b-40f0-adc7-d29a7fcb7992.jpg" width="80%">
@@ -148,13 +148,13 @@ Sebaran informasi pengguna OpenSID juga bisa dilihat melalui peta dengan cara me
 
 
 ### Cetak Peta
-Anda juga bisa mencetak peta sesuai dengan tampilan yang muncul pada peta, cara nya silahkan klik icon printer seperti dibawah ini
+Anda juga bisa mencetak peta sesuai dengan tampilan yang muncul pada peta, cara nya silakan klik icon printer seperti dibawah ini
 <img src="(https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg" width="80%">
 
 
 
 ### Infografis Statistik Penduduk, Aparatur Desa dan Grafik Laporan Keuangan
-untuk melihat informasi ini, silahkan centang Peta Wilayah Desa, lalu arahkan kursos mouse pada wilayah desa dan akan muncul informasi seperti dibawah ini :
+untuk melihat informasi ini, silakan centang Peta Wilayah Desa, lalu arahkan kursos mouse pada wilayah desa dan akan muncul informasi seperti dibawah ini :
 <img src="(https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png" width="80%">
 
 
