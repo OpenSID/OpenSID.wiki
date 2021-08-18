@@ -40,6 +40,3 @@ Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan isi
 
 ![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
 
-
-# Memasukkan Pemetaan Garis Desa
-
