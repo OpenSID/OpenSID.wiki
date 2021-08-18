@@ -21,8 +21,6 @@ Data tipe area yang sudah di input juga bisa dihapus, caranya silakan klik tombo
 
 ![peta-1](https://user-images.githubusercontent.com/5483330/129470371-2323499e-a3f6-4b1b-905d-8f9fc2d2de2e.jpg)
 
-### Area ( Luasan )
-
 ### Memasukan Area
 Isi Disini
 ### Menentukan Luasan Area Pada Peta
