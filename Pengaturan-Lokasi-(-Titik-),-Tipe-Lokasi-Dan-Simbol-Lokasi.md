@@ -7,18 +7,18 @@ untuk menampilkan titik(Lokasi) bisa dengan cara pilih pemetaan dan klik Lokasi,
 ![menampilkan lokasi](https://user-images.githubusercontent.com/5483330/129509906-3c6b93b2-b9ad-435b-aceb-90db3b117744.jpg)
 
 
-### Menambahkan Titik(Lokasi )
+### Menambahkan Titik (Lokasi )
 
-Menambahkan titik(Lokasi) pada peta, silakan pilih Lokasi dan klik tombol Tambah, seperti pada gambar di bawah,
+Menambahkan titik(Lokasi) pada peta, silakan pilih Lokasi dan klik tombol Tambah #2, seperti pada gambar di bawah
 
 ![tambah lokasi](https://user-images.githubusercontent.com/5483330/129510436-636ed343-7d37-4438-a35d-e1d089562c6e.jpg)
 
-Setelah itu akan muncul formulir untuk melakukan input data Lokasi, silakan isikan nama lokasi, kategori (seperti masjid,SMP, Kuil sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
+Setelah itu akan muncul formulir untuk melakukan input data Lokasi, silakan isikan nama lokasi, kategori (seperti masjid, SMP, Kuil, sarana pendidikan dll) pilih status aktif atau  tidak aktif dan klik tombol simpan 
 
 ![form tambah data](https://user-images.githubusercontent.com/5483330/129510743-491d34f5-d03b-4491-8422-bb3aa40a0daa.jpg)
 
 ### Menambahkan Peta Lokasi
-Setelah menambahkan lokasi, kita harus menentukan titik yang akan ditampilkan, cara nya silakan klik icon peta warna hijau seperti di bawah ini : 
+Setelah menambahkan lokasi, kita harus menentukan titik yang akan ditampilkan, cara nya silakan klik icon peta warna hijau seperti ditunjukan pada gambar di bawah ini : 
 
 ![Screen Shot 2021-08-16 at 14 52 09](https://user-images.githubusercontent.com/5483330/129530486-572cec17-2e6f-4c80-8b66-9cade2e70e60.jpg)
 
@@ -33,7 +33,7 @@ Untuk mengubah Lokasi yang sudah di input, silakan pilih tombol ubah ,setelah it
 
 ![ubah lokasi](https://user-images.githubusercontent.com/5483330/129511151-94dbec21-eded-4071-8f84-11540c2faaee.jpg)
 
-### Menghapus  Titik(Lokasi)
+### Menghapus  Titik (Lokasi)
 
 Data titik (lokasi) yang pernah di input  sebelumnya juga bisa di hapus , caranya silakan klik tombol hapus, seperti gambar di bawah
 ![hapus lokasi](https://user-images.githubusercontent.com/5483330/129511469-4ad1c9ec-946f-4f9e-8157-34cb6871a13d.jpg)
@@ -43,8 +43,6 @@ Lokasi yang sudah di input juga bisa di ubah status nya apakah mau ditampilkan a
 
 ![Screen Shot 2021-08-16 at 15 01 12](https://user-images.githubusercontent.com/5483330/129531229-da6ead93-5726-4066-b607-b33cf1784f76.jpg)
 
-
-![Screen Shot 2021-08-18 at 07 16 29](https://user-images.githubusercontent.com/5483330/129817089-4ce61067-25e1-4ea7-a0d8-c14aac46522d.jpg)
 
 ## Tipe Lokasi
 
@@ -65,11 +63,11 @@ Setelah kumpulan simbol sudah siap, atur tipe lokasi di menu seperti terlihat di
 ### Menambah Tipe Lokasi 
 
 
-Untuk Menambah tipe lokasi pada peta,silakan klik tipe lokasi dan klik tambah jenis lokasi baru seperti dibawah ini 
+Untuk Menambah tipe lokasi pada peta, silakan klik tipe lokasi #2 dan klik tambah jenis lokasi baru #3 seperti dibawah ini 
 
 ![menambah tipe lokasi1](https://user-images.githubusercontent.com/5483330/129502909-898f16d8-ecd0-4390-beee-7898d6e13629.jpg)
 
-Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silakan isikan datalokasi baru dan klik tombol simpan 
+Setelah itu akan muncul formulir untuk melakukan input tambah jenis lokasi baru, silakan isikan data lokasi baru #1 dan klik tombol simpan #2 
 
 ![formulir tambah tipe area](https://user-images.githubusercontent.com/5483330/129503246-07fddd35-771f-4cae-8909-ac440a1a1b4a.jpg)
 
