@@ -105,7 +105,7 @@ Data pembangunan yang sudah di input pada module [Pembangunan](https://github.co
 ### Menampilkan Lokasi Pertanahan
 Data pertanahan yang sudah di input pada modul [Pertanahan](https://github.com/OpenSID/OpenSID/wiki/Pertanahan) bisa ditampilkan dengan cara melakukan checklist Letter-C desa seperti di bawah ini :
 
-<img src="https://user-images.githubusercontent.com/5483330/129841695-97103400-ede3-4cd7-9295-895f94c8f032" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129843882-71e9bc2a-9f04-4ef1-bf84-716bdc01c30e.jpg" width="80%">
 <img src="https://user-images.githubusercontent.com/5483330/129841896-6be6d8bf-aafb-4ae4-9db4-9d309138a774.jpg" width="80%">
 
 
@@ -119,7 +119,10 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 Unsur titik biasanya digunakan untuk menandai sebuah lokasi, seperti rumah ibadah, sarana pendidikan atau lain nya, untuk menampilkan semua unsur titik silahkan cheklist infrastuktur lokasi seperti pada gambar di bawah ini 
 
 
-<img src="https://user-images.githubusercontent.com/5483330/129301242-11421ab8-aead-485d-bfc4-5ba470fe5bbd.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129844615-e56c8af6-1649-4bed-9ac7-28c634a394a4.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129845280-a6fb97b1-f994-4a67-808b-57675c5103c5.jpg" width="80%">
+
+
 
 
 #### Menampilkan Semua Unsur Garis
@@ -134,19 +137,25 @@ Unsur garis menggunakan tipe line untuk menandai informasi, biasanya digunakan u
 #### Menampilkan Semua Unsur Luasan
 Unsur luasan menggunakan jenis tipe area untuk memberikan informasi, biasanya untuk menandai sebuah wilayah, untuk menampilkan semua unsur luasan yang sudah di input silahkan centang pilihan  pada infrastuktur area seperti pada gambar di bawah ini :
 
-<img src="https://user-images.githubusercontent.com/5483330/129302004-2feb2fe8-e3b9-425b-8f3e-87365bb8face.jpg" width="80%">
+<img src="(https://user-images.githubusercontent.com/5483330/129845562-04c0f6f7-cb34-4a88-b117-c295586e78c9.jpg" width="80%">
+<img src="(https://user-images.githubusercontent.com/5483330/129845894-2b2be4e2-2b2b-40f0-adc7-d29a7fcb7992.jpg" width="80%">
+
 
 ## Peta Pada Halaman Depan
 
 ### Desa Pengguna OpenSID
 Sebaran informasi pengguna OpenSID juga bisa dilihat melalui peta dengan cara mencentang pilihan Desa Pengguna OpenSID sebagai berikut :
-![Screen Shot 2021-08-17 at 10 02 18](https://user-images.githubusercontent.com/5483330/129657416-aa641ff9-8639-4df0-a843-bd9c2dbf1659.jpg)
+<img src="(https://user-images.githubusercontent.com/5483330/129657416-aa641ff9-8639-4df0-a843-bd9c2dbf1659.jpg" width="80%">
+
 
 ### Cetak Peta
 Anda juga bisa mencetak peta sesuai dengan tampilan yang muncul pada peta, cara nya silahkan klik icon printer seperti dibawah ini
-![Screen Shot 2021-08-17 at 10 45 06](https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg)
+<img src="(https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg" width="80%">
+
+
 
 ### Infografis Statistik Penduduk, Aparatur Desa dan Grafik Laporan Keuangan
 untuk melihat informasi ini, silahkan centang Peta Wilayah Desa, lalu arahkan kursos mouse pada wilayah desa dan akan muncul informasi seperti dibawah ini :
-![Screen Shot 2021-08-17 at 11 45 14](https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png)
+<img src="(https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png" width="80%">
+
 
