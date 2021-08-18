@@ -1,4 +1,3 @@
-### Memasukkan Garis 
 Konsep garis biasanya digunakan untuk menampilkan informasi seperti jalan, sungai, dan semisalnya, untuk memasukan informasi unsur garis pada peta maka perlu dipersiapkan beberapa hal sebagai berikut : 
 1. Tentukan type garis yang akan digunakan
 2. Memasukan informasi yang menggunakan untuk garis pada peta.
