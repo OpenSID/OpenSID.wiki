@@ -191,4 +191,8 @@ Anda bisa melakukan import data GPX ini pada beberapa tempat seperti Lokasi, Gar
 
 ![Screen Shot 2021-08-18 at 07 12 31 copy](https://user-images.githubusercontent.com/5483330/129816762-1b1ee1df-9d3b-4e08-8597-24446f082599.png)
 
+
+![Screen Shot 2021-08-18 at 07 16 29](https://user-images.githubusercontent.com/5483330/129817935-270212be-6418-4382-958e-668cd5d3fb92.jpg)
+
+
 Untuk contoh data GPX yang bisa anda gunakan untuk di import bisa anda dapatkan  [disini](https://github.com/OpenSID/OpenSID/files/7003696/OpenSID.gpx.zip)
