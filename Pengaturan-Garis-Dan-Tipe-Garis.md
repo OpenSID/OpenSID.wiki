@@ -55,3 +55,12 @@ Untuk menambah kategori jalan silakan klik tombol (+) seperti pada gambar di baw
 setelah itu akan muncul formulir tambah kategori jalan silahakn inputkan data nama kategori jalan, pilih warna dan klik tombol simpan,seperti pada gambar di bawah 
 ![form kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003828-f1094b38-9c2c-4841-91e4-165fcc1df16f.jpg)
 
+### Menampilkan Rincian Jalan Pada Tipe Garis
+Rincian jalan digunakan untuk jalan seperti jalan raya, jalan kampung, jalan antar desa, dll, untuk menampilkan rincian jalan tsb silakan klik tombol rincian jalan seperti pada gambar di bawah ini
+![form kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003828-f1094b38-9c2c-4841-91e4-165fcc1df16f.jpg)
+setelah itu akan muncul formulir yang menampilkan rincian jalan 
+
+### Menambahkan  Rincian jalan 
+
+
+
