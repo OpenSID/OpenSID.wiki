@@ -57,10 +57,25 @@ setelah itu akan muncul formulir tambah kategori jalan silahakn inputkan data na
 
 ### Menampilkan Rincian Jalan Pada Tipe Garis
 Rincian jalan digunakan untuk jalan seperti jalan raya, jalan kampung, jalan antar desa, dll, untuk menampilkan rincian jalan tsb silakan klik tombol rincian jalan seperti pada gambar di bawah ini
-![form kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003828-f1094b38-9c2c-4841-91e4-165fcc1df16f.jpg)
-setelah itu akan muncul formulir yang menampilkan rincian jalan 
+![rincian jalan copy](https://user-images.githubusercontent.com/5483330/130005832-b5b9a846-da63-4a16-a267-b816eb3edf90.jpg)
+
+setelah itu akan muncul formulir yang menampilkan rincian jalan, seperti gambar di bawah ini
+![rincian jalan menampilkan copy](https://user-images.githubusercontent.com/5483330/130006103-c67b77d8-8a78-4d75-a7dd-8b66172b0535.jpg)
+
 
 ### Menambahkan  Rincian jalan 
+Untuk menambahkan rincian jalan silakan klik tombol tambah rincian jalan seperti gambar di bawah 
+![tambah rincian jalan 2](https://user-images.githubusercontent.com/5483330/130006463-0ef4a38f-412c-4b33-b95c-47532cdd41d6.jpg)
+setelah itu akan muncul formulir tambah data rincian jalan silakan isikan data baru pada formulir tsb, seperti pada cara menambahkan kategori jalan di atas.
 
+### Mengubah Rincian jalan 
+Data yang sudah di input sebelumnya dapat di perbaiki caranya silakan klik tombol ubah seperti pada gambar di bawah 
+![ubah rincian jalan copy](https://user-images.githubusercontent.com/5483330/130006730-c108de61-af62-4e3d-9194-b906a9564eec.jpg)
+setelah itu akan muncul formulir ubah data rincian jalan, silakan isikan data yang akan di ubah dan klik tombol simpan.
+
+### Menghapus Rincian jalan 
+Untuk menghapus data rincian jalan yang sudah di input sebelumnya silakan klik tombol hapus seperti gambar di bawah
+![hapus rincian jalan copy](https://user-images.githubusercontent.com/5483330/130007299-b4fa962f-85ec-439a-a45c-a9152b24ef2c.jpg)
+ 
 
 
