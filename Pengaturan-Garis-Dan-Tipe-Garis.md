@@ -49,3 +49,9 @@ Untuk mengubah tipe garis yang pernah di input, silakan pilih tombol ubah sepert
 Data  tipe garis yang pernah di input sebelumnya juga dapat di hapus,silakan pilih tombol hapus seperti pada gambar di bawah 
 ![hapus tipe garis copy](https://user-images.githubusercontent.com/5483330/130002211-e1929e81-a867-4f6d-a2de-11c52cf22615.jpg)
  
+### Menambah Kategori jalan Pada Tipe Garis
+Untuk menambah kategori jalan silakan klik tombol (+) seperti pada gambar di bawah 
+![tambah kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003064-9ed82ce6-5379-4eea-b7a0-7f479ef1a469.jpg)
+setelah itu akan muncul formulir tambah kategori jalan silahakn inputkan data nama kategori jalan, pilih warna dan klik tombol simpan,seperti pada gambar di bawah 
+![form kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003828-f1094b38-9c2c-4841-91e4-165fcc1df16f.jpg)
+
