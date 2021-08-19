@@ -42,6 +42,10 @@ Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan #1 
 ![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
 
 ### Mengubah Tipe Garis
-isikan disini .....
+Untuk mengubah tipe garis yang pernah di input, silakan pilih tombol ubah seperti pada gambar di bawah 
+![ubah tipe garis copy](https://user-images.githubusercontent.com/5483330/130001863-75536c3a-810d-4402-90b1-74e8249087ff.jpg)
+
 ### Menghapus Tipe Garis
-Isikan Disini
+Data  tipe garis yang pernah di input sebelumnya juga dapat di hapus,silakan pilih tombol hapus seperti pada gambar di bawah 
+![hapus tipe garis copy](https://user-images.githubusercontent.com/5483330/130002211-e1929e81-a867-4f6d-a2de-11c52cf22615.jpg)
+ 
