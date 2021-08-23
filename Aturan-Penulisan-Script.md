@@ -213,3 +213,6 @@ Gunakan div row dan col jika dibutuhkan pembagian layout.
    </div>
 </div>
 ```
+
+
+Anda bisa melihat ERD dari aplikasi OpenSID [Disini](https://github.com/OpenSID/OpenSID/wiki/ERD-OpenSID)
