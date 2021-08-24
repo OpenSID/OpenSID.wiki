@@ -3,6 +3,7 @@ Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
 $config['layanan_opendesa_dev_server'] = "https://devlayanan.opendesa.id/
 ```
 
+Buka modul Info Desa > Identitas Desa, ubah/gunakan Desa Senggigi Kecamatan Batu Layar, Kabupaten Lombok Barat, Provinsi Nusa Tenggara Barat sebagai data contoh.
 
 Buka modul Info Desa / Layanan Pelanggan, masukkan token berikut:
 ```
