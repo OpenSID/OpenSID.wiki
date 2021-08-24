@@ -1,9 +1,6 @@
 Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
-/*
-	Token untuk mengakses TrackSID mengambil data wilayah
-*/
-
-$config['layanan_opendesa_dev_server'] = "https://devlayanan.opendesa.id/
+`$config['layanan_opendesa_dev_server'] = "https://devlayanan.opendesa.id/`
 
 
 Buka modul Info Desa / Layanan Pelanggan, masukkan token berikut:
+`eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvZGV2bGF5YW5hbi5vcGVuZGVzYS5pZCIsImlhdCI6MTYyOTc5Nzc0MSwiZXhwIjoxNzU1OTQxNzQxLCJuYmYiOjE2Mjk3OTc3NDEsImp0aSI6IjkyYTQ0NDIxNzY2MWU4ZWEwZTdiMWFlNDk0ZmE3YTJjZTBlZDk3NmRhNGQ4OGRhNjcyMTQ0M2UzODcyNjM4MmUiLCJzdWIiOiI0NzQiLCJwcnYiOiJmOTMwN2ViNWYyOWM3MmE5MGRiYWFlZjBlMjZmMDI2MmVkZTg2ZjU1IiwiZGVzYV9pZCI6IjUyLjAxLjE0LjIwMDYiLCJkb21haW4iOiJkZW1vLmlkIiwidGFuZ2dhbF9iZXJsYW5nZ2FuYW4iOnsibXVsYWkiOiIyMDIxLTA4LTI0IiwiYWtoaXIiOiIyMDI1LTA4LTIzIn19.AVUj9IT1Q7JlVxT3uX_59HWOS0nnXniwGmmQCB5NdW0`
