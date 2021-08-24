@@ -2,7 +2,7 @@ Sebelum membahas lebih lanjut mengenai penggunaan fitur peta dalam OpenSID, kita
 1. point (titik) biasanya mewakili informasi suatu tempat misal : kantor kelurahan, sekolah , tempat ibadah. 
 2. polyline (garis) merupakan titik-titik yang saling terhubung membentuk suatu garis, mewakili informasi : jalan, sungai, batas wilayah dll
 3. polygon ( luasan ) bentuk dari garis yang tertutup membentuk suatu luasan, mewakili informasi : persil lahan, guna lahan, kawasan dsb
-
+kriteria pencarian penduduk yang lebih spesifik
 ## Modul Peta
 
 Untuk menampilkan peta, klik menu seperti terlihat di gambar berikut:
@@ -39,9 +39,11 @@ Untuk menampilkan lokasi semua penduduk, klik tombol Legenda, kemudian di menu L
 Untuk menampilkan lokasi penduduk tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua penduduk. Setelah itu buka formulir pencarian penduduk dengan menekan tombol di langkah #1 seperti gambar di bawah. Pilih/isi kriteria pencarian di formulir yang ditunjukkan di langkah #2,seperti gambar di bawah. Penduduk yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
 
 <img src="https://user-images.githubusercontent.com/5483330/129848307-86b8b04d-cffb-4eff-b7db-42d49bc81c0a.jpg" width="80%">
+
 Jika memerlukan kriteria pencarian penduduk yang lebih spesifik, klik tombol Pencarian Spesifik seperti terlihat di langkah #3 gambar di atas. Formulir Pencarian Spesifik menyediakan pencarian penduduk yang lebih rinci, seperti terlihat di gambar berikut.
 
 <img src="https://user-images.githubusercontent.com/5483330/129480958-ec7bcb61-0972-415a-9d1f-e6f1e1b8e199.png" width="80%">
+
 
 ### Menampilkan Lokasi Keluarga
 Data keluarga yang sudah di input pada modul [Keluarga](https://github.com/OpenSID/OpenSID/wiki/Keluarga) juga bisa ditampilkan pada peta, baik itu ditampilkan secara keseluruhan ataupun berdasarkan kriteria tertentu yang sudah disediakan.
@@ -58,7 +60,7 @@ Untuk menampilkan lokasi semua kepala keluarga, klik tombol Legenda, kemudian di
 Untuk menampilkan lokasi kepala keluarga tertentu pada peta, ikuti langkah seperti dijelaskan pada bagian menampilkan lokasi semua keluarga. Setelah itu buka formulir pencarian penduduk dengan menekan tombol di langkah #1 pada gambar di bawah. Pilih/isi kriteria pencarian di formulir yang ditunjukkan di langkah #2 pada gambar berikut. Kepala keluarga yang memenuhi kriteria akan ditampilkan di peta langsung setelah memilih/mengisi setiap kriteria. 
 
 
-<img src="<img src="https://user-images.githubusercontent.com/5483330/129481348-bbbc8377-894f-428a-8c43-393f941fce79.jpg" width="80%">" 
+<img src="https://user-images.githubusercontent.com/5483330/129481348-bbbc8377-894f-428a-8c43-393f941fce79.jpg" width="80%">" 
 
 Jika memerlukan kriteria pencarian keluarga yang lebih spesifik, klik tombol Pencarian Spesifik seperti dijelaskan di [[Peta#menampilkan-lokasi-penduduk-tertentu]]
 
@@ -144,17 +146,17 @@ Unsur luasan menggunakan jenis tipe area untuk memberikan informasi, biasanya un
 
 ### Desa Pengguna OpenSID
 Sebaran informasi pengguna OpenSID juga bisa dilihat melalui peta dengan cara mencentang pilihan Desa Pengguna OpenSID sebagai berikut :
-<img src="(https://user-images.githubusercontent.com/5483330/129657416-aa641ff9-8639-4df0-a843-bd9c2dbf1659.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129657416-aa641ff9-8639-4df0-a843-bd9c2dbf1659.jpg" width="80%">
 
 
 ### Cetak Peta
 Anda juga bisa mencetak peta sesuai dengan tampilan yang muncul pada peta, cara nya silakan klik icon printer seperti dibawah ini
-<img src="(https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg" width="80%">
 
 
 
 ### Infografis Statistik Penduduk, Aparatur Desa dan Grafik Laporan Keuangan
 untuk melihat informasi ini, silakan centang Peta Wilayah Desa, lalu arahkan kursos mouse pada wilayah desa dan akan muncul informasi seperti dibawah ini :
-<img src="(https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png" width="80%">
+<img src="https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png" width="80%">
 
 
