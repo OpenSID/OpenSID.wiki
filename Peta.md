@@ -146,17 +146,20 @@ Unsur luasan menggunakan jenis tipe area untuk memberikan informasi, biasanya un
 
 ### Desa Pengguna OpenSID
 Sebaran informasi pengguna OpenSID juga bisa dilihat melalui peta dengan cara mencentang pilihan Desa Pengguna OpenSID sebagai berikut :
+
 <img src="https://user-images.githubusercontent.com/5483330/129657416-aa641ff9-8639-4df0-a843-bd9c2dbf1659.jpg" width="80%">
 
 
 ### Cetak Peta
 Anda juga bisa mencetak peta sesuai dengan tampilan yang muncul pada peta, cara nya silakan klik icon printer seperti dibawah ini
+
 <img src="https://user-images.githubusercontent.com/5483330/129660420-f5e40b51-61c9-453f-8c27-d3a5571bef90.jpg" width="80%">
 
 
 
 ### Infografis Statistik Penduduk, Aparatur Desa dan Grafik Laporan Keuangan
 untuk melihat informasi ini, silakan centang Peta Wilayah Desa, lalu arahkan kursos mouse pada wilayah desa dan akan muncul informasi seperti dibawah ini :
+
 <img src="https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png" width="80%">
 
 
