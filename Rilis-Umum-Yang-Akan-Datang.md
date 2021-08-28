@@ -224,7 +224,7 @@ Di rilis ini, versi 21.06-premium, menyediakan Buku Inventaris dan Kekayaan Desa
 8. Sediakan opsi memanggil data eksternal tanpa menggunakan SSL. Ambil data SDGs tanpa menggunakan SSL, karena sertifikat portal Kemendesa yg bermasalah. Data SDGs tidak dirahasiakan, dan aman diambil tanpa SSL.
 9. Kirim statistik tambahan ke TrackSID.
 
-### Rilis Umum v22.08 = v21.07-premium
+### Rilis Umum v22.07 = v21.07-premium
 Di rilis ini, versi 21.07-premium, menyediakan Lapak Desa dan Penambahan Peta Area Pada Pertanahan. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
 
 Terima kasih pada Mokhamad Afila yang terus berkontribusi.
@@ -265,7 +265,7 @@ Lengkapnya, isi rilis versi v21.07-premium - 2021-07-01 adalah sebagai berikut:
 2. Gunakan dialog konfirmasi global di aksi keluarga, penduduk dan log penduduk.
 3. Hapus script popup modal yang tidak digunakan.
 
-### Rilis Umum v22.09 = 21.08-premium
+### Rilis Umum v22.08 = 21.08-premium
 
 Di rilis ini, versi 21.08-premium, menyediakan [untuk diisi]. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
 
