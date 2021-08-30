@@ -113,7 +113,7 @@ Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting
 1. Unduh LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1tPTLEaa39GmcmBOtDHQle0KWDPtamdwL/view?usp=sharing) 
 2. Upload ke server di bawah folder **vendor** dan Extract libreoffice.zip (setelah di extract akan ada folder baru "libreoffice")
 3. Ubah permission recusively ke 755 untuk folder **program** di bawah direktori **/vendor/libreoffice/opt/libreoffice**
-4. Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "/" (tanpa tanda petik)
+4. Menu Pengaturan -> Aplikasi -> Libreoffice Path -> isi dengan "root" (tanpa tanda petik)
 
 File libreoffice tidak dimasukkan ke dalam rilis OpenSID karena ukuran filenya sangat besar (libreoffice.zip = 260 MB, di extract = 678 MB).
 
