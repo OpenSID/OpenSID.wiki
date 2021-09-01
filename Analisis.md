@@ -57,14 +57,14 @@ Bilangan Pembagi : diisi dengan angka contoh : 1
 
 ## Menghapus analisis
 
-Untuk menghapus data analisis klik_Hapus Data_ seperti gambar berikut.
+Untuk menghapus data analisis klik_ Hapus Data_ seperti gambar berikut.
 
 ![hapus data](https://user-images.githubusercontent.com/5483330/131609518-05dff335-49ae-46e2-9aff-89f7a0960af6.jpg)
 
 
 ## Mengubah data analisis
 
-Data analisis yang telah di input dapat di ubah dengan cara klik tombol ubah. Seperti gambar di bawah.
+Data analisis yang telah di input dapat di ubah dengan cara klik _tombol ubah_. Seperti gambar di bawah.
 
 ![ubah data](https://user-images.githubusercontent.com/5483330/131609951-7e8fa1a4-a497-4bc4-ae76-3859a7fcc73c.jpg)
 
