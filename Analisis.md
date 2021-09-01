@@ -39,7 +39,7 @@ Daftar Analisis ini dapat difilter menurut Subjek dan Status Analisis, seperti t
 
 Untuk menambahkan analisis baru klik _Tambah Analisis Baru_ seperti terlihat di gambar berikut.
 
-[[http://www.opensid.info/analisis/analisis_1.jpg]]
+![analisis data](https://user-images.githubusercontent.com/5483330/131608904-7a2ba36d-a7c1-451b-921f-7bb97f46e8aa.jpg)
 
 Atau impor data spesifikasi analisis berbentuk Excel dengan menekan tombol Impor Analisis, seperti terlihat di gambar berikut.
 
@@ -57,15 +57,22 @@ Bilangan Pembagi : diisi dengan angka contoh : 1
 
 ## Menghapus analisis
 
-    Siapa yang dapat melengkapi ini?
+Untuk menghapus data analisis klik_Hapus Data_ seperti gambar berikut.
+
+![hapus data](https://user-images.githubusercontent.com/5483330/131609518-05dff335-49ae-46e2-9aff-89f7a0960af6.jpg)
+
 
 ## Mengubah data analisis
 
-    Siapa yang dapat melengkapi ini?
+Data analisis yang telah di input dapat di ubah dengan cara klik tombol ubah. Seperti gambar di bawah.
+
+![ubah data](https://user-images.githubusercontent.com/5483330/131609951-7e8fa1a4-a497-4bc4-ae76-3859a7fcc73c.jpg)
 
 ## Rincian analisis
 
-    Siapa yang dapat melengkapi ini?
+Rincian analisis di gunakan untuk menampilkan data pengaturan analisis, input data analisis, dan laporan analisis. Untuk melihat rincian analisis silakan klik_ Rincian Analisis_ seperti gambar di bawah.
+
+ ![analisis baru](https://user-images.githubusercontent.com/5483330/131610147-e5960554-8f3f-4755-b0b3-e41729f470c3.jpg)
 
 Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Rincian Analisis]].
 
