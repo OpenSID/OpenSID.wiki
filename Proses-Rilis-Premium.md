@@ -68,7 +68,7 @@ Obfuscate branch `rilis-dev` ke branch `rilis`, menyiapkan branch yg rilis.
 ```
 git checkout rilis-dev
 git tag v[versi]-premium-clear
-git push [remote] vv[versi]-premium-clear
+git push [remote] v[versi]-premium-clear
 git branch -D rilis
 git checkout -b rilis
 php make_obfuscate
@@ -76,7 +76,7 @@ git add .
 git commit -m "Obfuscate"
 git tag v[versi]-premium
 git push -uf [remote] rilis
-git push [remote] vv[versi]-premium
+git push [remote] v[versi]-premium
 ```
 #catatan: `push tag yg diperlukan saja`, jangan gunakan peritah `git push --tag`
 
