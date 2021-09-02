@@ -43,45 +43,27 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
 ## Rilis Beta dan Rilis Bug-Fix
 Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 21) jika ada perubahan di branch rilis-dev dan bug-fix. Sehingga akan ada 3 rilis susulan baik itu rilis beta maupun rilis bug-fix. Namun kasus tertentu, jika setelah dirilis terdapat error yang sangat mendesak dan tdk bisa menunggu, maka bisa langsung membuat perbaikan secepat mungkin.
 ### - Rilis Beta (untuk pengguna tester)
-1. Hapus branch `rilis-bug-fix` di lokal anda
-    ```
-    git branch -D rilis-bug-fix
-    ```
-1. Buat ulang branch `rilis-bug-fix` menggunakan branch `bug-fix` terbaru (lakukan pull terlebih dahulu)
-    ```
-    git checkout -b rilis-bug-fix
-    ```
-1. Obfuscate branch `rilis-bug-fix`
-    ```
+    ```    
+    git checkout -b rilis-dev
+    git branch -D beta
+    git checkout -b beta
     php make_obfuscate.php
     git add .
     git commit -m "Obfuscate"
+    git tag "v[xx].[xx]-premium-beta[nn]"
     git push -uf premium rilis-bug-fix
-    ```
-1. Beri tag pada branch `rilis-bug-fix` dengan nama tag `v[versi]-premium-rev[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-rev01`.
-    ```
-    git tag -a v21.07-premium-rev01
     git push --tags
     ```
 
 ### - Rilis Bug-Fix
-1. Hapus branch `beta` di lokal anda
     ```
-    git branch -D beta
-    ```
-1. Buat ulang branch `beta` menggunakan branch `rilis-dev` terbaru (lakukan pull terlebih dahulu)
-    ```
-    git checkout -b beta
-    ```
-1. Obfuscate branch `beta`
-    ```
-    php make_obfuscate.php
+    ​git checkout bug-fix
+    git branch -D rilis-bug-fix
+    git checkout -b rilis-bug-fix
+    php make_obfuscate
     git add .
     git commit -m "Obfuscate"
+    git tag "v[xx].[xx]-premium-rev[nn]"
     git push -uf premium beta
-    ```
-1. Beri tag pada branch `beta` dengan nama tag `v[versi]-premium-beta[nn]`, di mana [nn] adalah nomor urut dua digit 01, 02, dstnya. Contoh tag `v21.07-premium-beta01`.
-    ```
-    git tag -a v21.07-premium-beta01
     git push --tags
     ```
