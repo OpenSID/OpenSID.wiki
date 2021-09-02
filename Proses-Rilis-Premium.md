@@ -81,7 +81,7 @@ git push -uf premium rilis
 
 ## Sesudah Rilis
 
-Sesudah proses rilis, hapus branch `beta`, `bug-fix` dan `rilis-bug-fix` sehinggan hanya ada branch `rilis`, `rilis-dev` dan branch tertentu.
+Sesudah proses rilis, hapus branch `beta`, `bug-fix` dan `rilis-bug-fix` yang ada diopensid premium sehingga hanya ada branch `rilis`, `rilis-dev` dan branch tertentu.
 
 
 ## Lengkapi Panduan
