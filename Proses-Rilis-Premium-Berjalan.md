@@ -67,3 +67,4 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 
     git push -uf [remote] rilis-bug-fix
     git push [remote] v[versi]-premium-rev[nn]
     ```
+#catatan: `push tag yg diperlukan saja`, jangan gunakan peritah `git push --tag`
