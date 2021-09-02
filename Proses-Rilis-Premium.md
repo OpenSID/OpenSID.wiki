@@ -55,12 +55,6 @@ Setelah lolos pemeriksaan, gabung pull request tersebut dengan langkah sbb:
 
 Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan.
 
-## Testing
-
-Testing perlu melibatkan sebanyak mungkin pengguna. Selalu usahakan memuat versi pra-rilis terkini di situs demo, dan ajak semua anggota komunitas OpenSID di https://www.facebook.com/groups/OpenSID/ untuk ikut mengujicoba dan melaporkan masalah yang ditemukan.
-
-    [Masih dalam penulisan. Silakan bantu]
-
 ## Lengkapi Contoh Data Awal
 
 Contoh data awal perlu dilengkapi untuk membantu menjelaskan perbaikan atau fitur baru yang ditambahkan di rilis.
