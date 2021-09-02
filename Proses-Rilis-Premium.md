@@ -70,7 +70,7 @@ git checkout rilis-dev
 git tag "v[xx].[xx]-premium-clear"
 git branch -D rilis
 git checkout -b rilis
-## Jalankan make_obfuscate.php
+php make_obfuscate
 git add .
 git commit -m "Obfuscate"
 git tag "v[xx].[xx]-premium"
