@@ -45,6 +45,8 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 
 ### - Rilis Beta (untuk pengguna tester)
     ```    
     git checkout -b rilis-dev
+    git merge bug-fix
+    git push [remote] rilis-dev
     git branch -D beta
     git checkout -b beta
     php make_obfuscate.php
