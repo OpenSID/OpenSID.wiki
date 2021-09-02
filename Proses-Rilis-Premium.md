@@ -75,6 +75,7 @@ git add .
 git commit -m "Obfuscate"
 git tag "v[xx].[xx]-premium"
 git push -uf premium rilis
+git push --tags
 ```
 
 ## Sesudah Rilis
