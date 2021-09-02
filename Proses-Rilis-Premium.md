@@ -80,8 +80,14 @@ git push -uf premium rilis
 ```
 
 ## Sesudah Rilis
-
-Sesudah proses rilis, hapus branch `beta`, `bug-fix` dan `rilis-bug-fix` yang ada diopensid premium sehingga hanya ada branch `rilis`, `rilis-dev` dan branch tertentu.
+Buat branch `bug-fix` dari branch `rilis-dev`, untuk pengembangan rilis selanjutnya.
+```
+git checkout rilis-dev
+git branch -D bug-fix
+git checkout -b bug-fix
+git push -uf premium rilis
+```
+Sesudah proses rilis selesai, hapus branch `beta` dan `rilis-bug-fix` (krn belum digunakan) yang ada diopensid premium sehingga hanya ada branch `rilis`, `rilis-dev`, `bug-fix` dan branch tertentu.
 
 
 ## Lengkapi Panduan
