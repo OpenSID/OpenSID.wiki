@@ -39,22 +39,6 @@ Lakukan menggunakan branch `rilis-dev`.
 1. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru. Akan lebih mudah melengkapi panduan sambil jalan, setelah setiap pull request digabung ke `master`.
 1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
 
-### Review sebelum rilis
-
-Pull request yang dikirim pelaksana rilis perlu diperiksa oleh pengawas rilis sebelum digabung ke rilis. Proses review ini mencakup:
-1. Memeriksa setiap file yg diubah.
-2. Memasang dan menjalankan. Periksa migrasi berjalan semestinya dan versi yang ditampilkan benar.
-3. Restore database menggunakan contoh data awal dan pastikan normal.
-4. Impor contoh data awal menggunakan phpmyadmin and pastikan normal.
-
-Setelah lolos pemeriksaan, gabung pull request tersebut dengan langkah sbb:
-1. Gabung ke branch `rilis-dev` dan push ke repo.
-2. Buat tag versi berakhiran `-clear` untuk menandakan commit terkahir sebelum di-obfuscate. Contoh tag `v21.06-premium-clear`. Tag ini digunakan untuk memudahkan penggabungan rilis premium ke rilis umum.
-3. Hapus branch `rilis` lama dan buat baru, mengarah ke `rilis-dev` yang telah digabung.
-4. Obfuscate branch `rilis` dengan menjalankan `make_obfuscate.php`. Push ke repo.
-
-Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan.
-
 ## Lengkapi Contoh Data Awal
 
 Contoh data awal perlu dilengkapi untuk membantu menjelaskan perbaikan atau fitur baru yang ditambahkan di rilis.
@@ -67,15 +51,29 @@ Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secar
 4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
 5. Ubah nama berkas data contoh menggunakan tanggal waktu melakukan backup.
 
+### Review sebelum rilis
+
+Pull request yang dikirim pelaksana rilis perlu diperiksa oleh pengawas rilis sebelum digabung ke rilis. Proses review ini mencakup:
+1. Memeriksa setiap file yg diubah.
+2. Memasang dan menjalankan. Periksa migrasi berjalan semestinya dan versi yang ditampilkan benar.
+3. Restore database menggunakan contoh data awal dan pastikan normal.
+4. Impor contoh data awal menggunakan phpmyadmin and pastikan normal.
+
+Setelah lolos pemeriksaan, gabung pull request tersebut ke branch `rilis-dev` dan push ke repo.
+
+Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan.
+
 ## Rilis
 Obfuscate branch `rilis-dev` ke branch `rilis`, menyiapkan branch yg rilis.
 ```
 git checkout rilis-dev
+git tag "v[xx].[xx]-premium-clear"
 git branch -D rilis
 git checkout -b rilis
 ## Jalankan make_obfuscate.php
 git add .
 git commit -m "Obfuscate"
+git tag "v[xx].[xx]-premium"
 git push -uf premium rilis
 ```
 
