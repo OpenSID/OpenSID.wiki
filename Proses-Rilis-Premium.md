@@ -24,7 +24,7 @@ Lakukan menggunakan branch `rilis-dev`.
 1. Lengkapi contoh data awal menggunakan langkah berikut:
     1. Restore database ke contoh data awal untuk [versi lama].
     1. Jalankan _Database > Migrasi DB_.
-    1. Tambahkan contoh data untuk fitur baru yg ditambahkan di rilis ini.
+    1. Tambahkan contoh data untuk fitur baru yg ditambahkan di rilis ini https://github.com/OpenSID/OpenSID/wiki/Proses-Rilis-Premium/_edit#lengkapi-contoh-data-awal.
     1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi baru]. 
     1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
     1. Hapus file contoh data awal untuk [versi lama].
@@ -67,12 +67,6 @@ Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secar
 4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
 5. Ubah nama berkas data contoh menggunakan tanggal waktu melakukan backup.
 
-## Lengkapi Panduan
-
-Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/OpenSID/wiki) sesuai dengan perubahan atau penambahan fitur yang dilakukan di rilis.
-
-Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
-
 ## Rilis
 Obfuscate branch `rilis-dev` ke branch `rilis`, menyiapkan branch yg rilis.
 ```
@@ -87,33 +81,12 @@ git push -uf premium rilis
 
 ## Sesudah Rilis
 
-Sesudah rilis, hapus branch `bug-fix` yang lama, dan buat branch `bug-fix` baru yang mengarah ke `rilis-dev`:
+Sesudah proses rilis, hapus branch `beta`, `bug-fix` dan `rilis-bug-fix` sehinggan hanya ada branch `rilis`, `rilis-dev` dan branch tertentu.
 
-```
-git checkout rilis-dev
-git branch -D bug-fix
-git checkout -b bug-fix
-git push -uf premium bug-fix
-```
 
-Langkah ini dilakukan untuk memastikan branch `bug-fix` siap untuk melakukan bug-fix, jika diperlukan.
+## Lengkapi Panduan
 
-Obfuscate branch `bug-fix` ke branch `rilis-bug-fix`, menyiapkan branch yg diberikan kepada pengguna, sbb:
-```
-git checkout bug-fix
-git branch -D rilis-bug-fix
-git checkout -b rilis-bug-fix
-## Jalankan make_obfuscate.php
-git add .
-git commit -m "Obfuscate"
-git push -uf premium rilis-bug-fix
-```
+Perbaiki atau lengkapi panduan di [Wiki OpenSID](https://github.com/OpenSID/OpenSID/wiki) sesuai dengan perubahan atau penambahan fitur yang dilakukan di rilis.
 
-Obfuscate branch `rilis-dev` ke branch `beta`, menyiapkan branch yg diberikan bagi tester.
-```
-git checkout rilis
-git branch -D beta
-git push -uf premium beta
-```
-
+Petunjuk melengkapi panduan ada di [[Mengembangkan Panduan OpenSID]].
 
