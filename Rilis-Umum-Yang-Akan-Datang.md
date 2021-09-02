@@ -10,16 +10,6 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ## Rilis Selanjutnya
 
-### Rilis Umum v21.08 = v21.01-premium
-
-Di rilis ini, versi 21.01-premium tersedia sinkronisasi data penduduk ke OpenDK menggunakan API. 
-
-1. #3794: Sediakan opsi untuk menampilkan foto penduduk di dalam surat keterangan.
-2. #3802: Sekarang data suplemen bisa ditampilkan di web melalui menu statis.
-3. #3803: Kembalikan setting aplikasi sebutan_nip_desa yg terhapus saat migrasi dari rilis umum ke rilis premium. [bug-fix]
-4. #3808: Layanan mandiri melalui anjungan tetap tersedia, meskipun layanan mandiri melalui web dinon-aktifkan.
-5. Sinkronkan data penduduk ke OpenDK menggunakan API yg disediakan OpenDK.
-
 ### Rilis Umum v21.09 = v21.02-premium
 
 Di rilis ini, versi 21.02-premium tersedia Buku Induk Penduduk dan Buku Mutasi Penduduk sesuai Permendagri No. 47/2016. 
@@ -299,3 +289,5 @@ Terima kasih pada [untuk diisi] yang terus berkontribusi. Terima kasih pula pada
 3. Otomatis simpan token pelanggan terbaru jika pelanggan melalakukan pemesanan.
 4. Default server tracker/pantau dan layanan.
 5. Sederhanakan modul menu
+
+### Rilis Umum v22.09 = 21.09-premium
