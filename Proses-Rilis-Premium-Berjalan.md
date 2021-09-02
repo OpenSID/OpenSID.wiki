@@ -63,7 +63,7 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu (tgl 7, 14, 
     php make_obfuscate
     git add .
     git commit -m "Obfuscate"
-    git tag v[xx].[xx]-premium-rev[nn]
+    git tag v[versi]-premium-rev[nn]
     git push -uf [remote] rilis-bug-fix
     git push [remote] v[versi]-premium-rev[nn]
     ```
