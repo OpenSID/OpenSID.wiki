@@ -14,7 +14,7 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvZGV2bGF5YW5hbi5vcGV
 ***
 
 
-### Untuk melakukan testing Sinkronisasi OpenSID Premium kie OpenDK :
+### Untuk melakukan testing Sinkronisasi OpenSID Premium ke OpenDK :
 Buka modul Info Desa > Identitas Desa, ubah/gunakan Desa Bedalewun Kecamatan Ile Boleng, Kabupaten FLORES TIMUR, Provinsi Nusa Tenggara Timur sebagai data contoh. Dan pastikan pada OpenDK desa tersebut tersedia, atau gunakan data contoh yg disediakan.
 
 Buka modul Info Desa / Layanan Pelanggan, masukkan token berikut:
