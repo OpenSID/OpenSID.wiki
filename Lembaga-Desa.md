@@ -1,0 +1,11 @@
+<h1 align="center">Lembaga Desa</h1>
+
+![Lembaga Desa](https://user-images.githubusercontent.com/57283157/131302715-779e6c63-c929-4239-a16e-2a3fcd9bdfc2.png)
+
+Modul Lembaga Desa merupakan modul yang digunakan untuk mendata lembaga-lembaga apa saja yang ada di desa.
+
+### Master Lembaga
+
+
+
+### Lembaga Desa
