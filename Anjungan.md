@@ -1,3 +1,5 @@
+![Anjungan](https://user-images.githubusercontent.com/57283157/131301097-bf463a65-524b-4ee3-a514-8ec4ae18ad01.png)
+
 Pengaturan Anjungan digunakan untuk menyesuaikan penggunaan Layanan Mandiri pada gawai anjungan. Anjungan Layanan Mandiri biasanya berlokasi di kantor desa dan dimaksudkan agar warga dapat mengakses layanan secara langsung tanpa menunggu petugas. Sebagai contoh, menggunakan Anjungan Layanan Mandiri di kantor desa, warga dapat memasukkan permohonan layanan surat secara mandiri.
 
 Layanan Mandiri pada anjungan memiliki kemudahan antara lain sebagai berikut, yang belum tentu tersedia jika mengakses di luar anjungan:
