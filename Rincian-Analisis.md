@@ -68,6 +68,14 @@ Untuk menambahkan sebuah parameter pertanyaan baru silakan untuk klik tombol _ta
 Setelah itu akan muncul form tambah parameter baru, silakan masukan data parameter baru dan klik tombol simpan untuk memproses data parameter baru tersebut :
 ![form tambah nilai baru](https://user-images.githubusercontent.com/5483330/132482547-420f4286-9355-48eb-a148-4c193ae88c0c.png)
 
+## 2. Ubah Data Parameter 
+Data parameter pertanyaan/indikator yang sudah di input dapat di ubah kembali dengan cara pilih data yang akan di ubah kemudian pilih tombol _ubah_ setelah itu akan muncul form ubah data parameter, silakan masukan data yang akan di ubah dan klik tombol simpan untuk memproses data yang telah di ubah tersebut. seperti gambar di bawah:
+![ubah data parameter](https://user-images.githubusercontent.com/5483330/132485139-3f48c162-b525-442f-a8e8-41e187e9ed22.jpg)
+## 3. Hapus Data Parameter
+
+Untuk menghapus data parameter silakan pilih data parameter kemudian klik tombol hapus seperti gambar di bawah ini:
+![hapus parameter](https://user-images.githubusercontent.com/5483330/132485587-f1c48366-19e5-4378-acd3-71a8e9ce7911.jpg)
+
 
 
 ### Klasifikasi Analisis
