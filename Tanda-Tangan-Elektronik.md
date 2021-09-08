@@ -33,6 +33,11 @@ Studi kasus desa leran kulon palang tuban
 Termasuk teknisnya
 
 Kabupaten Tuban.
+* diperoleh dari mana
+* proses yg dilalui untuk memperolehnya
+* integrasi pada aplikasi
+* pengujian/verifikasi oleh ??
+* ??
 
 Kota Bitung
 
