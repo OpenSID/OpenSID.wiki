@@ -32,19 +32,19 @@ Hal yang perlu diperhatikan masa berlangganan yang ditampilkan dalam bentuk icon
 ![Token](https://user-images.githubusercontent.com/57283157/131299815-5c75374e-624e-4362-81be-688facd7c8c5.png)
 
 Ada beberapa pesan error yg biasa tampil:
-1. Token pelanggan kosong.
-   **Solusi ** : Masukkan token pada pengaturan pelanggan. Jika belum memiliki token, silahkan hubungi pelaksana OpenDesa untuk mendapatkan token tsb.
+1. Token pelanggan kosong.<br />
+   **Solusi** : Masukkan token pada pengaturan pelanggan. Jika belum memiliki token, silahkan hubungi pelaksana OpenDesa untuk mendapatkan token tsb.
 
-2. 401 Unauthenticated.
-   **Solusi ** : Token tidak dikenali di layanan opendesa, minta ulang token ke pelaksana OpenDesa.
+2. 401 Unauthenticated.<br />
+   **Solusi** : Token tidak dikenali di layanan opendesa, minta ulang token ke pelaksana OpenDesa.
 
-3. Desa [nama desa] tidak terdaftar di layanan.opendesa.id.
-   **Solusi ** : Token yang anda masukkan tidak sesuai dengan data yang anda di indentitas desa anda, silahkan di sesuaikan kembali.
+3. Desa [nama desa] tidak terdaftar di layanan.opendesa.id.<br />
+   **Solusi** : Token yang anda masukkan tidak sesuai dengan data yang anda di indentitas desa anda, silahkan di sesuaikan kembali.
 
-4. Domain [domain] tidak terdaftar di layanan.opendesa.id.
-   **Solusi ** : Domain yg digunakan oleh website desa anda tidak sesuai dengan yg terdaftar di layanan opendesa, silahkan hubungi pelaksana opendesa untuk memperbaharui data desa anda.
+4. Domain [domain] tidak terdaftar di layanan.opendesa.id.<br />
+   **Solusi** : Domain yg digunakan oleh website desa anda tidak sesuai dengan yg terdaftar di layanan opendesa, silahkan hubungi pelaksana opendesa untuk memperbaharui data desa anda.
 
-5. Masa aktif berlangganan fitur premium sudah berakhir.
-   **Solusi ** : Masa berlangganan fitur premium anda sudah brakhir, silahkan diperpanjang. Jika anda tidak perpanjang, silahkan gunakan versi aplikasi sesuai dengan batas berlangganan anda. Misalnya batas berlangganan 21-08-2021 dan tidak diperpanjang, silahkan gunakan versi 21.08-premium atau 21.08-premium-rev[nn].
+5. Masa aktif berlangganan fitur premium sudah berakhir.<br />
+   **Solusi** : Masa berlangganan fitur premium anda sudah brakhir, silahkan diperpanjang. Jika anda tidak perpanjang, silahkan gunakan versi aplikasi sesuai dengan batas berlangganan anda. Misalnya batas berlangganan 21-08-2021 dan tidak diperpanjang, silahkan gunakan versi 21.08-premium atau 21.08-premium-rev[nn].
 
 Jika masih bermasalah, silahkan berkonsultasi dengan pelaksanan opendesa.
