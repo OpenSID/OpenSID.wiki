@@ -25,3 +25,4 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 1. Tanda Tangan Elektronik, dari BSSN. https://bsre.bssn.go.id/produk/11
 2. Tanda Tangan Elektronik, dari Peruri Sign. https://www.peruri.co.id/digital/97/peruri-sign
+3. https://tte.kominfo.go.id/apaitu
