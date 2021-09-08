@@ -62,7 +62,12 @@ Setelah itu data nilai indikator akan di tampilkan seperti gambar di bawah:
 
 Pada halaman detail indikator admin dapat menambahkan parameter pertanyaan, menghapus dan mengubah data parameter pertanyaan.
 ## 1. Menambahkan Data parameter Baru 
-Unruk menambahkan sebuah parameter pertanyaan baru silakan untuk klik tombol _tambah ukuran/nlai baru_ seperti gambar di bawah ini:
+Untuk menambahkan sebuah parameter pertanyaan baru silakan untuk klik tombol _tambah ukuran/nlai baru_ seperti gambar di bawah ini:
+![tambah nilai baru](https://user-images.githubusercontent.com/5483330/132482150-bce25b10-d39e-4267-bebf-1a70b695cd18.jpg)
+
+Setelah itu akan muncul form tambah parameter baru, silakan masukan data parameter baru dan klik tombol simpan untuk memproses data parameter baru tersebut :
+![form tambah nilai baru](https://user-images.githubusercontent.com/5483330/132482547-420f4286-9355-48eb-a148-4c193ae88c0c.png)
+
 
 
 ### Klasifikasi Analisis
