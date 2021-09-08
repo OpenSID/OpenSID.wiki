@@ -26,6 +26,8 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 ## Apa Artinya Bagi Desa
 
 ## Contoh Penerapan
+Kabupaten Tuban
+Kota Bitung
 
 ## Implikasi Bagi OpenSID 
 
