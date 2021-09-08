@@ -1,3 +1,5 @@
+## Penjelasan Umum
+
 Saat ini tanda tangan dapat dilakukan secara elektronik. Segala bentuk transaksi elektronik, baik transaksi perbankan, e-commerce, hingga kegiatan surat menyurat perkantoran dapat dilakukan lewat inovasi digital tersebut. Lalu seperti apa cara memiliki Tanda Tangan Elektronik (TTE) tersertifikasi yang sah secara hukum ?
 
 Pertama, pemohon harus mendaftarkan diri melalui jasa Penyelenggara Sertifikasi Elektronik (PSrE) Indonesia yang telah mendapat pengakuan Kementerian Komunikasi dan Informatika (Kementerian Kominfo) untuk menerbitkan Sertifikat Elektronik. 
@@ -20,6 +22,12 @@ Bagi pemohon yang telah lolos verifikasi, pemohon akan disediakan account untuk 
  
 Setelah memiliki Sertifikat Elektronik, pemilik dapat langsung menandatangani dokumen elektronik kapanpun dan dimanapun. Pemilik dapat menandatangani 
 dokumen elektronik di berbagai platform, seperti bisnis digital global, e-banking, layanan pinjam meminjam (peer to peer lending), perjanjian dan lain-lain. PSrE Indonesia termasuk Penyelenggara Sistem Elektronik yang menyelenggarakan sistem elektroniknya secara aman, andal dan bertanggung jawab.
+
+## Apa Artinya Bagi Desa
+
+## Contoh Penerapan
+
+## Implikasi Bagi OpenSID 
 
 ## Daftar Bacaan:
 
