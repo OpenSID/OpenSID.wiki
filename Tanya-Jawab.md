@@ -11,3 +11,4 @@ Selamat datang di halaman **Tanya Jawab**!
 - [Tanya Jawab Data Statistik](Tanya-Jawab-Data-Statistik)
 - [Tanya Jawab Peta](Tanya-Jawab-Peta)
 - [Tanya Jawab Artikel](Tanya-Jawab-Artikel)
+- [Tanya Jawab Status IDM](Tanya-Jawab-Status-Idm)
