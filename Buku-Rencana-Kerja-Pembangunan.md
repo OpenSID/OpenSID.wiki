@@ -1,0 +1,9 @@
+![Rencana Pembangunan](https://user-images.githubusercontent.com/57283157/131300095-078ad6ce-717a-4a27-991b-7a1c654d118b.png)
+
+Buku Rencana Kerja Pembangunan digunakan sebagai laporan rencana kerja pembangunan desa tersebut. Untuk menggunakan modul ini cukum tekan Buku Administrasi Desa > Administrasi Pembangunan > Buku Rencana Kerja Pembangunan.
+![Langkah](https://user-images.githubusercontent.com/57283157/132515980-1541bb04-2b65-4dea-af5e-b92a2792e978.png)
+
+### Filter Tahun
+Untuk menampilkan data berdasarkan tahun tertentu bisa dilakukan dengan filter tahun berikut:
+![tahun](https://user-images.githubusercontent.com/57283157/132515834-2ccc31f5-1a46-4aaa-bee5-36dc002c7dd8.png)
+
