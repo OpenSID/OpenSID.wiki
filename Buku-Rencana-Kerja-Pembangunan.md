@@ -4,6 +4,11 @@ Buku Rencana Kerja Pembangunan digunakan sebagai laporan rencana kerja pembangun
 ![Langkah](https://user-images.githubusercontent.com/57283157/132515980-1541bb04-2b65-4dea-af5e-b92a2792e978.png)
 
 ### Filter Tahun
-Untuk menampilkan data berdasarkan tahun tertentu bisa dilakukan dengan filter tahun berikut:
+Digunakan untuk menampilkan data berdasarkan tahun tertentu, bisa dilakukan dengan filter tahun berikut:
 ![tahun](https://user-images.githubusercontent.com/57283157/132515834-2ccc31f5-1a46-4aaa-bee5-36dc002c7dd8.png)
 
+### Cetak / Unduh
+Digunakan untuk mencetak dokumen atau mengunduhnya dalam bentuk file excel.
+![unduh cetak](https://user-images.githubusercontent.com/57283157/132515963-5ae55c82-34f5-4418-ba24-af247419ded5.png)
+Maka akan tampil, kemudian klik simpan.
+![Dialog Cetak Unduh](https://user-images.githubusercontent.com/57283157/132515976-df50152c-f867-4639-975e-5be4a9cfc874.png)
