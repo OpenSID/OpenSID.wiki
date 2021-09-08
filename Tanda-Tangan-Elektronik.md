@@ -26,6 +26,7 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 ## Apa Artinya Bagi Desa
 
 Termasuk aturan penggunaan
+
 Studi kasus desa leran kulon palang tuban 
 
 ## Contoh Penerapan
