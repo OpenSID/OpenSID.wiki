@@ -4,8 +4,13 @@
 
 Modul Lembaga Desa merupakan modul yang digunakan untuk mendata lembaga-lembaga apa saja yang ada di desa.
 
-### Master Lembaga
+## Master Lembaga
+* ### Tambah Master Lembaga
+* ### Ubah Master Lembaga
+* ### Hapus Master Lembaga
 
-
-
-### Lembaga Desa
+## Lembaga Desa
+* ### Tambah Lembaga
+* ### Ubah Lembaga
+* ### Hapus Lembaga
+* ### Rincian
