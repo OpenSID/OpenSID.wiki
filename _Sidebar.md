@@ -39,6 +39,7 @@
 * [[Pemerintah Desa]]
 * [[Status Desa]]
 * [[Layanan Pelanggan]]
+* [[Lemabag Desa]
 
 **Kependudukan**
 * [[Penduduk]]
