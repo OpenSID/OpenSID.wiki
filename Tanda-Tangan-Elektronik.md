@@ -9,4 +9,5 @@ Aturan penggunaan
 
 
 Daftar Bacaan:
-- [Legalitas Penggunaan Tanda Tangan Elektronik oleh Notaris](https://www.hukumonline.com/klinik/detail/ulasan/lt5cd238184b299/legalitas-penggunaan-tanda-tangan-elektronik-oleh-notaris)
+
+1. Tanda Tangan Elektronik, dari BSSN. https://bsre.bssn.go.id/produk/11
