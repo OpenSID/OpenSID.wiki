@@ -187,6 +187,17 @@ Untuk melakukan pencarian spesifik, klik tombol _Pencarian Spesifik_. Isi kriter
 
 Untuk membersihkan kriteria yang telah diisi, klik tombol _Bersihkan_. Setelah dibersihkan, semua penduduk akan ditampilkan kembali.
 
+## Penanganan NIK Sementara
+Pada versi 21.09-premium untuk NIK sementara diubah dari `0` menjadi `0[kode-desa-10-digit]` misalnya `0620102201600001`. Untuk menggunakan nik sementara tsb, bisa dilakukan dengan ceklik pada bagian inputan NIK, maka NIK sementara akan dibuat scr otomatis berdasarkan data yg sudah ada.
+![NIK Sementara](https://user-images.githubusercontent.com/57283157/131300530-418de859-f465-4e60-899a-b3730b9a6e4c.png)
+
+Pada halaman data penduduk, penduduk dengan NIK Sementara akan ditampilkan dengan flag/tanda berwarna merah.
+![NIK Sementara](https://user-images.githubusercontent.com/57283157/131300543-d36cfb8b-ac11-46d1-aa0f-826ffc291fa0.png)
+
+Untuk menampilkan semua penduduk dengan NIK Sementara dapat dilakukan dengan melakukan filter NIK Sementara.
+![Filter NIK Sementara](https://user-images.githubusercontent.com/57283157/131300548-8e57417a-32bd-4833-b4a3-a5783001256c.png)
+
+
 # Log Penduduk
 
 Penduduk yang status dasarnya diubah menjadi Mati, Hilang atau Pindah tidak akan tampil lagi di halaman Penduduk karena memang sudah bukan warga desa. Tetapi biodata bekas penduduk tersebut tidak hilang, dan bisa dilihat di Log Penduduk.
