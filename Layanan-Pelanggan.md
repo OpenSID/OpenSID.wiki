@@ -4,8 +4,8 @@
 
 Layanan Pelanggan merupakan halaman yang digunakan untuk mengetahuai status layanan diberikan oleh pihak pengelola OpenSID (OpenDesa). Adapun layanan yang diberika oleh OpenDesa bisa dicek di website resmi OpenDesa (https://opendesa.id/).
 
-Jika menggunakan Layanan dari OpenDesa, maka akan diberikan API Key untuk mendapatkan info langganan anda. API Key tersebut dapat masukkan ke dalam pengaturan aplikasi berikut: 
-![](https://user-images.githubusercontent.com/57283157/131299497-43f50b9d-06cd-4256-8344-608c5a6b423e.png)
+Jika menggunakan Layanan dari OpenDesa, maka akan diberikan toke untuk mendapatkan info langganan anda. Token tersebut dapat masukkan ke dalam pengaturan aplikasi berikut: 
+![langanan](https://user-images.githubusercontent.com/57283157/131299497-43f50b9d-06cd-4256-8344-608c5a6b423e.png)
 
 Hal yang perlu diperhatikan masa berlangganan yang ditampilkan dalam bentuk icon pada header.
 1. Jika icon baterai masih hijau full artinya masa berlangganan masih lama.
@@ -26,3 +26,25 @@ Hal yang perlu diperhatikan masa berlangganan yang ditampilkan dalam bentuk icon
 
 ### Cek Informasi Layanan
 ![Informasi Layanan](https://user-images.githubusercontent.com/57283157/132509544-1096fd9d-dd20-4333-b1da-9e8381e296ef.png)
+
+### Error dan Tidak Bisa Akses Modul Lainnya (Kescuali modul tertentu)
+
+![Token](https://user-images.githubusercontent.com/57283157/131299815-5c75374e-624e-4362-81be-688facd7c8c5.png)
+
+Ada beberapa pesan error yg biasa tampil:
+1. Token pelanggan kosong.
+   **Solusi ** : Masukkan token pada pengaturan pelanggan. Jika belum memiliki token, silahkan hubungi pelaksana OpenDesa untuk mendapatkan token tsb.
+
+2. 401 Unauthenticated.
+   **Solusi ** : Token tidak dikenali di layanan opendesa, minta ulang token ke pelaksana OpenDesa.
+
+3. Desa [nama desa] tidak terdaftar di layanan.opendesa.id.
+   **Solusi ** : Token yang anda masukkan tidak sesuai dengan data yang anda di indentitas desa anda, silahkan di sesuaikan kembali.
+
+4. Domain [domain] tidak terdaftar di layanan.opendesa.id.
+   **Solusi ** : Domain yg digunakan oleh website desa anda tidak sesuai dengan yg terdaftar di layanan opendesa, silahkan hubungi pelaksana opendesa untuk memperbaharui data desa anda.
+
+5. Masa aktif berlangganan fitur premium sudah berakhir.
+   **Solusi ** : Masa berlangganan fitur premium anda sudah brakhir, silahkan diperpanjang. Jika anda tidak perpanjang, silahkan gunakan versi aplikasi sesuai dengan batas berlangganan anda. Misalnya batas berlangganan 21-08-2021 dan tidak diperpanjang, silahkan gunakan versi 21.08-premium atau 21.08-premium-rev[nn].
+
+Jika masih bermasalah, silahkan berkonsultasi dengan pelaksanan opendesa.
