@@ -32,8 +32,11 @@ Daftar Analisis ini dapat diurut menurut kolom di mana disediakan aikon [sort-ic
 Daftar Analisis ini dapat difilter menurut Subjek dan Status Analisis, seperti terlihat di gambar di atas.
 
 ## Subjek atau sasaran analisis
-
-    Siapa yang dapat melengkapi ini?
+Subject atau sasaran analisis merupakan salah satu inputan wajib ketika membuat analisis, inputan ini akan menjadi acuan dalam menentukan object analisis yang akan di input ketika proses analisis nantinya. adapun subject yang tersedia adalah :
+1. Penduduk
+2. Keluarga/ KK
+3. Rumah Tangga
+4. Kelompok Masyarakat
 
 ## Menambah analisis baru
 
@@ -43,16 +46,23 @@ Untuk menambahkan analisis baru klik _Tambah Analisis Baru_ seperti terlihat di 
 
 Atau impor data spesifikasi analisis berbentuk Excel dengan menekan tombol Impor Analisis, seperti terlihat di gambar berikut.
 
-[[http://www.opensid.info/analisis/analisis_2.jpg]]
+![Screen Shot 2021-09-08 at 13 19 05](https://user-images.githubusercontent.com/5483330/132458502-1d1a176a-beba-48f1-a012-ec1415cae349.jpg)
+![Screen Shot 2021-09-08 at 13 16 39](https://user-images.githubusercontent.com/5483330/132458486-06dd4314-6b9c-42b0-ad21-fe3188112409.jpg)
+
+
 
 
 ### Penjelasan form isian Master Analisis
 
-[[http://www.opensid.info/analisis/analisis_3.jpg]]
+![Screen Shot 2021-09-08 at 13 37 38](https://user-images.githubusercontent.com/5483330/132458749-cb25edaa-e8e8-47b9-a635-73a61f82b923.png)
+
 
 Nama Analisis	:  diisi dengan nama pendataan cth : Pendataan DDK 2017
+
 Unit Analisis 	: Pilih Salah satu sesuai dengan kebutuhan pendataan
+
 Satus Analisis	: Pilih salah satunya Tidak Terkunci atau terkunci
+
 Bilangan Pembagi : diisi dengan angka contoh : 1
 
 ## Menghapus analisis
@@ -70,9 +80,10 @@ Data analisis yang telah di input dapat di ubah dengan cara klik _tombol ubah_. 
 
 ## Rincian analisis
 
-Rincian analisis di gunakan untuk menampilkan data pengaturan analisis, input data analisis, dan laporan analisis. Untuk melihat rincian analisis silakan klik_ Rincian Analisis_ seperti gambar di bawah.
+Rincian analisis di gunakan untuk menampilkan data pengaturan analisis, input data analisis, dan laporan analisis. Untuk melihat rincian analisis silakan klik rincian analisis seperti gambar di bawah.
 
- ![analisis baru](https://user-images.githubusercontent.com/5483330/131610147-e5960554-8f3f-4755-b0b3-e41729f470c3.jpg)
+ ![riancian - Screen Shot 2021-09-08 at 13 19 05](https://user-images.githubusercontent.com/5483330/132459468-43e16361-8490-433f-b4a9-0e3a8948c571.jpg)
+
 
 Keterangan lebih lanjut mengenai fitur di halaman _Rincian analisis_ ada di [[Rincian Analisis]].
 
