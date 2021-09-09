@@ -1,4 +1,4 @@
-## Pengaturan Analisis
+
 ### Kategori/ Variabel
 Setiap indikator akan dikelompokkan berdasarkan kategori/ Variabel, untuk melihat data tersebut silahkan klik menu kategori/ Indikator.
 #### Menampilkan Data
