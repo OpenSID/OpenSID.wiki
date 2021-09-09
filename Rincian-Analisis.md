@@ -40,18 +40,18 @@ Untuk menampilkan data indikator dan pertanyaan silakan pilih dan klik indikator
 
 ![menampilkan indikator pertanyaan ](https://user-images.githubusercontent.com/5483330/132471217-2e7c0ead-67d1-479e-9c5c-041adfb7f232.jpg)
 
-## Menambahkan Data Indikator 
+### Menambahkan Data Indikator 
 
 Untuk menambahkan sebuah indikator baru atau pertanyaan baru silakan untuk mengklik tombol _tambah indikator baru_ seperti gambar di bawah:
 ![tambah data ](https://user-images.githubusercontent.com/5483330/132472210-7333a32d-2d3f-4dfb-9ed3-249931292e3a.jpg)
 
-## Menghapus Data indikator 
+### Menghapus Data indikator 
 
 Data indikator yang sudah di input sebelumnya dapat di input dengan cara pilih data yang akan di hapus kemudian pilih tombol hapus seperti gambar di bawah ini:
 
 ![hapus indikator](https://user-images.githubusercontent.com/5483330/132473611-aa8fffc1-7b93-4cc8-8d4b-02971be51636.jpg)
 
-## Melihat Detail Indikator pertanyaan
+### Melihat Detail Indikator pertanyaan
 Untuk melihat detail jawaban pada indikator pertanyaan silakan pilih data indikator kemudian pilih tombol_ jawaban_ seperti gambar di bawah:
 
 ![detai indikator](https://user-images.githubusercontent.com/5483330/132474074-3013302d-79d4-4cdd-930f-884598cfd15c.jpg)
