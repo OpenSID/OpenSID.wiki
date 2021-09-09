@@ -12,5 +12,22 @@ Untuk menampilkan rincian  data laporan hasil analisis silakan pilih data dan kl
 
 ## Mencetak Laporan hasil Analisis
 
-Untuk mencetak data hasil analisis silakan pilih data yang akan di cetak,
+Untuk mencetak data laporan  hasil analisis silakan pilih data yang akan di cetak kemudian klik tombol cetak, setelah itu akan muncul form pemberitahuan laporan di tandatangani oleh siapa dan di ketahui oleh siapa, dan pilih cetak.
+
+![cetak data analisis](https://user-images.githubusercontent.com/5483330/132642951-69b733c9-e1f0-4989-bf12-2d6dfc36d55a.jpg)
+
+![form  cetak](https://user-images.githubusercontent.com/5483330/132661532-b594354d-728f-42df-b700-4db8a372146e.jpg)
+
+## Unduh Data Laporan Hasil Analisis
+
+Untuk mengunduh data laporan hasil analisis silakan klik tombol_ unduh _seperti gambar di bawah ini:
+
+![unduh data laporan](https://user-images.githubusercontent.com/5483330/132662129-c64ccdd3-d727-4cb9-a5c7-cd471eff4a52.jpg)
+
+## Filter Indikator 
+
+lanjutkan..
+
+
+
 
