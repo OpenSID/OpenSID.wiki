@@ -1,5 +1,4 @@
-## Indikator Dan Pertanyaan
-
+Pada halaman ini akan digunakan untuk mengelola data indikator/pertanyaan yang akan ditayakan ketika survey.
 ###  Menampilkan Data Indikator Dan Pertanyaan
 
 Untuk menampilkan data indikator dan pertanyaan silakan pilih dan klik indikator & pertanyaan pada pengaturan analisis maka data indikator dan pertanyaan akan di tampilkan, seperti gambar di bawah ini:
