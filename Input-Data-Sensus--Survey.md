@@ -23,6 +23,14 @@ import di gunakan untuk menampilkan data sensus pada halaman input sensus survey
 Setelah itu akan muncul form import data sensus, silakan cari data yang telah di unduh di file explorer kemudian klik tombol simpan untuk memproses data tersebut.
 ![form import](https://user-images.githubusercontent.com/5483330/132624868-67ee3b4d-189b-4615-988c-4ac654ad2e64.jpg)
 
+## Input Data Sensus Survey
+Data sensus hasil import yang di tampilkan  tampilkan pada halaman input sensus survey, dapat di input kembali dengan cara pilih data yang akan di input kemudian klik tombol input seperti gambar di bawah:
+
+![ubah data sensus](https://user-images.githubusercontent.com/5483330/132638608-d0d06e6c-33b1-4273-b65f-ac1ccb477d75.jpg)
+
+Setelah itu akan muncul halaman data input sensus survey , silakan masukan data dengan memilih jawaban yang telah di sediakan pada form tersebut. 
+
+![form sensus input](https://user-images.githubusercontent.com/5483330/132640280-9cfa0594-0056-4df0-898d-f950d604dbab.jpg)
 
 
 
