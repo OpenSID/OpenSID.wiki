@@ -1,7 +1,6 @@
-
-### Kategori/ Variabel
+## Kategori/ Variabel
 Setiap indikator akan dikelompokkan berdasarkan kategori/ Variabel, untuk melihat data tersebut silahkan klik menu kategori/ Indikator.
-#### Menampilkan Data
+### Menampilkan Data
 
 Untuk menampilkan data kategori/variabel  silakan klik tombol _rincian analisis_ seperti gambar di bawah:
 ![rincian analisis](https://user-images.githubusercontent.com/5483330/132467348-336e07a6-3d07-440c-889c-07a540e0fb2a.jpg)
@@ -9,7 +8,7 @@ Untuk menampilkan data kategori/variabel  silakan klik tombol _rincian analisis_
 Setelah itu akan muncul halaman pengaturan kategori, pilih dan klik kategori/variabel, maka data kategori/ variabel akan di tampilkan seperti gambar di bawah:
 
 ![menampilkan data variabel](https://user-images.githubusercontent.com/5483330/132466945-1f501f0e-b03f-4730-9739-d4c9693089dc.jpg)
-#### Menambah Data Kategori/Variabel 
+### Menambah Data Kategori/Variabel 
 
 Menambahkan data kategori/variabel silakan klik tombol _tambah kategori/variabel baru_ seperti gambar di bawah:
 
@@ -18,7 +17,7 @@ Menambahkan data kategori/variabel silakan klik tombol _tambah kategori/variabel
 Setelah itu akan muncul Form tambah data kategori/variabel, silakan masukan data kategori/variabel baru dan klik tombol simpan untuk memproses data tersebut.
 ![form tambah data kategori](https://user-images.githubusercontent.com/5483330/132469004-31f26954-38d7-467c-ba1a-6ebb6edab6e5.jpg)
  
-#### Mengubah Data
+### Mengubah Data
 
 Data kategori/ variabel yang sudah di input sebelumnya dapat di ubah dengan cara klik tombol _ubah_ seperti gambar di bawah:
 
@@ -26,15 +25,15 @@ Data kategori/ variabel yang sudah di input sebelumnya dapat di ubah dengan cara
 
 Setelah itu akan muncul form ubah data kategori, silakan masukan data yang akan di ubah pada form tersebut,kemudian klik tombol simpan untuk memproses perubahan data tersebut.
 
-#### Menghapus Data
+### Menghapus Data
 
 Untuk Menghapus data kategori/variabel silakan pilih data yang akan di hapus kemudian klik tombol_ hapus _maka akan muncul form konfirmasi data bahwa data tersebut akan di hapus. seperti gambar di bawah ini :
 
 ![hapus kategori](https://user-images.githubusercontent.com/5483330/132470056-fc26a58f-4722-43f1-b631-787b3147f34c.jpg)
 
-### Indikator Dan Pertanyaan
+## Indikator Dan Pertanyaan
 
-##  Menampilkan Data Indikator Dan Pertanyaan
+###  Menampilkan Data Indikator Dan Pertanyaan
 
 Untuk menampilkan data indikator dan pertanyaan silakan pilih dan klik indikator & pertanyaan pada pengaturan analisis maka data indikator dan pertanyaan akan di tampilkan, seperti gambar di bawah ini:
 
