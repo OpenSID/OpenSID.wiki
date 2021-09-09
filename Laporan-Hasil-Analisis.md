@@ -20,7 +20,7 @@ Untuk mencetak data laporan  hasil analisis silakan pilih data yang akan di ceta
 
 ## Unduh Data Laporan Hasil Analisis
 
-Untuk mengunduh data laporan hasil analisis silakan klik tombol_ unduh _seperti gambar di bawah ini:
+Untuk mengunduh data laporan hasil analisis silakan klik tombol _unduh_ seperti gambar di bawah ini:
 
 ![unduh data laporan](https://user-images.githubusercontent.com/5483330/132662129-c64ccdd3-d727-4cb9-a5c7-cd471eff4a52.jpg)
 
