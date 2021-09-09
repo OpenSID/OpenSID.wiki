@@ -5,8 +5,8 @@ adapun penjelasan detail dari setiap halaman akan kita bahas sesuai dengan halam
 
 1. [Kategori/ Variabel](https://github.com/OpenSID/OpenSID/wiki/Kategori--Variabel-Analisis)
 2. [Indikator/ Pertanyaan](https://github.com/OpenSID/OpenSID/wiki/Indikator--Pertanyaan-Analisis)
-3. [Klasifikasi Analisis](v)
+3. [Klasifikasi Analisis](https://github.com/OpenSID/OpenSID/wiki/Klasifikasi-Analisis)
 4. [Periode Sensus/ Survey](https://github.com/OpenSID/OpenSID/wiki/Data-Periode-Sensus--Survey)
-5. [Input Data Sensus/ Survey](v)
-6. [Laporan Hasil Analisis](v)
-7. [Laporan Per Indikator](v)
+5. [Input Data Sensus/ Survey](https://github.com/OpenSID/OpenSID/wiki/Input-Data-Sensus--Survey)
+6. [Laporan Hasil Analisis](https://github.com/OpenSID/OpenSID/wiki/Laporan-Hasil-Analisis)
+7. [Laporan Per Indikator](https://github.com/OpenSID/OpenSID/wiki/Analisis-Laporan-Per-Indikator)
