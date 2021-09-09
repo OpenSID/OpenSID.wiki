@@ -44,6 +44,11 @@ Untuk menampilkan data indikator dan pertanyaan silakan pilih dan klik indikator
 Untuk menambahkan sebuah indikator baru atau pertanyaan baru silakan untuk mengklik tombol _tambah indikator baru_ seperti gambar di bawah:
 ![tambah data ](https://user-images.githubusercontent.com/5483330/132472210-7333a32d-2d3f-4dfb-9ed3-249931292e3a.jpg)
 
+maka selanjutnya akan muncul form untuk menambahka indikator seperti dibawah ini :
+
+![Screen Shot 2021-09-09 at 08 45 14](https://user-images.githubusercontent.com/5483330/132608519-ecd287ef-b36c-4619-b6ca-d79f8e22d765.png)
+
+
 ### Menghapus Data indikator 
 
 Data indikator yang sudah di input sebelumnya dapat di input dengan cara pilih data yang akan di hapus kemudian pilih tombol hapus seperti gambar di bawah ini:
