@@ -25,3 +25,5 @@ untuk contoh data SHP bisa anda dapatkan [disini](https://github.com/OpenSID/Ope
 ## Export Data GPX
 Data yang sudah ada juga bisa di export dalam format GPX, cara nya silahkan klik tombol Export Ke GPX #1 seperti dibawah ini
 ![1Screen Shot 2021-08-18 at 07 16 29](https://user-images.githubusercontent.com/5483330/129823001-802e1da7-67e5-43be-bfc0-0a11e1137d32.jpg)
+
+Informasi Terkait : [Import file GPX KML ke Peta](https://github.com/OpenSID/OpenSID/wiki/Import-file-GPX-KML-ke-Peta)
