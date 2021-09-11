@@ -25,9 +25,9 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
-Balai Sertifikasi Elektronik (BSrE) menyelenggarakan layanan sertifikasi elektronik (Certification Authority) untuk instansi-instansi penyelenggara negara dan tidak memungut biaya. Walaupun pada prinsipnya desa dapat memperoleh TTE dari lembaga lain, tentunya pilihan pertama adalah menggunakan layanan BSrE.
+Balai Sertifikasi Elektronik (BSrE) menyelenggarakan layanan sertifikasi elektronik (Certification Authority) untuk instansi-instansi penyelenggara negara dan tidak memungut biaya. Dengan demikian, walaupun pada prinsipnya desa dapat memperoleh TTE dari lembaga lain, tentunya pilihan pertama adalah menggunakan layanan BSrE.
 
-Walaupun yang telah sering diterapkan adalah TTE desa yang menggunakan aplikasi yang dikelola kabupaten, seperti e-Docs di Kab Bitung atau aplikasi surat-menyurat di Kab Tuban, pada prinsipnya tidak ada larangan bagi desa memperoleh TTE untuk digunakan di aplikasi yang dikelola desa sendiri.
+Meskipun yang telah sering diterapkan adalah TTE desa yang menggunakan aplikasi yang dikelola kabupaten, seperti e-Docs di Kab Bitung atau aplikasi surat-menyurat di Kab Tuban, pada prinsipnya tidak ada larangan bagi desa memperoleh TTE untuk digunakan di aplikasi yang dikelola desa sendiri.
 
 Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara umum, proses pengajuan dijelaskan di atas di Penjelasan Umum. Setelah disetujui langkay penerapannya diperkirakan sebagai berikut:
 
