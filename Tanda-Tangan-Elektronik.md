@@ -105,7 +105,7 @@ Klo ini sepertinya terkait soal policy aja ... kebetulan utk Bitung krn msh taha
 
 ## Implikasi Bagi OpenSID 
 
-* Perlu diketahui apakah ada library sisipan untuk PHP
+* Perlu diketahui apakah ada library sisipan BSrE untuk PHP
 * Apakah penjelasan dan pengujian integrasi TTE di OpenSID dan OpenDK perlu diulangi untuk setiap desa dan kecamatan yg akan menggunakan TTE? Atau akan lebih mudah setelah satu desa dan satu kecamatan telah lolos uji?
 * Apa saja syarat teknis dan proses uji teknis? Apakah implikasinya pada penggunaan hosting? Apa syarat untuk menggunakan di LAN secara offline?
 
