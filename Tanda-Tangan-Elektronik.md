@@ -35,6 +35,8 @@ Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara
 * Setelah penerapan aplikasinya sudah lolos pengujian, baru desa diberikan private key untuk yang berwenang melakukan pengesahan surat.
 * Private key tersebut ada masa aktifnya dan perlu diperbaharui setelah masa aktifnya berakhir.
 
+![tte-2](https://user-images.githubusercontent.com/249563/132939750-8702ef5a-60b3-4876-a45b-27ad10a72d1f.jpeg)
+
 
 > Stanley Karouw:
 > Jika melihat sumber di BSSN maka ...level pribadi saja bisa buat dan gunakan TTE ... aplgi desa/kelurahan atau kecamatan ...
