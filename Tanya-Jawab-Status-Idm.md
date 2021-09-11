@@ -2,7 +2,7 @@
 ![IDM](https://user-images.githubusercontent.com/57283157/132947472-c4268128-4741-4952-9813-15ac0da21374.png)
 
 
-**SOLUSI :**<br>
+## SOLUSI :<br>
 **1. Solusi manual untuk pengguna versi 21.09 rilis umum maupun premium ke atas (atau versi aplikasi yg sudah memiliki modul status desa/IDM)**
 Langka-langkah penyelesaian sbb: <br/>
 1. Masuk ke folder `cache`.
