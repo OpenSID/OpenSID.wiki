@@ -29,7 +29,7 @@ Balai Sertifikasi Elektronik (BSrE) menyelenggarakan layanan sertifikasi elektro
 
 Meskipun yang telah sering diterapkan adalah TTE desa yang menggunakan aplikasi yang dikelola kabupaten, seperti eDocs di Kab Bitung atau aplikasi surat-menyurat di Kab Tuban, pada prinsipnya tidak ada larangan bagi desa memperoleh TTE untuk digunakan di aplikasi yang dikelola desa sendiri.
 
-Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara umum, proses pengajuan dijelaskan di atas di Penjelasan Umum. Setelah disetujui langkah penerapannya diperkirakan sebagai berikut:
+Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara umum, proses pengajuan dijelaskan di atas di Penjelasan Umum dan alur di BSrE pada gambar di bawah. Setelah disetujui langkah penerapannya diperkirakan sebagai berikut:
 
 * Jika alur penerbitannya sudah sesuai dengan standar BSrE desa akan diberi library yang diperlukan untuk mengirim/register data ke BSrE, beserta public key yg aktif selama 4 bulan.
 * Setelah penerapan aplikasinya sudah lolos pengujian, baru desa diberikan private key untuk yang berwenang melakukan pengesahan surat.
