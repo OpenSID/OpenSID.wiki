@@ -45,7 +45,8 @@ setau saya kita harus pengajuan ke bsre, nanti ditanya alur penerbitanya bila su
 ## Contoh Penerapan
 Termasuk teknisnya
 
-Kabupaten Tuban.
+### Kabupaten Tuban
+
 * diperoleh dari mana
 * proses yg dilalui untuk memperolehnya
 * integrasi pada aplikasi
@@ -71,7 +72,22 @@ ada QR Qode di surat terus discan... kemudian muncul halaman yang menyatakan kea
 satu domain sekabupaten
 
 
-Kota Bitung
+### Kota Bitung
+
+Stanley Karouw, [8 Sep 2021 at 10:48:36 pm]:
+Utk kota bitung .. TTEnya dibuat oleh tim pengembang di diskominfo bitung .. kemudian diurus izinya ke BSSN (urus izin ini yg agak lama). Manfaat urus izin ke BSSN spy TTE bisa berlaku secara NASIONAL, karena ada surat2 tertentu mulai dari level desa/kelurahan, level kecamatan, kab/kota yg membutuhkan legitimisi secara nasional makanya butuh izin dari BSSN ...
+
+Jika melihat sumber di BSSN maka ...level pribadi saja bisa buat dan gunakan TTE ... aplgi desa/kelurahan atau kecamatan ...
+
+Utk studi kasus di bitung ... TTE dan aplikasi eDocs kami integrasikan di website kelurahan dan website kecamatan
+
+_Jadi TTE sdh terintegrasi dengan OpenSID di kelurahan?_
+
+Kondisi teknisnya sudab bgtu ..hanya skrg belum di deploy ... TTE dan eDocs baru di deploy di level OPD kantor walikota skalian testing2 dan menunggu adanya server yg memadai utk 69 kelurahan dan 8 kecamatan mau gunakan ...
+
+_Apakah syarat penggunaan TTE harus dijalankan di server Diskominfo? Atau apakah kelurahan diperbolehkan menggunakan server sendiri?_
+
+Klo ini sepertinya terkait soal policy aja ... kebetulan utk Bitung krn msh tahap2 testing dan training ..jadinya msh di server command center ... karena ada juga pembangunan datacenter kependudukan (kami sebutnya micro-data bitung) ... saya masig berfokus disitu sih .. makanya TTE dan eDocs belum dideploy sepenuhnya
 
 ## Implikasi Bagi OpenSID 
 
