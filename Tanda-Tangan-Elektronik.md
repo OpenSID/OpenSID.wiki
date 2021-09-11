@@ -25,6 +25,10 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
+https://www.facebook.com/groups/626787397486245/user/1641057234/ (Staff officer at Dishubkominfo Kota tegal)
+
+dokumen yang bertanda tangan elektronik,secara hukum file aslinya berupa file elektronik. Cetakan hanya copyan. Oleh karena itu biasanya disediakan qrcode, qrcode tersebut jika di scan mengarah ke link yang dipakai untuk mendownload file elektroniknya aslinya berupa pdf.
+
 https://www.facebook.com/groups/626787397486245/user/1147726164/:
 
 setau saya kita harus pengajuan ke bsre, nanti ditanya alur penerbitanya bila sudah sesuai dengan standar bsre kita dikasi libnya(untuk kirim/register data ke bsre) sama privat key yg aktif selama 4 bulan kalo nggak salah, kalo sudah fix di testing baru dapat private key lagi untuk yang berwenang terhadap pengesahan surat dan itu juga ada masa aktifnya
