@@ -25,9 +25,10 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
-Termasuk aturan penggunaan
+https://www.facebook.com/groups/626787397486245/user/1147726164/:
 
-Studi kasus desa leran kulon palang tuban 
+setau saya kita harus pengajuan ke bsre, nanti ditanya alur penerbitanya bila sudah sesuai dengan standar bsre kita dikasi libnya(untuk kirim/register data ke bsre) sama privat key yg aktif selama 4 bulan kalo nggak salah, kalo sudah fix di testing baru dapat private key lagi untuk yang berwenang terhadap pengesahan surat dan itu juga ada masa aktifnya
+
 
 ## Contoh Penerapan
 Termasuk teknisnya
@@ -38,6 +39,25 @@ Kabupaten Tuban.
 * integrasi pada aplikasi
 * pengujian/verifikasi oleh ??
 * ??
+
+https://www.facebook.com/groups/626787397486245/user/1673916945/:
+
+Studi kasus desa leran kulon palang tuban 
+
+prosedur penggunaan TTE tsb oleh desa.
+
+pertama ada 3 tingkat pengguna, warga, operator, dan kepala desa sebagai penanda tangan
+
+operator membuat surat dengan website yang sudah disediakan kabupaten, setelah surat terbuat, surat diteruskan ke kepala desa untuk ditanda tangani secara elektronik. sebelum diteruskan surat bisa dicetak, namun masih belum bertanda tangan
+
+setelah operator meneruskan surat ke kepala desa, surat tersebut masuk ke halaman milik kepaladesa untuk di TTE dengan memasukkan kode otorisasi khusus.. setelah itu surat yang ada di halaman operator otomatis bertandatangan berupa QR Qode
+
+QR Qpde yang ada di surat bisa dicek keasliannya dengan menscan ke halaman khusus scan keaslian surat, dan bisa diunduh oleh warga yang login sebagai warga
+
+ada QR Qode di surat terus discan... kemudian muncul halaman yang menyatakan keaslian surat dan muncul link download surat dalam format PDF
+
+satu domain sekabupaten
+
 
 Kota Bitung
 
