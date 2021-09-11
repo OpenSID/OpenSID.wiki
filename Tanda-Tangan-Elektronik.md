@@ -25,6 +25,10 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
+https://www.facebook.com/groups/626787397486245/user/1096202820/
+
+kalau didesa TTE cman kepala desa/lurah saja
+
 https://www.facebook.com/groups/626787397486245/user/1416339096/:
 
 tahun ini kominfo juga sudah membuat aplikasi surat menyurat untuk desa yang menggunakan TTE.
