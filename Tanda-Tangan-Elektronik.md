@@ -25,6 +25,9 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
+Stanley Karouw:
+Jika melihat sumber di BSSN maka ...level pribadi saja bisa buat dan gunakan TTE ... aplgi desa/kelurahan atau kecamatan ...
+
 https://www.facebook.com/groups/626787397486245/user/1096202820/
 
 kalau didesa TTE cman kepala desa/lurah saja
@@ -76,8 +79,6 @@ satu domain sekabupaten
 
 Stanley Karouw, [8 Sep 2021 at 10:48:36 pm]:
 Utk kota bitung .. TTEnya dibuat oleh tim pengembang di diskominfo bitung .. kemudian diurus izinya ke BSSN (urus izin ini yg agak lama). Manfaat urus izin ke BSSN spy TTE bisa berlaku secara NASIONAL, karena ada surat2 tertentu mulai dari level desa/kelurahan, level kecamatan, kab/kota yg membutuhkan legitimisi secara nasional makanya butuh izin dari BSSN ...
-
-Jika melihat sumber di BSSN maka ...level pribadi saja bisa buat dan gunakan TTE ... aplgi desa/kelurahan atau kecamatan ...
 
 Utk studi kasus di bitung ... TTE dan aplikasi eDocs kami integrasikan di website kelurahan dan website kecamatan
 
