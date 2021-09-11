@@ -27,7 +27,7 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 Balai Sertifikasi Elektronik (BSrE) menyelenggarakan layanan sertifikasi elektronik (Certification Authority) untuk instansi-instansi penyelenggara negara dan tidak memungut biaya. Dengan demikian, walaupun pada prinsipnya desa dapat memperoleh TTE dari lembaga lain, tentunya pilihan pertama adalah menggunakan layanan BSrE.
 
-Meskipun yang telah sering diterapkan adalah TTE desa yang menggunakan aplikasi yang dikelola kabupaten, seperti e-Docs di Kab Bitung atau aplikasi surat-menyurat di Kab Tuban, pada prinsipnya tidak ada larangan bagi desa memperoleh TTE untuk digunakan di aplikasi yang dikelola desa sendiri.
+Meskipun yang telah sering diterapkan adalah TTE desa yang menggunakan aplikasi yang dikelola kabupaten, seperti eDocs di Kab Bitung atau aplikasi surat-menyurat di Kab Tuban, pada prinsipnya tidak ada larangan bagi desa memperoleh TTE untuk digunakan di aplikasi yang dikelola desa sendiri.
 
 Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara umum, proses pengajuan dijelaskan di atas di Penjelasan Umum. Setelah disetujui langkah penerapannya diperkirakan sebagai berikut:
 
