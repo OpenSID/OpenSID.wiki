@@ -9,6 +9,8 @@ Langka-langkah penyelesaian sbb:
 3. Akses kembali halaman IDM tersebut, maka data IDM akan di ambil ulang dari api kemendesa.
 
 **2. Solusi otomatis untuk pengguna versi 21.09 ke atas (atau versi aplikasi yg sudah memiliki modul status desa/IDM)**
+![IDM](https://user-images.githubusercontent.com/57283157/132947286-aee189af-14c9-4268-9db4-c12516e52946.png)
+Langka-langkah penyelesaian sbb:
 1. Masuk ke halaman admin.
 2. Pilih Info Desa > Status Desa.
 3. Pilih tahun yang bermasalah / Mau di perbaharui.
