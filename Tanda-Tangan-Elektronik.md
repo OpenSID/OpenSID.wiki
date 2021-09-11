@@ -25,6 +25,10 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
+https://www.facebook.com/groups/626787397486245/user/1416339096/:
+
+tahun ini kominfo juga sudah membuat aplikasi surat menyurat untuk desa yang menggunakan TTE.
+
 https://www.facebook.com/groups/626787397486245/user/1641057234/ (Staff officer at Dishubkominfo Kota tegal)
 
 dokumen yang bertanda tangan elektronik,secara hukum file aslinya berupa file elektronik. Cetakan hanya copyan. Oleh karena itu biasanya disediakan qrcode, qrcode tersebut jika di scan mengarah ke link yang dipakai untuk mendownload file elektroniknya aslinya berupa pdf.
