@@ -1,4 +1,5 @@
-## T: Data status IDM tidak tampil
+## T: Data status IDM tidak tampil baik halaman admin maupun webnya seperti gambar berikut:
+![IDM](https://user-images.githubusercontent.com/57283157/132947472-c4268128-4741-4952-9813-15ac0da21374.png)
 
 
 **SOLUSI :**<br>
