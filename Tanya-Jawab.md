@@ -12,3 +12,4 @@ Selamat datang di halaman **Tanya Jawab**!
 - [Tanya Jawab Peta](Tanya-Jawab-Peta)
 - [Tanya Jawab Artikel](Tanya-Jawab-Artikel)
 - [Tanya Jawab Status IDM](Tanya-Jawab-Status-Idm)
+- [Tanya Jawab Migrasi](Tanya-Jawab-Migrasi)
