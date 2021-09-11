@@ -25,24 +25,35 @@ dokumen elektronik di berbagai platform, seperti bisnis digital global, e-bankin
 
 ## Apa Artinya Bagi Desa
 
-Stanley Karouw:
-Jika melihat sumber di BSSN maka ...level pribadi saja bisa buat dan gunakan TTE ... aplgi desa/kelurahan atau kecamatan ...
+Balai Sertifikasi Elektronik (BSrE) menyelenggarakan layanan sertifikasi elektronik (Certification Authority) untuk instansi-instansi penyelenggara negara dan tidak memungut biaya. Walaupun pada prinsipnya desa dapat memperoleh TTE dari lembaga lain, tentunya pilihan pertama adalah menggunakan layanan BSrE.
 
-https://www.facebook.com/groups/626787397486245/user/1096202820/
+Walaupun yang telah sering diterapkan adalah TTE desa yang menggunakan aplikasi yang dikelola kabupaten, seperti e-Docs di Kab Bitung atau aplikasi surat-menyurat di Kab Tuban, pada prinsipnya tidak ada larangan bagi desa memperoleh TTE untuk digunakan di aplikasi yang dikelola desa sendiri.
 
-kalau didesa TTE cman kepala desa/lurah saja
+Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara umum, proses pengajuan dijelaskan di atas di Penjelasan Umum. Setelah disetujui langkay penerapannya diperkirakan sebagai berikut:
 
-https://www.facebook.com/groups/626787397486245/user/1416339096/:
+* Jika alur penerbitannya sudah sesuai dengan standar BSrE desa akan diberi library yang diperlukan untuk mengirim/register data ke BSrE, beserta public key yg aktif selama 4 bulan.
+* Setelah penerapan aplikasinya sudah lolos pengujian, baru desa diberikan private key untuk yang berwenang melakukan pengesahan surat.
+* Private key tersebut ada masa aktifnya dan perlu diperbaharui setelah masa aktifnya berakhir.
 
-tahun ini kominfo juga sudah membuat aplikasi surat menyurat untuk desa yang menggunakan TTE.
 
-https://www.facebook.com/groups/626787397486245/user/1641057234/ (Staff officer at Dishubkominfo Kota tegal)
+> Stanley Karouw:
+> Jika melihat sumber di BSSN maka ...level pribadi saja bisa buat dan gunakan TTE ... aplgi desa/kelurahan atau kecamatan ...
 
-dokumen yang bertanda tangan elektronik,secara hukum file aslinya berupa file elektronik. Cetakan hanya copyan. Oleh karena itu biasanya disediakan qrcode, qrcode tersebut jika di scan mengarah ke link yang dipakai untuk mendownload file elektroniknya aslinya berupa pdf.
+> https://www.facebook.com/groups/626787397486245/user/1096202820/
 
-https://www.facebook.com/groups/626787397486245/user/1147726164/:
+> kalau didesa TTE cman kepala desa/lurah saja
 
-setau saya kita harus pengajuan ke bsre, nanti ditanya alur penerbitanya bila sudah sesuai dengan standar bsre kita dikasi libnya(untuk kirim/register data ke bsre) sama privat key yg aktif selama 4 bulan kalo nggak salah, kalo sudah fix di testing baru dapat private key lagi untuk yang berwenang terhadap pengesahan surat dan itu juga ada masa aktifnya
+> https://www.facebook.com/groups/626787397486245/user/1416339096/:
+
+> tahun ini kominfo juga sudah membuat aplikasi surat menyurat untuk desa yang menggunakan TTE.
+
+> https://www.facebook.com/groups/626787397486245/user/1641057234/ (Staff officer at Dishubkominfo Kota tegal)
+
+> dokumen yang bertanda tangan elektronik,secara hukum file aslinya berupa file elektronik. Cetakan hanya copyan. Oleh karena itu biasanya disediakan qrcode, qrcode tersebut jika di scan mengarah ke link yang dipakai untuk mendownload file elektroniknya aslinya berupa pdf.
+
+> https://www.facebook.com/groups/626787397486245/user/1147726164/:
+
+> setau saya kita harus pengajuan ke bsre, nanti ditanya alur penerbitanya bila sudah sesuai dengan standar bsre kita dikasi libnya(untuk kirim/register data ke bsre) sama privat key yg aktif selama 4 bulan kalo nggak salah, kalo sudah fix di testing baru dapat private key lagi untuk yang berwenang terhadap pengesahan surat dan itu juga ada masa aktifnya
 
 
 ## Contoh Penerapan
