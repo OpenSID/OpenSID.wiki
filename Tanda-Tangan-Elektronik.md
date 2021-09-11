@@ -80,3 +80,4 @@ Kota Bitung
 1. Tanda Tangan Elektronik, dari BSSN. https://bsre.bssn.go.id/produk/11
 2. Tanda Tangan Elektronik, dari Peruri Sign. https://www.peruri.co.id/digital/97/peruri-sign
 3. https://tte.kominfo.go.id/apaitu
+4. https://www.hukumonline.com/klinik/detail/ulasan/lt5cd238184b299/legalitas-penggunaan-tanda-tangan-elektronik-oleh-notaris
