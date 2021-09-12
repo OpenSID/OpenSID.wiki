@@ -1,6 +1,12 @@
 ## Menampilkan Evaluasi SDGs Desa di Web
 
-Evaluasi SDGs Desa dapat ditampilkan di Web melalui [[Menu Statis]].
+SDGs (Sustainable Development Goals) adalah sekumpulan tujuan yg disusun oleh PBB yg dimaksudkan sebagai "cetak biru untuk mencapai masa depan yg lebih baik dan berkelanjutan bagi segenap dunia". PBB menargetkan semua SDGs sudah tercapai pada tahun 2030.
+
+SDGs Desa adalah penerjemahan tujuan global tersebut ke dalam konteks desa di Indonesia. Kemendesa berperan menetapkan dan memantau indikator pencapaian SDGs Desa pada semua desa di Indonesia.
+
+Walaupun sangat mungkin teman2 desa menganggap SDGs Desa hanya sebagai satu lagi beban pengumpulan data, harap tidak lupa maksud gagasan itu. Yaitu dengan harapan desa yg berhasil meningkatkan indikator SDGs mereka akan mencapai "masa depan yg lebih baik dan berkelanjutan".  
+
+Evaluasi SDGs dari Kemendesa dapat ditampilkan di Web melalui [[Menu Statis]].
 
 Untuk menampilkan Evaluasi SDGs Desa di Web ikuti langkah berikut :
 1. Sesuaikan Kode Desa di Info Desa > Identitas Desa dengan kode desa pada [Permendagri No. 72 tahun 2019](https://www.kemendagri.go.id/files/2020/PMDN%2072%20TH%202019+lampiran.pdf)
