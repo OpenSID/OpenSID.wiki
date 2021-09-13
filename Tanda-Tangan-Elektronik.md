@@ -115,3 +115,4 @@ Klo ini sepertinya terkait soal policy aja ... kebetulan utk Bitung krn msh taha
 2. Tanda Tangan Elektronik, dari Peruri Sign. https://www.peruri.co.id/digital/97/peruri-sign
 3. https://tte.kominfo.go.id/apaitu
 4. https://www.hukumonline.com/klinik/detail/ulasan/lt5cd238184b299/legalitas-penggunaan-tanda-tangan-elektronik-oleh-notaris
+5. https://monitoring-bsre.bssn.go.id/
