@@ -1,3 +1,4 @@
+## Peta Desa Google maps:
 Contoh data awal yang disediakan di rilis OpenSID berisi contoh widget dinamis untuk menampilkan peta desa. Widget _Peta Desa_ tersebut ditampilkan pada web desa di sidebar, seperti terlihat di gambar berikut.
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/20911605/e2c4e10c-bba3-11e6-84d0-2dddc458ab93.jpg" width="80%">
@@ -20,7 +21,7 @@ salin kode yang kita dapat dari google untuk mengupdate widget lokasi peta googl
 
 lebih jelasnya cara mendapatkan kode peta google bisa dibaca baca [disini](https://www.google.com/search?q=cara+membuat+widget+peta+google&ie=utf-8&oe=utf-8&client=firefox-b)
 
-Embed Yotutube:
+## Video Yotutube:
 ```
 <iframe width="100%" height="315" src=
 "https://www.youtube.com/embed/7sFgUSSyO1o" frameborder="0" allow=
