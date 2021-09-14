@@ -109,6 +109,9 @@ Klo ini sepertinya terkait soal policy aja ... kebetulan utk Bitung krn msh taha
 * Apakah penjelasan dan pengujian integrasi TTE di OpenSID dan OpenDK perlu diulangi untuk setiap desa dan kecamatan yg akan menggunakan TTE? Atau akan lebih mudah setelah satu desa dan satu kecamatan telah lolos uji?
 * Apa saja syarat teknis dan proses uji teknis? Apakah implikasinya pada penggunaan hosting? Apa syarat untuk menggunakan di LAN secara offline?
 
+[berkas pengujian aplikasi esurat.pdf](https://github.com/OpenSID/OpenSID/files/7162669/berkas.pengujian.aplikasi.esurat.pdf)
+
+
 ## Daftar Bacaan:
 
 1. Tanda Tangan Elektronik, dari BSSN. https://bsre.bssn.go.id/produk/11
