@@ -19,3 +19,11 @@ salin kode yang kita dapat dari google untuk mengupdate widget lokasi peta googl
 ![kode peta](https://user-images.githubusercontent.com/35319600/45583977-aa645300-b8f5-11e8-8414-edb8c3da48e6.jpg)
 
 lebih jelasnya cara mendapatkan kode peta google bisa dibaca baca [disini](https://www.google.com/search?q=cara+membuat+widget+peta+google&ie=utf-8&oe=utf-8&client=firefox-b)
+
+Embed Yotutube:
+```
+<iframe width="100%" height="315" src=
+"https://www.youtube.com/embed/7sFgUSSyO1o" frameborder="0" allow=
+"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen="allowfullscreen"></iframe><br>
+```
