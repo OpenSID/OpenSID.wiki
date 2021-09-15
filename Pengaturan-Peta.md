@@ -6,6 +6,7 @@ Peta dapat menampilkan lokasi unsur titik, garis dan luasan yang telah dimasukka
 2. [Pengaturan Garis Dan Tipe Garis](https://github.com/OpenSID/OpenSID/wiki/Pengaturan-Garis-Dan-Tipe-Garis)
 3. [Pegaturan Area Dan Tipe Area](https://github.com/OpenSID/OpenSID/wiki/Pengaturan-Area-Dan-Tipe-Area)
 4. [Cara Import Dan Export Data Geospatial](https://github.com/OpenSID/OpenSID/wiki/Import-Dan-Export-Data-Geospatial)
+5. [Import GPX KML Dari GPS Loger](https://github.com/OpenSID/OpenSID/wiki/Import-file-GPX-KML-ke-Peta)
 
 
 
