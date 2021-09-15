@@ -3,3 +3,5 @@ Penggunaan RFID Reader untuk memindai E-KTP di OpenSID tidak memerlukan pengatur
 RFID Reader akan men-decrypt data-data pada kartu rfid (untuk data terenkripsi) dan meng-emulasikan data tersebut ke text ditambah key number dibelakangnya (umumnya key #13 / ENTER). Proses encrypt/decrypt ini sudah tertanam dalam program chip reader sehingga tidak memerlukan script tambahan lagi pada aplikasi penerimanya. Program pada chip kemudian juga akan menyalin output ini dan dikirim ke komputer (Windows/MacOS) sebagai text pada sebuah halaman/kolom/notepad dengan kondisi kursor sedang dalam posisi aktif.
 
 Perhatikan bahwa E-KTP menggunakan chip mifare dengan frekuensi 13.56MHZ, sehingga RFID reader yg bisa digunakan untuk membaca E-KTP hanya dengan spesifikasi freq. 13.56MHZ.
+
+Nilai E-KTP yang terbaca oleh RFID Reader adalah tag_id dari kartu tersebut, yang berupa bilangan 10 digit.
