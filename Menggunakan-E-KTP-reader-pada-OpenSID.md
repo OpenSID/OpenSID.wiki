@@ -7,4 +7,6 @@ Perhatikan bahwa E-KTP menggunakan chip mifare dengan frekuensi 13.56MHZ, sehing
 Nilai E-KTP yang terbaca oleh RFID Reader adalah kode tag dari kartu tersebut, yang berupa bilangan 10-15 digit. RFID Reader yang tersedia umum tidak otomatis membaca data lain yang tersimpan di E-KTP. Untuk itu diperlukan pemindai yang lebih spesialis. Saat ini OpenSID menggunakan RFID Reader biasa saja.
 
 Diskusi mengenai penerapan E-KTP Reader OpenSID ada di https://github.com/OpenSID/OpenSID/issues/2016?fbclid=IwAR0mpSpR2kFFcYCJYbPVAnIFYWkDcTWaZn1umkTARVCQdZEs94lmdaRetBQ.
+
+Contoh RFID Reader: https://www.tokopedia.com/fabric-tech/rfid-mifare-rc522-card-reader-modul-13-56mhz-bisa-e-ktp-ektp-e-ktp 
  
