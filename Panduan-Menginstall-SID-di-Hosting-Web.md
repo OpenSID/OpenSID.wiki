@@ -1,0 +1,1 @@
+Bagaimana cara untuk memasang open sid ke hosting
