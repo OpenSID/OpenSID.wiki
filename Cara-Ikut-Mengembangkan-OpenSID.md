@@ -87,4 +87,5 @@ Selain itu, sebagai pemula, anda dapat juga memilih issue yang mempunyai label '
 * [Mengenal Git](http://bit.ly/2rErXRt), oleh Anggie Bratadinata
 * [Bagaimana berkontribusi pada proyek open source](https://bertzzie.com/post/16/bagaimana-berkontribusi-pada-proyek-open-source)
 * [Tutorial Git dan Github](https://codesaya.com/git/)
+* [Tutorial Git dan Gihub Indonesia](https://github.com/bantenprov/cara-penggunaan-github) 
 
