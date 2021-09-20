@@ -15,17 +15,17 @@ HAVING(COUNT(nik) > 1)
 ```
 $hasil = $hasil && $this->migrasi_2021081851($hasil);
 ``` 
-ubah menjadi
+ubah menjadi <br/>
 ```
 // $hasil = $hasil && $this->migrasi_2021081851($hasil);
 ```
 
-atau
-``
+atau <br/>
+```
 $file = LOKASI_ARSIP . '/' . str_replace('.rtf', '.php', $data->nama_surat);
 if (file_exists($file))
 ``` 
-ubah menjadi
+ubah menjadi <br/>
 ```
 $file = LOKASI_ARSIP . '/' . str_replace('.rtf', '.php', $data->nama_surat);
 if ($data->nama_surat && file_exists($file))
