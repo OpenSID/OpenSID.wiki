@@ -11,6 +11,7 @@
 * [[Pengaturan .htaccess]]
 * [[Memasang Jaringan Lokal]]
 * [[Install OpenSID Online]]
+* [[Cara Install OpenSID API]]
 * [[Tanya Jawab Install dan Update]]
 
 ### [[Database]]
