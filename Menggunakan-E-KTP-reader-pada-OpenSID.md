@@ -9,4 +9,7 @@ Nilai E-KTP yang terbaca oleh RFID Reader adalah kode tag dari kartu tersebut, y
 Diskusi mengenai penerapan E-KTP Reader OpenSID ada di https://github.com/OpenSID/OpenSID/issues/2016?fbclid=IwAR0mpSpR2kFFcYCJYbPVAnIFYWkDcTWaZn1umkTARVCQdZEs94lmdaRetBQ.
 
 Contoh RFID Reader: https://www.tokopedia.com/fabric-tech/rfid-mifare-rc522-card-reader-modul-13-56mhz-bisa-e-ktp-ektp-e-ktp 
+
+### Video : Kupas Tuntas Fungsi Scan KTP di Layanan Mandiri OpenSID
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/5zLdl7izxqY/0.jpg)](https://www.youtube.com/watch?v=5zLdl7izxqY)
  
