@@ -68,5 +68,6 @@ contoh setup virtualhost pada Apache 👍
 ```
 
 ### Wajib Protokol Https
-Supaya lolos uji keamanan ketika melakukan permintaan data dari client ke API OpenSID, maka domain/ subdomain API OpenSID wajib menggunakan SSL agar bisa diakses menggunakan protokol https.
-alternatif SSL yang gratis yang bisa digunakan adalah 
+Supaya lolos uji keamanan ketika melakukan permintaan data dari client ke API OpenSID, maka domain/ subdomain API OpenSID wajib menggunakan SSL agar bisa diakses menggunakan protokol https.<br>
+alternatif SSL yang gratis yang bisa digunakan adalah Let's Encryp.<br>
+Referensi : https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-18-04
