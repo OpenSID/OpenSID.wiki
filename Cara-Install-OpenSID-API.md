@@ -66,3 +66,7 @@ contoh setup virtualhost pada Apache 👍
     </Directory>
 </VirtualHost>
 ```
+
+### Wajib Protokol Https
+Supaya lolos uji keamanan ketika melakukan permintaan data dari client ke API OpenSID, maka domain/ subdomain API OpenSID wajib menggunakan SSL agar bisa diakses menggunakan protokol https.
+alternatif SSL yang gratis yang bisa digunakan adalah 
