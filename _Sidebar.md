@@ -54,6 +54,7 @@
 * [[Statistik Kependudukan]]
 * [[Laporan Bulanan]]
 * [[Laporan Kelompok Rentan]]
+* [[Statistik Laporan Penduduk]]
 
 **Layanan Surat**
 * [[Pengaturan Surat]]
