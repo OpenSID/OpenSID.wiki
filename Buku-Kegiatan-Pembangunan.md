@@ -9,4 +9,6 @@ Data yang sudah tersedia juga bisa dicetak dan di unduh dalam format excel, sila
 
 ![jj_Screen Shot 2021-10-02 at 14 39 59](https://user-images.githubusercontent.com/5483330/135709797-7370bbd4-cdd7-4d59-89ce-ff10549d5d19.jpg)
 
+Untuk melakukan input data pembangunan, silahkan akses module [Pembangunan](https://github.com/OpenSID/OpenSID/wiki/Pembangunan)
+
 
