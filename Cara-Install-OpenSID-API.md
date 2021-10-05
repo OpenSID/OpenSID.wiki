@@ -6,7 +6,7 @@ OpenSID API adalah sebuah sistem tambahan yang menghubungkan OpenSID agar bisa m
 3. cp .env.example .env
 4. silahkan sesuaikan konfigurasi database pada file .env
 5. php artisan migrate
-6. php artisan php artisan jwt:secret
+6. php artisan jwt:secret
 7. php artisan serve
 
 ### Cara Install Pada Share Hosting
