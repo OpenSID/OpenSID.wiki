@@ -102,6 +102,13 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan melakukan Cloning
 1. Siapkan file konfigurasi database
 1. Import data awal
 
+## Yang perlu dilakukan setelah installasi berhasil
+1. Kosongkan DB yg masih menggunakan contoh data awal (https://github.com/OpenSID/OpenSID/wiki/Database#kosongkan-database-sid)
+2. Lakukan pengaturan awal aplikasi (https://github.com/OpenSID/OpenSID/wiki/Pengaturan-Aplikasi)
+3. Isi data Identitas Desa (https://github.com/OpenSID/OpenSID/wiki/Identitas-Desa)
+4. Isi token layanan pelanggan (https://github.com/OpenSID/OpenSID/wiki/Layanan-Pelanggan), untuk pengguna fitur premium hal ini di wajibkan agar bisa mengakses keseluruhan fitur yg ada di OpenSID Premium.
+5. Data lainnya.
+
 ## Update Dengan GitHub
 Untuk melakukan update Opensid dari gitHub, caranya cukup Gampang.
 1. Buka Aplikasi Github Desktop
