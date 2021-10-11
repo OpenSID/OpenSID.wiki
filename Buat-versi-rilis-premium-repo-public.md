@@ -1,11 +1,11 @@
-Langkah-langkah sebagai berikut : 
-1. Buat remote berputar pada clone premium.  <br>
+### Langkah-langkah sebagai berikut : 
+1. Buat remote berputar pada clone premium.
 ```
-git remote ada [nama_remote] https://github.com/OpenSID/berputar.git
+git remote add [nama_remote] https://github.com/OpenSID/berputar.git
 git fetch [nama_remote]`
 ```
 
-2. Ambil tag yang akan dibuat public. <br>
+2. Ambil tag yang akan dibuat public. 
 ```
 git checkout [nama_tag]
 ```
@@ -15,7 +15,7 @@ git checkout [nama_tag]
 git checkout -b [nama_branch]
 ```
 
-4. Reset history commit. <br>
+4. Reset history commit.
 ```
 git reset --soft [commit/code_sha]
 ```
