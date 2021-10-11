@@ -30,3 +30,5 @@ git commit -m "Rilis v[nn].[nn]-premium"
 ```
 git push -uf [nama_remote] [nama_branch]
 ```
+
+8. Tahap selanjutnya, bisa dibuatkan tag sebagai rilis resmi.
