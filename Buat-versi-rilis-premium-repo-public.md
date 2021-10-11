@@ -5,7 +5,7 @@ git remote add [nama_remote] https://github.com/OpenSID/berputar.git
 git fetch [nama_remote]`
 ```
 
-2. Ambil tag yang akan dibuat public. 
+2. Ambil tag yang akan dibuat public (tag yg digunakan ada versi rilis yg sudah diobfocuscate). 
 ```
 git checkout [nama_tag]
 ```
