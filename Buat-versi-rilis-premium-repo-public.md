@@ -10,7 +10,7 @@ git fetch [nama_remote]`
 git checkout [nama_tag]
 ```
 
-3. Buat branch baru daru tag tsb.
+3. Buat branch baru dari tag tsb.
 ```
 git checkout -b [nama_branch]
 ```
