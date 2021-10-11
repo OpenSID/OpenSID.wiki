@@ -1,5 +1,5 @@
 ### Langkah-langkah sebagai berikut : 
-1. Buat remote berputar pada clone premium.
+1. Buat remote dari repo public berputar dengan asumsi sudah melakukan clone pd repo private premium.
 ```
 git remote add [nama_remote] https://github.com/OpenSID/berputar.git
 git fetch [nama_remote]`
