@@ -109,7 +109,7 @@ Panduan berikut ini memberi langkah menginstall OpenSID dengan melakukan Cloning
 4. Isi token layanan pelanggan (https://github.com/OpenSID/OpenSID/wiki/Layanan-Pelanggan), untuk pengguna fitur premium hal ini di wajibkan agar bisa mengakses keseluruhan fitur yg ada di OpenSID Premium.
 5. Data lainnya.
 
-untuk pelanggan premium install baru, langhkah sedikit berbeda krn adanya pengecekan validasi :  3, 4, 1, 2/3, 5
+untuk pelanggan premium install baru, langkah sedikit berbeda krn adanya pengecekan validasi :  3, 4, 1, 2, 5
 
 ## Update Dengan GitHub
 Untuk melakukan update Opensid dari gitHub, caranya cukup Gampang.
