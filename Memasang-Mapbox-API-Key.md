@@ -5,6 +5,6 @@
 2. Copy Token ke OpenSID
 Pengaturan -> Aplikasi -> Kolom 'Mapbox Key'
 
-![](https://user-images.githubusercontent.com/10391199/69488710-ca9b8480-0e9f-11ea-9f89-5496b16eed9a.png)
+![panduan-1](https://user-images.githubusercontent.com/249563/137727119-abd52d52-7097-442d-8166-b1a41d60ca95.jpg)
 
 3. Simpan
