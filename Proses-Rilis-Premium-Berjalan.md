@@ -53,8 +53,7 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu setelah pros
     git add .
     git commit -m "Obfuscate"
     git tag v[versi]-premium-beta[nn]
-    git push -uf [remote] rilis-bug-fix
-    git push [remote] v[versi]-premium-beta[nn]
+    git push [remote] -uf tag v[versi]-premium-beta[nn]
     ```
 
 ### - Rilis Bug-Fix
@@ -66,7 +65,6 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu setelah pros
     git add .
     git commit -m "Obfuscate"
     git tag v[versi]-premium-rev[nn]
-    git push -uf [remote] rilis-bug-fix
-    git push [remote] v[versi]-premium-rev[nn]
+    git push [remote] -uf tag v[versi]-premium-rev[nn]
     ```
 #catatan: `push tag yg diperlukan saja`, jangan gunakan peritah `git push --tag`
