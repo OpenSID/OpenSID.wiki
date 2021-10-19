@@ -67,8 +67,6 @@ Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan
 Obfuscate branch `rilis-dev` ke branch `rilis`, menyiapkan branch yg rilis.
 ```
 git checkout rilis-dev
-git tag v[versi]-premium-clear
-git push [remote] v[versi]-premium-clear
 git branch -D rilis
 git checkout -b rilis
 php make_obfuscate
@@ -76,7 +74,7 @@ git add .
 git commit -m "Obfuscate"
 git tag v[versi]-premium
 git push -uf [remote] rilis
-git push [remote] v[versi]-premium
+git push [remote] -uf v[versi]-premium
 ```
 #catatan: `push tag yg diperlukan saja`, jangan gunakan peritah `git push --tag`
 
@@ -86,7 +84,6 @@ Buat branch `bug-fix` dari branch `rilis-dev`, untuk pengembangan rilis selanjut
 git checkout rilis-dev
 git branch -D bug-fix
 git checkout -b bug-fix
-git push -uf premium rilis
 ```
 Sesudah proses rilis selesai, hapus branch `beta` dan `rilis-bug-fix` (krn belum digunakan) yang ada diopensid premium sehingga hanya ada branch `rilis`, `rilis-dev`, `bug-fix` dan branch tertentu.
 
