@@ -6,10 +6,7 @@ $config['layanan_opendesa_dev_server'] = "https://devlayanan.opendesa.id/
 ### Untuk melakukan testing OpenSID Premium : 
 Buka modul Info Desa > Identitas Desa, ubah/gunakan Desa Senggigi Kecamatan Batu Layar, Kabupaten Lombok Barat, Provinsi Nusa Tenggara Barat sebagai data contoh.
 
-Buka modul Info Desa / Layanan Pelanggan, masukkan token berikut:
-```
-eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvZGV2bGF5YW5hbi5vcGVuZGVzYS5pZCIsImlhdCI6MTYzMDI4NzcyOSwiZXhwIjoxNjkzMjczMzI5LCJuYmYiOjE2MzAyODc3MjksImp0aSI6ImYzNWRhMjdmNmQ5MGQ2NzI2NzM1YjJhYjdlN2I2NWFmN2Q3ZTVjYmE0ZDk3NmZmZjM2MWFjZjM3ZjU5Y2RmMjEiLCJzdWIiOiI0NzciLCJwcnYiOiJmOTMwN2ViNWYyOWM3MmE5MGRiYWFlZjBlMjZmMDI2MmVkZTg2ZjU1IiwiZGVzYV9pZCI6IjUyLjAxLjE0LjIwMDYiLCJkb21haW4iOiJodHRwczpcL1wvYmVycHV0YXIub3BlbnNpZC5vci5pZFwvIiwidGFuZ2dhbF9iZXJsYW5nZ2FuYW4iOnsibXVsYWkiOiIyMDIxLTA4LTMwIiwiYWtoaXIiOiIyMDIzLTA4LTI5In19.kyI55aaeGo-ekPioD8o7Xji1iPgzKvtUNtWK1B0FbuU
-```
+Buka modul Info Desa / Layanan Pelanggan, masukkan token yang diberikan oleh petugas/pegelola OpenSID.
 
 ***
 
@@ -17,7 +14,4 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvZGV2bGF5YW5hbi5vcGV
 ### Untuk melakukan testing Sinkronisasi OpenSID Premium ke OpenDK :
 Buka modul Info Desa > Identitas Desa, ubah/gunakan Desa Bedalewun Kecamatan Ile Boleng, Kabupaten FLORES TIMUR, Provinsi Nusa Tenggara Timur sebagai data contoh. Dan pastikan pada OpenDK desa tersebut tersedia, atau gunakan data contoh yg disediakan.
 
-Buka modul Info Desa / Layanan Pelanggan, masukkan token berikut:
-```
-eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvZGV2bGF5YW5hbi5vcGVuZGVzYS5pZCIsImlhdCI6MTYzMDczODk2OCwiZXhwIjoxNzU2ODgyOTY4LCJuYmYiOjE2MzA3Mzg5NjgsImp0aSI6Ijg0MGU5NDI5OWQ1ZDQzNGMwNjEwZTZjNzA4YjRmMzFhMzdkMDZiMDQ2MGQ4ZmNiZWRmZTc0MjFjYmZjYzdiNTMiLCJzdWIiOiI0NzgiLCJwcnYiOiJmOTMwN2ViNWYyOWM3MmE5MGRiYWFlZjBlMjZmMDI2MmVkZTg2ZjU1IiwiZGVzYV9pZCI6IjUzLjA2LjEzLjIwMDEiLCJkb21haW4iOiJodHRwOlwvXC9kZW1vLm9wZW5zaWQuaWRcLyIsInRhbmdnYWxfYmVybGFuZ2dhbmFuIjp7Im11bGFpIjoiMjAyMS0wOS0wNCIsImFraGlyIjoiMjAyNS0wOS0wMyJ9fQ.A6SFTXV6Z_l7HzKDXfMpMFBWpW8_yG5dPeeUIRlDb5A
-```  
+Buka modul Info Desa / Layanan Pelanggan, masukkan token yang diberikan oleh petugas/pegelola OpenSID.
