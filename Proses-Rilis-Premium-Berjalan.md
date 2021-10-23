@@ -74,4 +74,7 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu setelah pros
     git tag v[versi]-premium-rev[nn]
     git push [remote] -uf tag v[versi]-premium-rev[nn]
     ```
-#catatan: `push tag yg diperlukan saja`, jangan gunakan peritah `git push --tag`
+
+**# Catatan:** 
+* unduh [make_obfuscate.php](https://gist.github.com/afa28/49ca5e6a63802944c8d2ab21cad0b4ab)
+* push tag yg diperlukan saja, jangan gunakan peritah `git push --tag`
