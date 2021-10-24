@@ -31,5 +31,4 @@ Berikut ini adalah ringkasan langkah-langkah untuk membuat pull request, yang di
 3. Tutorial belajar git: https://www.petanikode.com/tutorial/git
 1. https://git-scm.com/book/id/v1, Belajar Git berbahasa Indonesia
 2. https://codesaya.com/git/, Tutorial Git dan Github berbahasa Indonesia
-3. https://bertzzie.com/filter/category/git, Tutorial Git berbahasa Indonesia
 1. https://www.petanikode.com/github-workflow/, Github Workflow: Cara Berkontribusi di Proyek Open Source
