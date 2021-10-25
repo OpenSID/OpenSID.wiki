@@ -101,7 +101,7 @@ cd /var/www/opensid.com/
 Download installer openSID dengan perintah:
 
 ```bash
-wget https://github.com/eddieridwan/OpenSID/archive/master.zip
+wget https://github.com/OpenSID/OpenSID/archive/master.zip
 ```
 
 Setelah proses download selesai extrak file master.zip yang telah di download dengan cara:
@@ -128,4 +128,4 @@ Bagi yang sudah terinstall nautilus lewatkan step perintah di atas setelah prose
 sudo nautilus
 ```
 
-Setelah jendela nautilus terbuka silahkan anda akses ke `/var/www/opensid.com/OpenSID-master/` kemudian pindahkan semua isi folder tersebut ke `/var/www/opensid.com/`. Lalu install opensid seperti biasa dengan mengikuti panduan https://github.com/eddieridwan/OpenSID/wiki/Panduan-Install-OpenSID.
+Setelah jendela nautilus terbuka silahkan anda akses ke `/var/www/opensid.com/OpenSID-master/` kemudian pindahkan semua isi folder tersebut ke `/var/www/opensid.com/`. Lalu install opensid seperti biasa dengan mengikuti panduan https://github.com/OpenSID/OpenSID/wiki/Panduan-Install-OpenSID.
