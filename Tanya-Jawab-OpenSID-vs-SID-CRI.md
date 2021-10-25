@@ -26,11 +26,11 @@ SID CRI juga gratis. Tapi untuk memperoleh SID CRI harus melalui proses pendafta
 
 Namun, Karena OpenSID dikembangkan terus oleh pegiat SID, maka OpenSID memiliki fitur dan perbaikan yang tidak ada di rilis SID-CRI. OpenSID juga selalu berusaha menyerap fitur yang bermanfaat dari setiap rilis SID CRI baru yang diperoleh.
 
-Daftar perbaikan/perubahan di setiap rilis OpenSID ada di https://github.com/eddieridwan/OpenSID/releases. Jadi sudah banyak yang dilakukan. Bukan yang wah atau kejutan, tetapi yang lebih mendasar: memperbaiki yang error, melengkapi yang kurang, menyediakan semua template surat Export Doc, unduh surat dalam format PDF, mengelola widget dengan mudah, impor data penduduk langsung dari BIP, backup/restore dengan aman, mengubah urutan menu dgn mudah, dsbnya --- ya seperti itulah, mengikuti apa yang diminta oleh pengguna nyata. 
+Daftar perbaikan/perubahan di setiap rilis OpenSID ada di https://github.com/OpenSID/OpenSID/releases. Jadi sudah banyak yang dilakukan. Bukan yang wah atau kejutan, tetapi yang lebih mendasar: memperbaiki yang error, melengkapi yang kurang, menyediakan semua template surat Export Doc, unduh surat dalam format PDF, mengelola widget dengan mudah, impor data penduduk langsung dari BIP, backup/restore dengan aman, mengubah urutan menu dgn mudah, dsbnya --- ya seperti itulah, mengikuti apa yang diminta oleh pengguna nyata. 
 
 Karena memang itu prioritas OpenSID, agar betul-betul digunakan untuk memudahkan administrasi kantor desa sehari-hari --- oleh sebanyak mungkin desa.
 
-Apabila ingin melihat apalagi yang akan diterapkan, silakan lihat daftar tugas di https://github.com/eddieridwan/OpenSID/issues.
+Apabila ingin melihat apalagi yang akan diterapkan, silakan lihat daftar tugas di https://github.com/OpenSID/OpenSID/issues.
 
 ## T: Apa perbedaan proses pengembangan OpenSID dan SID-CRI?
 
