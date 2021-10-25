@@ -1,6 +1,6 @@
 Untuk Mengunduh dan memasang OpenSID ikuti langkah-langkah berikut:
 
-1. Release OpenSID dapat diunduh dari laman release di https://github.com/eddieridwan/opensid/releases. Tinggal pilih release terbaru dan download file zip-nya.
+1. Release OpenSID dapat diunduh dari laman release di https://github.com/OpenSID/OpenSID/releases. Tinggal pilih release terbaru dan download file zip-nya.
 
    <img src="https://cloud.githubusercontent.com/assets/20512335/17388411/8da7a41a-5a2e-11e6-8930-52d6b2f8df30.png" width="80%">
 
