@@ -194,7 +194,7 @@ File backup yang dihasilkan, misalnya _backup-on-2016-09-20-04-34-15.sql_, perlu
 
 <img src="https://cloud.githubusercontent.com/assets/249563/18672837/3ec7723a-7f7c-11e6-9bcb-d44911f87247.jpg" width="80%">
 
-Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan di server _offline_ anda. Apabila file unduhan script OpenSID anda tidak tersimpan, bisa diunduh lagi dari https://github.com/eddieridwan/OpenSID/releases.
+Unggah script OpenSID ke server hosting untuk versi OpenSID sama dengan yang dipergunakan di server _offline_ anda. Apabila file unduhan script OpenSID anda tidak tersimpan, bisa diunduh lagi dari https://github.com/OpenSID/OpenSID/releases.
 
 Unggah script OpenSID, dalam format .zip, ke server hosting mempergunakan fitur _File Manager_ di cPanel.
 
@@ -257,7 +257,7 @@ Kalau _fileinfo_ tidak di-enable, gunakan CPanel untuk memilih extension PHP unt
 
 Desa sebaiknya menggunakan hosting yang menyediakan _SSL_, sehingga website bisa diakses dengan protocol _https_. Jika hanya menggunakan _http_, semua komunikasi antara browser dengan server SID tidak ter-enkripsi, sehingga potensial dapat dibaca oleh hacker yang mencegat jalur komunikasi tersebut. Untuk mencegah kelemahan ini, dan untuk lebih mengamankan data SID, sebaiknya desa menggunakan hosting yang menyediakan _SSL_. 
 
-Untuk membuat website aman atau akses _HTTPS_ dengan _SSL_ silahkan ikuti tautan panduan [Akses Aman (HTTPS) SSL](https://github.com/eddieridwan/OpenSID/wiki/Akses-Aman-(HTTPS)-SSL). Panduan ini hanya berlaku pada hosting yang menyediakan _SSL_.
+Untuk membuat website aman atau akses _HTTPS_ dengan _SSL_ silahkan ikuti tautan panduan [Akses Aman (HTTPS) SSL](https://github.com/OpenSID/OpenSID/wiki/Akses-Aman-(HTTPS)-SSL). Panduan ini hanya berlaku pada hosting yang menyediakan _SSL_.
 
 ## Daftar Bacaan
 
