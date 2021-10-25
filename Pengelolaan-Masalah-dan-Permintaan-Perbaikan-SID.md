@@ -1,8 +1,8 @@
-Apabila anda ingin melaporkan masalah atau permintaan perbaikan OpenSID, silakan membuat _issue_ di https://github.com/eddieridwan/OpenSID/issues.
+Apabila anda ingin melaporkan masalah atau permintaan perbaikan OpenSID, silakan membuat _issue_ di https://github.com/OpenSID/OpenSID/issues.
 
 Pelaporan masalah dan permintaan perbaikan yang dilakukan melalui posting di forum Facebook (https://www.facebook.com/groups/OpenSID) mudah tenggelam dan terlupakan.
 
-Pegiat OpenSID akan melakukan pengembangan OpenSID dengan mengacu pada tugas-tugas yang terdaftar di https://github.com/eddieridwan/OpenSID/issues dan yang telah diprioritaskan di https://github.com/eddieridwan/OpenSID/projects/1. Pegiat akan memilih tugas untuk dikerjakan sesuai prioritas, minat dan waktu masing-masing pegiat.
+Pegiat OpenSID akan melakukan pengembangan OpenSID dengan mengacu pada tugas-tugas yang terdaftar di https://github.com/OpenSID/OpenSID/issues dan yang telah diprioritaskan di https://github.com/OpenSID/OpenSID/projects/1. Pegiat akan memilih tugas untuk dikerjakan sesuai prioritas, minat dan waktu masing-masing pegiat.
 
 Untuk mendaftarkan issue, ikuti langkah-langkah berikut:
 
@@ -41,7 +41,7 @@ Untuk membuat suatu issue sejelas mungkin, sebaiknya melampirkan gambar, script,
 
 ### Memberi Prioritas Pada Issue
 
-Prioritas issue dievaluasi dan direkomendasikan oleh _Kelompok Kerja Analisis Kebutuhan OpenSID_. Issue yang telah dipilih oleh _Pokja Analisis Kebutuhan_ untuk dikerjakan dimasukkan ke daftar prioritas di https://github.com/eddieridwan/OpenSID/projects/1. Setiap saat, di laman proyek ini, anda dapat melihat issue yang direncanakan akan dikerjakan, yang sedang dikerjakan, dan yang sudah dikerjakan. Pengerjaan issue yang diprioritaskan dilakukan oleh pegiat OpenSID sesuai minat, kemampuan dan waktu masing-masing pegiat.
+Prioritas issue dievaluasi dan direkomendasikan oleh _Kelompok Kerja Analisis Kebutuhan OpenSID_. Issue yang telah dipilih oleh _Pokja Analisis Kebutuhan_ untuk dikerjakan dimasukkan ke daftar prioritas di https://github.com/OpenSID/OpenSID/projects/1. Setiap saat, di laman proyek ini, anda dapat melihat issue yang direncanakan akan dikerjakan, yang sedang dikerjakan, dan yang sudah dikerjakan. Pengerjaan issue yang diprioritaskan dilakukan oleh pegiat OpenSID sesuai minat, kemampuan dan waktu masing-masing pegiat.
 
 Prinsip prioritasi yang menjadi pegangan _Pokja Analisis Kebutuhan_ diuraikan di [[Prioritas Pengembangan]].
 
