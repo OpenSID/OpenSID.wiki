@@ -25,7 +25,7 @@ Umumnya, untuk memudahkan, kebanyakan pengguna SID memakai XAMPP untuk menyiapka
 
 Langkah untuk memutakhirkan instalasi OpenSID:
 
-1. Unduh rilis OpenSID terbaru dari https://github.com/eddieridwan/OpenSID/releases. Jangan lupa membaca keterangan rilis itu. 
+1. Unduh rilis OpenSID terbaru dari https://github.com/OpenSID/OpenSID/releases. Jangan lupa membaca keterangan rilis itu. 
 1. Unggah file unduhan .zip atau .tar.gz tersebut ke server anda.
 2. Hapus semua file dan folder di root directory server anda KECUALI folder `desa` dan file .zip / .tar.gz yang baru diunggah (dan file `.htaccess` kalau menggunakan). Jika memakai server XAMPP, root directory yang perlu diganti isinya adalah folder _htdocs_.
 3. Bongkar (_extract_) file unduhan .zip atau .tar.gz untuk menggantikan file yang sudah dihapus di root directory server anda. 
@@ -49,7 +49,7 @@ Semua perubahan yang dilakukan untuk setiap rilis dapat dilihat di github.
 
 Untuk melihat perubahan yang dilakukan untuk rilis tertentu, ikuti langkah-langkah berikut.
 
-1. Di https://github.com/eddieridwan/OpenSID/releases, cari rilis yang ingin diperiksa. Sebagai contoh, di gambar berikut, yang akan diperiksa adalah rilis _v1.1.1._ Klik tautan rilis _v.1.1.1_ untuk melihat isi versi itu.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220949/e0aa7d06-8e6b-11e6-969e-da486368a2f5.jpg" width="80%">
+1. Di https://github.com/OpenSID/OpenSID/releases, cari rilis yang ingin diperiksa. Sebagai contoh, di gambar berikut, yang akan diperiksa adalah rilis _v1.1.1._ Klik tautan rilis _v.1.1.1_ untuk melihat isi versi itu.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220949/e0aa7d06-8e6b-11e6-969e-da486368a2f5.jpg" width="80%">
 
 1. Isi rilis itu akan ditampilkan. Untuk melihat daftar _commit_ untuk rilis itu, klik tautan seperti terlihat di gambar berikut.<br><br><img src="https://cloud.githubusercontent.com/assets/249563/19220841/409170d8-8e69-11e6-9bea-9c8cd772c154.jpg" width="80%">
 
