@@ -20,7 +20,7 @@ Karena itu, kami berharap teman-teman pengguna dan pegiat OpenSID akan tergerak 
 Panduan ini sengaja dipasang pada platform yang terbuka bagi siapa saja untuk ikut berkontribusi. Caranya mudah:
 
 1. Buat akun di http://github.com. Petunjuk cara membuat akun di Github dapat dilihat di [laman ini](Pengelolaan-Masalah-dan-Permintaan-Perbaikan-SID)
-1. Pergi ke Panduan OpenSID di https://github.com/eddieridwan/OpenSID/wiki
+1. Pergi ke Panduan OpenSID di https://github.com/OpenSID/OpenSID/wiki
 1. Cari halaman yang akan disunting, atau buat halaman baru
 1. Mulai menyunting..
 
