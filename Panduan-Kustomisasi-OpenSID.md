@@ -6,8 +6,8 @@ Apabila diperlukan, pengguna dapat menyesuaikan OpenSID dengan kebutuhan desa me
 
 Jika perubahan yang diinginkan tidak didukung oleh kustomisasi yang dijelaskan di panduan ini, langkah yang dapat anda lakukan adalah:
 
-1. Kalau perubahan yang diperlukan bermanfaat bagi desa lain, menambahkan usulan atau permintaan fitur di https://github.com/eddieridwan/OpenSID/issues, untuk dimasukkan pada rilis yang akan datang
-1. Kalau perubahan yang diperlukan khusus bagi desa anda saja, menambahkan usulan atau permintaan di https://github.com/eddieridwan/OpenSID/issues untuk disediakannya kustomisasi yang memungkinkan pengguna melakukan perubahan tersebut tanpa mengubah file inti. 
+1. Kalau perubahan yang diperlukan bermanfaat bagi desa lain, menambahkan usulan atau permintaan fitur di https://github.com/OpenSID/OpenSID/issues, untuk dimasukkan pada rilis yang akan datang
+1. Kalau perubahan yang diperlukan khusus bagi desa anda saja, menambahkan usulan atau permintaan di https://github.com/OpenSID/OpenSID/issues untuk disediakannya kustomisasi yang memungkinkan pengguna melakukan perubahan tersebut tanpa mengubah file inti. 
 
 ## Folder _desa_
 
