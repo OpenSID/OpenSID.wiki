@@ -1,6 +1,6 @@
 ## v0.6 dan selanjutnya
 
-Lihat isi setiap rilis langsung di https://github.com/eddieridwan/OpenSID/releases.
+Lihat isi setiap rilis langsung di https://github.com/OpenSID/OpenSID/releases.
 
 ## v0.5.2 
 
