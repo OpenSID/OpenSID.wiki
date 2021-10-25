@@ -59,4 +59,5 @@ Untuk membuat suatu issue lebih tinggi kemungkinannya dipilih, lakukan hal-hal b
 
 ### Daftar Bacaan
 
+* [Dokumentasi Github](https://docs.github.com/en)
 * tautan ke berbagai buku dan tulisan terkait
