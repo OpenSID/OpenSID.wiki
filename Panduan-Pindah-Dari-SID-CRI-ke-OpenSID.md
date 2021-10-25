@@ -14,7 +14,7 @@ Langkah-langkah ini dijelaskan di bawah. Langkah-langkah ini berasumsi instalasi
 ## Siapkan server OpenSID
 
 1. Di XAMPP di komputer desa, buat sub-folder baru di _htdocs_, katakan _opensid_.
-1. Unduh versi terakhir OpenSID dari https://github.com/eddieridwan/OpenSID/releases, dan install di sub-folder _opensid_.
+1. Unduh versi terakhir OpenSID dari https://github.com/OpenSID/OpenSID/releases, dan install di sub-folder _opensid_.
 1. Buat folder _desa_ di _opensid_ dengan menyalin semua isi folder _desa-contoh_.
 1. Ubah setting akses database yang ada di file _desa/config/database.php_ sesuai dengan setting akses ke database SID CRI yang akan dimigrasi ke OpenSID.
 1. Kalau anda sudah memperoleh Google API Key, masukkan ke file _desa/config/config.php_.
@@ -24,7 +24,7 @@ Langkah-langkah ini dijelaskan di bawah. Langkah-langkah ini berasumsi instalasi
 
 Pada dasarnya database yang dipergunakan OpenSID dan SID CRI sama. Namun pada kenyataannya, ada berbagai versi SID CRI dan pegiat SID banyak yang mengubah database SID CRI untuk kebutuhan desa masing-masing.
 
-Proses yang dijelaskan di bawah telah diuji untuk migrasi berbagai versi database SID CRI ke struktur database OpenSID. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/eddieridwan/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/.
+Proses yang dijelaskan di bawah telah diuji untuk migrasi berbagai versi database SID CRI ke struktur database OpenSID. Namun, apabila sesudah melakukan migrasi, anda mengalami error, silakan melaporkannya di https://github.com/OpenSID/OpenSID/issues atau di https://www.facebook.com/groups/OpenSID/.
 
 Proses _Migrasi DB_ yang disediakan tidak akan mengganggu data yang sudah ada. Data penduduk dan data lainnya yang sudah terkumpulkan akan tetap aman.
 
@@ -55,7 +55,7 @@ Pindahkan file di instalasi SID CRI yang telah diunggah/diubah ke lokasi di fold
 
 ## Ulangi perubahan penampilan web
 
-Apabila instalasi SID CRI anda mengandung oprekan penampilan web, masukkan semua perubahan yang dilakukan ke dalam file _desa-default.css_ dan _desa-web.css_ di folder _desa/css_. Contoh kedua file tersebut ada di https://github.com/eddieridwan/OpenSID/tree/master/desa-contoh/css. Untuk keterangan lebih lanjut lihat [Mengubah penampilan web](Mengubah-Penampilan-Web).
+Apabila instalasi SID CRI anda mengandung oprekan penampilan web, masukkan semua perubahan yang dilakukan ke dalam file _desa-default.css_ dan _desa-web.css_ di folder _desa/css_. Contoh kedua file tersebut ada di https://github.com/OpenSID/OpenSID/tree/master/desa-contoh/css. Untuk keterangan lebih lanjut lihat [Mengubah penampilan web](Mengubah-Penampilan-Web).
 
 ## Tampilkan OpenSID
 
