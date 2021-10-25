@@ -121,7 +121,7 @@ Lihat gambar dibawah ini :
 ![hapus](https://user-images.githubusercontent.com/32125282/68104843-37f66e00-ff0f-11e9-9c2a-42c3fe5bc9ce.jpg)
 
 
-3. Cara lain adalah dengan menggunakan fitur backup/restore yang disediakan oleh OpenSID. Masalah ini tidak akan terjadi jika menggunakan fitur yang dijelaskan di https://github.com/eddieridwan/OpenSID/wiki/Backup-dan-Restore.
+3. Cara lain adalah dengan menggunakan fitur backup/restore yang disediakan oleh OpenSID. Masalah ini tidak akan terjadi jika menggunakan fitur yang dijelaskan di https://github.com/OpenSID/OpenSID/wiki/Backup-dan-Restore.
 
 ## T: Browser di hosting menampilkan pesan "Tidak aman". Bagaimana cara menghilangkan?
 
@@ -187,7 +187,7 @@ OpenSID muncul antara lain untuk mengatasi kerancuan versi SID tersebut. OpenSID
 
 OpenSID dirancang supaya mudah diupgrade, asal perubahan yang dibuat oleh pengguna hanya dilakukan di folder _desa_. Pengguna dianjurkan tidak melakukan perubahan script di file SID inti (semua file selain yang di folder _desa_), karena akan hilang pada waktu mengupgrade, dan perlu diulangi lagi.
 
-Sekiranya pengguna memerlukan perubahan pada script SID inti, sebaiknya membuat akun di http://github.com dan mendaftarkan perubahan yang diinginkan di [[https://github.com/eddieridwan/OpenSID/issues]] untuk ditambahkan oleh pegiat OpenSID pada rilis berikutnya. Kalau pengguna mempunyai script yang ingin ditambahkan, silakan dilampirkan juga.
+Sekiranya pengguna memerlukan perubahan pada script SID inti, sebaiknya membuat akun di http://github.com dan mendaftarkan perubahan yang diinginkan di [[https://github.com/OpenSID/OpenSID/issues]] untuk ditambahkan oleh pegiat OpenSID pada rilis berikutnya. Kalau pengguna mempunyai script yang ingin ditambahkan, silakan dilampirkan juga.
 
 Panduan mengupgrade OpenSID ada di [[Panduan-Update-OpenSID]].
 
