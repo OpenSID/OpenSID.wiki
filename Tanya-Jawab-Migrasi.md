@@ -10,6 +10,12 @@ FROM tweb_penduduk
 GROUP BY nik 
 HAVING(COUNT(nik) > 1)
 ```
+atau yg lebih lengkap
+```
+SELECT *
+FROM tweb_penduduk
+WHERE nik IN (SELECT nik FROM tweb_penduduk GROUP BY nik HAVING COUNT(nik) > 1)
+```
 
 **2. Karena migrasi menghapus file view verifikasi surat tdk berjalan sempurna. Untuk mnegatasinya bisa dengan menyesuaikan baris kode berikut:
 ```
