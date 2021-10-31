@@ -16,5 +16,7 @@ Pada halaman web lapak tersedia infomasi produk, sbb:
 6. Lokasi Pelapak (jika anda ingin mengunjunginya scr langsung)
 7. Deskripsi Singkat
 8. Link WA ke Pelapak
+9. Pencarian produk
 ![Produk](https://user-images.githubusercontent.com/57283157/123152345-10af3480-d497-11eb-9753-bbc10552295d.png)
-![Lokasi](https://user-images.githubusercontent.com/57283157/123152327-0c831700-d497-11eb-8cf9-2bd84e79e24c.png)
+![Lokasi](https://user-images.githubusercontent.com/57283157/139571649-deb70e2c-c360-45d2-a179-ebdf9f34f676.png)
+![Pencarian](https://user-images.githubusercontent.com/57283157/139572140-d926c0fa-be49-4131-bcb8-d8161c29a402.png)
