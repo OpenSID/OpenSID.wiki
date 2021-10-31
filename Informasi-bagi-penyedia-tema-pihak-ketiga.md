@@ -2,3 +2,13 @@ Pihak ketiga dipersilakan mengembangkan tema tambahan bagi OpenSID. Tema tambaha
 
 Syarat teknis tema dijelaskan berikut ini.
 
+1. Sediakan repository di Github tempat di mana temanya dapat diperoleh. Untuk tema premium yang menggunakan repository private, pengembang perlu menyediakan akses pada tim teknis OpenDesa.
+2. Scriptnya tidak diobfuscate. Bagi penyedia tema premium yang mengunci akses pada temanya kecuali tersedia kuncinya, perlu menyediakan dokumentasi cara memperoleh kuncinya.
+3. Tidak berisi script yang mengakses langsung ke database.
+4. Tidak berisi script yang mengakses controller atau model selain yang sengaja disedikan untuk mendukung tampilan web.
+5. Tidak berisi script yang mengakses website atau resource eksternal lainnya yang dianggap membuka celah keamanan sistem atau data.
+6. Semua form isian menjaga agar pengisiannya tidak menimbulkan celah keamanan sistem atau data.
+7. Syarat teknis lainnya yang akan ditambahkan sewaktu-waktu.
+
+Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
+
