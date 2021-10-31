@@ -25,7 +25,13 @@
 
 ## **[[Halaman Website]]**
 **[[Utama]]**<br>
+**[[Web Artikel]]**<br>
 **[[Web Lapak]]**<br>
+**[[Web Peta]]**<br>
+**[[Web Analisis]]**<br>
+**[[Web Pembangunan]]**<br>
+**[[Web Covid19]]**<br>
+**[[Web Statistik]]**<br>
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
