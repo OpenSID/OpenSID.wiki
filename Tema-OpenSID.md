@@ -1,11 +1,13 @@
-Aplikasi OpenSID didukung oleh beberapa tema yang menarik bagi pengunjung website sistem informasi desa (SID). Beberapa tema mulai dari tema standar sampai tema yang paling populer yang bisa anda digunakan oleh pengguna OpenSID diantaranya: 
+Aplikasi OpenSID didukung oleh beberapa tema yang menarik bagi pengunjung website sistem informasi desa (SID). Beberapa tema mulai dari tema standar sampai tema yang paling populer yang bisa anda digunakan oleh pengguna OpenSID didaftarkan berikut ini. Ada tema bawaan sistem, tema tambahan yang gratis, dan tema tambahan yang premium (berbayar).
+
+Tema bebas dikembangkan oleh siapa saja. Tema premium yang terdaftar adalah pihak ketiga yang bekerjasama dengan OpenDesa. Bagi yang berminat menyediakan tema premium dapat melihat penjelasan lebih lanjut di [[info-bagi-penyedia-tema-premium]].
 
 # 1. TEMA KLASIK
 ![Tema Klasik](https://user-images.githubusercontent.com/57283157/121661714-1429df80-cad7-11eb-93f5-dfe0d42ffd68.png)
 
 INFO :
 - Responsive : 👎  
-- Versi: Free 👍 
+- Versi: Bawaan sistem 👍 
 - Update : 👍 
   Selalu update sesuai dengan versi aplikasi OpenSID.
 - Demo : https://demo.opensid.or.id/
@@ -19,7 +21,7 @@ INFO :
 
 INFO :
 - Responsive : 👍  
-- Versi : Free 👍 
+- Versi : Bawaan Sistem 👍 
 - Update : 👍 
   Selalu update sesuai dengan versi aplikasi OpenSID.
 - Demo : https://demo.opensid.or.id/
@@ -27,16 +29,6 @@ INFO :
 
 ***
 
-
-
-# 3. TEMA DENATRA
-![Tema Denatra](https://user-images.githubusercontent.com/57283157/121662411-e42f0c00-cad7-11eb-958e-adb3811cbdb0.png)
-
-INFO :
-- Responsive : 👍  
-- Versi : Premium 👍 
-- Update : 👍 
-- Demo : https://www.natairaya.desa.id/
 
 # 3. TEMA DENATRA
 ![Tema Denatra](https://user-images.githubusercontent.com/57283157/121662411-e42f0c00-cad7-11eb-958e-adb3811cbdb0.png)
@@ -71,7 +63,7 @@ INFO :
 
 INFO :
 - Responsive : 👍  
-- Versi : Free 👍 
+- Versi : Gratis 👍 
 - Update : 03 Januari 2021
 - Demo : -
 - Source : https://github.com/OpenSID/tema-hadakewa
@@ -85,7 +77,7 @@ INFO :
 
 INFO :
 - Responsive : 👍  
-- Versi : Free 👍 
+- Versi : Gratis 👍 
 - Update : 👍
 - Demo : -
 - Source : https://github.com/dikisiswanto/cosmo
