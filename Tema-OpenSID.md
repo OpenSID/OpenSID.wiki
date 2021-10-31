@@ -84,4 +84,4 @@ INFO :
 
 ***
 
-Selengkapnya tema OpenSID yang tersedia ada di : https://github.com/Tema-OpenSID
+Selengkapnya tema OpenSID free tersedia di : https://github.com/Tema-OpenSID
