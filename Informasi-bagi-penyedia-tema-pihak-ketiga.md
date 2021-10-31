@@ -12,3 +12,5 @@ Syarat teknis tema dijelaskan berikut ini.
 
 Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
 
+Adalah tanggung jawab penyedia tema tambahan untuk menyesuaikan dengan setiap rilis OpenSID. Penyedia tema dianjurkan memberi nomor versi pada setiap rilis temanya. Tema yang tidak dimutakhirkan akan ditandai dengan versi OpenSID yang terakhir diketahui dapat menjalankan tema yang bersangkutan. 
+
