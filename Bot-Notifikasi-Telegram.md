@@ -1,3 +1,5 @@
+![Pengaturan Telegram](https://user-images.githubusercontent.com/57283157/139571705-f99006b6-5443-48ff-9505-96f69e45e55b.png)
+
 Pengaturan awal membuat bot notifikasi.
 
 1. Buka https://t.me/botfather untuk menyiapkan bot notikasi.
