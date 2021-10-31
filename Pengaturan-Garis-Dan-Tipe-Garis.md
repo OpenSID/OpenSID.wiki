@@ -18,9 +18,17 @@ Setelah itu akan muncul formulir tambah garis, silakan  isikan #1 nama garis, #2
 ### Mengubah Garis 
 
 
-Untuk mengubah garis, silakan pilih tombol ubah pada data yang ingin anda ubah, setelah itu akan muncul formulir ubah, isikan data yang akan di ubah dan klik tombol simpan, seperti pada gambar di bawah 
+Untuk mengubah keterangan garis, silakan pilih tombol ubah pada data yang ingin anda ubah, setelah itu akan muncul formulir ubah, isikan data yang akan di ubah dan klik tombol simpan, seperti pada gambar di bawah 
 
 ![ubah garis](https://user-images.githubusercontent.com/5483330/129513819-3f6e12ec-4e23-485e-a313-4bc2b145d83b.jpg)
+
+Untuk mengubah peta garis, klik tombol peta. 
+
+![garis-2](https://user-images.githubusercontent.com/249563/139571949-060ea110-11c9-4b0e-a635-471cf2657c99.jpg)
+
+Di form peta, gunakan tombol ubah seperti terlihat di gambar.
+
+![garis-1](https://user-images.githubusercontent.com/249563/139571830-f980f3b6-7925-40e6-bfdc-254ca1f96013.jpg)
 
 ### Menghapus Garis 
 
