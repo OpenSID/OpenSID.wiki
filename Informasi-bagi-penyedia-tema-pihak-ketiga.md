@@ -8,6 +8,7 @@ Syarat teknis tema dijelaskan berikut ini.
 4. Tidak berisi script yang mengakses controller atau model selain yang sengaja disedikan untuk mendukung tampilan web.
 5. Tidak berisi script yang mengakses website atau resource eksternal lainnya yang dianggap membuka celah keamanan sistem atau data.
 6. Semua form isian menjaga agar pengisiannya tidak menimbulkan celah keamanan sistem atau data.
+7. Tidak berisi script yang diketahui berpeluang membuka celah keamanan sistem atau data.
 7. Syarat teknis lainnya yang akan ditambahkan sewaktu-waktu.
 
 Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
