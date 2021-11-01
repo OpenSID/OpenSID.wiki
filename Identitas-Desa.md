@@ -33,7 +33,7 @@ Untuk Mengubah Logo Desa ikuti Petunjuk di [[Editing gambar Kantor Desa]]
 
 
 * Catatan : <br/>
-Untuk OpenSID v21.07 au di atasnya sudah mulai menggunakan data wilayah yang diambil langsung dari https://pantau.opensid.my.id/. Sehingga nama/kode desa, kecamatan, kabupaten dan provinsi akan terisi secara otomatis. Adapu jika data desa anda belum tercatat di pantau, silahkan hubungi pengurus opendesa untuk ditambahkan.
+Untuk OpenSID v21.07 atu di atasnya sudah mulai menggunakan data wilayah yang diambil langsung dari https://pantau.opensid.my.id/. Sehingga nama/kode desa, kecamatan, kabupaten dan provinsi akan terisi secara otomatis. Adapu jika data desa anda belum tercatat di pantau, silahkan hubungi pengurus opendesa untuk ditambahkan.
 
 Hal yang biasa terjadi bagi pengguna lama yang baru memperbaharui OpenSID nya ke versi v21.07 atau di atasnya akan mengalami masalah tidak bisa menampilkan data desa. Hal ini karena token pantau belum tersedia di pengaturan config desa anda. Cara mengatasi hal tsb, sbb :
 1. Buka file desa/config/config.php
