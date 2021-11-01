@@ -14,7 +14,8 @@ Tidak semua template surat bawaan OpenSID disediakan QRCode sehingga harus ditam
 1. Buka Layanan Surat > Pengaturan Surat
 2. Unduh template surat .rtf yg akan disipkan QRCode.
 3. Buka template surat .rtf yg diunduh dan sisipkan qrcode sample (bisa di salin dari surat yang sudah ada sebelumnya atau salin dari folder assets/files/sisipan/qrcode_tpl.png)
-4. Simpan dan upload ulang.
+![sisipan](https://user-images.githubusercontent.com/57283157/139646988-cc4ed327-e0aa-482d-9501-91c435043560.png)
+4. Simpan dan upload ulang teplate .rtf tsb.
 
 ### Menambahkan QRCode pada surat yg akan dicetak
 Proses ini dilakukan hanya sekali untuk setiap surat yg akan disisipkan QRCode. Adapun langkahnya sbb:
