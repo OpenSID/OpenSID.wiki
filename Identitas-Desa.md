@@ -32,6 +32,22 @@ Menampilkan gambar kantor desa pada halaman awal identitas desa
 Untuk Mengubah Logo Desa ikuti Petunjuk di [[Editing gambar Kantor Desa]]
 
 
+* Catatan : <br/>
+Untuk OpenSID v21.07 au di atasnya sudah mulai menggunakan data wilayah yang diambil langsung dari https://pantau.opensid.my.id/. Sehingga nama/kode desa, kecamatan, kabupaten dan provinsi akan terisi secara otomatis. Adapu jika data desa anda belum tercatat di pantau, silahkan hubungi pengurus opendesa untuk ditambahkan.
+
+Hal yang biasa terjadi bagi pengguna lama yang baru memperbaharui OpenSID nya ke versi v21.07 atau di atasnya akan mengalami masalah tidak bisa menampilkan data desa. Hal ini karena token pantau belum tersedia di pengaturan config desa anda. Cara mengatasi hal tsb, sbb :
+1. Buka file desa/config/config.php
+2. Tambahkan baris berikut,
+```
+/*
+	Token untuk mengakses TrackSID mengambil data wilayah
+*/
+	$config['token_tracksid'] = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6bnVsbCwidGltZXN0YW1wIjoxNjAzNDY2MjM5fQ.HVCNnMLokF2tgHwjQhSIYo6-2GNXB4-Kf28FSIeXnZw";
+
+```
+atau bisa lihat contoh config yang ada di file desa-contoh/config/config.php
+
+
 ## Lokasi Kantor Desa
 
 Tombol _Lokasi Kantor Desa_ dipakai untuk mengganti lokasi kantor desa di widget peta Lokasi Desa di sidebar Modul Web, perlu diingat bahwa peta lokasi ini akan di  tampilkan pada petaSID baik diadmin maupun di website. 
