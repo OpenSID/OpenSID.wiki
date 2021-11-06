@@ -21,11 +21,11 @@ Data untuk kode isian berikut diambil dari konfigurasi aplikasi di berkas _desa/
 
 | Kode isian | Keterangan |
 |------------|------------|
-| [sebutan_dusun] |Kode isian ini akan diganti dengan sebutan dusun yang dimasukkan di berkas _desa/config/config.php_.|
-| [sebutan_desa] |Kode isian ini akan diganti dengan sebutan desa yang dimasukkan di berkas _desa/config/config.php_.|
-| [sebutan_kecamatan] |Kode isian ini akan diganti dengan sebutan kecamatan yang dimasukkan di berkas _desa/config/config.php_.|
-| [sebutan_camat] |Kode isian ini akan diganti dengan sebutan camat yang dimasukkan di berkas _desa/config/config.php_.|
-| [sebutan_kabupaten] |Kode isian ini akan diganti dengan sebutan kabupaten yang dimasukkan di berkas _desa/config/config.php_.|
+| [sebutan_dusun] |Kode isian ini akan diganti dengan sebutan dusun yang dimasukkan di Pengaturan Aplikasi.|
+| [sebutan_desa] |Kode isian ini akan diganti dengan sebutan desa yang dimasukkan di Pengaturan Aplikasi.|
+| [sebutan_kecamatan] |Kode isian ini akan diganti dengan sebutan kecamatan yang dimasukkan di Pengaturan Aplikasi.|
+| [sebutan_camat] |Kode isian ini akan diganti dengan sebutan camat yang dimasukkan di Pengaturan Aplikasi.|
+| [sebutan_kabupaten] |Kode isian ini akan diganti dengan sebutan kabupaten yang dimasukkan di Pengaturan Aplikasi.|
 
 ### Data Identitas Desa
 
