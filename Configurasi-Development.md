@@ -1,6 +1,7 @@
 Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
 ```
-$config['layanan_opendesa_dev_server'] = "https://devlayanan.opendesa.id/
+$config['server_layanan'] = "https://devlayanan.opendesa.id/
+$config['layanan_opendesa_token'] = `isi token bisa di dapat dari pengelola repo OpenSID`
 ```
 
 ### Untuk melakukan testing OpenSID Premium : 
