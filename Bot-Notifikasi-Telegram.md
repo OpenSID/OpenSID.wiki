@@ -25,7 +25,7 @@ Pengaturan awal membuat telegram user id (pada group petugas layanan) :
    layanan.
 2. Invite/Tambah Anggota group, ketikkan @RawDataBot (untuk melihat ID group).
 3. Untuk menentukan mana yang ID group, sebagai gambar berikut : 
-   
+   ![group](https://user-images.githubusercontent.com/57283157/141651880-d037fb62-a5c5-4664-948f-364d307d47f3.jpg)
 4. Copy *id* group telegram tersebut sebagai user id, ini akan digunakan untuk mengirim notifikasi ke group tersebut.
 5. Buka Menu Pengaturan > Aplikasi. Paste id user ke bagian *Telegram User Id*
 6. Simpan
