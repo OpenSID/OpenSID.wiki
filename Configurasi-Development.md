@@ -1,7 +1,16 @@
+Buat file `.env` sebagai berikut:
+```
+<?php
+
+  $_SERVER['CI_ENV'] = 'development';
+
+?>
+```
+
 Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
 ```
-$config['server_layanan'] = "https://devlayanan.opendesa.id/
-$config['layanan_opendesa_token'] = `isi token bisa di dapat dari pengelola repo OpenSID`
+$config['server_layanan'] = "https://devlayanan.opendesa.id/"
+$config['token_layanan'] = "`isi token bisa di dapat dari pengelola repo OpenSID`"
 ```
 
 ### Untuk melakukan testing OpenSID Premium : 
