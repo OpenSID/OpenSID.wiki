@@ -34,6 +34,8 @@ OpenDesa menyediakan pekerjaan yang terbuka bagi yg ingin mengirim penawaran ber
 
 Selain pekerjaan berbayar, sebagai aplikasi terbuka, semua permintaan dari teman-teman pengguna juga bebas dikerjakan oleh siapapun yang berminat, sebagaimana dijelaskan berikut ini. 
 
+Setiap pengerjaan tugas yang berhasil digabung ke rilis akan diberikan penghargaan, seperti terlihat di https://bit.ly/30eSS91. Selain penghargaan honor, kontributor yang berhasil mengerjakan tugas senilai 500 poin atau lebih akan diberikan sertifikat kompetensi resmi dari OpenDesa. Sertifikat ini mudah2an akan bermanfaat bagi yang memerlukan sertifikasi.
+
 Daftar kutu/bugs dan usulan perbaikan OpenSID ada di https://github.com/OpenSID/OpenSID/issues. Daftar ini mencakup bukan hanya tugas-tugas fungsional yang berasal dari pengguna (seperti penambahan fitur baru), tetapi juga tugas-tugas teknis (seperti upgrade ke Codeigniter v3).
 
 Issue fungsional diprioritaskan oleh POKJA Analisis Kebutuhan (lihat [[Prioritas-Pengembangan]]). Issue yang diprioritaskan terdaftar di https://github.com/OpenSID/OpenSID/projects/1.
