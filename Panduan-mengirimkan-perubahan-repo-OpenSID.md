@@ -1,4 +1,4 @@
-Siapa saja dapat mengirimkan perubahan script ke repository OpenSID di Github.
+Siapa saja dapat mengirimkan perubahan script ke repository OpenSID di Github sebagai `pull request`.
 
 Beberapa catatan:
 * anda perlu mendaftar/registrasi di Github
