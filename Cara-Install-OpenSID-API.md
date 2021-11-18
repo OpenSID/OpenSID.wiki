@@ -1,4 +1,6 @@
-OpenSID API adalah sebuah sistem tambahan yang menghubungkan OpenSID agar bisa menggunakan layanan mobile. aplikasi di install secara terpisah tetapi tetap harus bisa melakukan koneksi ke database OpenSID sebagai sumber informasi yang akan digunakan.
+OpenSID API adalah sebuah sistem tambahan yang menghubungkan OpenSID agar bisa menggunakan layanan mobile dan aplikasi PBB. Sebelum bisa menggunakan app Android Layanan Mandiri OpenSID, OpenSID API perlu dipasang terlebih dahulu. 
+
+OpenSID API di install secara terpisah dari OpenSID, tetapi tetap harus bisa melakukan koneksi ke database OpenSID sebagai sumber informasi yang akan digunakan.
 
 ### Cara Install Di Server Local
 1. git clone https://github.com/OpenSID/opensid-api.git
