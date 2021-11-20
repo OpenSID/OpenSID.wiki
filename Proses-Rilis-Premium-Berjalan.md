@@ -22,7 +22,7 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git push
     ```
 
-## Fitur baru
+## Fitur baru & Perbaikan Teknis
 
 Proses berikut adalah untuk menambah fitur baru di rilis resmi pada tgl 1 setiap bulan. Juga gunakan proses ini untuk error yg ditemukan terkait penambahan fitur baru tersebut.
 
