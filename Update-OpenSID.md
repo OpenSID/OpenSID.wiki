@@ -25,7 +25,7 @@ Umumnya, untuk memudahkan, kebanyakan pengguna SID memakai XAMPP untuk menyiapka
 
 Langkah untuk memutakhirkan instalasi OpenSID:
 
-1. Unduh rilis OpenSID terbaru dari https://github.com/OpenSID/OpenSID/releases. Jangan lupa membaca keterangan rilis itu. 
+1. Unduh rilis OpenSID terbaru dari https://github.com/OpenSID/OpenSID/releases untuk pengguna rilis umum, sedangkan untuk pengguna rilis premium file dapat di unduh pada group telegram yang dibagikan oleh pelaksana (gunakan versi paling akhir). Jangan lupa membaca keterangan rilis itu. 
 1. Unggah file unduhan .zip atau .tar.gz tersebut ke server anda.
 2. Hapus semua file dan folder di root directory server anda KECUALI folder `cache`, `desa` dan file .zip / .tar.gz yang baru diunggah (dan file `.htaccess` kalau menggunakan). Jika memakai server XAMPP, root directory yang perlu diganti isinya adalah folder _htdocs_.
 3. Bongkar (_extract_) file unduhan .zip atau .tar.gz untuk menggantikan file yang sudah dihapus di root directory server anda. 
