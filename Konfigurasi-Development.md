@@ -2,7 +2,7 @@ Buat file `.env` sebagai berikut:
 ```php
 <?php
 
-  // Untuk modul cetak surat, baris di bawah ini perlu nonaktifkan krn terjadinya bentrok dengan Develbar
+  // Untuk modul cetak surat atau modul yg berkaitan dengan compres file (.zip), baris di bawah ini perlu nonaktifkan krn terjadinya bentrok dengan Develbar
   $_SERVER['CI_ENV'] = 'development';
 
 ```
