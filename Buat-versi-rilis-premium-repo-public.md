@@ -17,7 +17,7 @@ git checkout -b [nama_branch]
 
 4. Reset history commit.
 ```
-git reset --soft [commit/code_sha]
+git reset --soft eda027d8cc849b0758271ffc9f4dee650fcddcd1
 ```
 
 5. Commit semua peraubahan yang ada. 
