@@ -46,3 +46,23 @@ Tapi cara ini perlu dilakukan setiap ada update (jika belum ada perbaikan) krn t
 Penyebab error:<br/>
 Karena struktur table belum menyesuaikan dengan opensid premium, sedangkan di versi 21.09-premium migrasi tidak dijalankan otomatis jika pengguna tidak valid.
 Untuk menyelesaikan kasus ini, silahkan update terlebih dahulu ke versi 21.08-premium, setelah struktur database sudah sesuai baru kemudian di update ke versi 21.09-premium (jangan lupa masukkan token pelanggan)
+
+## TANYA : Saat update dari 21.11 atau dibawahnya ke 21.12-premium, error sbb : 
+1. duplikat no_kk.
+2. migrasi berhenti di premium_21.10
+![error](https://user-images.githubusercontent.com/57283157/144234054-6119952d-7a15-4fc5-bdc7-d8650b337430.jpg)
+
+## SOLUSI :<br>
+Penyebab error:<br/>
+1. Karena adanya no kk ganda pada tabel tweb_keluarga yang perlu di cek atau disesuaikan terlebih dahulu oleh pengguna sebelum melakukan migrasi.
+Untuk mempermudah menemukan NIK yg ganda, silahkan dijalakan query berikut pada phpmyadmin atau tools lainnya:
+
+```php
+SELECT *
+FROM tweb_keluarga
+WHERE no_kk IN (SELECT no_kk FROM tweb_keluarga GROUP BY no_kk HAVING COUNT(no_kk) > 1)
+```
+
+2. migrasi perlu disesuaikan
+Silahkan extract dan ganti file berikut yang ada di folder donjo-app/models/migration. (jika belum ada versi rilis bug-fix/rev):
+Perbaikan migrasi : https://github.com/OpenSID/OpenSID/files/7633738/migrations.zip
