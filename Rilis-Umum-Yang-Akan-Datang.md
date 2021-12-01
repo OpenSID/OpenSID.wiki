@@ -10,54 +10,6 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ## Rilis Selanjutnya
 
-### Rilis Umum v21.12 = v21.05-premium
-
-Di rilis ini, versi 21.05-premium, menyediakan Impor Survei Google Form ke Master Analisis. 
-
-#### Penambahan Fitur
-1. [#4108](https://github.com/OpenSID/OpenSID/issues/4108) - Filter arsip surat menurut bulan.
-2. [#3986](https://github.com/OpenSID/OpenSID/issues/3986) - Samarkan data penduduk di server yang khusus digunakan untuk data publik saja, tidak untuk pengelolaan data penduduk.
-3. [#3986](https://github.com/OpenSID/OpenSID/issues/3986) - Sinkronkan data penduduk dan keluarga dari offline ke server data publik melalui impor file.
-4. [#4121](https://github.com/OpenSID/OpenSID/issues/4121) - Tampilkan evaluasi SDGs Kemendesa di web.
-5. [#1994](https://github.com/OpenSID/OpenSID/issues/1994) - Sediakan fitur untuk membuat grup pengguna tambahan yg bisa diatur hak aksesnya.
-6. Tampilkan catatan rilis di Dashboard Admin.
-7. [#4054](https://github.com/OpenSID/OpenSID/issues/4054) - Bisa impor survei Google Form ke master Analisis.
-8. [#2836](https://github.com/OpenSID/OpenSID/issues/2836) - Sediakan Buku Tanah Desa sesuai Permendagri 47/2016.
-9. [#2837](https://github.com/OpenSID/OpenSID/issues/2837) - Sediakan Buku Tanah Kas Desa sesuai Permendagri 47/2016.
-
-#### Perbaikan BUG
-1. Perketat pemeriksaan file pada Database > Restore.
-2. Daftar penduduk tampil normal pada sql_mode = ONLY_FULL_GROUP_BY.
-3. Modul Pertanahan sekarang menampilkan penjelasan kalau lokasi persil tidak ditemukan.
-4. [#4091](https://github.com/OpenSID/OpenSID/issues/4091) - Sekarang menu navigasi tampil di atas tombol peta pada waktu hover mouse.
-5. [#4123](https://github.com/OpenSID/OpenSID/issues/4123) - Sekarang penandatangan lampiran Surat Biodata Penduduk, Surat Permohonan Kartu Keluarga dan Surat Permohonan Perubahan Kartu Keluarga tampil benar.
-6. [#4118](https://github.com/OpenSID/OpenSID/issues/4118) - Sekarang urut pertanyaan/indikator analisis berdasarkan kode lebih konsisten.
-7. [#4113](https://github.com/OpenSID/OpenSID/issues/4113) - Perbaiki bisa cari nama penduduk atau nama lain yg berisi tanda kutip (').
-8. [#4129](https://github.com/OpenSID/OpenSID/issues/4129) - Sekarang menambah anggota keluarga sudah normal kembali.
-9. [#1486](https://github.com/OpenSID/OpenSID/issues/1486) - Hapus isian yg tidak digunakan di form Surat Pernyataan Belum Memiliki Akta Lahir.
-10. [#3352](https://github.com/OpenSID/OpenSID/issues/3352) - Perbaiki pencatatan data pengunjung web.
-11. [#4131](https://github.com/OpenSID/OpenSID/issues/4131) - Sekarang tidak tampil penduduk duplikat setelah pecah atau keluarkan anggota keluarga.
-12. [#4130](https://github.com/OpenSID/OpenSID/issues/4130) - Sekarang pilihan huruf yg dapat dibaca penduduk tampil pada waktu menambah KK dan anggota keluarga.
-13. Tampilkan status IDM untuk tahun 2021.
-14. [#3593](https://github.com/OpenSID/OpenSID/issues/3593) - Tambahkan kolom status_dasar di file impor/ekspor data penduduk.
-15. [#4135](https://github.com/OpenSID/OpenSID/issues/4135) - Sekarang halaman statis Daftar Calon Pemilih tampil normal kembali di web.
-16. [#4133](https://github.com/OpenSID/OpenSID/issues/4133) - Sekarang peta tidak membatasi jumlah area yg dapat ditampilkan.
-17. [#4136](https://github.com/OpenSID/OpenSID/issues/4136) - Sekarang penduduk dengan status dasar selain hidup tidak lagi tampil duplikat.
-18. [#4140](https://github.com/OpenSID/OpenSID/issues/4140) - Sekarang jumlah rincian data suplemen yang tampil melalui menu statis web tidak dibatasi.
-19. [#4143](https://github.com/OpenSID/OpenSID/issues/4143) - Kurangi jumlah link halaman pada paginasi Pengaturan Peta > Area supaya terlihat lebih rapi.
-20. [#4148](https://github.com/OpenSID/OpenSID/issues/4148) - Sekarang bisa cari arsip layanan surat menggunakan nama penduduk berisi tanda petik (').
-21. [#4150](https://github.com/OpenSID/OpenSID/issues/4150) - Sekarang NIK ganda tidak bisa dimasukkan lagi. [bug-fix]
-22. [#4152](https://github.com/OpenSID/OpenSID/issues/4152) - Sekarang penduduk mati/pindah/hilang yg belum kawin tidak lagi muncul di daftar penduduk lepas pada waktu menambah anggota keluarga dari penduduk yg ada.
-23. Sekarang penduduk mati/pindah/hilang tidak lagi muncul di daftar pilihan terdata data suplemen.
-24. Tulis ulang log_keluarga dan tulis ulang penghitungan statistik laporan kependudukan bulanan.
-25. [#4154](https://github.com/OpenSID/OpenSID/issues/4154) - Sekarang urut pertanyaan/indikator di unduh data sensus/survei analisis lebih konsisten.
-26. Ubah keterangan Google Key menjadi Mapbox Key di pengaturan aplikasi.
-27. Sekarang bisa kembali tambah penduduk dengan NIK 0.
-28. Tampilkan penandatangan yg benar di Laporan Penduduk per Wilayah, Surat Keluar dan Buku Data Aparat Pemerintahan Desa.
-
-#### Perubahan Teknis
-1. Pindahkan folder cache ambil status release dan status IDM ke folder 'cache'.
-
 ### Rilis Umum v22.01 = v21.06-premium
 
 Di rilis ini, versi 21.06-premium, menyediakan Buku Inventaris dan Kekayaan Desa sesuai Permendagri 47/2016. 
@@ -307,3 +259,65 @@ Terima kasih pada @andifahruddinakas dan @agungsugiarto yang terus berkontribusi
 3. Pindahkan folder cache ke desa > cache.
 4. Gunakan devtool debugbar untuk development.
 5. Sederhanakan paging pada tema klasik.
+
+### Rilis Umum v22.07 = 21.12-premium
+#### [21.12-premium]
+
+Di rilis ini, versi 21.12-premium, menyediakan Buku Kader Pemberdayaan Masyarakat di Buku Administrasi Pembangunan. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
+
+Terima kasih pada @andifahruddinakas dan @agungsugiarto yang terus berkontribusi. Terima kasih pula pada @FaisyalRachman dan @FirlianiF yang baru mulai berkontribusi.
+
+#### Penambahan Fitur
+1. [#4435](https://github.com/OpenSID/OpenSID/issues/4181) Tambahkan Buku Kader Pemberdayaan Masyarakat di Buku Administrasi Pembangunan.
+2. [#4470](https://github.com/OpenSID/OpenSID/issues/4470) Menambahkan informasi penandatangan di halaman verifikasi surat.
+3. [#4527](https://github.com/OpenSID/OpenSID/issues/4527) Gunakan slug untuk detail pembangunan dan tambahkan tombol share.
+4. [#4495](https://github.com/OpenSID/OpenSID/issues/4495) Sesuaikan input data pembangunan.
+5. [#4486](https://github.com/OpenSID/OpenSID/issues/4486) Penyesuaian impor data penduduk berupa huruf untuk pendidikan_sedang, cacat, dll.
+6. [#4405](https://github.com/OpenSID/OpenSID/issues/4405) Kaitkan indikator/pertanyaan analisis dengan perhitungan berdasarkan data kependudukan.
+7. [#4541](https://github.com/OpenSID/OpenSID/issues/4541) Perketat penghapusan keluarga. Sekarang hanya keluarga kosong yang dapat dihapus.
+8. [#3811](https://github.com/OpenSID/OpenSID/issues/3811) Tampilkan pilihan link galeri pada saat membuat menu statis.
+9. [#4351](https://github.com/OpenSID/OpenSID/issues/4351) Buat slug untuk data suplemen.
+10. [#4369](https://github.com/OpenSID/OpenSID/issues/4369) Sesuaikan format impor dan ekspor penduduk untuk data suku.
+11. [#4544](https://github.com/OpenSID/OpenSID/issues/4544) Buat slug untuk data kelompok.
+
+
+#### Perbaikan BUG
+1. [#4510](https://github.com/OpenSID/OpenSID/issues/4510) Perbaiki cetak dokumen kesepakatan kerjasama desa.
+2. [#4466](https://github.com/OpenSID/OpenSID/issues/4466) Perbaiki pencarian produk beserta halaman pada web lapak.
+3. [#4435](https://github.com/OpenSID/OpenSID/issues/4435) Perbaiki daftar permohonan surat.
+4. [#4531](https://github.com/OpenSID/OpenSID/issues/4531) Perbaiki tampilkan daftar rumah tangga sesuai statistik RTM.
+5. Perbaiki statistik kependudukan berbasis rentang umur, yaitu Umur (Rentang), Umur (Kategori) dan Akta Kelahiran.
+6. Perbaiki statistik kependudukan hubungan keluarga, untuk menangani kasus data yang belum diisi.
+7. [#4530](https://github.com/OpenSID/OpenSID/issues/4530) Ubah data Akseptor KB yang tidak valid supaya statistik Akseptor KB tampil benar.
+8. [#4530](https://github.com/OpenSID/OpenSID/issues/4532) Perbaiki link detail pembangunan pada halaman peta.
+9. [#4502](https://github.com/OpenSID/OpenSID/issues/4502) Perbaiki status hubungan dalam keluarga untuk famili menjadi famili lain.
+10. [#4514](https://github.com/OpenSID/OpenSID/issues/4514) Perbaiki dan sederhanakan tombol kemabli pada modul analisis.
+11. [#4513](https://github.com/OpenSID/OpenSID/issues/4513) Jangan tampilkan aksi pecah kk untuk keluarga tidak aktif dengan anggota keluarga 0.
+12. [#4498](https://github.com/OpenSID/OpenSID/issues/4498) Hapus data analisis_parameter dengan responden 0 untuk tipe pertanyaan 3 dan 4.
+13. [#4499](https://github.com/OpenSID/OpenSID/issues/4499) Perbaiki lampiran surat_ket_kelahiran (F-21.01).
+14. Perbaiki format waktu (jam) pesan yang dikirimkan lewat telegram.
+15. Perbaiki tampilan kelengkapan dokumen di layanan mandiri.
+16. [#4538](https://github.com/OpenSID/OpenSID/issues/4538) Perbaiki error impor program bantuan untuk kasus template menggunakan format date untuk tanggal.
+17. [#4535](https://github.com/OpenSID/OpenSID/issues/4535) Perbaiki NIK dan No KK Sementara pada Surat Permohonan Kartu Keluarga Baru.
+18. Sekarang pembuatan keluarga baru dari penduduk masuk tercatat secara benar di laporan bulanan.
+
+
+#### Perubahan Teknis
+1. Tambahkan define DESAPATH pada filemanager.
+2. Pindahkan config pantau ke sistem.
+3. Sembunyikan token_opensid pada pengaturan.
+4. Jangan kirim data ke pantau jika versi demo / development.
+5. Sediakan pengaturan config untuk mempermudah proses rilis.
+6. Perbaiki template dokumen kerjasama.
+7. Perbaiki mengurut view yang bergantungan di backup database.
+8. Sesuaikan impor data untuk mode demo.
+9. Kelompokkan bagian layanan mandiri agar mudah diubah.
+10. Sederhanakan kondisi menyisipkan gambar pada surat.
+11. Gunakan composer untuk mengelola package library.
+12. Implementasi Coding Style Standard (php-cs-fixer) meggunakan syle Codeigniter 4.
+13. Hapus laporan bulanan lama yang tidak digunakan.
+14. Penyerdahanaan proses migrasi.
+15. Pindahkan migrasi opensid-api ke opensid.
+16. Load model ketika dibutuhkan saja untuk mempercepat.
+17. Hapus duplikasi assets print preview.
+18. Seragamkan gambar pengguna, supaya lebih jelas.
