@@ -2,9 +2,9 @@ Buat file `.env` sebagai berikut:
 ```php
 <?php
 
+  // Untuk modul cetak surat, baris di bawah ini perlu nonaktifkan krn terjadinya bentrok dengan Develbar
   $_SERVER['CI_ENV'] = 'development';
 
-?>
 ```
 
 Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
