@@ -49,13 +49,16 @@ Untuk menyelesaikan kasus ini, silahkan update terlebih dahulu ke versi 21.08-pr
 
 ## TANYA : Saat update dari 21.11 atau dibawahnya ke 21.12-premium, error sbb : 
 1. duplikat no_kk.
-2. migrasi berhenti di premium_21.10
+2. migrasi berhenti di premium_21.10 dgn erro sbb:
 ![error](https://user-images.githubusercontent.com/57283157/144234054-6119952d-7a15-4fc5-bdc7-d8650b337430.jpg)
+
+3. migrasi berhenti di premium_21.10 dgn erro sbb:
+![log](https://user-images.githubusercontent.com/57283157/144435555-9e304666-f3e5-4ad5-adcc-06293dc4d647.jpg)
 
 ## SOLUSI :<br>
 Penyebab error:<br/>
 1. Karena adanya no kk ganda pada tabel tweb_keluarga yang perlu di cek atau disesuaikan terlebih dahulu oleh pengguna sebelum melakukan migrasi.
-Untuk mempermudah menemukan NIK yg ganda, silahkan dijalakan query berikut pada phpmyadmin atau tools lainnya:
+Untuk mempermudah menemukan No_KK yg ganda, silahkan dijalakan query berikut pada phpmyadmin atau tools lainnya:
 
 ```php
 SELECT *
@@ -66,3 +69,9 @@ WHERE no_kk IN (SELECT no_kk FROM tweb_keluarga GROUP BY no_kk HAVING COUNT(no_k
 2. migrasi perlu disesuaikan
 Silahkan extract dan ganti file berikut yang ada di folder donjo-app/models/migration. (jika belum ada versi rilis bug-fix/rev):
 Perbaikan migrasi : https://github.com/OpenSID/OpenSID/files/7633738/migrations.zip
+
+3. Karena ada no_kk yang panjangnya > 16 digit. Untuk mempermudah menemukan No_KK yg ganda, silahkan dijalakan query berikut pada phpmyadmin atau tools lainnya:
+
+```php
+ SELECT * FROM tweb_keluarga WHERE LENGTH(no_kk) > 16
+```
