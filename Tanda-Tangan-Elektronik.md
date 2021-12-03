@@ -59,7 +59,10 @@ Proses pengajuan permohonan TTE kepada BSrE belum diketahui secara pasti. Secara
 
 
 ## Contoh Penerapan
-Termasuk teknisnya
+
+### Kabupaten Indragiri Hilir dan Kabupaten Mukomuko
+
+[[TTE-Indragiri-Hilir-dan-Mukumuko]]
 
 ### Kabupaten Tuban
 
