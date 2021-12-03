@@ -121,3 +121,4 @@ Klo ini sepertinya terkait soal policy aja ... kebetulan utk Bitung krn msh taha
 5. https://monitoring-bsre.bssn.go.id/
 6. Menandatangani dokumen PDF menggunakan PHP, https://stackoverflow.com/questions/745779/generate-pdf-with-digital-signature
 7. Menggunakan Time Stamping Authority (TSA) untuk memberi timestamp pada TTE, https://blog.hidglobal.com/2021/08/what-timestamping-and-how-use-it-digital-signatures
+8. Menerapkan Long-Term Validation (LTV) pada TTE di PDF, https://www.ssl.com/how-to/long-term-validation-ltv-of-pdf-digital-signatures-in-adobe-acrobat/
