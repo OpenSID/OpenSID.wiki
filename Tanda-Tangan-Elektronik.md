@@ -120,3 +120,4 @@ Klo ini sepertinya terkait soal policy aja ... kebetulan utk Bitung krn msh taha
 4. https://www.hukumonline.com/klinik/detail/ulasan/lt5cd238184b299/legalitas-penggunaan-tanda-tangan-elektronik-oleh-notaris
 5. https://monitoring-bsre.bssn.go.id/
 6. Menandatangani dokumen PDF menggunakan PHP, https://stackoverflow.com/questions/745779/generate-pdf-with-digital-signature
+7. Menggunakan Time Stamping Authority (TSA) untuk memberi timestamp pada TTE, https://blog.hidglobal.com/2021/08/what-timestamping-and-how-use-it-digital-signatures
