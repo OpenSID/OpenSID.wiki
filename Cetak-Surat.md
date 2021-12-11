@@ -108,7 +108,7 @@ https://www.libreoffice.org/download/download/
 
 ### Untuk Ubuntu kalau tidak memiliki root access
 
-Jika tidak memiliki root access, seperti halnya kalau menggunakan shared hosting, cara alternatif adalah : 
+Jika tidak memiliki root access, seperti halnya kalau menggunakan **shared hosting**, cara alternatif adalah : 
 
 1. Unduh LibreOffice standalone dari [libreoffice.zip](https://drive.google.com/file/d/1tPTLEaa39GmcmBOtDHQle0KWDPtamdwL/view?usp=sharing) 
 2. Upload ke server di bawah folder **vendor** dan Extract libreoffice.zip (setelah di extract akan ada folder baru "libreoffice")
