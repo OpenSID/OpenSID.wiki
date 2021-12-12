@@ -1,5 +1,5 @@
 # Hal yang perlu diperhatikan saat melakukan PR dan merge
-### 1. Validasi inputan pengguna.
+### 1. Validasi inputan pengguna frontend maupun backend.
 Contoh : 
 ```php
 $keterangan = $this->input->post('keterangan');
@@ -28,7 +28,10 @@ menjadi
 ```php
 <a href="<?= site_url('unduh_surat/$slug'); ?>">Unduh Surut</a>
 ```
-### 4. Lainnya.
+### 4. Unggah File.
+Selalu pastikan bahwa file yang diunggah merupakan file aman dan sesuai. Lakukan pengecekan terhadap file yg diunggah tsb, apakah terdapat script php yang mencurigakan (untuk amannya, batasi uanggah file php).
+
+### 5. Lainnya.
 
 
 # Artikel terkait
