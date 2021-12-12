@@ -1,4 +1,4 @@
-Hal yang perlu diperhatikan saat melakukan PR dan merge : 
+# Hal yang perlu diperhatikan saat melakukan PR dan merge : 
 ### 1. Validasi inputan pengguna.
 Contoh : 
 ```php
@@ -31,6 +31,6 @@ menjadi
 ### 4. Lainnya.
 
 
-Artikel terkait : 
+# Artikel terkait
 1. https://www.niagahoster.co.id/blog/tips-php-security/
 2. https://snyk.io/blog/prevent-php-code-injection/
