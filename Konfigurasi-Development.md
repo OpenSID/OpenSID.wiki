@@ -21,3 +21,6 @@ Buka modul Info Desa > Identitas Desa, ubah dan gunakan contoh desa yang diberik
 
 ### Untuk melakukan testing Sinkronisasi OpenSID Premium ke OpenDK :
 Buka modul Info Desa > Identitas Desa, sesuaikan dengan data desa yang terdaftar di OpenDK anda.
+
+### PEngaturan Mode SQL
+Buka phpmyadmin atau lainnya, dan pastikan sudah menggunakan ```sql_mode ONLY_FULL_GROUP_BY```
