@@ -1,4 +1,4 @@
-# Hal yang perlu diperhatikan saat melakukan PR dan merge : 
+# Hal yang perlu diperhatikan saat melakukan PR dan merge
 ### 1. Validasi inputan pengguna.
 Contoh : 
 ```php
