@@ -37,3 +37,4 @@ Selalu pastikan bahwa file yang diunggah merupakan file aman dan sesuai. Lakukan
 # Artikel terkait
 1. https://www.niagahoster.co.id/blog/tips-php-security/
 2. https://snyk.io/blog/prevent-php-code-injection/
+3. https://www.getastra.com/blog/911/laravel-codeigniter-hacked-find-and-fix/
