@@ -109,6 +109,8 @@ OpenSID digunakan oleh desa untuk menyimpan data yg perlu dijamin keamanannya. U
 3. Jika menggunggah file, pastikan hanya jenis file yg diperbolehkan yg diunggah. Pastikan file berisi script PHP tidak dapat diunggah.
 4. Gunakan query builder CI, dan bukan native SQL, supaya otomatis menggunakan fitur anti-sql-injection dari CI.
 
+Selengkapnya : https://github.com/OpenSID/OpenSID/wiki/Keamanan
+
 Kalau ditemukan masalah, beritahu pengirim PR dan minta mereka perbaiki.
 
 ### Selesaikan review untuk meminta PR diperbaiki
