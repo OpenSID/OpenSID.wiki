@@ -20,8 +20,8 @@ ubah menjadi
 $this->db->get_where('users', ['username' => $username])->result();
 ```
 ### 3. Cegah akses langun File2 penting seperti surat, dokumen warga yang ada di folder desa.
-Contoh
-```
+Contoh : 
+```php
 <a href="<?= base_url('desa/arsip/nama_surat.rtf'); ?>">Unduh Surut</a>
 ```
 menjadi
