@@ -23,5 +23,6 @@ Buka modul Info Desa > Identitas Desa, ubah dan gunakan contoh desa yang diberik
 Buka modul Info Desa > Identitas Desa, sesuaikan dengan data desa yang terdaftar di OpenDK anda.
 
 ### Pengaturan Mode SQL
-Buka phpmyadmin atau lainnya, dan pastikan sudah menggunakan ```sql_mode ONLY_FULL_GROUP_BY,​STRICT_TRANS_TABLES,​NO_ZERO_IN_DATE,​NO_ZERO_DATE,​ERROR_FOR_DIVISION_BY_ZERO,​NO_AUTO_CREATE_USER,​NO_ENGINE_SUBSTITUTION```<br/>
+Buka phpmyadmin atau lainnya, dan pastikan sudah menggunakan ```sql_mode ONLY_FULL_GROUP_BY,​STRICT_TRANS_TABLES,​NO_ZERO_IN_DATE,​NO_ZERO_DATE,​ERROR_FOR_DIVISION_BY_ZERO,​NO_AUTO_CREATE_USER,​NO_ENGINE_SUBSTITUTION```
+
 ![sql_mode](https://user-images.githubusercontent.com/57283157/146628834-f78c2efb-11e1-45f8-a864-b2a62e7b26a6.png)
