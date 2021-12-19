@@ -1,4 +1,5 @@
-# Pengelolaan Masalah dan Permintaan Perbaikan OpenSID
+## Cara Melaporkan Masalah dan Permintaan Perbaikan OpenSID
+
 Apabila anda ingin melaporkan masalah atau permintaan perbaikan OpenSID, silakan membuat _issue_ di https://github.com/OpenSID/OpenSID/issues.
 
 Pelaporan masalah dan permintaan perbaikan yang dilakukan melalui posting di forum Facebook (https://www.facebook.com/groups/OpenSID) mudah tenggelam dan terlupakan.
