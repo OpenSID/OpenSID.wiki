@@ -2,9 +2,10 @@ Buat file `.env` sebagai berikut:
 ```php
 <?php
 
-  // Untuk modul cetak surat atau modul yg berkaitan dengan compres file (.zip), baris di bawah ini perlu nonaktifkan krn terjadinya bentrok dengan Develbar
-  $_SERVER['CI_ENV'] = 'development';
+  define('ENVIRONMENT', 'development');
+  define('DEV_TOOLS_BAR', true);
 
+?>
 ```
 
 Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
