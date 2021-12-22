@@ -13,6 +13,7 @@
 * [[Install OpenSID Online]]
 * [[Cara Install OpenSID API]]
 * [[Tanya Jawab Install dan Update]]
+* [[Website OpenSID Demo Mode]]
 
 ### [[Database]]
 * [Ekspor Database](Database)
