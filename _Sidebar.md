@@ -175,6 +175,7 @@
 * [[Mandiri Profil]]
 * [[Mandiri Surat]]
 * [[Mandiri Pesan]]
+* [[Mandiri Lapak]]
 * [[Mandiri Bantuan]]
 * [[Mandiri Pendapat]]
 
