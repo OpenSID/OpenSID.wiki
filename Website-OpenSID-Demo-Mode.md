@@ -9,6 +9,7 @@ Website OpenSID Demo Mode hanya digunakan untuk uji coba ke pengguna untuk melih
 Langkah-langkah sbb:
 1. Buka file `desa/config/config.php`
 2. Pada bagian `$config['demo_mode'] = true;` hapus komentar yang ada sebelumnya.
+
 ![Demo 1](https://user-images.githubusercontent.com/57283157/147029126-4263b429-b524-4b63-8693-f689b4528e85.png)
 
 ### Perbedaan Dengan atau Tampa Mengaktifkan Mode Demo
