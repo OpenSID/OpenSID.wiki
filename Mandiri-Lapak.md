@@ -15,7 +15,7 @@ Digunakan untuk melakukan transaksi / tindak lanjut dari proses pembelian produk
 ### Tombol Lokasi
 ![Lapak 4](https://user-images.githubusercontent.com/57283157/147025465-a1efe44b-be25-43b2-bc1e-fc9a24a56fbf.png)
 
-![Lapak 41](https://user-images.githubusercontent.com/57283157/147024396-be4bd93d-6cf1-422c-9c38-2e60e35f3b3f.png)
+![Lapak 41](https://user-images.githubusercontent.com/57283157/147049938-b2f2cc95-cb92-413b-b9f6-1bb31e993b1e.png)
 Digunakan untuk menampilkan posisi / lokasi / alamat penjual produk tsb.
 
 ### Tombol Deskripsi
