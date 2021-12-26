@@ -2,6 +2,8 @@
 
 Data penduduk dapat diimpor secara massal melalui fitur _Impor Data Kependudukan_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimpor. Fitur _Impor Data Kependudukan_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
 
+>**PERHATIAN:** Impor data penduduk dimaksudkan untuk digunakan pada waktu pertama kali melengkapi data penduduk, dan bukan untuk mengubah data penduduk. Untuk mengubah data penduduk gunakan fitur di modul Kependudukan.
+
 Untuk menampilkan laman _Impor Data Kependudukan_ di modul Administrasi, klik _Database > Impor Data Kependudukan_, seperti gambar di bawah ini.
 
 <img src="https://user-images.githubusercontent.com/51182125/61541119-3b9ddc00-aa69-11e9-97a4-880ceff82d2c.png" width="80%">
@@ -19,7 +21,7 @@ Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada,
 
 Setelah memilih file Excel yang akan diimpor, apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada.
 
-> Perhatian: pilihan `Hapus data penduduk sebelum Impor` tidak tersedia kalau data contoh awal sudah diganti atau data penduduk telah dinyatakan sebagai lengkap (di Pengaturan > Aplikasi). Data yang diimpor akan ditambahkan atau mengganti data penduduk yang sudah ada. 
+> **PERHATIAN**: pilihan `Hapus data penduduk sebelum Impor` tidak tersedia kalau data contoh awal sudah diganti atau data penduduk telah dinyatakan sebagai lengkap (di Pengaturan > Aplikasi). Data yang diimpor akan ditambahkan atau mengganti data penduduk yang sudah ada. 
 
 <img src="https://user-images.githubusercontent.com/51182125/61586149-76059700-ab97-11e9-8adf-daac006e59c6.png" width="80%">
 
