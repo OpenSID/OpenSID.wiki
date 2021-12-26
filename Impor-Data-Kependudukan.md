@@ -17,7 +17,9 @@ Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada,
 
 <img src="https://user-images.githubusercontent.com/51182125/61586230-21fbb200-ab99-11e9-9888-07c9149ed6a9.png" width="80%">
 
-Setelah memilih file Excel yang akan diimpor, Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada, maka akan muncul tampilan gambar seperti di bawah ini:
+Setelah memilih file Excel yang akan diimpor, apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada.
+
+> Perhatian: pilihan `Hapus data penduduk sebelum Impor` tidak tersedia kalau data contoh awal sudah diganti atau data penduduk telah dinyatakan sebagai lengkap (di Pengaturan > Aplikasi). Data yang diimpor akan ditambahkan atau mengganti data penduduk yang sudah ada. 
 
 <img src="https://user-images.githubusercontent.com/51182125/61586149-76059700-ab97-11e9-8adf-daac006e59c6.png" width="80%">
 
