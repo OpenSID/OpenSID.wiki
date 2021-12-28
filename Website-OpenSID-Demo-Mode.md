@@ -16,3 +16,9 @@ Langkah-langkah sbb:
 ![Demo 2](https://user-images.githubusercontent.com/57283157/147029231-988ec118-2193-4028-9f9f-78fc1b763b04.png)
 1. Beberapa fitur yg dibatasi seperti impor data penduduk, backup/restore database, dll.
 2. Notifikan mode demo akan selalu tampil disetiap halaman yang menandakan bahwa websie tsb hanya digunakan untuk tahap ujicoba saja.
+
+### Pulihkan Website Demo
+1. Manual dengan hapus folder desa dan database kemudian pasang ulang layaknya baru yg dilakukan scr langsung lewa hosting.
+2. Menggunakan CronJob, dgn langka sbb :
+> > Contoh penggunaan Cron Job https://www.glennstovall.com/writing-cron-job-in-codeigniter/
+> > Perintah yang dapat digunakan `php index.php job/restore/nama_database`
