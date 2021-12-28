@@ -20,5 +20,5 @@ Langkah-langkah sbb:
 ### Pulihkan Website Demo
 1. Manual dengan hapus folder desa dan database kemudian pasang ulang layaknya baru yg dilakukan scr langsung lewa hosting.
 2. Menggunakan CronJob, dgn langka sbb :
-> > Contoh penggunaan Cron Job https://www.glennstovall.com/writing-cron-job-in-codeigniter/
+> > Contoh penggunaan Cron Job https://www.glennstovall.com/writing-cron-job-in-codeigniter/ <br/>
 > > Perintah yang dapat digunakan `php index.php job/restore/nama_database`
