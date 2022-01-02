@@ -75,3 +75,13 @@ Perbaikan migrasi : https://github.com/OpenSID/OpenSID/files/7633738/migrations.
 ```php
  SELECT * FROM tweb_keluarga WHERE LENGTH(no_kk) > 16
 ```
+
+## TANYA : Saat update dari 21.12-premium ke 22.01-premium, terjadi error saat ubah data penduduk.
+```php
+ERROR - 2022-01-02 13:12:24 --> Severity: error --> Exception: Call to undefined method Referensi_model::list_wajib_ktp() D:\OpenDesa\OpenSID\donjo-app\controllers\Penduduk.php 184
+```
+
+## SOLUSI :<br>
+Jika pelaksana belum menyediakan rilis perbaikan (rev) bisa gunakan cara berikut ini : 
+1. BUka folder `donjo-app/models/`
+2. Ganti file Referensi_model.php dengan https://github.com/OpenSID/OpenSID/files/7798655/Referensi_model.zip
