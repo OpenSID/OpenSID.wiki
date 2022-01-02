@@ -67,3 +67,14 @@ Petunjuk mengubah peta _Wilayah Desa_ ada di [[Widget Wilayah Desa]].
 
 ## Video Tutorial
 Video tutorial OpenSID Modul Info Desa > Identitas Desa : https://youtu.be/ye9-8hbgjlY
+
+## Tidak bisa ubah data desa umum atau lainnya.
+Biasanya terjadi krn : 
+1. Masalah jaringan.
+Solusi : Gunakan provider yang kualitas jaringan yang stabil.
+
+2. Tidak ada respon dari server pantau.
+Solusi : Hubungi pengelola server pantau (OpenDesa) agar diperbaiki.
+
+3. Terjadi konflik script saat penggabungan.
+Solusi : Gunakan script yang sudah diperbaharui, misalnya di versi 22.01 umum bisa gunakan script terbaru https://github.com/OpenSID/OpenSID/files/7798636/form.zip. Ganti file yang ada di folder donjo-app/views/identitas_desa/form.php dengan file tersbut.
