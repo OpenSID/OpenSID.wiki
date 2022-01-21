@@ -36,7 +36,7 @@ Proses di atas bermaksud menghindari pengulangan conflict resolution penggabunga
 Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demo.opensid.or.id supaya pengguna bisa juga ikut melakukan testing.
 
 ### Yang perlu diperhatikan
-1. Modul yang diperbaharui di premium dan umum berjalan jika terjadi konflik selalu mengambil data terbaru/berjalan.
+1. Modul yang diperbaharui di premium dan umum berjalan, jika terjadi konflik selalu mengambil data terbaru/berjalan.
 2. Bagian yang sering terjadi konflik : 
    - identitas_desa/form (gunakan rilis yang akan digabung dengan perubahan pada config server layanan dan tokennya)
    - pelanggan (ambil yg berjalan)
