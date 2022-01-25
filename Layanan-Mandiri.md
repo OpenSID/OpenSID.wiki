@@ -10,10 +10,6 @@ Sejak OpenSID v20.12-pasca, Layanan Mandiri dapat diatur apakah layanan mandiri 
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/46939846/103254129-b8e7b300-49b6-11eb-9cc1-c2aa4367427b.png">
 
-## Pengaturan Pendaftaran Layanan Mandiri
-Pada v22.02, Layanan Mandiri dapat dilakukan pendaftaran layanan mandiri oleh warga secara online. fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa untuk mengaktifkannya atau tidak dengan cara memilih Ya/tidak seperti pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini :
-
-
 ## Widget Layanan Mandiri
 
 Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ di website desa. Setelah masuk ke Layanan Mandiri, warga dapat memeriksa data kependudukan mereka dan melaporkan perubahan data jika perlu.
@@ -26,9 +22,7 @@ Warga desa datang atau menguhubungi operator desa untuk mendapat PIN Layanan Man
 
 ## Mendaftar Online
 
-Warga dapat melakukan pendaftaran layanan mandiri secara online, dengan mengunggah beberapa persyaratan seperti Scan KTP, Scan KK, dan Foto Selfie dengan membawa KTP guna dilakukan verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan.
-
-Adapun Langkah Pendaftaran layanan mandiri secara online sebagai berikut : 
+Warga dapat melakukan pendaftaran layanan mandiri secara online, dengan mengunggah beberapa persyaratan seperti Scan KTP, Scan KK, dan Foto Selfie dengan membawa KTP guna dilakukan verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan. Adapun penjelasan Langkah Pendaftaran layanan mandiri secara online di [[Pendaftaran Layanan Mandiri Online]].
 
 
 ## Masuk 
