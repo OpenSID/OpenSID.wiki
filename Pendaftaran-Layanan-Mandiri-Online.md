@@ -10,14 +10,26 @@ Fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa u
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150997664-d9aec4d5-9fe8-492b-a291-37cbbc59bb81.PNG">
 
 ## Pengaturan Konfigurasi Telegram
-Melakukan konfigurasi telegram agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi telegram pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui telegram.
+Melakukan konfigurasi telegram agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi telegram pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui telegram. Masukan token pada tampilan di bawah ini, dan untuk mendapatkan token dengan membuat [[Bot Notifikasi Telegram]].
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151011517-7dc0c079-1168-4ab1-acac-9b7d3ac4264c.png">
 
-Masukan token pada tampilan di atas, untuk mendapatkan token dengan cara [[Bot Notifikasi Telegram]].
-
 ## Pengaturan Konfigurasi Email
-Melakukan konfigurasi email agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi email pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui email.
+Melakukan konfigurasi email agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi email pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui email. Adapaun konfigurasi email dengan cara buka file pada desa/config/config.php dan tambahkan script seperti dibawah dan isi masing-masing config tersebut sesuai dengan pengaturan akun email yang digunakan.
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151011603-08f1ee01-4ee4-402c-ac86-f50ff152ccdb.PNG">
 
+## Proses Pendaftaran
+Proses pendaftaran akun layanan mandiri dilakukan oleh warga dengan klik Daftar pada halaman dibawah ini: 
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998081-70f3e9eb-ec8d-46a9-9321-06603cc92bc4.PNG">
+
+Kemudian mengisi data yang dibutuhkan:
+1. Nama pendaftar layanan mandiri sesuai dengan nama di KTP;
+2. Nomor NIK;
+3. Nomor KK;
+4. Tanggal lahir;
+5. PIN.
+
+Warga yang akan mendaftar akun layanan mandiri wajib mengunggah persyaratan yang telah ditetapkan berupa scan KTP, scan KK, dan foto selfie dengan membawa KTP sebagai dokumen verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998088-ca3ded00-4a0a-45a5-ae1b-26b093630a40.PNG">
