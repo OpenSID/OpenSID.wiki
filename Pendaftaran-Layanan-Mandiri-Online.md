@@ -4,11 +4,22 @@ Petunjuk penggunaan _Layanan Mandiri_ oleh pengunjung web ada di [[Layanan Mandi
 
 Mulai v22.02, Layanan Mandiri dapat dilakukan pendaftaran layanan mandiri oleh warga secara online, dan panduan ini akan membahas bagaimana cara langkah-langkah untuk mengaktifkan layanan mandiri dan proses pendaftaran sampai verifikasi.
 
-Pendaftaran Akun Layanan mandiri Online ada pada halaman admin dan halaman layanan mandiri.
-Pada halaman admin/operator berisi tentang :
-1. [Pengaturan Pendaftaran Layanan Mandiri Online](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-pendaftaran-layanan-mandiri-online)
-2. Pengaturan Konfigurasi Email
+Pendaftaran Akun Layanan mandiri Online ada pada halaman admin dan halaman layanan mandiri, yang memiliki fungsi dan peran masing-masing.
 
+**Pada halaman admin/operator tentang :**
+1. [Pengaturan Pendaftaran Layanan Mandiri Online](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-pendaftaran-layanan-mandiri-online)
+2. [Pengaturan Konfigurasi Telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-konfigurasi-telegram)
+3. [Pengaturan Konfigurasi Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-konfigurasi-email)
+4. Proses Verifikasi Akun Layananan Mandiri oleh Operator](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-verifikasi-akun-layananan-mandiri-oleh-operator)
+
+**Pada halaman layanan mandiri tentang :**
+1. [Proses Pendaftaran Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
+2. [Gagal Daftar Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#gagal-daftar-akun-layanan-mandiri)
+3. [Berhasil Daftar Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#berhasil-daftar-akun-layanan-mandiri)
+4. [Sudah Terdaftar Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#sudah-terdaftar-akun-layanan-mandiri)
+5. [Belum Mendapatkan Persetujuan](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#belum-mendapatkan-persetujuan)
+6. Verifikasi Akun Telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#)
+7. Verifikasi Akun Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#)
 
 ## Pengaturan Pendaftaran Layanan Mandiri Online
 Fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa untuk mengaktifkannya atau tidak dengan cara memilih Ya/tidak pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini :
@@ -23,7 +34,7 @@ Melakukan konfigurasi telegram agar dapat melakukan pengiriman pesan berupa otp 
 ## Pengaturan Konfigurasi Email
 Melakukan konfigurasi email agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi email pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui email. Adapaun konfigurasi email lebih lengkapnya ada di [[Pengaturan Konfigurasi Email]].
 
-## Proses Pendaftaran
+## Proses Pendaftaran Akun Layanan Mandiri
 Proses pendaftaran akun layanan mandiri dilakukan oleh warga dengan klik Daftar pada halaman dibawah ini: 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998081-70f3e9eb-ec8d-46a9-9321-06603cc92bc4.PNG">
 
