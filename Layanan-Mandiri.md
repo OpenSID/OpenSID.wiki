@@ -10,6 +10,8 @@ Sejak OpenSID v20.12-pasca, Layanan Mandiri dapat diatur apakah layanan mandiri 
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/46939846/103254129-b8e7b300-49b6-11eb-9cc1-c2aa4367427b.png">
 
+Pada v22.02, Layanan Mandiri dapat dilakukan pendaftaran layanan mandiri oleh warga secara online.
+
 ## Widget Layanan Mandiri
 
 Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ di website desa. Setelah masuk ke Layanan Mandiri, warga dapat memeriksa data kependudukan mereka dan melaporkan perubahan data jika perlu.
