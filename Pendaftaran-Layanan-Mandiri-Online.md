@@ -44,3 +44,8 @@ Warga yang berhasil mendaftar akun layanan mandiri harus verifikasi terlebih dah
 
 ## Sudah Terdaftar Akun Layanan Mandiri
 Warga yang sudah terdaftar di layanan mandiri, apabila melakukan pendaftaran ulang maka akan muncul pesan sudah terdaftar dan diarahkan untuk masuk dengan menekan tombol Masuk.
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151020184-919a220f-069d-4489-8bd0-b0d4f99f80fa.PNG">
+
+## Belum Mendapatkan Persetujuan
+Warga yang sudah mendaftar akun layanan mandiri dan masih proses verifikasi untuk mendapatkan persetujuan dari operator desa maka belum dapat masuk ke Layanan Mandiri.
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998107-bb99f839-ba30-48c5-ac2c-f3ba8fd9fa02.PNG">
