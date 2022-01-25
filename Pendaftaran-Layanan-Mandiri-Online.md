@@ -18,8 +18,8 @@ Pendaftaran Akun Layanan mandiri Online ada pada halaman admin dan halaman layan
 3. [Berhasil Daftar Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#berhasil-daftar-akun-layanan-mandiri)
 4. [Sudah Terdaftar Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#sudah-terdaftar-akun-layanan-mandiri)
 5. [Belum Mendapatkan Persetujuan](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#belum-mendapatkan-persetujuan)
-6. Verifikasi Akun Telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#)
-7. Verifikasi Akun Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#)
+6. [Verifikasi Akun Telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-telegram)
+7. Verifikasi Akun Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-email)
 
 ## Pengaturan Pendaftaran Layanan Mandiri Online
 Fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa untuk mengaktifkannya atau tidak dengan cara memilih Ya/tidak pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini :
@@ -54,13 +54,56 @@ Apabila warga dalam melakukan pendaftaran akun layanan mandiri mengalami gagal a
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998092-eb01748b-953d-4439-a088-b650aaec8a80.PNG">
 
 ## Berhasil Daftar Akun Layanan Mandiri
-Warga yang berhasil mendaftar akun layanan mandiri harus verifikasi terlebih dahulu agar akun dapat diaktifkan oleh operator. verifikasi Akun dapat dilakukan dengan dua cara yaitu verifikasi telegram dan verifikasi email. Cara melakukan verifikasi yaitu dengan tekan tombol verifikasi.
+Warga yang berhasil mendaftar akun layanan mandiri harus verifikasi terlebih dahulu agar akun dapat diaktifkan oleh operator. verifikasi Akun dapat dilakukan dengan dua cara yaitu [verifikasi akun telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-telegram) dan [verifikasi akun email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-email). Cara melakukan verifikasi yaitu dengan tekan tombol verifikasi.
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998104-30a5ab2c-9371-4eb3-a5cf-0c378ca587f3.PNG">
 
 ## Sudah Terdaftar Akun Layanan Mandiri
 Warga yang sudah terdaftar di layanan mandiri, apabila melakukan pendaftaran ulang maka akan muncul pesan sudah terdaftar dan diarahkan untuk masuk dengan menekan tombol Masuk.
+
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151020184-919a220f-069d-4489-8bd0-b0d4f99f80fa.PNG">
 
 ## Belum Mendapatkan Persetujuan
 Warga yang sudah mendaftar akun layanan mandiri dan masih proses verifikasi untuk mendapatkan persetujuan dari operator desa maka belum dapat masuk ke Layanan Mandiri.
+
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998107-bb99f839-ba30-48c5-ac2c-f3ba8fd9fa02.PNG">
+
+## Verifikasi Akun Telegram
+Pada verifikasi akun telegram terdapat 4 langkah dalam prosesnya diantaranya :
+
+**1. Link Verifikasi**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998427-77561636-5bc7-47b4-945b-cf673339f5a8.PNG">
+
+**2. Masukan User ID**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998429-af2e1c27-2be5-49b9-ab7e-bb970454fc98.PNG">
+
+Pada langkah ini apabila ID yang di masukan tidak sesuai seperti yang telah didapatkan pada langkah 1 maka sistem tidak dapat mengirim OTP ke telegram, seperti pada tampilan dibawah  ini
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998431-6233db23-a18b-4c1c-943c-a5e6b981db31.PNG">
+
+**3. OTP Verifikasi**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998429-af2e1c27-2be5-49b9-ab7e-bb970454fc98.PNG">
+
+pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998419-d3080a09-dd14-4b6f-a5ee-5b5f9b7bf653.PNG">
+
+pada langkah ini apabila berhasil maka akan muncul pesan seperti tampilan dibawah ini 
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998434-5fda606e-81d9-4525-9dc2-2063e975edb4.PNG">
+
+**4. Status Verifikasi**  
+Status verifikasi merupakan pemberitahuan bahwa akun telegram sudah berhasil diverifikasi.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998424-f622c9ba-a1c3-46c3-9885-a238fcf0c572.PNG">
+
+## Verifikasi Akun Email
+Pada verifikasi akun telegram terdapat 4 langkah dalam prosesnya diantaranya :
+1. Persiapkan Email
+2. Masukan Alamat Email
+3. OTP Verifikasi
+4. Status Verifikasi
+
+## Proses Verifikasi Akun Layananan Mandiri oleh Operator
