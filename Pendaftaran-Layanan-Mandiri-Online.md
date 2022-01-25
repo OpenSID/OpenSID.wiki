@@ -30,6 +30,17 @@ Kemudian mengisi data yang dibutuhkan:
 4. Tanggal lahir;
 5. PIN.
 
-Warga yang akan mendaftar akun layanan mandiri wajib mengunggah persyaratan yang telah ditetapkan berupa scan KTP, scan KK, dan foto selfie dengan membawa KTP sebagai dokumen verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan.
+Warga yang akan mendaftar akun layanan mandiri wajib mengunggah persyaratan yang telah ditetapkan berupa **scan KTP, scan KK, dan foto selfie dengan membawa KTP** sebagai dokumen verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan. Dokumen yang diunggah berupa file _**gif, jpg, jpeg, png dan ukuran maksimal 1024 kb.**_
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998088-ca3ded00-4a0a-45a5-ae1b-26b093630a40.PNG">
+
+## Gagal Daftar Akun Layanan Mandiri
+Apabila warga dalam melakukan pendaftaran akun layanan mandiri mengalami gagal atau tidak dapat mendaftar maka menghubungi operator desa untuk konfirmasi penyebab gagal atau dapat melakukan pendaftaran secara offline.
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998092-eb01748b-953d-4439-a088-b650aaec8a80.PNG">
+
+## Berhasil Daftar Akun Layanan Mandiri
+Warga yang berhasil mendaftar akun layanan mandiri harus verifikasi terlebih dahulu agar akun dapat diaktifkan oleh operator. verifikasi Akun dapat dilakukan dengan dua cara yaitu verifikasi telegram dan verifikasi email. Cara melakukan verifikasi yaitu dengan tekan tombol verifikasi.
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998104-30a5ab2c-9371-4eb3-a5cf-0c378ca587f3.PNG">
+
+## Sudah Terdaftar Akun Layanan Mandiri
+Warga yang sudah terdaftar di layanan mandiri, apabila melakukan pendaftaran ulang maka akan muncul pesan sudah terdaftar dan diarahkan untuk masuk dengan menekan tombol Masuk.
