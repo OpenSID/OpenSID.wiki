@@ -16,9 +16,16 @@ Warga desa dapat mengakses layanan kantor desa melalui widget _Layanan Mandiri_ 
 
 <img width="80%" alt="widget-layanan-mandiri" src="https://user-images.githubusercontent.com/249563/27315198-93f6bd9a-55bb-11e7-862c-09da7b63d78d.png">
 
-## Mendaftar 
+## Mendaftar Ke Kantor Desa
 
 Warga desa datang atau menguhubungi operator desa untuk mendapat PIN Layanan Mandiri
+
+## Mendaftar Online
+
+Warga dapat melakukan pendaftaran layanan mandiri secara online, dengan mengunggah beberapa persyaratan seperti Scan KTP, Scan KK, dan Foto Selfie dengan membawa KTP guna dilakukan verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan.
+
+Adapun Langkah Pendaftaran layanan mandiri secara online sebagai berikut : 
+
 
 ## Masuk 
 
