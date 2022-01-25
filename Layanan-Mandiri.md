@@ -6,11 +6,13 @@ Fitur untuk mengelola penduduk yang dapat mengakses layanan mandiri dan mengelol
 
 ## Pengaturan Layanan Mandiri
 
-Sejak OpenSID v20.12-pasca, Layanan Mandiri dapat diatur apakah layanan mandiri ditampilkan atau tidak. Cukup memilik Ya/Tidak pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini:
+Sejak OpenSID v20.12-pasca, Layanan Mandiri dapat diatur apakah layanan mandiri ditampilkan atau tidak. Cukup memilih Ya/Tidak pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini:
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/46939846/103254129-b8e7b300-49b6-11eb-9cc1-c2aa4367427b.png">
 
-Pada v22.02, Layanan Mandiri dapat dilakukan pendaftaran layanan mandiri oleh warga secara online.
+## Pengaturan Pendaftaran Layanan Mandiri
+Pada v22.02, Layanan Mandiri dapat dilakukan pendaftaran layanan mandiri oleh warga secara online. fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa untuk mengaktifkannya atau tidak dengan cara memilih Ya/tidak seperti pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini :
+
 
 ## Widget Layanan Mandiri
 
