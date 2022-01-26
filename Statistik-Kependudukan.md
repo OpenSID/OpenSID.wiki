@@ -20,7 +20,7 @@ Halaman ini berisi data kependudukan berdasarkan status kehamilan. Halaman ini d
 
 ![status-kehamilan](https://user-images.githubusercontent.com/14155050/151107721-fd9b36c6-dbba-47b7-aeb9-7342776a63fb.png)
 
-Berikut ini adalah tampilan dari halaman status kehamilan. Status kehamilan dapat difilter berdasarkan dusun, RW, dan RT
+Berikut ini adalah tampilan dari halaman status kehamilan. Status kehamilan dapat difilter berdasarkan dusun, RW, dan RT. Untuk mencetak laporan statistik dapat mengklik tombol cetak (selengkapnya dapat dilihat pada bagian **Tampilkan Laporan Statistik** di bagian bawah)
 
 ![status-kehamilan2](https://user-images.githubusercontent.com/14155050/151107731-fda107dc-0924-4750-86e1-e20139a77367.png)
 
@@ -60,9 +60,27 @@ Untuk menampilkan laporan statistik disediakan menu cetak, unduh, grafik data, d
 
 **Cetak Laporan Statistik**
 
-Untuk mencetak Statistik Penduduk gunakan tombol cetak
+Berikut adalah langkah untuk mencetak Statistik Penduduk: 
+
+1. Klik tombol cetak
 
 ![cetakstatistik](https://user-images.githubusercontent.com/51182125/93713940-6dd52d00-fb89-11ea-9496-dbc645c64a03.png)
+
+2. Isi kolom laporan ditandatangani untuk menentukan laporan ditandatangani oleh siapa dan kolom nomor laporan. Lalu klik cetak.
+
+![cetak-laporan-statistik](https://user-images.githubusercontent.com/14155050/151109578-0e36ce7b-d18f-42fc-95c4-fadf008343fc.png)
+
+3. Klik tombol cetak untuk meninjau laporan.
+
+![cetak-laporan-statistik2](https://user-images.githubusercontent.com/14155050/151109619-f4465414-da2e-43d7-bc0d-ccb9c71e5e4b.png)
+
+4. Klik tombol print/cetak untuk mengunduh laporan.
+
+![cetak-laporan-statistik3](https://user-images.githubusercontent.com/14155050/151109651-afe9d356-9ebc-4573-b120-817a5a71e35a.png)
+
+5. Isi kolom nama file (file name) untuk menamai laporan yang akan diunduh dan klik tombol simpan (save)
+
+![cetak-laporan-statistik4](https://user-images.githubusercontent.com/14155050/151109759-c521d449-50d6-4328-9a7e-3c6e8eb603a3.png)
 
 **Unduh Laporan Statistik**
 
