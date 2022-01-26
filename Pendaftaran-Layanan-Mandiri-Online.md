@@ -10,7 +10,7 @@ Pendaftaran Akun Layanan mandiri Online ada pada halaman admin dan halaman layan
 1. [Pengaturan Pendaftaran Layanan Mandiri Online](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-pendaftaran-layanan-mandiri-online)
 2. [Pengaturan Konfigurasi Telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-konfigurasi-telegram)
 3. [Pengaturan Konfigurasi Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#pengaturan-konfigurasi-email)
-4. Proses Verifikasi Akun Layananan Mandiri oleh Operator](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-verifikasi-akun-layananan-mandiri-oleh-operator)
+4. [Proses Verifikasi Akun Layananan Mandiri oleh Operator](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-verifikasi-akun-layananan-mandiri-oleh-operator)
 
 **Pada halaman layanan mandiri tentang :**
 1. [Proses Pendaftaran Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
@@ -19,7 +19,7 @@ Pendaftaran Akun Layanan mandiri Online ada pada halaman admin dan halaman layan
 4. [Sudah Terdaftar Akun Layanan Mandiri](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#sudah-terdaftar-akun-layanan-mandiri)
 5. [Belum Mendapatkan Persetujuan](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#belum-mendapatkan-persetujuan)
 6. [Verifikasi Akun Telegram](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-telegram)
-7. Verifikasi Akun Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-email)
+7. [Verifikasi Akun Email](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#verifikasi-akun-email)
 
 ## Pengaturan Pendaftaran Layanan Mandiri Online
 Fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa untuk mengaktifkannya atau tidak dengan cara memilih Ya/tidak pada Halaman Pengaturan Layanan Mandiri seperti tampilan di bawah ini :
@@ -144,8 +144,8 @@ Proses verifikasi akun layanan mandiri oleh operator dapat dilakukan dengan lang
 
 2. Pada kolom aksi terdapat tombol dengan icon mata, kemudian klik untuk melihat detail nama dan dokumen yang telah di unggah.
 
-<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150997678-bcd3284d-b8fb-4935-8fe7-b29fda3fb3dd.PNG">
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151085424-75462eda-ed2f-42e0-b696-139d3c359434.PNG">
 
-3. Operator mengecek semua dokumen yang telah diunggah, pilih pemberitahuan berhasil verifikasi dan disetujui dengan memilih kirim melalui email atau telegram, kemudian tekan tombol "**Verifikasi**".
+3. Operator mengecek semua dokumen yang telah diunggah, pilih pemberitahuan berhasil verifikasi dan disetujui dengan memilih "kirim pemberitahuan verifikasi melalui:" email atau telegram, kemudian tekan tombol "**Verifikasi**".
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151084217-5ab4e3d5-24c8-4277-ba74-0ccd1251dc62.PNG">
