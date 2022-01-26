@@ -14,6 +14,16 @@ Pengelompokkan data penduduk desa yang terbagi menjadi beberapa data statistik, 
 
 ![ienisstatistik](https://user-images.githubusercontent.com/51182125/93713408-dcb08700-fb85-11ea-9364-c6a5ca628ca4.png)
 
+### Status Kehamilan
+
+Halaman ini berisi data kependudukan berdasarkan status kehamilan. Halaman ini dapat diakses pada statistik penduduk lalu pilih bagian status kehamilan.
+
+![status-kehamilan](https://user-images.githubusercontent.com/14155050/151107721-fd9b36c6-dbba-47b7-aeb9-7342776a63fb.png)
+
+Berikut ini adalah tampilan dari halaman status kehamilan. Status kehamilan dapat difilter berdasarkan dusun, RW, dan RT
+
+![status-kehamilan2](https://user-images.githubusercontent.com/14155050/151107731-fda107dc-0924-4750-86e1-e20139a77367.png)
+
 ### Statistik Keluarga
 
 Pengelompokkan data penduduk keluarga menurut klasifikasi sosial mulai dari penduduk prasejahtera - penduduk sejahtera, dengan statistik data ini diharapkan memudahkan desa untuk dapat menyalurkan program bantuan tepat sasaran sesuai dengan klasifikasi sosialnya.
@@ -28,7 +38,7 @@ Pengelompokkan data penduduk yang telah mendapat program bantuan pemerintah, den
 
 ### Penerima Bantuan Keluarga
 
-Halaman ini berisi data kependudukan berdasarkan penerima bantuan keluarga
+Halaman ini berisi data kependudukan berdasarkan penerima bantuan keluarga. Halaman ini dapat diakses pada statistik program bantuan lalu pilih bagian penerima bantuan keluarga.
 
 ![penerima-bantuan-keluarga](https://user-images.githubusercontent.com/14155050/151104565-7b3770e2-92fd-4038-8465-cb4dbce93059.png)
 
