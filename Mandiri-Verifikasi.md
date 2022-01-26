@@ -37,7 +37,7 @@ Lihat pesan di telegram berupa OTP yang nantinya dimasukan pada langkah 3.
 
 pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil dan kembali ke lagkah 2 seperti tampilan dibawah ini 
 
-<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998419-d3080a09-dd14-4b6f-a5ee-5b5f9b7bf653.PNG">
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151262323-a2240fa6-e57c-4350-ac9a-2f1dd6d8c555.PNG">
 
 Apabila berhasil verfikasi maka akan ada pesan dikirimkan ke Telegram dan langsung diteruskan ke langkah 4.
 
@@ -76,7 +76,7 @@ Lihat pesan di email berupa OTP yang nantinya dimasukan pada langkah 3.
 
 pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke email maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
 
-<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999120-2e9da2eb-0d42-4fcd-815c-dfb24d1a53b9.PNG">
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151262355-894f83de-f067-4a95-99a2-45d8b10ba2cc.PNG">
 
 Apabila berhasil verfikasi maka akan ada pesan dikirimkan ke email dan langsung diteruskan ke langkah 4.
 
