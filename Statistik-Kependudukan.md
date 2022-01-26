@@ -14,7 +14,7 @@ Pengelompokkan data penduduk desa yang terbagi menjadi beberapa data statistik, 
 
 ![ienisstatistik](https://user-images.githubusercontent.com/51182125/93713408-dcb08700-fb85-11ea-9364-c6a5ca628ca4.png)
 
-### Status Kehamilan
+### Statistik Penduduk Berdasarkan Status Kehamilan
 
 Halaman ini berisi data kependudukan berdasarkan status kehamilan. Halaman ini dapat diakses pada statistik penduduk lalu pilih bagian status kehamilan.
 
@@ -30,13 +30,13 @@ Pengelompokkan data penduduk keluarga menurut klasifikasi sosial mulai dari pend
 
 ![statistikkel](https://user-images.githubusercontent.com/51182125/93713736-fc48af00-fb87-11ea-8260-e4e0303e7924.png)
 
-### Statistik Program bantuan
+### Statistik Program Bantuan
 
 Pengelompokkan data penduduk yang telah mendapat program bantuan pemerintah, dengan data ini diharapkan desa mengetahui berapa jumlah penduduk desa yang menerima bantuan dan yang belum menerima bantuan,
 
 ![statistikbantuan](https://user-images.githubusercontent.com/51182125/93713734-fa7eeb80-fb87-11ea-92a9-efb9327204df.png)
 
-### Penerima Bantuan Keluarga
+### Statistik Program Bantuan Berdasarkan Penerima Bantuan Keluarga
 
 Halaman ini berisi data kependudukan berdasarkan penerima bantuan keluarga. Halaman ini dapat diakses pada statistik program bantuan lalu pilih bagian penerima bantuan keluarga.
 
