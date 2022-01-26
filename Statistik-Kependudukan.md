@@ -26,6 +26,18 @@ Pengelompokkan data penduduk yang telah mendapat program bantuan pemerintah, den
 
 ![statistikbantuan](https://user-images.githubusercontent.com/51182125/93713734-fa7eeb80-fb87-11ea-92a9-efb9327204df.png)
 
+### Penerima Bantuan Keluarga
+
+Halaman ini berisi data kependudukan berdasarkan penerima bantuan keluarga
+
+![penerima-bantuan-keluarga](https://user-images.githubusercontent.com/14155050/151104565-7b3770e2-92fd-4038-8465-cb4dbce93059.png)
+
+**Filter Bantuan Aktif dan Tidak Aktif Pada Statistik Bantuan Keluarga**
+
+Filter ini berguna untuk melihat status bantuan. Hal ini memudahkan pihak desa untuk melihat daftar status bantuan aktif dan tidak aktif. Pilihan Ya menunjukkan bahwa status bantuan aktif dan pilihan tidak menunjukkan bahwa status bantuan tidak aktif.
+
+![penerima-bantuan-keluarga-filter](https://user-images.githubusercontent.com/14155050/151104572-5de205fa-a5a6-43f4-8b47-916af0ddd6b4.png)
+
 ### Tampilkan/Sembunyikan Kelompok Statistik
 
 ![statistiktampil](https://user-images.githubusercontent.com/51182125/93713733-f783fb00-fb87-11ea-8443-fe3aad8ec384.png)
