@@ -137,3 +137,15 @@ Status verifikasi merupakan pemberitahuan bahwa akun telegram sudah berhasil div
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999091-e7d64c1e-f7d5-4863-be3b-80558e6f1646.PNG">
 
 ## Proses Verifikasi Akun Layananan Mandiri oleh Operator
+Proses verifikasi akun layanan mandiri oleh operator dapat dilakukan dengan langkah berikut:
+1. Operator memantau jumlah pendaftar layanan mandiri yang perlu diverifikasi, kemudian klik lihat detail seperti pada tampilkan di bawah ini 
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150997676-e68b4c7e-4e67-4944-b7e7-1b7bd1ae2857.PNG">
+
+2. Pada kolom aksi terdapat tombol dengan icon mata, kemudian klik untuk melihat detail nama dan dokumen yang telah di unggah.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150997678-bcd3284d-b8fb-4935-8fe7-b29fda3fb3dd.PNG">
+
+3. Operator mengecek semua dokumen yang telah diunggah, pilih pemberitahuan berhasil verifikasi dan disetujui dengan memilih kirim melalui email atau telegram, kemudian tekan tombol "**Verifikasi**".
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151084217-5ab4e3d5-24c8-4277-ba74-0ccd1251dc62.PNG">
