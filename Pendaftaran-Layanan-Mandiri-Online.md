@@ -72,7 +72,11 @@ Pada verifikasi akun telegram terdapat 4 langkah dalam prosesnya diantaranya :
 
 **1. Link Verifikasi**
 
+pada langkah merupakan langkah bagaimana mendapatkan id telegram.
+
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998427-77561636-5bc7-47b4-945b-cf673339f5a8.PNG">
+
+
 
 **2. Masukan User ID**
 
@@ -82,28 +86,54 @@ Pada langkah ini apabila ID yang di masukan tidak sesuai seperti yang telah dida
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998431-6233db23-a18b-4c1c-943c-a5e6b981db31.PNG">
 
+pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langkah 3 seperti tampilan dibawah ini
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998434-5fda606e-81d9-4525-9dc2-2063e975edb4.PNG">
+
 **3. OTP Verifikasi**
 
-<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998429-af2e1c27-2be5-49b9-ab7e-bb970454fc98.PNG">
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151078835-9604cca4-db7b-4fdd-881f-efc7fcd8dea8.PNG">
 
 pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998419-d3080a09-dd14-4b6f-a5ee-5b5f9b7bf653.PNG">
 
-pada langkah ini apabila berhasil maka akan muncul pesan seperti tampilan dibawah ini 
-
-<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998434-5fda606e-81d9-4525-9dc2-2063e975edb4.PNG">
 
 **4. Status Verifikasi**  
+
 Status verifikasi merupakan pemberitahuan bahwa akun telegram sudah berhasil diverifikasi.
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998424-f622c9ba-a1c3-46c3-9885-a238fcf0c572.PNG">
 
 ## Verifikasi Akun Email
-Pada verifikasi akun telegram terdapat 4 langkah dalam prosesnya diantaranya :
-1. Persiapkan Email
-2. Masukan Alamat Email
-3. OTP Verifikasi
-4. Status Verifikasi
+Pada verifikasi akun email terdapat 4 langkah dalam prosesnya diantaranya :
+
+**1. Persiapkan Email**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999098-eb52bbf0-2f4b-4fe0-b0c6-310e8ac5b543.PNG">
+
+**2. Masukan Alamat Email**
+
+pada langkah ini, sistem akan mengirim otp ke email sesuai dengan alamat yang dimasukan.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999101-975efd9e-1a03-42a9-9dc8-8c14f1c9d939.PNG">
+
+pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langkah 3 seperti tampilan dibawah ini
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999114-4cecf8de-1057-4d0a-8e45-46d8e9ad6c34.PNG">
+
+**3. OTP Verifikasi**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151078864-e070f7f9-102b-4751-8487-ccaa113ac4c0.PNG">
+
+pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke email maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999120-2e9da2eb-0d42-4fcd-815c-dfb24d1a53b9.PNG">
+
+**4. Status Verifikasi**
+
+Status verifikasi merupakan pemberitahuan bahwa akun telegram sudah berhasil diverifikasi.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999091-e7d64c1e-f7d5-4863-be3b-80558e6f1646.PNG">
 
 ## Proses Verifikasi Akun Layananan Mandiri oleh Operator
