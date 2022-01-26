@@ -72,11 +72,13 @@ Pada verifikasi akun telegram terdapat 4 langkah dalam prosesnya diantaranya :
 
 **1. Link Verifikasi**
 
-pada langkah merupakan langkah bagaimana mendapatkan id telegram.
+Langkah ini merupakan langkah bagaimana mendapatkan id telegram, yaitu dengan cari klik link pada poin 1 (satu).
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998427-77561636-5bc7-47b4-945b-cf673339f5a8.PNG">
 
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185761-c6fbe9bd-62e7-44a7-a77c-cac90263ba27.PNG">
 
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185779-849032e0-f339-4651-888d-03ddea0bec88.PNG">
 
 **2. Masukan User ID**
 
@@ -90,14 +92,21 @@ pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langka
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998434-5fda606e-81d9-4525-9dc2-2063e975edb4.PNG">
 
+Lihat pesan di telegram berupa OTP yang nantinya dimasukan pada langkah 3.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151186989-f5abb478-b3cd-4ee8-a7ce-39155f61670c.jpeg">
+
 **3. OTP Verifikasi**
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151078835-9604cca4-db7b-4fdd-881f-efc7fcd8dea8.PNG">
 
-pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
+pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil dan kembali ke lagkah 2 seperti tampilan dibawah ini 
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998419-d3080a09-dd14-4b6f-a5ee-5b5f9b7bf653.PNG">
 
+Apabila berhasil verfikasi maka akan ada pesan dikirimkan ke Telegram dan langsung diteruskan ke langkah 4.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151187001-56da46d4-a5dd-465c-89fd-30b095106098.jpeg">
 
 **4. Status Verifikasi**  
 
@@ -122,6 +131,10 @@ pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langka
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999114-4cecf8de-1057-4d0a-8e45-46d8e9ad6c34.PNG">
 
+Lihat pesan di email berupa OTP yang nantinya dimasukan pada langkah 3.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185889-3eb3338f-90a7-4ef5-aa1f-c7c625cc38e3.PNG">
+
 **3. OTP Verifikasi**
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151078864-e070f7f9-102b-4751-8487-ccaa113ac4c0.PNG">
@@ -129,6 +142,10 @@ pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langka
 pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke email maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999120-2e9da2eb-0d42-4fcd-815c-dfb24d1a53b9.PNG">
+
+Apabila berhasil verfikasi maka akan ada pesan dikirimkan ke email dan langsung diteruskan ke langkah 4.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185930-8337f193-01bc-47c9-985b-2afc574b461b.PNG">
 
 **4. Status Verifikasi**
 
