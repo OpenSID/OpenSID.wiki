@@ -1,4 +1,5 @@
 <h1 align="center">Mengatur Konfigurasi Email</h1>
+Melakukan konfigurasi email agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi email pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui email. Adapaun konfigurasi email lebih lengkapnya ada di [[Pengaturan Konfigurasi Email]].
 
 <h1 align="center">Reset Password Pengguna</h1>
 Reset password merupakan layanan yang bisa digunakan bagi penggguna ketika pengguna lupa password atau kata sandi. Pengguna dapat mendapatkan kata sandi baru tanpa menghubungi admin. Berikut adalah langkah-langkah untuk melakukan reset password:
