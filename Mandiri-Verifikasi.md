@@ -29,12 +29,65 @@ pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langka
 
 Lihat pesan di telegram berupa OTP yang nantinya dimasukan pada langkah 3.
 
-<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151186989-f5abb478-b3cd-4ee8-a7ce-39155f61670c.jpeg">
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151186989-f5abb478-b3cd-4ee8-a7ce-39155f61670c.jpeg">
 
 **3. OTP Verifikasi**
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185835-624dd536-f929-4fd2-8c7b-d53c00c471c6.PNG">
 
-pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
+pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke telegram maka akan muncul pesan tidak berhasil dan kembali ke lagkah 2 seperti tampilan dibawah ini 
 
 <img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150998419-d3080a09-dd14-4b6f-a5ee-5b5f9b7bf653.PNG">
+
+Apabila berhasil verfikasi maka akan ada pesan dikirimkan ke Telegram dan langsung diteruskan ke langkah 4.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151187001-56da46d4-a5dd-465c-89fd-30b095106098.jpeg">
+
+**4. Status Verifikasi**  
+
+Status verifikasi merupakan pemberitahuan bahwa akun telegram sudah berhasil diverifikasi.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185840-ccdec383-ad1a-4c39-9542-2892bfe2a66e.PNG">
+
+## Verifikasi Akun Email
+Pada verifikasi akun email terdapat 4 langkah dalam prosesnya diantaranya :
+
+**1. Persiapkan Email**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185844-eca87be7-8962-484f-9a91-14379f2ae8fa.PNG">
+
+**2. Masukan Alamat Email**
+
+pada langkah ini, sistem akan mengirim otp ke email sesuai dengan alamat yang dimasukan.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185871-ad248097-7c13-4783-9cc9-bada4cf2b683.PNG">
+
+pada langkah ini apabila berhasil maka akan muncul pesan dan diarahkan ke langkah 3 seperti tampilan dibawah ini
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185880-b1a750f0-22c1-4692-8ec0-4268443524fe.PNG">
+
+Lihat pesan di email berupa OTP yang nantinya dimasukan pada langkah 3.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185889-3eb3338f-90a7-4ef5-aa1f-c7c625cc38e3.PNG">
+
+**3. OTP Verifikasi**
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185894-73588752-9e18-4a01-8fe5-2fcc0755c7a0.PNG">
+
+pada langkah ini pengiriman otp verifikasi terbatas waktu, dan apabila melebihi waktu yang ditetapkan serta otp yang dimasukan tidak sesuai dengan yang telah dikirim ke email maka akan muncul pesan tidak berhasil seperti tampilan dibawah ini 
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/150999120-2e9da2eb-0d42-4fcd-815c-dfb24d1a53b9.PNG">
+
+Apabila berhasil verfikasi maka akan ada pesan dikirimkan ke email dan langsung diteruskan ke langkah 4.
+
+<img width="600" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185930-8337f193-01bc-47c9-985b-2afc574b461b.PNG">
+
+**4. Status Verifikasi**
+
+Status verifikasi merupakan pemberitahuan bahwa akun telegram sudah berhasil diverifikasi.
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185905-8cb38b8f-9ed1-4ecd-9bb7-a0c1ab6f13aa.PNG">
+
+Apabila semua akun sudah berhasil diverifikasi, maka pada saat tombol Verifikasi di klik yang tampil adalah pesan "Semua Akun Anda Sudah diverifikasi".
+
+<img width="960" alt="2020-12-29_09h15_30" src="https://user-images.githubusercontent.com/68048807/151185936-7e33708d-dadd-4a32-abcb-a6ce5c6aa0c5.PNG">
