@@ -10,10 +10,10 @@ Contoh pengisian :
 
 $config["protocol"] = "smtp";
 
-$config["SMTPHost"]  = "namadomain.com"; 
+$config["smtp_host"]  = "namadomain.com"; 
 
-$config["SMTPUser"]  = "email@namadomain.com"; 
+$config["smtp_user"]  = "email@namadomain.com"; 
 
-$config["SMTPPass"]  = "password";
+$config["smtp_pass"]  = "password";
 
-$config["SMTPPort"]  = 465; 
+$config["smtp_port"]  = 465; 
