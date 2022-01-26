@@ -37,6 +37,7 @@ Kemudian isi data yang dibutuhkan dan tekan simpan.
 
 ## Hapus Data Suplemen
 Untuk menghapus data suplemen, tekan hapus data seperti yang ada digambar dibawah ini:
+
 ![hapus suplemen](https://user-images.githubusercontent.com/57283157/106243657-55aea200-623c-11eb-9244-c4046eba2566.png)
 
 Di jendela konfirmasi yang muncul, pilih hapus untuk menghapus data suplemen seperti di gambar dibawah ini:
@@ -75,7 +76,12 @@ Perlu diingat, perubahan yang bisa dilakukan hanya untuk mengubah keterangan dar
 
 ### Hapus Warga Terdata
 Untuk menghapus warga terdata, silahkan klik tombol hapus data seperti dibawah ini:
-![]((https://user-images.githubusercontent.com/33612251/58252594-1195a980-7d99-11e9-811d-04f9068191a1.png)
+
+![hapus-suplemen-terdata2](https://user-images.githubusercontent.com/14155050/151121327-43329f1e-4b2f-4229-b945-b973922301c5.png)
+
+Jika ingin menghapus beberapa data sekaligus, pilih data yang ingin dihapus dan klik tombol hapus data terpilih.
+
+![hapus-suplemen-terdata](https://user-images.githubusercontent.com/14155050/151120343-9be72638-d42b-4e95-9be8-264c2a1343d1.png)
 
 Dijendela konfirmasi yang muncul, pilih hapus.
 ![](https://user-images.githubusercontent.com/33612251/58252676-3f7aee00-7d99-11e9-88bd-b87fc9ed44c5.png)
