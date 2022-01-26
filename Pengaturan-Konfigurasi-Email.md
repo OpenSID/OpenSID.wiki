@@ -9,11 +9,7 @@ Isi masing-masing config tersebut sesuai dengan pengaturan akun email yang akan 
 Contoh pengisian : 
 
 $config["protocol"] = "smtp";
-
 $config["smtp_host"]  = "namadomain.com"; 
-
 $config["smtp_user"]  = "email@namadomain.com"; 
-
 $config["smtp_pass"]  = "password";
-
 $config["smtp_port"]  = 465; 
