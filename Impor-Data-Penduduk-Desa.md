@@ -29,7 +29,7 @@ Setelah memilih file Excel yang akan diimpor, maka akan muncul tampilan gambar s
 
 ![berkas](https://user-images.githubusercontent.com/35319600/45915146-40f6be00-be7a-11e8-86f6-5c6431eebfe2.jpg)
 
-Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada.
+Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada. **Penting: fitur hapus sebelum impor hanya dapat dilakukan pada pertama kali mengimpor data penduduk.**
 
 ![centang](https://user-images.githubusercontent.com/35319600/45915174-cbd7b880-be7a-11e8-9ce5-439a3d1c8892.jpg)
 
@@ -61,7 +61,7 @@ Rilis OpenSID menyediakan contoh file Excel yang dapat dipergunakan untuk memasu
 
 ## Perhatian
 
-Bila data yang diimpor akan ditambahkan (yaitu data yang ada tidak dihapus dulu), maka ketentuan berikut berlaku:
+Bila data yang diimpor akan ditambahkan, maka ketentuan berikut berlaku:
 
 * Apabila di database sudah ada penduduk dengan NIK sama, maka data penduduk tersebut akan di-update dengan data yang diimport
 * Pada waktu mengupdate data penduduk yang sudah ada, kolom data (misalnya Nama Ayah) tidak akan diupdate apabila kolom data tersebut kosong di baris file Excel yang sedang diimpor. Yaitu, hanya kolom data yang berisi yang akan diupdate.
