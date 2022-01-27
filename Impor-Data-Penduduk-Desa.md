@@ -29,7 +29,7 @@ Setelah memilih file Excel yang akan diimpor, maka akan muncul tampilan gambar s
 
 ![berkas](https://user-images.githubusercontent.com/35319600/45915146-40f6be00-be7a-11e8-86f6-5c6431eebfe2.jpg)
 
-Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada. **Penting: fitur hapus sebelum impor hanya dapat dilakukan pada pertama kali mengimpor data penduduk.**
+Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Jangan dicentang apabila data yang diimpor akan ditambahkan pada data penduduk yang sudah ada. **(Penting: fitur hapus sebelum impor hanya dapat dilakukan pada pertama kali mengimpor data penduduk).**
 
 ![centang](https://user-images.githubusercontent.com/35319600/45915174-cbd7b880-be7a-11e8-9ce5-439a3d1c8892.jpg)
 
@@ -38,6 +38,10 @@ Klik tombol "Impor Data Penduduk" untuk mengimpor file pilihan anda. Lamanya pro
 Berikut tampilan gambar proses impor data setelah anda klik "Impor Data Penduduk":
 
 ![untitled12](https://user-images.githubusercontent.com/35319600/45915203-6c2ddd00-be7b-11e8-8e8c-a5e95012351e.jpg)
+
+Setelah import dilakukan untuk pertama kali, maka fitur hapus sebeleum impor tidak dapat digunakan lagi karena fitur tersebut hanya dapat digunakan pada saat pertama kali menginstall OpenSID dan belum melakukan impor.
+
+![import-hapus2](https://user-images.githubusercontent.com/14155050/151329412-71829c7b-0972-48ad-9c09-9048427406b2.png)
 
 ## Data Yang Ada Menggunakan Teks Bukan Kode
 
