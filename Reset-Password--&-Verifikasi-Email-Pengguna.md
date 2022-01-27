@@ -35,3 +35,32 @@ Reset password merupakan layanan yang bisa digunakan bagi penggguna ketika pengg
 </p>
 
 <h1 align="center">Verifikasi Email Pengguna</h1>
+Verifikasi email pengguna diperlukan supaya dapat digunakan sebagai pengganti bukti identitas. Adapun langkah-langkah yang dapat dilakukan untuk memverifikasi email adalah sebagai berikut:
+
+1. Login terlebih dahulu dan masuk ke halaman profil.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/14155050/151275076-b4f5ce55-897f-424a-84df-e48452f05388.png">
+</p>
+
+2. Klik tombol verifikasi.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/14155050/151275128-c2d9c6f3-72b3-44ba-b559-850494f1ecf8.png">
+</p>
+
+3. Jika berhasil, terdapat pesan berhasil seperti di bawah.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/14155050/151275146-e304c89b-4cb1-4c93-bdcf-02ba09addf42.png">
+</p>
+
+4. Klik tombol verifikasi.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/14155050/151275157-c5f75ee5-4132-4db2-8d3d-0c844e199709.png">
+</p>
+
+5. Jika berhasil, terdapat pesan berhasil seperti di bawah dan tombol verifikasi akan hilang dari profil
+<p align="center">
+<img src="https://user-images.githubusercontent.com/14155050/151275146-e304c89b-4cb1-4c93-bdcf-02ba09addf42.png">
+</p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/14155050/151275169-a34ff7ab-abc3-4e0d-a231-f7d49d9729a6.png">
+</p>
