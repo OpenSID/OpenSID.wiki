@@ -2,7 +2,7 @@
 
 Layanan Mandiri menyediakan fitur verifikasi telegram dan verfiikasi email yang dalam hal ini bertujuan bahwa telegram dan email yang digunakan adalah benar dan aktif milik pengguna, serta dapat digunakan sebagai pengganti bukti identitas. 
 
-## Verifikasi Akun Telegram di Layanan Mandiri
+## Verifikasi Akun Telegram
 Pada verifikasi akun telegram terdapat 4 langkah dalam prosesnya diantaranya :
 
 **1. Link Verifikasi**
