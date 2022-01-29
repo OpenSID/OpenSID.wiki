@@ -172,6 +172,8 @@
 
 **Halaman Layanan Mandiri**
 * [[Mandiri Login]]
+* [Mandiri Daftar](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
+* [[Mandiri Lupa PIN]]
 * [[Mandiri Beranda]]
 * [[Mandiri Profil]]
 * [[Mandiri Surat]]
@@ -179,7 +181,9 @@
 * [[Mandiri Lapak]]
 * [[Mandiri Bantuan]]
 * [[Mandiri Pendapat]]
+* [[Mandiri Ganti PIN]]
 * [[Mandiri Verifikasi]]
+
 
 ## Lainnya
 **Dll**
