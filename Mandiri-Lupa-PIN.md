@@ -16,6 +16,11 @@ Layanan Mandiri menyediakan fitur lupa PIN sehingga apabila pengguna lupa dengan
 
 4. Pesan yang yang diterima di telegram seperti gambar dibawah ini:
 
-<img width="100%" alt="halaman-masuk-layanan-mandiri" src="https://user-images.githubusercontent.com/68048807/151653555-934ef27c-1d62-4cbf-a163-d8bfed31e1c7.jpeg">
+<img width="50%" alt="halaman-masuk-layanan-mandiri" src="https://user-images.githubusercontent.com/68048807/151653555-934ef27c-1d62-4cbf-a163-d8bfed31e1c7.jpeg">
 
-Apabila sudah melakukan langkah tersebut dan belum menerima pesan di telegram maka di ulangi lagi.
+5. Apabila sudah melakukan langkah tersebut dan belum menerima pesan di telegram maka di ulangi lagi dengan klik tombol **Masuk**, kemudian ulangi dari langkah 1. 
+
+6. Apabila sampai 3 kali gagal maka akan muncul pesan seperti dibawah ini, kemudian silahkan hubungi operator desa.
+
+<img width="100%" alt="halaman-masuk-layanan-mandiri" src="https://user-images.githubusercontent.com/68048807/151654359-afd74d6d-93f5-41d7-8ad2-9a12e3e44f74.PNG">
+
