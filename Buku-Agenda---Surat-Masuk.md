@@ -94,5 +94,5 @@ Contoh _Agenda Surat Masuk_:
 <img width="100%" alt="agenda-surat-masuk" src="https://user-images.githubusercontent.com/33612251/58304684-e017ef00-7e27-11e9-8e26-8555c75ddb36.png">
 
 ### Melihat Surat
-
+Untuk melihat surat masuk maka klik tombol dengan gambar mata seperti terlihat pada gambar dibawah ini:
 <img width="100%" alt="4  Buku Agenda Surat Masuk" src="https://user-images.githubusercontent.com/68048807/151704775-f14b28cf-1eac-4e75-a790-eeffe86c07e4.PNG">
