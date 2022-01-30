@@ -10,9 +10,9 @@ Setelah data surat dimasukkan ke dalam database OpenSID, modul _Surat Masuk_ dap
 4. Mencetak laporan _Agenda Surat Masuk_ secara otomatis
 5. Arsip cadangan, untuk menjaga-jaga masalah dengan arsip _hardcopy_.
 
-Untuk menampilkan halaman _Surat Masuk_ klik menu _Sekretariat > Surat Masuk_ seperti terlihat di gambar di bawah.
+Untuk menampilkan halaman _Buku Administrasi Desa_ > _Administrasi Umum_ > _Buku Agenda - Surat Masuk_ seperti gambar dibawah ini:
 
-![surat masuk (1)](https://user-images.githubusercontent.com/51182125/93715871-2d2fe080-fb96-11ea-861f-99e99ca2370c.png)
+<img width="100%" alt="1  Buku Agenda Surat Masuk" src="https://user-images.githubusercontent.com/68048807/151703567-bfa2d9e6-e262-4992-93c4-9f4d645b8c4b.PNG">
 
 ### Filter menurut tahun
 
@@ -93,3 +93,6 @@ Contoh _Agenda Surat Masuk_:
 
 <img width="100%" alt="agenda-surat-masuk" src="https://user-images.githubusercontent.com/33612251/58304684-e017ef00-7e27-11e9-8e26-8555c75ddb36.png">
 
+### Melihat Surat
+
+<img width="100%" alt="4  Buku Agenda Surat Masuk" src="https://user-images.githubusercontent.com/68048807/151704775-f14b28cf-1eac-4e75-a790-eeffe86c07e4.PNG">
