@@ -119,6 +119,8 @@
     * [[Buku Inventaris Hasil-Hasil Pembangunan]]
     * [[Buku Kader Pemberdayaan Masyarakat]]
 
+* [[Arsip Desa]]
+
 **[[Analisis]]**<br>
 
 **[[Bantuan]]**<br>
