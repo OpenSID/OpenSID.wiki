@@ -153,11 +153,18 @@ Terdapat fungsi lain pada menu Penduduk selain fungsi fungsi yang tersebut diata
 * Cetak 
 * Unduh
 * Pencarian Spesifik
+* Pencarian Program Bantuan
+* Pilihan Kumpulan NIK
+* NIK Sementara
 * Log Penduduk
 
 fungsi - fungsi tersebut terdapat pada menu _Pilih Aksi Lainnya_
 
-![aksi lain](https://user-images.githubusercontent.com/35319600/45924407-9f2eaa00-bf29-11e8-87d1-8071f4af6529.jpg)
+![aksi lain](https://user-images.githubusercontent.com/68048807/151693635-3fbf3b4d-b164-4548-b967-f526e03bcdad.PNG)
+
+Tampilan Pencarian spesifik:
+
+<img src="https://user-images.githubusercontent.com/68048807/151693637-23a0316c-d3fa-4f86-b062-bfa886c29779.PNG" width="100%">
 
 ## Mencetak Data Penduduk
 
