@@ -60,6 +60,9 @@ Untuk menampilkan rincian data suplemen, klik tombol rincian data seperti dibawa
 Berikut ini tampilan rincian data suplemen:
 ![](https://user-images.githubusercontent.com/57283157/111893166-46c1c000-8a33-11eb-82b5-8399fdadb866.png)
 
+Saring data rincian suplemen:
+![](https://user-images.githubusercontent.com/68048807/151694809-d2e39762-dda3-4921-aff5-5b5c78c0735e.PNG)
+
 ### Tambah Warga Terdata Untuk Data Suplemen
 Klik tombol tambah data supelemn:
 ![](https://user-images.githubusercontent.com/33612251/58251899-76e89b00-7d97-11e9-857a-a2ac6364cc2f.png)
