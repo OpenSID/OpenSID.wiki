@@ -42,48 +42,48 @@ Konsep Tipe garis digunakan untuk mengkategorikan elemen garis berdasarkan jenis
 ### Memasukkan Tipe Garis
 Sebelum memasukan pemetaan garis pada peta, kita harus terlebih dulu memasukan tipe garis yang akan digunakan nantinya, silakan#1 Pilih Pengaturan peta, #2 pilih menu Tipe Garis,#3 pilih tombol tambah jenis garis baru seperti di bawah ini :
 
-![pengaturan tipe garis](https://user-images.githubusercontent.com/5483330/129858815-f3d1c87b-e992-4f06-a30f-d2a798950a07.jpg)
+![pengaturan tipe garis](https://user-images.githubusercontent.com/30171560/151717631-2e3d114c-0de9-418c-b963-b3199e3ddb1a.png)
 
 
-Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan #1 isikan nama jenis garis,#2 pilih warna garis dan #3 pilih tombol simpan 
+Setelah memasukan tipe garis akan muncul formulir tambah tipe garis, silakan #1 isikan nama jenis garis, #2 pilih jenis garis, #3 pilih warna garis, #4 isikan tebal garis dan #5 pilih tombol simpan 
 
-![form tipe garis2](https://user-images.githubusercontent.com/5483330/129517925-d66d579f-c76c-4b7a-b51c-2a8814391752.jpg)
+![form tipe garis2](https://user-images.githubusercontent.com/30171560/151717633-0c1e8fc5-db16-4f6d-8767-df53e92b9eea.png)
 
 ### Mengubah Tipe Garis
 Untuk mengubah tipe garis yang pernah di input, silakan pilih tombol ubah seperti pada gambar di bawah 
-![ubah tipe garis copy](https://user-images.githubusercontent.com/5483330/130001863-75536c3a-810d-4402-90b1-74e8249087ff.jpg)
+![ubah tipe garis copy](https://user-images.githubusercontent.com/30171560/151717635-3fc81bb5-5352-483b-976e-ace7162aa39d.png
 
 ### Menghapus Tipe Garis
 Data  tipe garis yang pernah di input sebelumnya juga dapat di hapus,silakan pilih tombol hapus seperti pada gambar di bawah 
-![hapus tipe garis copy](https://user-images.githubusercontent.com/5483330/130002211-e1929e81-a867-4f6d-a2de-11c52cf22615.jpg)
+![hapus tipe garis copy](https://user-images.githubusercontent.com/30171560/151717638-e51e020e-4e17-425b-afb6-a3c39b71a21c.png)
  
 ### Menambah Kategori jalan Pada Tipe Garis
 Untuk menambah kategori jalan silakan klik tombol (+) seperti pada gambar di bawah 
-![tambah kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003064-9ed82ce6-5379-4eea-b7a0-7f479ef1a469.jpg)
-setelah itu akan muncul formulir tambah kategori jalan silahakn inputkan data nama kategori jalan, pilih warna dan klik tombol simpan,seperti pada gambar di bawah 
-![form kategori jalan copy](https://user-images.githubusercontent.com/5483330/130003828-f1094b38-9c2c-4841-91e4-165fcc1df16f.jpg)
+![tambah kategori jalan copy](https://user-images.githubusercontent.com/30171560/151717640-0e60eb66-18bf-4934-acdf-28f1970d5eb3.png)
+setelah itu akan muncul formulir tambah kategori jalan silahakn inputkan data nama kategori jalan, pilih jenis, pilih warna, inputkan tebal garis dan klik tombol simpan,seperti pada gambar di bawah 
+![form kategori jalan copy](https://user-images.githubusercontent.com/30171560/151717641-629362ad-3ed8-424a-b43f-d784c2e9d427.png)
 
 ### Menampilkan Rincian Jalan Pada Tipe Garis
 Rincian jalan digunakan untuk jalan seperti jalan raya, jalan kampung, jalan antar desa, dll, untuk menampilkan rincian jalan tsb silakan klik tombol rincian jalan seperti pada gambar di bawah ini
-![rincian jalan copy](https://user-images.githubusercontent.com/5483330/130005832-b5b9a846-da63-4a16-a267-b816eb3edf90.jpg)
+![rincian jalan copy](https://user-images.githubusercontent.com/30171560/151717642-22ec3cbd-e16e-4536-9a72-ca85a5166ea1.png)
 
 setelah itu akan muncul formulir yang menampilkan rincian jalan, seperti gambar di bawah ini
-![rincian jalan menampilkan copy](https://user-images.githubusercontent.com/5483330/130006103-c67b77d8-8a78-4d75-a7dd-8b66172b0535.jpg)
+![rincian jalan menampilkan copy](https://user-images.githubusercontent.com/30171560/151717644-c5a46bfc-6ade-4d8c-a6cc-1d0e7ba19e5d.png)
 
 
 ### Menambahkan  Rincian jalan 
 Untuk menambahkan rincian jalan silakan klik tombol tambah rincian jalan seperti gambar di bawah 
-![tambah rincian jalan 2](https://user-images.githubusercontent.com/5483330/130006463-0ef4a38f-412c-4b33-b95c-47532cdd41d6.jpg)
+![tambah rincian jalan 2](https://user-images.githubusercontent.com/30171560/151717646-7d0ab0db-4ad0-40a5-a89f-9916ec6a6fcb.png)
 setelah itu akan muncul formulir tambah data rincian jalan silakan isikan data baru pada formulir tsb, seperti pada cara menambahkan kategori jalan di atas.
 
 ### Mengubah Rincian jalan 
 Data yang sudah di input sebelumnya dapat di perbaiki caranya silakan klik tombol ubah seperti pada gambar di bawah 
-![ubah rincian jalan copy](https://user-images.githubusercontent.com/5483330/130006730-c108de61-af62-4e3d-9194-b906a9564eec.jpg)
+![ubah rincian jalan copy](https://user-images.githubusercontent.com/30171560/151717649-82bbd4b6-9a25-4e99-8db4-58f023bb256e.png)
 setelah itu akan muncul formulir ubah data rincian jalan, silakan isikan data yang akan di ubah dan klik tombol simpan.
 
 ### Menghapus Rincian jalan 
 Untuk menghapus data rincian jalan yang sudah di input sebelumnya silakan klik tombol hapus seperti gambar di bawah
-![hapus rincian jalan copy](https://user-images.githubusercontent.com/5483330/130007299-b4fa962f-85ec-439a-a45c-a9152b24ef2c.jpg)
+![hapus rincian jalan copy](https://user-images.githubusercontent.com/30171560/151717652-170c4785-6eaf-4230-8185-6e422339f7d6.png)
  
 
 
