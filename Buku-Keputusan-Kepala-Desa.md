@@ -2,9 +2,35 @@
 
 Modul ini berfungsi untuk menyimpan semua file SK Kades yang ada didesa. Selain sebagai tempat penyimpanan semua file SK Kades sehingga ada back up untuk file SK, dengan link dari file ini, bisa juga dijadikan acuan file unduhan terkait file-file SK yang ada didesa. 
 
-## Tampilan Sk Kades
-Untuk masuk ke menu SK kades, silahkan klik Menu _Sekretariat_ > _Produk Hukum_ > _SK Kades_
-![sk](https://user-images.githubusercontent.com/51182125/93716414-e8a64400-fb99-11ea-9842-93bfc495d87f.png)
+## Tampilan Buku Keputusan Kepala Desa
+Untuk masuk ke menu Buku Keputusan Kepala Desa, silahkan klik _Buku Administrasi Desa_ > _Administrasi Umum_ > _Buku Keputusan Kepala Desa_ seperti gambar dibawah ini:
+<img width="100%" alt="1  Buku Agenda Surat Masuk" src="https://user-images.githubusercontent.com/68048807/151703567-bfa2d9e6-e262-4992-93c4-9f4d645b8c4b.PNG">
+
+## Pada Buku Peraturan Desa Terdapat Tombol dengan fungsi fungsi diantaranya:
+
+<img width="100%" alt="2  Buku Keputusan Kepala Desa" src="https://user-images.githubusercontent.com/68048807/151703548-a14cf47c-f4b6-4b2a-a482-af597b3d58b7.PNG">
+
+1. Tombol Utama
+
+   a.  Tambah SK Kades Baru
+
+   b.  Hapus Data Terpilih
+
+   c.  Cetak Semua Rekap Keputusan Kepala Desa
+
+   d.  Unduh Semua Rekap Keputusan Kepala Desa
+
+2. Tombol Aksi
+
+   a.  Ubah Keputusan Kepala Desa
+
+   b.  Non Aktifkan Keputusan Kepala Desa
+
+   c.  Unduh Keputusan Kepala Desa
+
+   d.  Hapus Keputusan Kepala Desa
+  
+   e.  Melihat Keputusan Kepala Desa
 
 ## Tambah SK Kades Baru
 Untuk menambah SK Kades baru, silahkan klik tombol Tambah Sk Kades Baru seperti digambar di bawah ini:
@@ -37,5 +63,8 @@ Unduhan SK Kades yaitu berupa File excel
 Tampilan Produk Hukum
 ![web produk hukum](https://user-images.githubusercontent.com/51182125/93717499-69683e80-fba0-11ea-9dca-cdfb3de77552.png)
 
-## Mengnduh Berkas SK Kades
+## Mengunduh Berkas SK Kades
 ![berkassk](https://user-images.githubusercontent.com/51182125/93717481-55244180-fba0-11ea-9463-623fda12ed5c.png)
+
+## Melihat Berkas SK Kades
+<img width="100%" alt="4  Buku Keputusan Kepala Desa" src="https://user-images.githubusercontent.com/68048807/151704524-0ac51416-90fa-474f-8e55-24fe1df8227e.PNG">
