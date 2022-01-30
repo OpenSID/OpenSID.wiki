@@ -33,6 +33,7 @@
 **[[Web Pembangunan]]**<br>
 **[[Web Covid19]]**<br>
 **[[Web Statistik]]**<br>
+**[[Web Pengaduan]]**<br>
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
