@@ -2,7 +2,7 @@
 Fitur ini dapat digunakan oleh semua warga yang membuat pengaduan terkait pelayanan yang ada disekitar desa bersangkutan. Panduan ini akan menjelasakan bagaimana warga dapat melaporkan pengaduan di website dan dapat dilihat status pengaduannya yaitu :
 
 1. Menunggu diproses
-2. Sedang diporses
+2. Sedang diproses
 3. Selesai diproses
 
 Berikut panduan langkah-langkah tentang _Fitur Pengaduan_:
