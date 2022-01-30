@@ -68,13 +68,22 @@ Petunjuk mengubah peta _Wilayah Desa_ ada di [[Widget Wilayah Desa]].
 ## Video Tutorial
 Video tutorial OpenSID Modul Info Desa > Identitas Desa : https://youtu.be/ye9-8hbgjlY
 
-## Tidak bisa ubah data desa umum atau lainnya.
-Biasanya terjadi krn : 
+## Tidak bisa mengubah nama desa
+
+Ada kalanya pilihan nama desa kosong, sehingga nama desa tidak bisa diisi atau diubah. 
+
+Ini bisa terjadi bila tidak bisa terhubung dengan server Pantau di https://pantau.opensid.my.id/. Daftar desa sesuai Permendagri diperoleh dari server tersebut, sehingga jika tidak bisa diakses maka pilihan nama desa tidak dapat tampil.
+
+Hal ini dapat terjadi karena : 
+
 1. Masalah jaringan.
-Solusi : Gunakan provider yang kualitas jaringan yang stabil.
+Solusi : Tunggu sampai jaringan Internet pulih kembali, atau gunakan provider dengan kualitas jaringan yang stabil.
 
-2. Tidak ada respon dari server pantau.
-Solusi : Hubungi pengelola server pantau (OpenDesa) agar diperbaiki.
+2. Server Pantau sedang bermasalah, misalnya jika https://pantau.opensid.my.id/ tidak bisa diakses.
+Solusi : Hubungi OpenDesa agar diperbaiki.
 
-3. Terjadi konflik script saat penggabungan.
-Solusi : Gunakan script yang sudah diperbaharui, misalnya di versi 22.01 umum bisa gunakan script terbaru https://github.com/OpenSID/OpenSID/files/7798636/form.zip. Ganti file yang ada di folder donjo-app/views/identitas_desa/form.php dengan file tersbut.
+3. Pemasangan OpenSID tidak lengkap, misalnya jika token yang diperlukan untuk mengakses Pantau tidak terpasang.
+Solusi : Ulangi pemasangan script OpenSID, mengikuti panduan, seperti yang disediakan di https://github.com/OpenSID/OpenSID/wiki/Install-OpenSID#2-unduh-script-opensid
+
+4. Server yang digunakan tidak menyediakan fungsi PHP `curl`. Hal ini bisa terlihat dengan memeriksa di menu Pengaturan > Info Sistem > Kebutuhan Sistem.
+Solusi: Di server anda, aktifkan library PHP `curl`. Jika server di hosting, minta pada pengelola hosting unukt mengaktifkan library PHP `curl`.
