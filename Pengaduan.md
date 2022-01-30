@@ -1,4 +1,4 @@
-<h1 align="center">LAPAK</h1>
+<h1 align="center">PENGADUAN</h1>
 
 Pengaduan merupakan modul yang dapat dimanfaatkan sebagai bentuk pelayanan pemerintah desa kepada warga untuk melaporkan pengaduan dalam bentuk apapaun yang kiranya dapat segera ditangani dengan cepat. Proses pengaduan dikategorikan ada 3 yaitu :
 
