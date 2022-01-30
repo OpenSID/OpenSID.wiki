@@ -86,4 +86,4 @@ Solusi : Hubungi OpenDesa agar diperbaiki.
 Solusi : Ulangi pemasangan script OpenSID, mengikuti panduan, seperti yang disediakan di https://github.com/OpenSID/OpenSID/wiki/Install-OpenSID#2-unduh-script-opensid
 
 4. Server yang digunakan tidak menyediakan fungsi PHP `curl`. Hal ini bisa terlihat dengan memeriksa di menu Pengaturan > Info Sistem > Kebutuhan Sistem.
-Solusi: Di server anda, aktifkan library PHP `curl`. Jika server di hosting, minta pada pengelola hosting unukt mengaktifkan library PHP `curl`.
+Solusi: Di server anda, aktifkan library PHP `curl`. Jika server di hosting, minta pada pengelola hosting untuk mengaktifkan library PHP `curl`.
