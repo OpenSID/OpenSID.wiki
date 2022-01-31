@@ -83,7 +83,20 @@ Untuk Membuat laporan penduduk dapat dilakukan dengan langkah-langkah berikut:
 
 ## Tombol dan Filter pada Laporan Penduduk sesuai dengan fungsinya
 Pada Laporan Penduduk, terdapat beberapa tombol dan filter dengan fungsi diantaranya:
-1. Tombol Tambah Data dan Bersihkan
+1. Tombol-tombol
+   a. Cetak, digunakan mencetak laporan penduduk penerima vaksin.
+   b. Unduh, digunakan untuk mengunduh laporan penduduk penerima vaksin, file berupa excel.
+   c. Bersihkan, digunakan untuk mebersihkan filter yang telah dipilih.
+
+2. Filter
+   a. --Status Vaksin--, digunakan untuk memfilter status yang sudah vaksin dosis 1, dosis 2, dosis 3, belum, dan tunda.
+
+   b. --Pilih Dusun--, digunakan untuk memfilter data penerima sesuai dengan dusun tertentu.
+
+   c. --Pilih Jenis Vaksin--, digunakan untuk memfilter jenis vaksin yang telah diberikan ke penerima vaksin, seperti : Covovax, Zififax, Sinovac, Astrazeneca, Sinopharm, Moderna, Pfizer, Novavax, Jhonson&jhonson, Biofarma, dsb.
+
+   d. Filter berdasarkan tanggal diterima.
+   e. Filter berdasarkan rentang umur.
 
 <img width="100%" alt="8  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721368-b4a3f714-eff1-4d85-937c-7d9072d209a8.PNG">
 
@@ -94,5 +107,10 @@ Untuk Membuat laporan rekap dapat dilakukan dengan langkah-langkah berikut:
 3. Pilih Laporan Rekap
 
 <img width="100%" alt="9  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721370-16342691-c8e2-4db9-86dd-149006d958c4.PNG">
+
+## Tombol pada Laporan Rekap sesuai dengan fungsinya
+Pada Laporan Rekap, terdapat beberapa tombol dengan fungsi diantaranya:
+a. Cetak, digunakan mencetak laporan rekap penerima vaksin.
+b. Unduh, digunakan untuk mengunduh laporan rekap penerima vaksin, file berupa excel.
 
 <img width="100%" alt="10  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721371-e8d685ba-011d-4bf4-8a04-7e276a1cb742.PNG">
