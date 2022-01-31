@@ -26,7 +26,7 @@ Fitur pendaftaran layanan mandiri dapat diatur apakah akan digunakan oleh desa u
 
 <img width="100%" src="https://user-images.githubusercontent.com/68048807/150997664-d9aec4d5-9fe8-492b-a291-37cbbc59bb81.PNG">
 
-## Pengaturan Konfigurasi Email
+## Pengaturan Konfigurasi Telegram
 Melakukan konfigurasi telegram agar dapat melakukan pengiriman pesan berupa otp ketika verifikasi telegram pada saat pendaftaran, serta akan ada pemberitahuan pesan berhasil verifikasi akun layanan mandiri melalui telegram. Masukan token pada tampilan di bawah ini, dan untuk mendapatkan token dengan membuat [[Bot Notifikasi Telegram]].
 
 <img width="100%" src="https://user-images.githubusercontent.com/68048807/151011517-7dc0c079-1168-4ab1-acac-9b7d3ac4264c.png">
