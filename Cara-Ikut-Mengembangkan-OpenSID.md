@@ -7,13 +7,30 @@ Pemahaman teknologi yang anda perlukan tergantung dari tugas yang akan anda kerj
 * PHP menggunakan framework Codeigniter
 * HTML
 * CSS
-* Database Mysql
+* Database Mysql/MariaDB
 * Javascript
 
-Source code OpenSID dikelola di Github (https://github.com/OpenSID/OpenSID). Karena itu, untuk membuat kontribusi pada OpenSID, anda perlu juga menguasai:
+Source code OpenSID dikelola di Github (https://github.com/OpenSID/OpenSID dan repo private https://github.com/OpenSID/premium). Karena itu, untuk membuat kontribusi pada OpenSID, anda perlu juga menguasai:
 
 * git
 * Github
+
+## Repo Github Private
+
+Perlu diperhatikan, bahwa pengembangan OpenSID tidak lagi seperti proyek open source yg biasa. 
+
+Dari pengalaman selama ini, terlihat bahwa pengembangan sepenuhnya melalui kontributor relawan murni pada prakteknya tidak bisa memenuhi kebutuhan desa yg spesifik dan perlu diselesaikan dalam waktu yg ditentukan. Pengembangan melalui kontributor relawan murni tidak tentu, dan sangat bergantung pada minat masing2 kontributor.
+
+Untuk mengatasi keterbatasan itu, sekaligus juga berusaha tetap mempertahankan aplikasi gratis, bebas diperoleh dan open source, pengembangan OpenSID dilakukan melalui versi Premium. Desa yg memperoleh manfaat diajak untuk bergotong royong mendanai pengembangan fitur baru, dengan berlangganan rilis Premium. Sebagai penghargaan pada desa yg berlangganan, mereka diberi akses eksklusif pada fitur baru tersebut selama 6 bulan. Setelah itu, dibebaskan.
+
+Dengan cara itu, pengembangan yg diperlukan dapat dilakukan sesuai kebutuhan dan waktu tertentu dapat dilakukan secara lebih pasti menggunakan programmer berbayar.
+
+Sekaligus pengembangan melalui kontributor relawan tetap terbuka dan dihimbau. 
+
+Namun, karena versi Premium dikelola di repo Github yang private, untuk memperoleh mengakses, kontributor relawan perlu bersedia menandatangani Pernyataan Menjata Hak Intelektual OpenDesa (https://bit.ly/3IOnAJL).
+
+Di lain pihak, aplikasi OpenDK (https://github.com/OpenSID/OpenDK) masih open source murni seperti yg biasa. Tidak ada versi premium.
+
 
 ## Bagaimana caranya untuk ikut kontribusi?
 
@@ -23,7 +40,7 @@ Bergabung pada forum teknis OpenSID di https://opensid.slack.com. Anda dapat ber
 
 Siapkan tempat anda akan lakukan perubahan OpenSID:
 
-* Buat _fork_ dari repo https://github.com/OpenSID/OpenSID
+* Buat _fork_ dari repo https://github.com/OpenSID/OpenSID (atau repo privat https://github.com/OpenSID/premium jika telah menandatangani Pernyataan Menjata Hak Intelektual OpenDesa di https://bit.ly/3IOnAJL)
 * _Clone fork_ anda di instalasi OpenSID lokal anda
 * Siapkan editor yang akan anda gunakan untuk mengubah source code
 * Siapkan _debugger_ untuk melacak terjadinya error
@@ -38,7 +55,7 @@ Setiap pengerjaan tugas yang berhasil digabung ke rilis akan diberikan pengharga
 
 Daftar kutu/bugs dan usulan perbaikan OpenSID ada di https://github.com/OpenSID/OpenSID/issues. Daftar ini mencakup bukan hanya tugas-tugas fungsional yang berasal dari pengguna (seperti penambahan fitur baru), tetapi juga tugas-tugas teknis (seperti upgrade ke Codeigniter v3).
 
-Issue fungsional diprioritaskan oleh POKJA Analisis Kebutuhan (lihat [[Prioritas-Pengembangan]]). Issue yang diprioritaskan terdaftar di https://github.com/OpenSID/OpenSID/projects/1.
+Issue fungsional diprioritaskan oleh Tim Teknis OpenDesa. Issue yang diprioritaskan terdaftar di https://github.com/OpenSID/OpenSID/projects/1.
 
 Programmer yang akan kontribusi dihimbau untuk mengerjakan dulu issue yang diprioritaskan. Tetapi tidak harus selalu begitu. Programmer boleh saja mengambil issue lain sesuai minat dan kemampuannya, untuk dikerjakan. 
 
@@ -55,12 +72,12 @@ Setelah anda memilih issue untuk dikerjakan, beritahu bahwa anda akan mengerjaka
 
 ## Bagaimana mengerjakan suatu issue?
 
-Periksa issue yang akan dikerjakan. Yakinkan informasi yang dibutuhkan sudah lengkap. Kalau diperlukan informasi tambahan, anda perlu membuka dialog dengan pembuat issue dan juga dengan anggota POKJA Analisis Kebutuhan:
+Periksa issue yang akan dikerjakan. Yakinkan informasi yang dibutuhkan sudah lengkap. Kalau diperlukan informasi tambahan, anda perlu membuka dialog dengan pembuat issue dan juga dengan Tim Teknis OpenDesa:
  
-* Muat pertanyaan anda di comment di issue yang bersangkutan, dengan menambahkan mention pada pembuat issue dan anggota POKJA. 
+* Muat pertanyaan anda di comment di issue yang bersangkutan, dengan menambahkan mention pada pembuat issue dan Tim Teknis OpenDesa. 
 * Juga buat posting di https://www.facebook.com/groups/OpenSID/, meminta semua pengguna yang berkepentingan dengan issue itu untuk menjawab pertanyaan di issue.
 
-Issue yang berdampak pada semua pengguna, misalnya mengubah informasi yang ditampilkan pada suatu menu atau laporan, biasanya perlu disepakati dulu oleh POKJA Analisis Kebutuhan sebelum dikerjakan.
+Issue yang berdampak pada semua pengguna, misalnya mengubah informasi yang ditampilkan pada suatu menu atau laporan, biasanya perlu disepakati dulu oleh Tim Teknis OpenDesa sebelum dikerjakan.
 
 Yakinkan git anda sudah mengambil dari _branch_ _master_ yang terkini. Buat git _branch_ baru sebelum mengerjakan issuenya.
 
