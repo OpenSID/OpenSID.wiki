@@ -2,12 +2,12 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 22.01, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 22.02, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [OpenSID-22.01.exe 64 bit](https://drive.google.com/file/d/1_DCxrlWHseaT-pYFumpxIc3pH5TbFiPO/view?usp=sharing)
-2. Jalankan installer <em>[Install_OpenSID-22.01.exe_64_bit.exe]</em>
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [OpenSID-22.02.exe 64 bit](https://drive.google.com/file/d/1M0nc8iJcK16sXSXTgMKe-XDznCDBcR3A/view?usp=sharing)
+2. Jalankan installer <em>[Install_OpenSID-22.02.exe_64_bit.exe]</em>
 
-atau bisa menggunakan script installer berikut [setup_opensid_22.01.zip](https://github.com/OpenSID/OpenSID/archive/v22.01.zip)
+atau bisa menggunakan script installer berikut [setup_opensid_22.02.zip](https://github.com/OpenSID/OpenSID/archive/v22.02.zip)
 petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.09/README.md)
 
 Informasi tambahan :
