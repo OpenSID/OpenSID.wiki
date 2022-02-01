@@ -78,7 +78,7 @@ git push [remote] -uf v[versi]-premium
 ```
 
 **# Catatan:** 
-* unduh [make_obfuscate.php](https://gist.github.com/afa28/49ca5e6a63802944c8d2ab21cad0b4ab)
+* unduh [make_obfuscate.php](https://gist.github.com/andifahruddinakas/49ca5e6a63802944c8d2ab21cad0b4ab)
 * push tag yg diperlukan saja, jangan gunakan peritah `git push --tag`
 
 ## Sesudah Rilis
