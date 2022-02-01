@@ -24,12 +24,12 @@ Pada Versi v22.02-premium Sistem OpenSID dapat dikonfigurasi dengan akun Gmail y
 
 1. **Login** di akun gmail yang akan digunakan sebagai pengiriman email layanan desa masing-masing.
 
-<img width="30%" alt="0  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152016613-d611514c-f988-4e6c-a64e-3f605beb100b.PNG">
+<img width="50%" alt="0  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152016613-d611514c-f988-4e6c-a64e-3f605beb100b.PNG">
 
 
 2. Klik Icon Akun Gmail Anda yang ada pada sebelah kanan atas #1, kemudian klik "**Kelola Akun Google Anda**" #2.
 
-<img width="30%" alt="1  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152015671-d5b14b0d-6965-43b7-ae1c-490154b03d1e.PNG">
+<img width="50%" alt="1  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152015671-d5b14b0d-6965-43b7-ae1c-490154b03d1e.PNG">
 
 
 3. Pada Tampilan Kelola Akun Google
@@ -38,22 +38,22 @@ Pada Versi v22.02-premium Sistem OpenSID dapat dikonfigurasi dengan akun Gmail y
 
    #2 Kemudian gulir kebawah cari "**Aktifkan akses (tidak direkomendasikan)**"  => bahasa inggris "**Turn on access (no recommended)**".
 
-<img width="943" alt="3  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152015684-5b02f9cd-d0f8-453d-bbe2-128757fe3b66.PNG">
+<img width="100%" alt="3  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152015684-5b02f9cd-d0f8-453d-bbe2-128757fe3b66.PNG">
 
 4. Klik Aktifkan 
 
-<img width="945" alt="4  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152015686-49a77a44-8da2-4156-8bd9-9cfea2220022.PNG">
+<img width="100%" alt="4  Konfigurasi Email" src="https://user-images.githubusercontent.com/68048807/152015686-49a77a44-8da2-4156-8bd9-9cfea2220022.PNG">
 
 5. Isi masing-masing config tersebut sesuai dengan pengaturan akun email yang akan digunakan oleh sistem, khusus dengan huruf tebal sesuaikan dengan email serta password Anda.
 Contoh pengisian : 
 
-$config["protocol"] = "smtp";
+   $config["protocol"] = "smtp";
 
-$config["smtp_host"]  = "ssl://smtp.googlemail.com";
+   $config["smtp_host"]  = "ssl://smtp.googlemail.com";
 
-**$config["smtp_user"]  = "contoh@gmail.com";**
+   **$config["smtp_user"]  = "contoh@gmail.com";**
 
-**$config["smtp_pass"]  = "password";**
+   **$config["smtp_pass"]  = "password";**
 
-$config["smtp_port"]  = 465;
+   $config["smtp_port"]  = 465;
 
