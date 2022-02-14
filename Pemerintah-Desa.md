@@ -85,20 +85,9 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 Video tutorial OpenSID Modul Pemerintah Desa : https://youtu.be/tbKpGjz3RYg
 
 ## Pengaturan Bagan SOTK
+Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan gambar dibawah ini :
+![data bagan](https://user-images.githubusercontent.com/45189822/153924621-0a9fbf3a-86a2-410b-9e71-4ca8fa7a205a.jpg)
+![gambar bagan](https://user-images.githubusercontent.com/45189822/153924687-fea9e87e-37e8-4540-98ac-a27453fd5f4d.jpg)
 
-Jabatan	Atasan	Bagan-Tingkat	Bagan-Offset	Ket
-Kepala Desa	Kosong	1	0	Tanpa atasan
-Sekretaris Desa	Kepala Desa	2	151	-
-Kaur Keuangan	Sekretaris Desa	3	1	-
-Kaur Perencanaan	Sekretaris Desa	3	1	-
-Kaur Umum & TU	Sekretaris Desa	3	1	-
-Kasi Pemerintahan	Kepala Desa	3	-1	-
-Kasi Kesejahteraan	Kepala Desa	3	-1	-
-Kasi Pelayanan	Kepala Desa	3	-1	-
-Kadus 1	Kepala Desa	4	0	Untuk kepala dusun/kaling atau sebutan lain seberapapun jumlahnya, nilai Bagan-Offsetnya Nol
-Kadus 2	Kepala Desa	4	0	
-Kadus 3	Kepala Desa	4	0	
-
-
-Untuk mengatur Bagan SOTK dapat anda unduh file dibawah ini:
+silakan unduh filenya dibawah ini:
 [PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8063011/PENGATURAN.BAGAN.SOTK.pdf)
