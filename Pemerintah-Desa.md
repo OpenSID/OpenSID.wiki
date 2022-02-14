@@ -83,3 +83,7 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 
 ## Video Tutorial
 Video tutorial OpenSID Modul Pemerintah Desa : https://youtu.be/tbKpGjz3RYg
+
+## Pengaturan Bagan SOTK
+Untuk mengatur Bagan SOTK dapat anda unduh file dibawah ini:
+[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8063011/PENGATURAN.BAGAN.SOTK.pdf)
