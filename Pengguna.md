@@ -75,7 +75,11 @@ Sebagaimana dijelaskan sebelumnya, bahwa terdapat beberapa kategori pengguna. Ba
 ## Kode Sandi
 > Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
-Pengamanan online, anjuran pola kode sandi, perubahan dsbnya
+Kode Sandi dimaksudkan untuk pengamanan akses sistem melalui Login Admin/Login SID baik online maupun online, hanya petugas/operator desa saja yang dapat mengaksesnya. Pengelolaan kode sandi ini hanya dapat dilakukan oleh Administrator.
+
+### Format kode sandi
+Pembuatan kode sandi minimal 8 digit maksimal 20 digit dengan format _(huruf besar dan kecil + karakter + angka)_ tanpa spasi. Contoh: **@dMin5id**
+
 
 ## Pengelolaan Group Pengguna
 Fitur group pengguna bertujuan untuk membatasi akses dan modul yang ditampilkan bagi petugas yngg diberikan tugas khusus, misalnya petugas data entri SDGs. Petugas seperti itu cukup melihat menu tertentu saja sesuai tugas mereka. Selain mencegah akses ke menu lain, juga akan mengurangi kebingungan petugas kalau dihadapi dengan begitu banyak menu yangg tidak relevan bagi mereka.
