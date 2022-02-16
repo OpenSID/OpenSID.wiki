@@ -73,12 +73,13 @@ Sebagaimana dijelaskan sebelumnya, bahwa terdapat beberapa kategori pengguna. Ba
 
 
 ## Kode Sandi
-> Apakah ada dari teman-teman yang dapat membantu menulis petunjuk untuk fitur ini?
 
 Kode Sandi dimaksudkan untuk pengamanan akses sistem melalui Login Admin/Login SID baik online maupun online, hanya petugas/operator desa saja yang dapat mengaksesnya. Pengelolaan kode sandi ini hanya dapat dilakukan oleh Administrator.
-
 ### Format kode sandi
 Pembuatan kode sandi minimal 8 digit maksimal 20 digit dengan format _(huruf besar dan kecil + karakter + angka)_ tanpa spasi. Contoh: **@dMin5id**
+
+## Mail
+Disamping kode sandi diatas pengguna juga wajib mengisi kolom mail, hal ini juga dilakukan oleh Administrator desa. Pengisian kolom email ini tidak boleh sama dengan pengguna lainnya dan harus berbeda. Sebagai contohnya Administrator dalam pengisian kolom email menggunakan email desa desaku@gmail.com maka email desa tersebut tidak boleh diisikan ke kolom email untuk pengguna lainnya. Selanjutnya untuk pengguna lainnya harus menggunakan email pribadi atau email lain yang berkaitan dengan dirinya.
 
 
 ## Pengelolaan Group Pengguna
