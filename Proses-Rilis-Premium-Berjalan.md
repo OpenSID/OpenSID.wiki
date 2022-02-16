@@ -14,13 +14,6 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
 
 1. Kalau perbaikannya menambah migrasi baru, pastikan versi database di `donjo-app/helpers/opensid_helper.php` sudah benar, dan penamaan method terkait di file migrasi menggunakan versi database tersebut. Versi database menggunakan format `[yyyymmdd][nomor urut dua digit]`. Nomor urut rilis bug-fix mulai dari 41. Naikkan nomor urut setiap kali mengubah struktur database.
 
-1. Lakukan commit untuk perbaharui themes / package : 
-    ```
-    composer update --no-dev
-    git commit add .
-    git commit -m "copmposer update"
-    ```
-
 1. Merge branch `perbaikan` ke branch `bug-fix`
     ```
     git checkout bug-fix
@@ -47,11 +40,12 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
     git push
     ```
 
-## Perbaharui tema natra
-Sebelum melakukan rilis rev atau beta lakukang pembaharuan tema terlebih dahulu, sbb"
+## Perbaharui tema dan package
+Sebelum melakukan rilis rev atau beta lakukan pembaharuan tema dan package terlebih dahulu, sbb"
 ```
-git subtree pull --prefix themes/natra https://github.com/OpenSID/tema-natra.git premium --squash
-
+    composer update --no-dev
+    git commit add .
+    git commit -m "copmposer update"
 ```
 
 ## Rilis Beta dan Rilis Bug-Fix
