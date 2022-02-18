@@ -1,4 +1,4 @@
-Pada halaman Konfigurasi Aplikasi, ada beberapa kolom yang harus diisi untuk menyesuaikan Tampilan Web maupun sebutan lain yang digunakan oelh Kelurahan/Desa.
+Pada halaman Konfigurasi Aplikasi, ada beberapa kolom yang harus diisi untuk menyesuaikan Tampilan Web maupun sebutan lain yang digunakan oleh Kelurahan/Desa.
 
 Berikut kolom yang perlu diisi, yaitu:
 
