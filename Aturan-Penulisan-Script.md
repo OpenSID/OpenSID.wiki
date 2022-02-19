@@ -25,6 +25,13 @@ Contoh:
 
 `public function get_log_status_dasar()`
 
+Pada tahapan konversi struktur ke dari ci3 ke laravel, penamaan dari snack_case perlu diubah menjadi camelCase.<br/>
+
+Contoh : <br/>
+`public fuction getLogStatusDasar()`
+
+* https://github.com/alexeymezenin/laravel-best-practices/blob/master/indonesia.md
+* https://santrikoding.com/laravel-best-practices
 
 ### Penamaan variabel
 
