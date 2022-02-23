@@ -2,6 +2,8 @@
 
 Data penduduk dapat diimpor secara masal melalui fitur _Impor Data Kependudukan_. Data penduduk yang ingin dimasukkan ke database SID dimasukkan dulu ke dalam file Excel dan kemudian diimpor. Fitur _Impor Data Kependudukan_ ini umumnya dipakai untuk memasukkan data penduduk awal, yang disiapkan sendiri oleh desa, pada saat mulai menerapkan SID di desa.
 
+>**PERHATIAN:** Impor data penduduk dimaksudkan untuk digunakan pada waktu pertama kali melengkapi data penduduk, dan bukan untuk mengubah data penduduk. Untuk mengubah data penduduk gunakan fitur di modul Kependudukan.
+
 Untuk menampilkan laman _Impor Data Kependudukan_ di modul Administrasi, klik _Pengaturan > Data Base > Impor Database_
 
 ![impor database](https://user-images.githubusercontent.com/35319600/45914963-d001d700-be76-11e8-9b7f-7bffc28b735f.jpg)
@@ -41,12 +43,17 @@ Setelah import dilakukan untuk pertama kali, maka fitur hapus sebeleum impor tid
 
 ![import-hapus2](https://user-images.githubusercontent.com/14155050/151329412-71829c7b-0972-48ad-9c09-9048427406b2.png)
 
+Setelah selesai proses impor terdapat informasi data yang telah diimpor, seperti gambar di bawah ini.
+
+<img src="https://user-images.githubusercontent.com/51182125/61586320-fb3e7b00-ab9a-11e9-967a-2e1ae1a8c6e8.png" width="80%">
+
 ## Data Yang Ada Menggunakan Teks Bukan Kode
 
 Ada desa yang melaporkan mereka memiliki data penduduk yang sudah tersedia sebelumnya di mana isian kolomnya tidak menggunakan kode, tetapi menggunakan tulisannya. Misalnya, kolom _Jenis Kelamin_ berisi tulisan 'LAKI-LAKI' atau
-'PEREMPUAN' dan bukan kode '1' atau '2'. Dalam hal ini, data tersebut dapat dikonversi menggunakan berkas di tautan berikut: http://bit.ly/ImportSID.
+'PEREMPUAN' dan bukan kode '1' atau '2'. 
 
-Copas data penduduk tersebut ke dalam sheet _Data Penduduk_. Sheet _Export Data Penduduk_ akan, secara otomatis, berisi data menggunakan kode yang siap impor. Simpan sheet _Export Data Penduduk_ ke berkas baru menggunakan format Excel 2003, untuk diimpor menggunakan fitur _Impor Data Kependudukan_.
+Hal ini tidak bermasalah, karena fitur Impor Data Penduduk dapat mengenal kode maupun tulisan yang bersifat baku. Jika ada kode atau tulisan yang gagal dikenal sangat mungkin karena bukan baku. Silakan laporkan sekiranya anda yakin kode atau tulisan yang gagal bersifat baku.
+
 
 ## Ketentuan Data
 
