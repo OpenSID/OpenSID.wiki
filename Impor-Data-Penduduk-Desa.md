@@ -12,13 +12,13 @@ Halaman tersebut menampilkan petunjuk pengisian data penduduk pada file Excel ya
 
 ![contoh format](https://user-images.githubusercontent.com/35319600/45915001-6c2bde00-be77-11e8-9e75-c70e08d95db6.jpg)
 
-File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan diimport. File Excel tersebut berisi fitur untuk menampilkan daftar kode pada waktu mengisi data penduduk, seperti terlihat di gambar berikut. Pastikan macro diaktifkan (_Enable Macros_) saat membuka file Excel tersebut.
+File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan diimpor. File Excel tersebut berisi fitur untuk menampilkan daftar kode pada waktu mengisi data penduduk, seperti terlihat di gambar berikut. Pastikan macro diaktifkan (_Enable Macros_) saat membuka file Excel tersebut.
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17590076/c84796de-600a-11e6-9247-18c43d7bcec8.jpg" width="80%">
 
 ![updatedatapenduduk](https://user-images.githubusercontent.com/35319600/49488846-ff6f8f80-f87a-11e8-8c96-7fef707f4993.jpg)
 
-Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Browse" untuk memilih file Excel yang telah anda siapkan untuk diimport.
+Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Browse" untuk memilih file Excel yang telah anda siapkan untuk diimpor.
 
 ![pilih berkas](https://user-images.githubusercontent.com/35319600/45915121-caf25700-be79-11e8-8e96-0ba2017dc3d4.jpg)
 
@@ -26,13 +26,13 @@ Apabila data penduduk yang ada dalam database SID ingin dihapus dulu sebelum men
 
 ![centang](https://user-images.githubusercontent.com/35319600/45915174-cbd7b880-be7a-11e8-9ce5-439a3d1c8892.jpg)
 
-Klik tombol "Impor Data Penduduk" untuk mengimpor file pilihan anda. Lamanya proses impor ini tergantung jumlah data yang diimport, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting).
+Klik tombol "Impor Data Penduduk" untuk mengimpor file pilihan anda. Lamanya proses impor ini tergantung jumlah data yang diimpor, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting).
 
 Berikut tampilan gambar proses impor data setelah anda klik "Impor Data Penduduk":
 
 ![untitled12](https://user-images.githubusercontent.com/35319600/45915203-6c2ddd00-be7b-11e8-8e8c-a5e95012351e.jpg)
 
-Setelah import dilakukan untuk pertama kali, maka fitur hapus sebeleum impor tidak dapat digunakan lagi karena fitur tersebut hanya dapat digunakan pada saat pertama kali menginstall OpenSID dan belum melakukan impor.
+Setelah impor dilakukan untuk pertama kali, maka fitur hapus sebeleum impor tidak dapat digunakan lagi karena fitur tersebut hanya dapat digunakan pada saat pertama kali menginstall OpenSID dan belum melakukan impor.
 
 ![import-hapus2](https://user-images.githubusercontent.com/14155050/151329412-71829c7b-0972-48ad-9c09-9048427406b2.png)
 
@@ -42,10 +42,9 @@ Setelah selesai proses impor terdapat informasi data yang telah diimpor, seperti
 
 ## Data Yang Ada Menggunakan Teks Bukan Kode
 
-Ada desa yang melaporkan mereka memiliki data penduduk yang sudah tersedia sebelumnya di mana isian kolomnya tidak menggunakan kode, tetapi menggunakan tulisannya. Misalnya, kolom _Jenis Kelamin_ berisi tulisan 'LAKI-LAKI' atau
-'PEREMPUAN' dan bukan kode '1' atau '2'. 
+Ada desa yang melaporkan mereka memiliki data penduduk yang sudah tersedia sebelumnya di mana isian kolomnya tidak menggunakan kode, tetapi menggunakan tulisannya. Misalnya, kolom _Jenis Kelamin_ berisi tulisan 'LAKI-LAKI' atau 'PEREMPUAN' dan bukan kode '1' atau '2'. 
 
-Hal itu tidak bermasalah, karena Impor Data Kependudukan dapat mengimpor data berisi kode tulisan, tanpa perlu mengubah mengikuti daftar kode isian, contoh isian data penduduk seperti 'ISTRI', 'SLTP / SEDERAJAT' , 'KAWIN' , 'KARYAWAN SWASTA' sudah tidak perlu lagi di rubah menjadi kode angka, yang perlu disesuaikan cukup format kolom tabel data penduduk excelnya saja.
+Hal itu tidak bermasalah, karena Impor Data Kependudukan dapat mengimpor data berisi kode tulisan, tanpa perlu mengubah mengikuti daftar kode isian, contoh isian data penduduk seperti 'ISTRI', 'SLTP / SEDERAJAT' , 'KAWIN' , 'KARYAWAN SWASTA' sudah tidak perlu lagi di ubah menjadi kode angka, yang perlu disesuaikan cukup format kolom tabel data penduduk excelnya saja.
 
 Jika ada kode atau tulisan yang gagal dikenal sangat mungkin karena bukan baku. Silakan laporkan sekiranya anda yakin kode atau tulisan yang gagal bersifat baku.
 
@@ -67,7 +66,7 @@ Rilis OpenSID menyediakan contoh file Excel yang dapat dipergunakan untuk memasu
 
 Bila data yang diimpor akan ditambahkan, maka ketentuan berikut berlaku:
 
-* Apabila di database sudah ada penduduk dengan NIK sama, maka data penduduk tersebut akan di-update dengan data yang diimport
+* Apabila di database sudah ada penduduk dengan NIK sama, maka data penduduk tersebut akan di-update dengan data yang diimpor
 * Pada waktu mengupdate data penduduk yang sudah ada, kolom data (misalnya Nama Ayah) tidak akan diupdate apabila kolom data tersebut kosong di baris file Excel yang sedang diimpor. Yaitu, hanya kolom data yang berisi yang akan diupdate.
 
 Apabila anda mengalami masalah pada waktu _Impor Data Kependudukan_, coba lihat lihat laman [Error Impor Data Kependudukan](Error-Impor-Data-Kependudukan). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
