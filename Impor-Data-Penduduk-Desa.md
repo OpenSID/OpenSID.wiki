@@ -16,9 +16,6 @@ File pada tautan itu dapat dipergunakan untuk mengisi data penduduk yang akan di
 
 <img src="https://cloud.githubusercontent.com/assets/249563/17590076/c84796de-600a-11e6-9247-18c43d7bcec8.jpg" width="80%">
 
-Impor Data Kependudukan dapat mengimpor data berisi kode tulisan, tanpa perlu mengubah mengikuti daftar kode isian,
-contoh isian data penduduk seperti 'ISTRI', 'SLTP / SEDERAJAT' , 'KAWIN' , 'KARYAWAN SWASTA' sudah tidak perlu lagi di rubah menjadi kode angka, yang perlu disesuaikan cukup format kolom tabel data penduduk excelnya saja.
-
 ![updatedatapenduduk](https://user-images.githubusercontent.com/35319600/49488846-ff6f8f80-f87a-11e8-8c96-7fef707f4993.jpg)
 
 Setelah mengisi data pada file Excel sesuai dengan contoh format yang sudah ada, selanjutnya klik tombol "Browse" untuk memilih file Excel yang telah anda siapkan untuk diimport.
@@ -48,7 +45,9 @@ Setelah selesai proses impor terdapat informasi data yang telah diimpor, seperti
 Ada desa yang melaporkan mereka memiliki data penduduk yang sudah tersedia sebelumnya di mana isian kolomnya tidak menggunakan kode, tetapi menggunakan tulisannya. Misalnya, kolom _Jenis Kelamin_ berisi tulisan 'LAKI-LAKI' atau
 'PEREMPUAN' dan bukan kode '1' atau '2'. 
 
-Hal ini tidak bermasalah, karena fitur Impor Data Penduduk dapat mengenal kode maupun tulisan yang bersifat baku. Jika ada kode atau tulisan yang gagal dikenal sangat mungkin karena bukan baku. Silakan laporkan sekiranya anda yakin kode atau tulisan yang gagal bersifat baku.
+Hal itu tidak bermasalah, karena Impor Data Kependudukan dapat mengimpor data berisi kode tulisan, tanpa perlu mengubah mengikuti daftar kode isian, contoh isian data penduduk seperti 'ISTRI', 'SLTP / SEDERAJAT' , 'KAWIN' , 'KARYAWAN SWASTA' sudah tidak perlu lagi di rubah menjadi kode angka, yang perlu disesuaikan cukup format kolom tabel data penduduk excelnya saja.
+
+Jika ada kode atau tulisan yang gagal dikenal sangat mungkin karena bukan baku. Silakan laporkan sekiranya anda yakin kode atau tulisan yang gagal bersifat baku.
 
 
 ## Ketentuan Data
