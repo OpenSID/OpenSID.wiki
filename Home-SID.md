@@ -7,7 +7,7 @@ Home SID / Beranda merupakan halaman awal yang ditampilkan setelah melakukan log
 * Kependudukan > Penduduk (Jumlah Penduduk Hidup)
 * Kependudukan > Keluarga (Jumlah Keluarga Aktif)
 * Layanan Surat > Arsip Layanan (Jumlah Surat Tercetak)
-* Kependudukan > Kelompok (Jumlah Kelompok Aktif)
+* Kependudukan > Kelompok (Jumlah Kelompok Aktif Dan Yang Status Ketua Nya Masih Hidup)
 * Kependudukan > Rumah Tangga (Jumlah Rumah Tangga)
 * Program Bantuan (Jumlah Penerima Bantuan Pada Suatu Program Bantuan)
 
