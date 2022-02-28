@@ -18,7 +18,6 @@
 ### [[Database]]
 * [Ekspor Database](Database)
 * [[Impor Data Kependudukan]]
-* [[Impor Pengelompokan Data Rumah Tangga]]
 * [[Impor BIP]]
 * [[Backup dan Restore]]
 * [Migrasi DB](Database)
