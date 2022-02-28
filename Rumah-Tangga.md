@@ -77,3 +77,6 @@ Untuk mencetak daftar Rumah Tangga Klik Cetak
 
 ## Video Tutorial
 Video tutorial OpenSID Modul Kependudukan > Rumah Tangga https://youtu.be/0jQq4fSbtDM
+
+## Impor Data Rumah Tangga
+https://github.com/OpenSID/OpenSID/wiki/Impor-Pengelompokan-Data-Rumah-Tangga
