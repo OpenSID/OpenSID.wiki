@@ -26,3 +26,5 @@ beberapa tombol yang dapat digunakan:
 3. Hapus Pengaduan
 
 <img width="50%" src="https://user-images.githubusercontent.com/68048807/151689875-25cf0d0a-23d3-4bf5-a0fc-3fd1d3771d15.PNG">
+
+- Telah tersedia juga fitur notifikasi ke operator desa melalui Telegram agar jika ada Aduan Baru dapat segera ditindaklanjuti secara langsung.
