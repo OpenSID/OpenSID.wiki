@@ -13,7 +13,7 @@ Berikut panduan langkah-langkah tentang _Fitur Pengaduan_:
 
 2. Isi Formulir Pengaduan kemudian klik tombol Kirim seperti pada gambar di bawah ini:
 
-<img width="100%" src="https://user-images.githubusercontent.com/68048807/151688425-9127ee28-113b-455a-b8e9-a17bd4e0650c.png">
+<img width="100%" src="https://user-images.githubusercontent.com/30171560/156070577-30948698-dcb5-46ff-96a2-0c518304a991.PNG">
 
 3. Tampilan Halaman Pengaduan
 
