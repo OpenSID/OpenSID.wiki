@@ -54,7 +54,7 @@ Pada tombol "Tambah Data" merupakan Form Pendataan Penerima Vaksin Covid 19 yang
 4. Vaksin Dosis 1, Vaksin Dosisi 2, dan Vaksin Dosisi 3, yang dari masing-masing berisi tentang:
    a. Tanggal Vaksin
    b. Jenis Vaksin
-   c. Upload Dokumentasi/Sertifikat
+   c. Upload Dokumentasi/Sertifikat (Format JPEG, PNG, PDF)
 
 Setelah semua di isi maka dapat menyimpannya dengan tekan tombol **Simpan** atau akan membatalkan dengan tekan tombol **Batal**.
 
