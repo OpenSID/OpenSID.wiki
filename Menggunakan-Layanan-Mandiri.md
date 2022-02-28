@@ -33,19 +33,19 @@ Setelah warga/masyarakat desa mendapatkan PIN dari operator desa, silakan membuk
 
 Setelah pemohonan memasukkan NIK dan PIN klik tombol "MASUK/LOGIN"
 
-Maka akan tampilan halam Layanan Mandiri Seperti Gambar dibawah ini : 
+Maka akan tampilan halaman Layanan Mandiri Seperti Gambar dibawah ini : 
 
-![Halaman Layanan Mandiri](https://user-images.githubusercontent.com/32125282/73813505-c5997080-4812-11ea-90dc-db024f419f8c.jpg)
+![Halaman Layanan Mandiri](https://user-images.githubusercontent.com/30171560/156059008-aa519b2d-fefd-493d-9d76-e7af5a36f3ac.PNG)
 
 ### # Lakukan Permohonan Surat Oleh Warga/Masyarakat Desa
 Setelah tampil gambar/halaman layanan mandiri, yang akan dilakukan pemohon adalah sebagai berikut : 
-1. silakan KLIK "Permohonan Surat".
+1. silakan KLIK "Buat Surat".
 
-  ![permohonan surat](https://user-images.githubusercontent.com/32125282/73813398-73584f80-4812-11ea-8257-5887e46fe785.jpg)
+  ![permohonan surat](https://user-images.githubusercontent.com/30171560/156058736-f6d9707f-e5f9-40bb-baae-746fd94ec67b.PNG)
 
 2. Pilih Jenis surat yang dimohon
 
-   ![pilih surat](https://user-images.githubusercontent.com/32125282/73814454-b7008880-4815-11ea-9568-eb9b05d83984.jpg)
+   ![pilih surat](https://user-images.githubusercontent.com/30171560/156058744-8e54bdcb-3ab5-4157-aa72-fd25c2f10f5a.PNG)
 
 3. Pilih Syarat atau tambahkan dokumen
 
