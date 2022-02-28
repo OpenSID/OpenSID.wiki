@@ -11,8 +11,7 @@ Untuk masuk ke laman Identitas Desa, silakan klik _Info Desa_ > _Identitas Desa_
 
 ## Ubah Data Desa
 Pada laman _Ubah Data Desa_, ada tiga bagian yang bisa Anda ubah, yaitu: 1) identitas desa yang meliputi nama desa, kode desa, dsb; 2) logo desa, 3) kantor desa. Secara garis besar, perubahan ketiga bagian tersebut dapat dilakukan dengan urutan sebagai berikut:
-1. Ubah identitas desa yang meliputi nama desa, dsb.
-- saat pilih kepala desa, yang ditampilkan hanya daftar perangkat desa yang aktif saja
+1. Ubah identitas desa yang meliputi nama desa, dsb. (*saat pilih kepala desa, yang ditampilkan hanya daftar perangkat desa yang aktif saja)
 2. Ubah logo desa
 3. Ubah gambar/foto kantor desa
 4. Simpan perubahan.
