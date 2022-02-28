@@ -2,24 +2,44 @@ Panduan ini menjelaskan langkah-langkah untuk melakukan rilis OpenSID versi Prem
 
 Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perbaikan dan penambahan fitur dilakukan secara terus-menurus. Proses rilis berjalan dijelaskan di [[Proses Rilis Premium Berjalan]].
 
-Semua pengembangan perlu dihentikan dua hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam dua hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
+Semua pengembangan perlu dihentikan lima hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam lima hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
 Langkah-langkah membuat rilis:
 
 Sistem penomoran versi OpenSID menggunakan [Calendar Versioning](https://calver.org) dengan format _vYY.MM-premium_, di mana v adalah inisial dari kata Versi, _YY_ adalah Dua digit terakhir tahun rilis, dan _MM_ adalah bulan rilis (contoh _v21.06-premium_ untuk rilis bulan Juni 2021). Tambahan `-premium` adalah untuk membedakan versi ini dari rilis Umum dengan versi yang sama.
 
-_Dua hari sebelum rilis:_
+_Lima hari sebelum rilis:_
 
-1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan. Dua hari sebelum rilis, bekukan semua perubahan script, dan umumkan di https://www.facebook.com/groups/OpenSID/ mengajak seluruh komunitas untuk ikut melakukan testing. Hanya lakukan perbaikan apabila ada kesalahan fatal akibat perubahan sejak rilis sebelumnya. <br><br> Sebelum membuat posting, yakinkan https://berputar.opensid.or.id sudah memuat versi pra-rilis terbaru siap untuk digunakan untuk testing.
+1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan. Lima hari sebelum rilis, bekukan semua perubahan script, dan umumkan di https://www.facebook.com/groups/OpenSID/ mengajak seluruh komunitas untuk ikut melakukan testing. Hanya lakukan perbaikan apabila ada kesalahan fatal akibat perubahan sejak rilis sebelumnya. <br><br> Sebelum membuat posting, yakinkan https://berputar.opensid.or.id sudah memuat versi pra-rilis terbaru siap untuk digunakan untuk testing.
 
 
 _Pada hari rilis:_
 
 Lakukan menggunakan branch `rilis-dev`.
-
+1. Gabungkan branch bug-fix ke rilis-dev.
+1. Lakukan update tema dan package dengan menjalankan `composer update --no-dev`.
 1. Ubah nomor versi (VERSION) sesuai format di atas pada file `opensid_helper.php`. Juga ubah VERSI_DATABASE menggunakan format YYYYMMDD<nomor-urut-dua-digit>. Nomor urut harap dimulai dari 71. Sebagai contoh untuk rilis pada tanggal 1 November 2020, ubah menjadi 2021070171. Versi database digunakan untuk memungkinkan migrasi otomatis. 
 1. Lengkapi catatan rilis di file `catatan_rilis.md`.
-1. Di array `$versionMigrate` di file `donjo-app/models/Database_model.php` ubah baris migrasi terakhir mengarahkan ke [versi baru] . Misalnya ubah dari baris<br>`'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' => NULL)` menjadi <br>`'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' =>'21.06'),`<br>Tambahkan baris migrasi untuk [versi baru], seperti contoh berikut: <br> `'21.06' => array('migrate' => migrasi_2106_ke_2107, 'nextVersion' => NULL)` 
+1. Di array `$versionMigrate` di file `donjo-app/models/Database_model.php` ubah baris migrasi terakhir mengarahkan ke [versi baru] . Misalnya ubah dari baris<br>
+```php
+'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' => NULL)
+```
+<br>
+menjadi <br>
+```php
+'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' =>'21.06'),
+```
+<br>Tambahkan baris migrasi untuk [versi baru], seperti contoh berikut: <br>
+```php
+'21.06' => array('migrate' => migrasi_2106_ke_2107, 'nextVersion' => NULL)
+```
+1. Buat file migrasi baru, misalnya : 
+```php
+migrasi_2106_ke_2107.php
+dan
+migrasi_premium_2107.php
+```
+dan sesuaikan isinya.
 1. Hapus dan install ulang folder `desa` menggunakan `desa-contoh`. Ini untuk menjamin contoh data awal nanti tidak berisi data tidak terduga. 
 1. Lengkapi contoh data awal menggunakan langkah berikut:
     1. Restore database ke contoh data awal untuk [versi lama].
