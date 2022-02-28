@@ -27,8 +27,10 @@ Pada Daftar Penerima, terdapat beberapa tombol dan filter dengan fungsi diantara
    c. --Pilih Jenis Vaksin--, digunakan untuk memfilter jenis vaksin yang telah diberikan ke penerima vaksin, seperti : Covovax, Zififax, Sinovac, Astrazeneca, Sinopharm, Moderna, Pfizer, Novavax, Jhonson&jhonson, Biofarma, dsb.
 
    d. Filter berdasarkan tanggal diterima.
+
    e. Filter berdasarkan rentang umur.
-   f. Filter sesuai dengan pencarian tertentu.
+
+   f. Filter sesuai dengan pencarian tertentu (disertai fitur auto complete jadi memudahkan untuk mencari nama warga pada daftar penerima vaksin).
 
 3. Tombol Aksi
 
