@@ -44,13 +44,13 @@ Untuk Mencari Kelompok Kategori masukkan kata kunci di kolom pencarian lalu klik
 
 ## Menambah Kelompok
 Untuk Menambah Kelompok Klik Tambah Kelompok Baru seperti gambar berikut
-![tmbhkelm](https://user-images.githubusercontent.com/51182125/93022188-feec5700-f611-11ea-8174-487ecbcab1df.png)
+![tmbhkelm](https://user-images.githubusercontent.com/30171560/156069248-923926ec-0b05-446f-ace7-a6c5417cb198.PNG)
 
 ![datakel](https://user-images.githubusercontent.com/51182125/93023210-8e483900-f617-11ea-98d6-0dd1a9757725.png)
 
 ## Melihat Rincian Anggota Kelompok
 
-![rincianrtm](https://user-images.githubusercontent.com/51182125/93024675-424ec180-f622-11ea-91d9-702611f1d78d.png)
+![rincianrtm](https://user-images.githubusercontent.com/30171560/156069241-7754d9e0-fe0f-4c55-88b2-ff71f668dd41.PNG)
 
 ## Menambah Anggota Kelompok
 
