@@ -113,4 +113,4 @@ Pada Laporan Rekap, terdapat beberapa tombol dengan fungsi diantaranya:
 a. Cetak, digunakan mencetak laporan rekap penerima vaksin.
 b. Unduh, digunakan untuk mengunduh laporan rekap penerima vaksin, file berupa excel.
 
-<img width="100%" alt="10  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721371-e8d685ba-011d-4bf4-8a04-7e276a1cb742.PNG">
+<img width="100%" alt="10  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156061227-fc890882-85c0-4e6b-a3ae-5044d3c59b10.PNG">
