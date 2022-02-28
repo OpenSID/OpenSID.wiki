@@ -2,8 +2,8 @@ Aplikasi OpenSID didukung oleh beberapa tema yang menarik bagi pengunjung websit
 
 Tema bebas dikembangkan oleh siapa saja. Tema tambahan yang terdaftar adalah pihak ketiga yang bekerjasama dengan OpenDesa. Bagi yang berminat menyediakan tema tambahan dapat melihat penjelasan lebih lanjut di [[Informasi-bagi-penyedia-tema-pihak-ketiga]].
 
-# 1. TEMA KLASIK
-![Tema Klasik](https://user-images.githubusercontent.com/57283157/121661714-1429df80-cad7-11eb-93f5-dfe0d42ffd68.png)
+# 1. TEMA ESENSI
+![Tema Esensi](https://user-images.githubusercontent.com/30171560/156067889-1899ef53-1ac8-4d16-9ab2-acf1f73b31ed.PNG)
 
 INFO :
 - Responsive : 👎  
