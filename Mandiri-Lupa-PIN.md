@@ -21,9 +21,11 @@ setelah klik tombol email:
 4. Pesan yang yang diterima seperti berikut:
 
 pesan di telegram seperti gambar dibawah ini:
+
 <img width="50%" alt="halaman-masuk-layanan-mandiri" src="https://user-images.githubusercontent.com/68048807/151653555-934ef27c-1d62-4cbf-a163-d8bfed31e1c7.jpeg">
 
 pesan di email seperti gambar dibawah ini:
+
 <img width="50%" alt="halaman-masuk-layanan-mandiri" src="https://user-images.githubusercontent.com/30171560/156077865-2981ff4d-9033-4b1d-91b8-c74508d6e215.PNG">
 
 5. Apabila sudah melakukan langkah tersebut dan belum menerima pesan di telegram/email maka di ulangi lagi dengan klik tombol **Masuk**, kemudian ulangi dari langkah 1. 
