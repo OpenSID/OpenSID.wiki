@@ -109,7 +109,7 @@ Untuk Membuat laporan rekap dapat dilakukan dengan langkah-langkah berikut:
 <img width="100%" alt="9  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721370-16342691-c8e2-4db9-86dd-149006d958c4.PNG">
 
 ## Tombol pada Laporan Rekap sesuai dengan fungsinya
-Laporan Rekap di urutkan berdasarkan nama desa. Pada Laporan Rekap, terdapat beberapa tombol dengan fungsi diantaranya:
+Laporan Rekap di urutkan berdasarkan nama dusun. Pada Laporan Rekap, terdapat beberapa tombol dengan fungsi diantaranya:
 a. Cetak, digunakan mencetak laporan rekap penerima vaksin.
 b. Unduh, digunakan untuk mengunduh laporan rekap penerima vaksin, file berupa excel.
 
