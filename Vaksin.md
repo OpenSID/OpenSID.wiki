@@ -30,7 +30,7 @@ Pada Daftar Penerima, terdapat beberapa tombol dan filter dengan fungsi diantara
 
    e. Filter berdasarkan rentang umur.
 
-   f. Filter sesuai dengan pencarian tertentu (disertai fitur auto complete jadi memudahkan untuk mencari nama warga pada daftar penerima vaksin).
+   f. Filter sesuai dengan pencarian tertentu (disertai fitur auto complete yang memudahkan untuk mencari nama warga pada daftar penerima vaksin).
 
 3. Tombol Aksi
 
