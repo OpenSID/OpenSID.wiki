@@ -52,6 +52,10 @@ Untuk Menambah Kelompok Klik Tambah Kelompok Baru seperti gambar berikut
 
 ![rincianrtm](https://user-images.githubusercontent.com/30171560/156069241-7754d9e0-fe0f-4c55-88b2-ff71f668dd41.PNG)
 
+## Pencarian Kelompok
+
+![cari](https://user-images.githubusercontent.com/30171560/156069249-e29df5ba-856a-42a1-b3b9-6af1d06c4c15.PNG)
+
 ## Menambah Anggota Kelompok
 
 ![tmbhrtm](https://user-images.githubusercontent.com/51182125/93024167-9788d400-f61e-11ea-978e-f5d0d7b3d692.png)
