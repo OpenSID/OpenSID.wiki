@@ -61,7 +61,7 @@ Berikut ini tampilan rincian data suplemen:
 ![](https://user-images.githubusercontent.com/57283157/111893166-46c1c000-8a33-11eb-82b5-8399fdadb866.png)
 
 Saring data rincian suplemen:
-![](https://user-images.githubusercontent.com/68048807/151694809-d2e39762-dda3-4921-aff5-5b5c78c0735e.PNG)
+![](https://user-images.githubusercontent.com/30171560/156063653-0474ec7b-b9ee-4a43-9eb0-ff353eeba3eb.png)
 
 ### Tambah Warga Terdata Untuk Data Suplemen
 Klik tombol tambah data supelemn:
