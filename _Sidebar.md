@@ -32,6 +32,7 @@
 **[[Web Analisis]]**<br>
 **[[Web Pembangunan]]**<br>
 **[[Web Covid19]]**<br>
+**[[Web Vaksin]]**<br>
 **[[Web Statistik]]**<br>
 **[[Web Pengaduan]]**<br>
 
