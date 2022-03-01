@@ -12,11 +12,13 @@ Untuk Melakukan Pendataan Penerima Vaksin dapat dilakukan dengan langkah-langkah
 ## Tombol dan Filter pada Daftar Penerima sesuai dengan fungsinya
 
 Pada Daftar Penerima, terdapat beberapa tombol dan filter dengan fungsi diantaranya:
-1. Tombol Tambah Data dan Bersihkan
+1. Tombol Tambah Data, Impor dan Bersihkan
 
    a. Tombol Tambah Data digunakan untuk menambahkan daftar penerima vaksin.
 
-   b. Bersihkan digunakan untuk membersihkan filter yang sudah dipilih.
+   a. Tombol Impor digunakan untuk mengimpor data penerima vaksin.
+
+   c. Bersihkan digunakan untuk membersihkan filter yang sudah dipilih.
 
 2. Filter
 
