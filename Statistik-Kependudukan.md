@@ -48,6 +48,12 @@ Filter ini berguna untuk melihat status bantuan. Hal ini memudahkan pihak desa u
 
 ![penerima-bantuan-keluarga-filter](https://user-images.githubusercontent.com/14155050/151104572-5de205fa-a5a6-43f4-8b47-916af0ddd6b4.png)
 
+**Filter Tahun**
+
+Filter ini berguna untuk memudahkan pihak desa untuk melihat daftar bantuan berdasarkan pertahunnya.
+
+![penerima-bantuan-keluarga-filter](https://user-images.githubusercontent.com/30171560/156084879-5aa9500f-7db4-42b0-90b3-296f180a94c4.png)
+
 ### Tampilkan/Sembunyikan Kelompok Statistik
 
 ![statistiktampil](https://user-images.githubusercontent.com/51182125/93713733-f783fb00-fb87-11ea-8443-fe3aad8ec384.png)
