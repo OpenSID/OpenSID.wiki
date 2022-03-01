@@ -62,6 +62,29 @@ Setelah semua di isi maka dapat menyimpannya dengan tekan tombol **Simpan** atau
 
 <img width="100%" alt="4  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721362-58059307-ad81-4ae3-af9d-5dab16f17e22.PNG">
 
+### Impor
+
+- Impor data penerima vaksin
+
+<img width="100%" alt="4  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156083016-3a1b9e26-6023-4f0a-bb58-571415d95efd.PNG">
+
+Setelah pilih file excel maka dapat menyimpannya dengan tekan tombol **Impor**, lalu akan tampil halaman seperti dibawah ini:
+
+<img width="100%" alt="4  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156082512-d4821bd7-ed34-42b1-b38e-b6d78b71f9d5.PNG">
+
+
+- Unduh contoh format impor
+
+<img width="100%" alt="4  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156083021-87059ea4-4546-435a-9988-a83e71c05255.PNG">
+
+Setelah tekan tombol **Contoh Format Impor Data Penerima Vaksin**, lalu akan terunduh file excel dengan isi seperti dibawah ini:
+
+Vaksin:
+<img width="100%" alt="4  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156082517-06a802be-1e97-45c0-bc43-041058666904.PNG">
+
+Catatan:
+<img width="100%" alt="4  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156082519-ef1c0a80-7e86-464d-a2c2-5663f3ca1ae2.PNG">
+
 ### Tombol Aksi "Ubah Data Penerima"
 Pada tombol "Ubah Data Penerima", digunakan untuk mengubah data penerima. tampilan formulir dan fungsi sama seperti yang di Tambah Data.
 
