@@ -7,7 +7,7 @@ Untuk Melakukan Pendataan Penerima Vaksin dapat dilakukan dengan langkah-langkah
 2. Pilih Vaksin
 3. Pilih Daftar Penerima
 
-<img width="100%" alt="1  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721356-9327776a-4710-4b90-961c-0fcba0694c74.PNG">
+<img width="100%" alt="1  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156079532-eebcc612-85f0-4edc-b03c-3a606d021fb5.PNG">
 
 ## Tombol dan Filter pada Daftar Penerima sesuai dengan fungsinya
 
@@ -42,7 +42,7 @@ Pada Daftar Penerima, terdapat beberapa tombol dan filter dengan fungsi diantara
 
 4. Filter Per Halaman dengan jumlah yang akan ditampilkan per halamannya.
 
-<img width="100%" alt="2  Vaksin Covid" src="https://user-images.githubusercontent.com/68048807/151721360-f6203591-72db-48d6-997b-ca35fbbdc973.PNG">
+<img width="100%" alt="2  Vaksin Covid" src="https://user-images.githubusercontent.com/30171560/156079537-eb9070fd-e499-4800-a1f4-2196855c159a.PNG">
 
 <img width="100%" alt="3  Vaksin" src="https://user-images.githubusercontent.com/68048807/151722295-3bd927d7-aff4-44da-993d-4584555f6b66.PNG">
 
