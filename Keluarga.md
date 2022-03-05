@@ -39,6 +39,17 @@ Kependudukan > Keluarga > Pilih KK Penduduk > daftar Anggota Keluarga
 ![pecah kk](https://user-images.githubusercontent.com/35319600/52050441-226ca600-2583-11e9-8205-5c86923ee16c.png)
 ![pilih kepala keluarga baru](https://user-images.githubusercontent.com/35319600/52050761-2b11ac00-2584-11e9-866a-a7656c83afde.png)
 
+## Alur Kepala Keluarga Meninggal
+Kalau kepala keluarga meninggal, cara pengelolaan yg konsiten dengan ketentuan Dukcapil adalah sebagai berikut:
+
+1. Di halaman Penduduk, ganti status dasar penduduk (kepala keluarga) yang bersangkutan menjadi mati.
+2. Di halaman Keluarga, gunakan tombol aksi untuk pecah semua anggota keluarga yg ditinggal ke keluarga baru menggunakan No KK Sementera, dan pilihan kepala keluarga dari anggota
+3. Nanti kalau keluarga baru tersebut sudah memperoleh Kartu Keluarga baru, ganti Nomor KK Sementara menjadi no KK baru
+
+![image](https://user-images.githubusercontent.com/249563/156877829-6b6141de-9c5f-43fa-bfd1-0f71ab5fce71.png)
+
+Perhatikan bahwa ketentuan Dukcapil mengatakan bahwa Nomor KK melekat pada Kepala Keluarga dan tidak bisa digunakan lagi jika Kepala Keluarga meninggal. Yaitu akan melanggar ketentuan jika kepala keluarga pada Nomor KK tersebut diganti misalnya dengan istri.
+
 ## Cetak KK
 Fungsi Cetak KK seluruh database Penduduk desa
 ![cetak kk](https://user-images.githubusercontent.com/35319600/52050892-86439e80-2584-11e9-9536-afffb2f451ec.png)
