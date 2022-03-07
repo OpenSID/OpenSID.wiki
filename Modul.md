@@ -44,4 +44,6 @@ Gambar berikut menunjukkan tampilan menu modul utama setelah modul _Pertanahan_,
 
 <img width="80%" alt="tampilan-modul-setelah-dinonaktifkan" src="https://user-images.githubusercontent.com/33612251/58426893-79692e80-80d0-11e9-84df-0f386afeb7cc.png">
 
+### **Catatan** : Mengaktifkan / menonaktifkan modul hanya untuk pengelolaan data oleh pengguna pada bagian administrator saja (tidak akan mempengaruhi bagian lain). Misalnya, jika modul Penduduk dinon-aktifkan, saat ini tidak ada implikasi data penduduk keseluruhannya juga dinon-aktifkan. Yang terjadi hanya OpenSID itu, atau pengguna di mana modul itu dinonaktifkan, tidak dapat mengelola data penduduk.
+
 
