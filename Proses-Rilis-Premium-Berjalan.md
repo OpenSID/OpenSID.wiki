@@ -15,12 +15,12 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
 1. Kalau perbaikannya menambah migrasi baru, pastikan versi database di `donjo-app/helpers/opensid_helper.php` sudah benar, dan penamaan method terkait di file migrasi menggunakan versi database tersebut. Versi database menggunakan format `[yyyymmdd][nomor urut dua digit]`. Nomor urut rilis bug-fix mulai dari 41. Naikkan nomor urut setiap kali mengubah struktur database.
 
 1. Merge branch `perbaikan` ke branch `bug-fix`
-    ```
+```php
     git checkout bug-fix
     git pull
     git merge perbaikan
     git push
-    ```
+```
 
 ## Fitur baru & Perbaikan Teknis
 
@@ -33,16 +33,16 @@ Lakukan perbaikan di branch sendiri, katakan branch `perbaikan`. Sesudah siap, k
 1. Kalau perbaikannya menambah migrasi baru, pastikan versi database di `donjo-app/helpers/opensid_helper.php` sudah benar, dan penamaan method terkait di file migrasi menggunakan versi database tersebut. Versi database menggunakan format `[yyyymmdd][nomor urut dua digit]`. Nomor urut rilis rilis-dev mulai dari 71. Naikkan nomor urut setiap kali mengubah struktur database.
 
 1. Merge branch `perbaikan` ke branch `rilis-dev`
-    ```
+```php
     git checkout rilis-dev
     git pull
     git merge perbaikan
     git push
-    ```
+```
 
 ## Perbaharui tema dan package
 Sebelum melakukan rilis rev atau beta lakukan pembaharuan tema dan package terlebih dahulu, sbb"
-```
+```php
     composer update --no-dev
     git commit add .
     git commit -m "copmposer update"
@@ -51,7 +51,7 @@ Sebelum melakukan rilis rev atau beta lakukan pembaharuan tema dan package terle
 ## Rilis Beta dan Rilis Bug-Fix
 Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu setelah proses rilis (misalnya : tgl 8, 15, 22) jika ada perubahan di branch rilis-dev dan bug-fix. Sehingga akan ada 3 rilis susulan baik itu rilis beta maupun rilis bug-fix. Namun kasus tertentu, jika setelah dirilis terdapat error yang sangat mendesak dan tdk bisa menunggu, maka bisa langsung membuat perbaikan secepat mungkin.
 ### - Rilis Beta (untuk pengguna tester)
-    ```    
+```php
     git checkout -b rilis-dev
     git merge bug-fix
     git push [remote] rilis-dev
@@ -62,10 +62,10 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu setelah pros
     git commit -m "Obfuscate"
     git tag v[versi]-premium-beta[nn]
     git push [remote] -uf tag v[versi]-premium-beta[nn]
-    ```
+```
 
 ### - Rilis Bug-Fix
-    ```
+```php
     ​git checkout bug-fix
     git branch -D rilis-bug-fix
     git checkout -b rilis-bug-fix
@@ -74,7 +74,7 @@ Proses rilis beta dan rilis bug-fix dilakukan 1 kali dalam seminggu setelah pros
     git commit -m "Obfuscate"
     git tag v[versi]-premium-rev[nn]
     git push [remote] -uf tag v[versi]-premium-rev[nn]
-    ```
+```
 
 **# Catatan:** 
 * unduh [make_obfuscate.php](https://gist.github.com/afa28/49ca5e6a63802944c8d2ab21cad0b4ab)
