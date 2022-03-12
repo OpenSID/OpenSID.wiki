@@ -6,8 +6,7 @@ Panduan ini khusus untuk teman-teman yang tertarik untuk melakukan instalasi Ope
 2. Instalasi Docker
 3. Instalasi Docker Compose
 4. Clone repository
-5. Siapkan konfigurasi
-6. Jalankan Instalasi
+5. Jalankan Instalasi
 
 ## 1. Kebutuhan Sistem
 Docker sendiri dapat berjalan lancar di server VPS dengan RAM 1GB dan 1 vCPU, namun sangat direkomendasikan menggunakan spesifikasi yang lebih besar.
@@ -82,89 +81,47 @@ docker-compose
 Selengkapnya untuk instalasi docker compose dapat merujuk ke https://docs.docker.com/compose/install/
 
 ## 4. Clone repository
-Sembari menanti PR [#2677](https://github.com/OpenSID/OpenSID/pull/2677) di-merge, kita unduh/clone dari repository berikut yang telah tersedia konfigurasi docker-nya
 
-```
-git clone -b docker-deployment https://github.com/samsulmaarif/OpenSID.git
+Clone/Unduh repositori OpenSID dengan perintah berikut:
+
+```bash
+git clone -b umum https://github.com/OpenSID/OpenSID.git
 cd OpenSID
 ```
 
-## 5. Siapkan konfigurasi
-Default konfigurasi dari repo tersebut file `docker-compose.yml`-nya adalah sebagai berikut
+Download repo [samsulmaarif/opensid-docker](https://github.com/samsulmaarif/opensid-docker/archive/refs/heads/master.zip), lalu copy/salin folder `.docker` dan berkas `docker-compose.yml` ke dalam folder OpenSID sehingga struktur direktorinya menjadi seperti ini:
 
-```yaml
-version: "3.1"
-services:
-
-  webserver:
-    image: nginx:alpine
-    restart: always
-    depends_on:
-      - php
-    networks:
-      - frontend
-    ports:
-      - 80:80
-    volumes:
-      - ./:/public_html
-      - ./.docker/nginx.conf:/etc/nginx/nginx.conf
-
-  php:
-    networks:
-      - backend
-      - frontend
-    build:
-      context: ./
-      dockerfile: .docker/Dockerfile.php
-    ports:
-      - 9000:9000
-    depends_on:
-      - db
-    volumes:
-      - ./:/public_html
-      - ./.docker/php-fpm.conf:/usr/local/etc/php-fpm.d/www.conf
-
-  db:
-    restart: always
-    build:
-      context: ./
-      dockerfile: .docker/Dockerfile.db
-    networks:
-      - backend
-    environment:
-      # MYSQL_ROOT_PASSWORD: rahasia
-      MYSQL_RANDOM_ROOT_PASSWORD: 1
-      MYSQL_DATABASE: opensid
-      MYSQL_USER: opensid
-      MYSQL_PASSWORD: rahasia
-    volumes:
-      - db_data:/var/lib/mysql
-
-  phpmyadmin:
-    image: phpmyadmin/phpmyadmin
-    restart: always
-    networks:
-      - frontend
-      - backend
-    environment:
-      PMA_HOST: db
-      PMA_PORTS: 3306
-      UPLOAD_LIMIT: 100M
-      HIDE_PHP_VERSION: 1
-    ports:
-      - 8081:80
-    volumes:
-      - /sessions
-
-volumes:
-  db_data:
-
-networks:
-  frontend:
-  backend:
+```
+├── assets
+├── cacert.pem
+├── catatan_rilis.md
+├── catatan_singkat_library_yang_digunakan.md
+├── contoh_data_awal_20220301.sql
+├── desa
+├── desa-contoh
+├── .docker
+├── docker-compose.yml
+├── donjo-app
+├── favicon.ico
+├── .git
+├── .gitattributes
+├── .github
+├── .gitignore
+├── htaccess.txt
+├── idm_2022_3301092008.json
+├── index.php
+├── LICENSE
+├── logs
+├── README.md
+├── securimage
+├── system
+├── template-surat
+├── themes
+├── vendor
+└── version.json
 ```
 
-lakukan perubahan jika diperlukan, misal Anda ingin mengubah password MySQL-nya, ganti `rahasia` dengan password yang lebih aman.
+lakukan perubahan yang diperlukan pada berkas `docker-compose.yml`, misal Anda ingin mengubah password MySQL-nya, ganti `rahasia` dengan password yang lebih aman.
 
 Selanjutnya, buat/salin folder `desa` dari `desa-contoh`
 
@@ -183,7 +140,7 @@ $db['default']['database'] = 'opensid';
 
 > *CATATAN*: db hostname harus ditulis sebagai `db`, jika tidak, aplikasi akan error karena tidak dapat terhubung dengan database. Kecuali Anda mengubah file `docker-compose.yml` pada bagian nama service db.
 
-## 6. Jalankan Instalasi
+## 5. Jalankan Instalasi
 Jika proses di atas sudah dilakukan, sekarang saatnya kita jalankan proses deployment-nya.
 
 ```bash
