@@ -148,7 +148,3 @@ docker-compose up --build
 Tunggu hingga sekitar 10-30 menit. Kecepatannya tentunya tergantung dari spesifikasi server Anda dan koneksi internet yang digunakan. Setelah selesai, silakan akses melalui browser di url http://localhost atau http://ip-server
 
 Sekian!
-
-## 
-- Jika ada pertanyaan, silakan ajukan melalui issue berikut https://github.com/OpenSID/OpenSID/issues/431 
-- Saya [Samsul Ma'arif](https://github.com/samsulmarif) akan bantu jawab di masa senggang.
