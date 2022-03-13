@@ -90,5 +90,6 @@ silakan unduh filenya dibawah ini:
 [PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8063011/PENGATURAN.BAGAN.SOTK.pdf)
 
 ## Video Tutorial 👍 
-<br>1.Video tutorial OpenSID Modul Pemerintah Desa "Entry Data Aparatur Desa" : https://youtu.be/tbKpGjz3RYg
-<br>2.Video tutorial OpenSID Modul Pemerintah Desa "Setting Bagan Pemerintahan Desa (SOTK)" : https://www.youtube.com/watch?v=hzKyjueT4RU
+1.Video tutorial OpenSID Modul Pemerintah Desa "Entry Data Aparatur Desa" : https://youtu.be/tbKpGjz3RYg
+<br>
+2.Video tutorial OpenSID Modul Pemerintah Desa "Setting Bagan Pemerintahan Desa (SOTK)" : https://www.youtube.com/watch?v=hzKyjueT4RU
