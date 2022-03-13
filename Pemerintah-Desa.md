@@ -81,9 +81,6 @@ Berdasarkan uraian di atas, maka pengaturan default untuk penandatangan surat ad
 Untuk lebih jelasnya perhatikan gambar berikut.
 <br><br><img src="https://user-images.githubusercontent.com/39736008/97398386-bd8fdc80-191d-11eb-920a-7c183a6e7e11.png" width="80%">
 
-## Video Tutorial
-Video tutorial OpenSID Modul Pemerintah Desa : https://youtu.be/tbKpGjz3RYg
-
 ## Pengaturan Bagan SOTK
 Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan gambar dibawah ini :
 ![data bagan](https://user-images.githubusercontent.com/45189822/153924621-0a9fbf3a-86a2-410b-9e71-4ca8fa7a205a.jpg)
@@ -91,3 +88,7 @@ Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan
 
 silakan unduh filenya dibawah ini:
 [PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8063011/PENGATURAN.BAGAN.SOTK.pdf)
+
+## Video Tutorial 👍 
+Video tutorial OpenSID Modul Pemerintah Desa "Entry Data Aparatur Desa" : https://youtu.be/tbKpGjz3RYg
+Video tutorial OpenSID Modul Pemerintah Desa "Setting Bagan Pemerintahan Desa (SOTK)" : https://www.youtube.com/watch?v=hzKyjueT4RU
