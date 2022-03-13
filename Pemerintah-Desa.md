@@ -92,4 +92,4 @@ silakan unduh filenya dibawah ini:
 ## Video Tutorial 👍 
 1.Video tutorial OpenSID Modul Pemerintah Desa "Entry Data Aparatur Desa" : https://youtu.be/tbKpGjz3RYg
 <br>
-2.Video tutorial OpenSID Modul Pemerintah Desa "Setting Bagan Pemerintahan Desa (SOTK)" : https://www.youtube.com/watch?v=hzKyjueT4RU
+2.Video tutorial OpenSID Modul Pemerintah Desa "Setting Bagan SOTK" : https://www.youtube.com/watch?v=hzKyjueT4RU
