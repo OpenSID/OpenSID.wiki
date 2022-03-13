@@ -49,11 +49,20 @@ Contoh pengisian :
 
    $config["protocol"] = "smtp";
 
-   $config["smtp_host"]  = "ssl://smtp.googlemail.com";
+   $config["smtp_host"]  = "ssl://smtp.gmail.com";
 
    **$config["smtp_user"]  = "contoh@gmail.com";**
 
    **$config["smtp_pass"]  = "password";**
 
    $config["smtp_port"]  = 465;
+
+
+
+## Jika Terkendala error Log "Exception: 220 smtp.gmail.com ESMTP......"
+   pergi ke : https://accounts.google.com/b/0/DisplayUnlockCaptcha dan tekan ijinkan akses
+
+   * Jangan lupa untuk mengaktifkan IMAP di email anda
+
+   ![Untitled](https://user-images.githubusercontent.com/35319600/158046154-a4f56a1b-bb3f-4b80-bdad-5ffeab258c4e.jpg)
 
