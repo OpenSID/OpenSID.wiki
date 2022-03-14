@@ -83,11 +83,16 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 
 ## Pengaturan Bagan SOTK
 Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan gambar dibawah ini :
-![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158195627-c325d680-e5f3-4804-9e21-48eb45b59eee.png)
+![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158201574-a04024b7-ed67-4971-a3e5-f74934de3f01.png)
+
 ### Keterangan
-<br>Untuk Jumlah Kepala Dusun atau sebutan lainnya perlu diperhatikan dibawah ini:
-<br><br>1. Jumlah Kepala Dusun 6 (enam ke 1 sampai , maka isikan Bagan-tingkat : 4  dan Bagan-offset : 0;
-<br><br>2. Jumlah Kepala Dusun tujuh sampai enam isikan Bagan-tingkat : 4  dan Bagan-offset : 0;
+Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu diperhatikan dibawah ini:
+1. Kepala Dusun ke 1 sampai ke 6 isikan nilai bagan-tingkat = 4 dan bagan-offset= 0 ;
+2. Kepala Dusun ke 7 sampai ke 12 isikan nilai bagan-tingkat = 5 dan bagan-offset= 0 ;
+3. Kepala Dusun ke 13 sampai ke 18 isikan nilai bagan-tingkat = 6 dan bagan-offset = 0 ;
+4. dst...
+Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) agar hasil layouts bagan tidak menyempit dan dapat menampilkan foto masing-masing aparatur desa/kelurahan/ atau sebutan lain.
+
 ![gambar bagan sotk](https://user-images.githubusercontent.com/45189822/158195740-833c46e4-6c27-4e61-aadd-c3c61f45aadb.png)
 
 silakan unduh filenya dibawah ini:
