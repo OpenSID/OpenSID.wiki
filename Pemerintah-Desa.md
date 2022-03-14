@@ -1,3 +1,5 @@
+
+[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8245749/PENGATURAN.BAGAN.SOTK.pdf)
 <h1 align="center">Pemerintah Desa</h1>
 
 ![Sistem Informasi Desa Mutih Kulon Desa Mutihkulon - Pengurus - Google Chrome 21_02_2021 23 05 21](https://user-images.githubusercontent.com/51182125/108631137-2128b180-749b-11eb-8181-9361e5d01822.png)
