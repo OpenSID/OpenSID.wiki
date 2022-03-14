@@ -1,5 +1,5 @@
 
-[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8245749/PENGATURAN.BAGAN.SOTK.pdf)
+
 <h1 align="center">Pemerintah Desa</h1>
 
 ![Sistem Informasi Desa Mutih Kulon Desa Mutihkulon - Pengurus - Google Chrome 21_02_2021 23 05 21](https://user-images.githubusercontent.com/51182125/108631137-2128b180-749b-11eb-8181-9361e5d01822.png)
@@ -89,7 +89,7 @@ Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan
 ![gambar bagan](https://user-images.githubusercontent.com/45189822/153924687-fea9e87e-37e8-4540-98ac-a27453fd5f4d.jpg)
 
 silakan unduh filenya dibawah ini:
-[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8063011/PENGATURAN.BAGAN.SOTK.pdf)
+[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8245749/PENGATURAN.BAGAN.SOTK.pdf)
 
 ## Video Tutorial 👍 
 1.Video tutorial OpenSID Modul Pemerintah Desa "Entry Data Aparatur Desa" : https://youtu.be/tbKpGjz3RYg
