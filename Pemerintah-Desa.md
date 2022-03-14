@@ -92,6 +92,7 @@ Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu di
 4. dst...
 Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) agar hasil layouts bagan tidak menyempit dan dapat menampilkan foto masing-masing aparatur desa/kelurahan/ atau sebutan lain.
 ![gambar bagan sotk](https://user-images.githubusercontent.com/45189822/158195740-833c46e4-6c27-4e61-aadd-c3c61f45aadb.png)
+<br>
 silakan unduh filenya dibawah ini:
 [PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8246100/PENGATURAN.BAGAN.SOTK.pdf)
 ## Video Tutorial 👍 
