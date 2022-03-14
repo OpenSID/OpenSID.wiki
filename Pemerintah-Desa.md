@@ -1,5 +1,3 @@
-
-
 <h1 align="center">Pemerintah Desa</h1>
 
 ![Sistem Informasi Desa Mutih Kulon Desa Mutihkulon - Pengurus - Google Chrome 21_02_2021 23 05 21](https://user-images.githubusercontent.com/51182125/108631137-2128b180-749b-11eb-8181-9361e5d01822.png)
@@ -86,6 +84,10 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 ## Pengaturan Bagan SOTK
 Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan gambar dibawah ini :
 ![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158195627-c325d680-e5f3-4804-9e21-48eb45b59eee.png)
+### Keterangan
+<br>Untuk Jumlah Kepala Dusun atau sebutan lainnya perlu diperhatikan dibawah ini:
+<br><br>1. Jumlah Kepala Dusun 6 (enam ke 1 sampai , maka isikan Bagan-tingkat : 4  dan Bagan-offset : 0;
+<br><br>2. Jumlah Kepala Dusun tujuh sampai enam isikan Bagan-tingkat : 4  dan Bagan-offset : 0;
 ![gambar bagan sotk](https://user-images.githubusercontent.com/45189822/158195740-833c46e4-6c27-4e61-aadd-c3c61f45aadb.png)
 
 silakan unduh filenya dibawah ini:
