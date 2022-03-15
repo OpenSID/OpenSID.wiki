@@ -100,15 +100,11 @@ Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu di
 3. Kepala Dusun ke 13 sampai ke 18 isikan nilai bagan-tingkat = 5 dan bagan-offset = 0 ;
 4. dst...
 
-Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) agar hasil layouts bagan tidak menyempit dan dapat menampilkan foto masing-masing aparatur desa/kelurahan/ atau sebutan lain.
+* Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) agar hasil layouts bagan tidak menyempit dan dapat menampilkan foto masing-masing aparatur desa/kelurahan/ atau sebutan lain.
 
-Setelah semua data Aparatur Pemerintahan Desa selesai di entry bagannya, selanjutnya cek hasilnya dengan klik tombol aksi "Bagan Organisasi" pilih tampilan "bagan Tanpa BPD", atau "Bagan Dengan BPD". ![tombol aksi lihat hasil bagan sotk](https://user-images.githubusercontent.com/45189822/158310627-a1ca88c5-3c58-4af5-9975-13e9c1578d24.png)
+* Setelah semua data Aparatur Pemerintahan Desa selesai di entry bagannya, selanjutnya cek hasilnya dengan klik tombol aksi "Bagan Organisasi" pilih tampilan "bagan Tanpa BPD", atau "Bagan Dengan BPD". ![tombol aksi lihat hasil bagan sotk](https://user-images.githubusercontent.com/45189822/158310627-a1ca88c5-3c58-4af5-9975-13e9c1578d24.png)
 
 ![hasil bagan](https://user-images.githubusercontent.com/45189822/158312052-c20f20e5-da3b-414d-9dac-ed06151384b5.png)
-
-
-
-![sotk_non_bpd](https://user-images.githubusercontent.com/45189822/158304218-76f36b81-e3d3-42e1-8967-a184fa817b09.png)
 
 silakan unduh filenya dibawah ini:
 [PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8250038/PENGATURAN.BAGAN.SOTK.pdf)
