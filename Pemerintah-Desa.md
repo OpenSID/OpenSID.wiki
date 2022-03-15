@@ -85,7 +85,10 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 Untuk pengaturan bagan struktur organisasi pemerintah desa caranya sebagai berikut:
 1. Klik tombol aksi "Ubah Data" ![klik tombol aksi ubah data](https://user-images.githubusercontent.com/45189822/158306204-a34cfebc-0941-457b-aba0-c4915fbcb750.png) 
 
-2. ....
+2. Isikan kolom Atasan, Bagan-Tingkat, dan Bagan-Offset ![form bagan](https://user-images.githubusercontent.com/45189822/158307868-fba1d085-6d8e-4e8b-9c36-827a3d8b7f7d.png)
+
+
+3........
 
 
 
