@@ -83,9 +83,8 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 
 ## Pengaturan Bagan SOTK
 Untuk pengaturan bagan struktur organisasi pemerintah desa caranya sebagai berikut:
-1. 
-![klik tombol aksi ubah data](https://user-images.githubusercontent.com/45189822/158306204-a34cfebc-0941-457b-aba0-c4915fbcb750.png)
-Klik tombol aksi "Ubah Data"
+1. ![klik tombol aksi ubah data](https://user-images.githubusercontent.com/45189822/158306204-a34cfebc-0941-457b-aba0-c4915fbcb750.png) Klik tombol aksi "Ubah Data"
+
 2. ....
 
 
