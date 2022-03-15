@@ -83,7 +83,8 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 
 ## Pengaturan Bagan SOTK
 Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan gambar dibawah ini :
-![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158201574-a04024b7-ed67-4971-a3e5-f74934de3f01.png)
+[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8250038/PENGATURAN.BAGAN.SOTK.pdf)
+
 ### Keterangan
 Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu diperhatikan dibawah ini:
 1. Kepala Dusun ke 1 sampai ke 6 isikan nilai bagan-tingkat = 4 dan bagan-offset= 0 ;
