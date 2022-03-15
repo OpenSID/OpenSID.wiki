@@ -104,6 +104,7 @@ Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) aga
 
 Setelah semua data Aparatur Pemerintahan Desa selesai di entry bagannya, selanjutnya cek hasilnya dengan klik tombol aksi "Bagan Organisasi" pilih tampilan "bagan Tanpa BPD", atau "Bagan Dengan BPD". ![tombol aksi lihat hasil bagan sotk](https://user-images.githubusercontent.com/45189822/158310627-a1ca88c5-3c58-4af5-9975-13e9c1578d24.png)
 
+![hasil bagan](https://user-images.githubusercontent.com/45189822/158312052-c20f20e5-da3b-414d-9dac-ed06151384b5.png)
 
 
 
