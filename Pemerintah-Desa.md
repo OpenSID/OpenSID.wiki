@@ -83,7 +83,7 @@ Untuk lebih jelasnya perhatikan gambar berikut.
 
 ## Pengaturan Bagan SOTK
 Untuk pengaturan bagan struktur organisasi pemerintah desa perlu anda perhatikan gambar dibawah ini :
-[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8250038/PENGATURAN.BAGAN.SOTK.pdf)
+![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158304016-bf0a5b43-7cc6-4b7d-a583-5c752de1254c.png)
 
 ### Keterangan
 Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu diperhatikan dibawah ini:
@@ -95,7 +95,7 @@ Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) aga
 ![gambar bagan sotk](https://user-images.githubusercontent.com/45189822/158195740-833c46e4-6c27-4e61-aadd-c3c61f45aadb.png)
 
 silakan unduh filenya dibawah ini:
-[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8246100/PENGATURAN.BAGAN.SOTK.pdf)
+[PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8250038/PENGATURAN.BAGAN.SOTK.pdf)
 ## Video Tutorial 👍 
 1.Video tutorial OpenSID Modul Pemerintah Desa "Entry Data Aparatur Desa" : https://youtu.be/tbKpGjz3RYg
 <br>
