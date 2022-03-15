@@ -93,7 +93,6 @@ Untuk pengaturan bagan struktur organisasi pemerintah desa caranya sebagai berik
 
 5. Selanjutnya lakukan hal serupa (langkah nomor 1 sampai 4) untuk data Perangkat Desa lainnya.
 
-
 ### Keterangan
 Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu diperhatikan dibawah ini:
 1. Kepala Dusun ke 1 sampai ke 6 isikan nilai bagan-tingkat = 3 dan bagan-offset= 0 ;
@@ -102,6 +101,12 @@ Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu di
 4. dst...
 
 Intinya untuk 1 (satu) baris bagan-tingkat hanya boleh diisi dengan 6 (enam) agar hasil layouts bagan tidak menyempit dan dapat menampilkan foto masing-masing aparatur desa/kelurahan/ atau sebutan lain.
+
+Setelah semua data Aparatur Pemerintahan Desa selesai di entry bagannya, selanjutnya cek hasilnya dengan klik tombol aksi "Bagan Organisasi" pilih tampilan "bagan Tanpa BPD", atau "Bagan Dengan BPD". ![tombol aksi lihat hasil bagan sotk](https://user-images.githubusercontent.com/45189822/158310627-a1ca88c5-3c58-4af5-9975-13e9c1578d24.png)
+
+
+
+
 ![sotk_non_bpd](https://user-images.githubusercontent.com/45189822/158304218-76f36b81-e3d3-42e1-8967-a184fa817b09.png)
 
 silakan unduh filenya dibawah ini:
