@@ -104,7 +104,7 @@ Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu di
 
 * Setelah semua data Aparatur Pemerintahan Desa selesai di entry bagannya, selanjutnya cek hasilnya dengan klik tombol aksi "Bagan Organisasi" pilih tampilan "bagan Tanpa BPD", atau "Bagan Dengan BPD". ![tombol aksi lihat hasil bagan sotk](https://user-images.githubusercontent.com/45189822/158310627-a1ca88c5-3c58-4af5-9975-13e9c1578d24.png)
 
-![hasil bagan](https://user-images.githubusercontent.com/45189822/158312052-c20f20e5-da3b-414d-9dac-ed06151384b5.png)
+* Hasilnya sebagaimana gambar dibawah ini ![hasil bagan](https://user-images.githubusercontent.com/45189822/158312052-c20f20e5-da3b-414d-9dac-ed06151384b5.png)
 
 silakan unduh filenya dibawah ini:
 [PENGATURAN BAGAN SOTK.pdf](https://github.com/OpenSID/OpenSID/files/8250038/PENGATURAN.BAGAN.SOTK.pdf)
