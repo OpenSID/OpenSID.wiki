@@ -87,9 +87,11 @@ Untuk pengaturan bagan struktur organisasi pemerintah desa caranya sebagai berik
 
 2. Isikan kolom Atasan, Bagan-Tingkat, dan Bagan-Offset ![form bagan](https://user-images.githubusercontent.com/45189822/158307868-fba1d085-6d8e-4e8b-9c36-827a3d8b7f7d.png)
 
-
 3. Pengisian sebagaimana pada nomor 2 (dua) mengacu pada data parameter ini ![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158304016-bf0a5b43-7cc6-4b7d-a583-5c752de1254c.png)
 
+4. Setelah selesai jangan lupa klik "Simpan" ![simpan](https://user-images.githubusercontent.com/45189822/158308490-46ad265a-d599-4fd1-aba2-6ea39412e23a.png)
+
+5. Selanjutnya lakukan hal serupa (langkah nomor 1 sampai 4) untuk data Perangkat Desa lainnya.
 
 
 ### Keterangan
