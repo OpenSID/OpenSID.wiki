@@ -88,16 +88,9 @@ Untuk pengaturan bagan struktur organisasi pemerintah desa caranya sebagai berik
 2. Isikan kolom Atasan, Bagan-Tingkat, dan Bagan-Offset ![form bagan](https://user-images.githubusercontent.com/45189822/158307868-fba1d085-6d8e-4e8b-9c36-827a3d8b7f7d.png)
 
 
-3........
+3. Pengisian sebagaimana pada nomor 2 (dua) mengacu pada data parameter ini ![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158304016-bf0a5b43-7cc6-4b7d-a583-5c752de1254c.png)
 
 
-
-
-
-
-
-
-![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158304016-bf0a5b43-7cc6-4b7d-a583-5c752de1254c.png)
 
 ### Keterangan
 Untuk Jumlah Kepala Dusun atau sebutan lainnya yang lebih dari 6 (enam) perlu diperhatikan dibawah ini:
