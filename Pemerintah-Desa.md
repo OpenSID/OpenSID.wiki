@@ -89,7 +89,7 @@ Untuk pengaturan bagan struktur organisasi pemerintah desa caranya sebagai berik
 
 3. Pengisian sebagaimana pada nomor 2 (dua) mengacu pada data parameter ini ![data parameter bagan sotk](https://user-images.githubusercontent.com/45189822/158309122-6a03547c-6807-4a83-8adf-256467d3d1d1.png)
 
-4. Setelah selesai jangan lupa klik "Simpan" ![simpan](https://user-images.githubusercontent.com/45189822/158308490-46ad265a-d599-4fd1-aba2-6ea39412e23a.png)
+4. Setelah selesai jangan lupa klik "Simpan" ![simpan](https://user-images.githubusercontent.com/45189822/158309528-57d0ffb9-29b9-47da-a713-85a69222ddd1.png)
 
 5. Selanjutnya lakukan hal serupa (langkah nomor 1 sampai 4) untuk data Perangkat Desa lainnya.
 
