@@ -32,7 +32,11 @@ $app = require_once __DIR__.'/../../opensid-laravel/bootstrap/app.php';
 ```
 
 7. rename file .env.example menjadi .env dan sesuaikan konfigurasi database
-8. buat sebuah file dengan nama .htaccess dan pastekan script berikut 
+8. ubah url localhost pada file .env kemudian cari APP_URL disesuaikan dengan alamat domain Anda. 
+
+```APP_URL=http://localhost```
+
+9. buat sebuah file dengan nama .htaccess dan pastekan script berikut 
 ```
 DirectoryIndex index.php
 <IfModule mod_rewrite.c>
@@ -42,7 +46,7 @@ DirectoryIndex index.php
     RewriteRule ^((?!public/).*)$ public/$1 [L,NC]
 </IfModule>
 ```
-9. berikan permission 755 ke folder storage
+10. berikan permission 755 ke folder storage
 
 ### Cara Install Pada VPS 
 untuk cara install pada VPS pada dasarnya sama saja seperti cara instalasi di server local (langkah 1 - 6 ), hanya saja untuk point ke 7 silahkan sesuaikan root project ke folder opensid-api/public.<br>
