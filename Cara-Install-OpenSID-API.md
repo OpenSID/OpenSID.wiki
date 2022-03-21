@@ -18,9 +18,19 @@ untuk melakukan instalasi ke sharehosting, silahkan ikuti langkah2 berikut ini :
 3. Extract file opensid-laravel.zip
 4. Buka folder yang baru diextract yaitu opensid-laravel (nama folder dapat disesuaikan dengan yang Anda inginkan)
 5. Rename folder public menjadi opensid-laravel kemudian pindahkan ke folder public_html dengan cara klik kanan move /public_html/
-6. Buka file index.php kemudian pada file tersebut cari dan ubah script seperti berikut :
-   require __DIR__.'/../vendor/autoload.php'; **diubah menjadi** require __DIR__.'/../../opensid-laravel/vendor/autoload.php';
-   $app = require_once __DIR__.'/../bootstrap/app.php'; **diubah menjadi** $app = require_once __DIR__.'/../../opensid-laravel/bootstrap/app.php';
+6. Buka file index.php kemudian pada file tersebut cari dan ubah script seperti berikut : 
+```
+require __DIR__.'/../vendor/autoload.php'; 
+$app = require_once __DIR__.'/../bootstrap/app.php'; 
+```
+
+   **diubah menjadi** 
+
+```
+require __DIR__.'/../../opensid-laravel/vendor/autoload.php';
+$app = require_once __DIR__.'/../../opensid-laravel/bootstrap/app.php';
+```
+
 7. rename file .env.example menjadi .env dan sesuaikan konfigurasi database
 8. buat sebuah file dengan nama .htaccess dan pastekan script berikut 
 ```
