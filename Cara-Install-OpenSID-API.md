@@ -3,9 +3,9 @@ OpenSID API adalah sebuah sistem tambahan yang menghubungkan OpenSID agar bisa m
 OpenSID API di install secara terpisah dari OpenSID, tetapi tetap harus bisa melakukan koneksi ke database OpenSID sebagai sumber informasi yang akan digunakan.
 
 ### Cara Install Di Server Local
-1. git clone https://github.com/OpenSID/opensid-api.git
-2. cd opensid-api && composer install
-3. cp .env.example .env
+1. git clone https://github.com/OpenSID/opensid-laravel.git
+2. cd opensid-laravel && composer install
+3. copyfile .env.example dan rename file .env
 4. silahkan sesuaikan konfigurasi database pada file .env
 5. php artisan migrate
 6. php artisan jwt:secret
@@ -13,10 +13,16 @@ OpenSID API di install secara terpisah dari OpenSID, tetapi tetap harus bisa mel
 
 ### Cara Install Pada Share Hosting
 untuk melakukan instalasi ke sharehosting, silahkan ikuti langkah2 berikut ini : 
-1. upload source code opensid-api yang telah anda download dari github ke folder public_html 
-2. unzip file opensid-api.zip
-3. rename file .env.example menjadi .env dan sesuaikan konfigurasi database
-4. buat sebuah file dengan nama .htaccess dan pastekan script berikut 
+1. Buka halaman File Manager pada Cpanel Anda.
+2. Upload source code opensid-laravel yang telah anda download dari github
+3. Extract file opensid-laravel.zip
+4. Buka folder yang baru diextract yaitu opensid-laravel (nama folder dapat disesuaikan dengan yang Anda inginkan)
+5. Rename folder public menjadi opensid-laravel kemudian pindahkan ke folder public_html dengan cara klik kanan move /public_html/
+6. Buka file index.php kemudian pada file tersebut cari dan ubah script seperti berikut :
+   require __DIR__.'/../vendor/autoload.php'; **diubah menjadi** require __DIR__.'/../../opensid-laravel/vendor/autoload.php';
+   $app = require_once __DIR__.'/../bootstrap/app.php'; **diubah menjadi** $app = require_once __DIR__.'/../../opensid-laravel/bootstrap/app.php';
+7. rename file .env.example menjadi .env dan sesuaikan konfigurasi database
+8. buat sebuah file dengan nama .htaccess dan pastekan script berikut 
 ```
 DirectoryIndex index.php
 <IfModule mod_rewrite.c>
@@ -26,7 +32,7 @@ DirectoryIndex index.php
     RewriteRule ^((?!public/).*)$ public/$1 [L,NC]
 </IfModule>
 ```
-6. berikan permission 755 ke folder storage
+9. berikan permission 755 ke folder storage
 
 ### Cara Install Pada VPS 
 untuk cara install pada VPS pada dasarnya sama saja seperti cara instalasi di server local (langkah 1 - 6 ), hanya saja untuk point ke 7 silahkan sesuaikan root project ke folder opensid-api/public.<br>
