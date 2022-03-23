@@ -4,7 +4,7 @@ OpenSID API di install secara terpisah dari OpenSID, tetapi tetap harus bisa mel
 
 ### Cara Install Di Server Local
 1. git clone https://github.com/OpenSID/opensid-laravel.git atau unduh dari file yang dibagikan
-2. cd opensid-laravel && composer install --no-dev
+2. cd opensid-laravel && composer install
 3. copyfile .env.example dan rename file .env
 4. silahkan sesuaikan konfigurasi database pada file .env
 5. php artisan migrate
