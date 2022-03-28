@@ -181,7 +181,7 @@
 * [[Jam Kerja]]
 * [[Hari Libur]]
 * [[Kehadiran]]
-* [[Pengaduan]]
+* [Pengaduan](Pengaduan-Presensi)
 
 **Halaman Layanan Mandiri**
 * [[Mandiri Login]]
