@@ -12,3 +12,13 @@ origin  https://github.com/OpenSID/opensid-laravel.git (push)
 5. Pastikan bahwa ada pada branch "main". untuk cek remote pada terminal dengan cara ketik "git branch".
 6. Apabila belum ada pada branch "main", maka perlu pindah branch dengan cara ketik "git checkout main". 
 7. Ketikan "git pull origin main", tunggu sampai proses update selesai.  
+8. Ketik "php artisan serve" untuk menjalankannya.
+
+### Cara Update Pada Share Hosting
+untuk melakukan update ke sharehosting, silahkan ikuti langkah2 berikut ini :
+1. Buka halaman File Manager pada Cpanel Anda.
+2. Backup terlebih dahulu file opensid-laravel yang berada di cpanel.
+3. Compress semua Source code opensid-laravel yang telah diupdate dari github (kecuali folder public dan file .env).
+4. Upload opensid-laravel.zip ke cpanel hosting Anda.
+5. Extract file opensid-laravel.zip
+
