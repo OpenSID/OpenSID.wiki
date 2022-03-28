@@ -190,6 +190,9 @@
 * [[Mandiri Ganti PIN]]
 * [[Mandiri Verifikasi]]
 
+**Halaman Presensi / Kehadiran Perangkat Desa**
+* [[Kehadiran Masuk]]
+* [[Kehadiran Beranda]]
 
 ## Lainnya
 **Dll**
