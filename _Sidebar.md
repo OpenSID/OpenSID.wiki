@@ -176,6 +176,13 @@
 * [[Pendapat]]
 * [[Pengaturan Layanan Mandiri]]
 
+**Presensi**
+* [Pengaturan](Pengaturan-Presensi)
+* [[Jam Kerja]]
+* [[Hari Libur]]
+* [[Kehadiran]]
+* [[Pengaduan]]
+
 **Halaman Layanan Mandiri**
 * [[Mandiri Login]]
 * [Mandiri Daftar](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
@@ -190,7 +197,7 @@
 * [[Mandiri Ganti PIN]]
 * [[Mandiri Verifikasi]]
 
-**Halaman Presensi / Kehadiran Perangkat Desa**
+**Halaman Kehadiran Perangkat Desa**
 * [[Kehadiran Masuk]]
 * [[Kehadiran Beranda]]
 
