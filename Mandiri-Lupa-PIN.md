@@ -1,6 +1,6 @@
 <h1 align="center">Mandiri Lupa PIN</h1>
 
-Layanan Mandiri menyediakan fitur lupa PIN sehingga apabila pengguna lupa dengan PIN yang biasa digunakan, maka dapat dilakukan reset PIN dengan catatan sudah memiliki akun telegram yang sudah diverifikasi, karena PIN yang di reset akan dikirimkan ke telegram. Berikut langkah-langkahnya:
+Layanan Mandiri menyediakan fitur lupa PIN sehingga apabila pengguna lupa dengan PIN yang biasa digunakan, maka dapat dilakukan reset PIN dengan catatan sudah memiliki akun telegram atau email yang sudah diverifikasi, karena PIN yang di reset akan dikirimkan ke telegram atau email. Berikut langkah-langkahnya:
 
 1. Buka Halaman Masuk pada Layanan Mandiri, kemudian klik tombol Lupa PIN
 
