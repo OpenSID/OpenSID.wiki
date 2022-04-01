@@ -2,13 +2,13 @@
 
 Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/OpenSID/OpenSID/releases), OpenSID menyediakan installer yang memudahkan proses menginstall awal OpenSID di Windows. 
 
-Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 22.03, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
+Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 22.04, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [OpenSID-22.03.exe 64 bit](https://drive.google.com/file/d/1Ec0gVL_041v7HYY55MEkuuW4fxAMDS2X/view?usp=sharing)
-2. Jalankan installer <em>[Install_OpenSID-22.03.exe_64_bit.exe]</em>
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [OpenSID-22.04.exe 64 bit](https://drive.google.com/file/d/1Mz6A7XHkf1dsvheIN6z2uuv3ehNw7eGQ/view?usp=sharing)
+2. Jalankan installer <em>[Install_OpenSID-22.04.exe_64_bit.exe]</em>
 
-atau bisa menggunakan script installer berikut [setup_opensid_22.03.zip](https://github.com/OpenSID/OpenSID/archive/v22.03.zip)
-petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v21.09/README.md)
+atau bisa menggunakan script installer berikut [setup_opensid_22.04.zip](https://github.com/OpenSID/OpenSID/archive/v22.04.zip)
+petunjuk untuk installer dapat dilihat di  [Readme.txt](https://github.com/OpenSID/OpenSID/blob/v22.04/README.md)
 
 Informasi tambahan :
 1. Pastikan tidak ada xampp terinstall pada komputer anda sebelum menginstall aplikasi ini.
