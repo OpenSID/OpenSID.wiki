@@ -177,12 +177,11 @@
 * [[Pendapat]]
 * [[Pengaturan Layanan Mandiri]]
 
-**Presensi**
-* [Pengaturan](Pengaturan-Presensi)
+**Kehadiran**
 * [[Jam Kerja]]
 * [[Hari Libur]]
-* [[Kehadiran]]
-* [Pengaduan](Pengaduan-Presensi)
+* [[Rekapitulasi]]
+* [Pengaduan](Pengaduan-kehadiran)
 
 **Halaman Layanan Mandiri**
 * [[Mandiri Login]]
