@@ -14,7 +14,7 @@ Pada modul ini, pengguna hanya dapat mengubah jam kerja beserta status pada hari
 3. Sesuaiakan data yang akan diubah.
 4. Tekan tombol simpan untuk melanjutkan, atau
 5. Tekan tombol batalkan untuk menghapus perubahan sebelumnya, atau
-6. Tekan tombol kembali untuk kembali ke halaman daftar hari jam kerja.
+6. Tekan tombol kembali untuk kembali ke halaman daftar jam kerja.
 
 ### Catatan : 
 Jam kerja yang terdiri dari 7 hari, yakni Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Miggu dan biasanya Sabtu, Minggu merupakan hari libur.
