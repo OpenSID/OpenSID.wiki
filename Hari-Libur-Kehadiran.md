@@ -34,7 +34,7 @@ Hari Libur Kehadiran merupakan modul yang digunakan untuk mengatur hari libur ya
 1. Tentukan data mana yang akan di hapus, kemudian tekan tombol hapus data (merah)
 ![hapus data](https://user-images.githubusercontent.com/57283157/161420173-bdac6516-62de-41fe-b374-31bee85f80b0.png)
 2. Akan muncul modal konfirmasi, untuk melanjutkan bisa tekan tombol hapus atau untuk membatalkan proses hapus bisa tekan tombol tutup.
-![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/161419775-f0974ad4-ac5d-4bcb-89dd-90e694c202a8.png)
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/161419766-1d471348-6b03-4a95-b10f-30bb47e75460.png)
 
 ### Hapus Data Massal
 1. Tentukan data mana yang akan di hapus dengan cara mencentang data tersebut.
