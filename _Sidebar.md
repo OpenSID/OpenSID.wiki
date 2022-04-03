@@ -67,11 +67,11 @@
 * [[Statistik Laporan Penduduk]]
 
 **Kehadiran**
-* [[Jam Kerja]]
-* [[Hari Libur]]
-* [[Rekapitulasi]]
-* [Pengaduan](Pengaduan-kehadiran)
-* [Lainnya](Kehadiran-lainnya)
+* [Jam Kerja](Jam-Kerja-Kehadiran)
+* [Hari Libur](Hari-Libur-Kehadiran)
+* [Rekapitulasi](Rekapitulasi-Kehadiran)
+* [Pengaduan](Pengaduan-Kehadiran)
+* [Lainnya](Kehadiran-Lainnya)
 
 **Layanan Surat**
 * [[Pengaturan Surat]]
