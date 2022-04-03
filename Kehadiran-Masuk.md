@@ -1,10 +1,17 @@
-<h1 align="center">Mandiri Login</h1>
+<h1 align="center">Kehadiran Masuk</h1>
 
 ![Masuk Kehadiran](https://user-images.githubusercontent.com/57283157/161416792-499df678-3b78-4384-818c-af6b1154d549.png)
 
-Kehadiran masuk merupapakan halaman untuk pelakukan pencatatan waktu masuk/keluar kerja perangkat desa dengan melakukan login aplikasi.
+Kehadiran masuk merupakan halaman untuk pelakukan pencatatan waktu masuk/keluar kerja perangkat desa dengan melakukan login aplikasi.
 
-Pada halaman ini terdapat beberapa kondisi yang mungkin bisa ditemukan, yakni : 
+### Untuk melakukan rekap kehadiran, bisa dilakukan dengan cara berikut : 
+1. Masuk menggunakan username/nik dan password.
+![masuk 1](https://user-images.githubusercontent.com/57283157/161416792-499df678-3b78-4384-818c-af6b1154d549.png)
+
+2. Masuk menggunakan scan EKTP.
+![ektp](https://user-images.githubusercontent.com/57283157/161416785-7be2453a-bc7a-4300-9ec5-7c85b60caa52.png)
+
+### Pada halaman ini terdapat beberapa kondisi yang mungkin bisa ditemukan, yakni : 
 1. Jika masuk tapi perangkat yang digunakan tidak terdaftar di halaman admin.
 ![Gawai](https://user-images.githubusercontent.com/57283157/161416771-fd5500ce-324a-4ed8-9614-ca5ce139a9df.png)
 
