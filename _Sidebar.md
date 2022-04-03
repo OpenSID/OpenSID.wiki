@@ -66,6 +66,13 @@
 * [[Laporan Kelompok Rentan]]
 * [[Statistik Laporan Penduduk]]
 
+**Kehadiran**
+* [[Jam Kerja]]
+* [[Hari Libur]]
+* [[Rekapitulasi]]
+* [Pengaduan](Pengaduan-kehadiran)
+* [Lainnya](Kehadiran-lainnya)
+
 **Layanan Surat**
 * [[Pengaturan Surat]]
 * [[Cetak Surat]]
@@ -176,12 +183,6 @@
 * [[Anjungan]]
 * [[Pendapat]]
 * [[Pengaturan Layanan Mandiri]]
-
-**Kehadiran**
-* [[Jam Kerja]]
-* [[Hari Libur]]
-* [[Rekapitulasi]]
-* [Pengaduan](Pengaduan-kehadiran)
 
 **Halaman Layanan Mandiri**
 * [[Mandiri Login]]
