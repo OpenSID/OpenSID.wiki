@@ -24,8 +24,22 @@ Hari Libur Kehadiran merupakan modul yang digunakan untuk mengatur hari libur ya
 1. Tentukan data mana yang akan di ubah, kemudian tekan tombol ubah data (orange)
 ![Ubah Data](https://user-images.githubusercontent.com/57283157/161420006-542c7eff-ea2e-492e-875c-e35df9456a46.png)
 2. Maka akan tampil form ubah data berikut : 
-![Form Ubah Data](https://user-images.githubusercontent.com/57283157/161420049-eb9266a1-6ecf-4b6b-ac16-11bdbe68a7c3.png)
+![Form Ubah Data](https://user-images.githubusercontent.com/57283157/161420071-5763d46a-179b-4ead-a69b-0574d7af2151.png)
 3. Sesuaiakan data yang akan diubah.
 4. Tekan tombol simpan untuk melanjutkan, atau
 5. Tekan tombol batalkan untuk menghapus perubahan sebelumnya, atau
 6. Tekan tombol kembali untuk kembali ke halaman daftar hari libur.
+
+### Hapus Data
+1. Tentukan data mana yang akan di hapus, kemudian tekan tombol hapus data (merah)
+![hapus data](https://user-images.githubusercontent.com/57283157/161420173-bdac6516-62de-41fe-b374-31bee85f80b0.png)
+2. Akan muncul modal konfirmasi, untuk melanjutkan bisa tekan tombol hapus atau untuk membatalkan proses hapus bisa tekan tombol tutup.
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/161419775-f0974ad4-ac5d-4bcb-89dd-90e694c202a8.png)
+
+### Hapus Data Massal
+1. Tentukan data mana yang akan di hapus dengan cara mencentang data tersebut.
+![ceklist 1](https://user-images.githubusercontent.com/57283157/161420169-5ac17c1b-36db-451a-8dd0-a3c801fd17f4.png)
+2. Maka akan tampil tombol hapus (yang sebelumndya pudar / enable), kemudian tekan tombol tersebut.
+![tombol hapus](https://user-images.githubusercontent.com/57283157/161420174-b39376f1-24a5-40c3-b45b-b14099710526.png)
+3. Akan muncul modal konfirmasi, untuk melanjutkan bisa tekan tombol hapus atau untuk membatalkan proses hapus bisa tekan tombol tutup.
+![Konfirmasi Hapus](https://user-images.githubusercontent.com/57283157/161419775-f0974ad4-ac5d-4bcb-89dd-90e694c202a8.png)
