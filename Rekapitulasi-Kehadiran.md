@@ -16,3 +16,5 @@ Untuk penyaringan data ada beberapa kategori penyaringan yang bisa dilakukan :
 ![ekspor](https://user-images.githubusercontent.com/57283157/161420584-3d796c7d-ad0f-4a70-9683-31460e7f4723.png)
 2. Hasil Ekspor
 ![hasil ekspor](https://user-images.githubusercontent.com/57283157/161420619-d3ba6c62-d709-4232-8298-86595e3db6ff.png)
+![excel](https://user-images.githubusercontent.com/57283157/161457826-4aae9cc2-77b4-400f-ae1c-fff717961aef.png)
+
