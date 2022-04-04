@@ -194,6 +194,7 @@
 * [[Mandiri Pesan]]
 * [[Mandiri Lapak]]
 * [[Mandiri Bantuan]]
+* [[Mandiri Kahadiran]]
 * [[Mandiri Pendapat]]
 * [[Mandiri Ganti PIN]]
 * [[Mandiri Verifikasi]]
