@@ -35,6 +35,7 @@
 **[[Web Vaksin]]**<br>
 **[[Web Statistik]]**<br>
 **[[Web Pengaduan]]**<br>
+**[[Web Kehadiran]]**<br>
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
