@@ -10,46 +10,6 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ## Rilis Selanjutnya
 
-### Rilis Umum v22.04 = 21.09-premium
-
-Di rilis ini, versi 21.09-premium, menyediakan Modul pendataan lembaga desa dan buku rencana kerja pembangunan. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
-
-Terima kasih pada @agungsugiarto dan @afa28 yang terus berkontribusi. Terima kasih pula pada @cwicaksono yang baru mulai berkontribusi.
-
-#### Penambahan Fitur
-1. [#4330](https://github.com/OpenSID/OpenSID/issues/4330) Kenali gawai anjungan layanan mandiri menggunakan MAC Address.
-2. [#4339](https://github.com/OpenSID/OpenSID/issues/4339) Tampilkan ketentuan layanan di Info Desa > Layanan Pelanggan.
-3. [#369](https://github.com/OpenSID/premium/issues/369) Modul pendataan lembaga desa.
-4. [#3613](https://github.com/OpenSID/OpenSID/issues/3613) Sediakan fitur cetak nomor registrasi/antrian untuk anjungan mandiri.
-5. [#4178](https://github.com/OpenSID/OpenSID/issues/4178) Sediakan Buku Rencana Kerja Pembangunan di Buku Administrasi Pembangunan.
-
-#### Perbaikan BUG
-1. [#4346](https://github.com/OpenSID/OpenSID/issues/4346) Perbaiki program bantuan yang tidak dapat terhapus.
-2. [#4289](https://github.com/OpenSID/OpenSID/issues/4289) Perbaiki session cari yang bentrok saat membuat C-Desa.
-3. [#4348](https://github.com/OpenSID/OpenSID/issues/4348) Perbaiki batasi akses cetak kk untuk penduduk lepas di layanan mandiri.
-4. [#4334](https://github.com/OpenSID/OpenSID/issues/4334) Perbaiki captcha ke matematik.
-5. [#4269](https://github.com/OpenSID/OpenSID/issues/4269) Perbaiki permohonan surat berstatus Sedang Diperiksa.
-6. [#3105](https://github.com/OpenSID/OpenSID/issues/3105) Perbaiki jangan tampilkan dusun jika - pada program bantuan.
-7. [#4357](https://github.com/OpenSID/OpenSID/issues/4357) Perbaiki pengaturan khusus untuk modul pelanggan.
-8. [#4360](https://github.com/OpenSID/OpenSID/issues/4360) Perbaiki status sdgs ketika tidak berhasil mendapatkan respon.
-9. [#4363](https://github.com/OpenSID/OpenSID/issues/4363) Perbaiki impor peta type .gpx setelah impor menjadi blank.
-10. [#4343](https://github.com/OpenSID/OpenSID/issues/4343) Perbaiki Data di ID BDT tidak dapat di filter antara sudah terisi dan belum mengisi.
-11. [#4327](https://github.com/OpenSID/OpenSID/issues/4327) Perbaiki format Data Penduduk .xls Sinkronisasi Dari OpenSID ke OpenDK tidak sesuai.
-12. [#4354](https://github.com/OpenSID/OpenSID/issues/4354) Perbaiki hak akses tambah/ubah dokumen, ekspedisi.
-13. [#356](https://github.com/OpenSID/premium/issues/356) Perbaiki URL verifikasi surat tidak menampilkan data penduduk seperti NIK. [security]
-14. [#4388](https://github.com/OpenSID/OpenSID/issues/4388) Perbaiki pencatatan log penduduk saat ubah data.
-15. Tutup celah privasi data Arsip Layanan. [security]
-15. Tutup celah privasi data Dokumen. [security]
-16. [#3417](https://github.com/OpenSID/OpenSID/issues/3417) Ubah NIK Sementara dari 0 menjadi 16 digit diawali 0, dengan format 0[kode-desa-10-digit][nomor-urut-5-digit]
-17. [#4356](https://github.com/OpenSID/OpenSID/issues/4356) Sekarang Title dan Author berkas RTF dan PDF hasil cetak surat berisi nama jenis surat dan nama desa.
-18. [#360](https://github.com/OpenSID/premium/issues/360) Tambah validasi form isian data penduduk.
-
-#### Perubahan Teknis
-1. Perbaiki migrasi gagal pada penambahan indeks dengan nama kolom tertentu.
-2. Sesuaikan contoh data awal modul menu.
-3. Penanganan pelanggan premium. [security]
-
-
 ### Rilis Umum v22.05 = 21.10-premium
 Di rilis ini, versi 21.10-premium, menyediakan **Buku Kegiatan Pembangunan di Buku Administrasi Pembangunan**. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
 
@@ -357,8 +317,6 @@ Terima kasih pada pegiat yang terus berkontribusi. Terima kasih pula pada @Irvan
 14. Catat dan laporkan penggunaan token premium di domain tidak terdaftar.
 
 ### Rilis Umum v22.10 = 22.03-premium
-#### [22.03-premium]
-
 Di rilis ini, versi 22.03-premium menyediakan tema esensi sebagai pengganti tema klasik. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
 
 Terima kasih pada @Irvan1609 dan @totoprayogo1916 yang terus berkontribusi.
@@ -468,3 +426,69 @@ Terima kasih pada @Irvan1609 dan @totoprayogo1916 yang terus berkontribusi.
 7. Hapus session per_page yang tidak digunakan pada statistik web.
 8. Catat versi aplikasi di layanan.
 9. Perbaikan validasi siaga covid19 > pendataan, bumindes > pembangunan > kader pemberdayaan masyarakat, pendaftaran kerjasama, keuangan manual
+
+### Rilis Umum v22.11 = 22.04-premium
+#### [22.04-premium]
+
+Di rilis ini, versi 22.04-premium menyediakan Penambahan fitur kehadiran perangkat desa. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
+
+Terima kasih pada @totoprayogo1916 yang terus berkontribusi.
+
+#### Penambahan Fitur
+1. [#4995](https://github.com/OpenSID/OpenSID/issues/4995) Penyesuaian lokasi impor dan ekspor data penduduk dari modul database ke modul penduduk.
+2. [#4997](https://github.com/OpenSID/OpenSID/issues/4997) Penyesuaian aturan impor data BIP.
+3. [#4998](https://github.com/OpenSID/OpenSID/issues/4998) Penyesuaian ekspor data penduduk.
+4. [#4323](https://github.com/OpenSID/OpenSID/issues/4323) Penambahan fitur kehadiran perangkat desa.
+5. [#4996](https://github.com/OpenSID/OpenSID/issues/4996) Penyesuaian aturan impor penduduk.
+6. [#5068](https://github.com/OpenSID/OpenSID/issues/5068) Penyesuaian kelengkapan info sistem minimal dan maksimal versi php dan mysql/mariadb yang dibutuhkan.
+
+
+#### Perbaikan BUG
+
+1. [#4985](https://github.com/OpenSID/OpenSID/issues/4985) Perbaiki url sitemap.xml.
+2. [#4988](https://github.com/OpenSID/OpenSID/issues/4988) Perbaiki validasi log error yg ditampilkan pada modul Pengaturan > Info Sistem > Log.
+3. [#4991](https://github.com/OpenSID/OpenSID/issues/4991) Perbaiki unduh data rumah tangga yang tidak tampil.
+4. [#4984](https://github.com/OpenSID/OpenSID/issues/4984) Periksa dan perbaiki kasus ada tabel yg hilang autoincrement.
+5. [#4993](https://github.com/OpenSID/OpenSID/issues/4993) Periksa dan perbaiki kasus ada field id_cluster yang terisi null pada tabel tweb_keluarga.
+6. [#4978](https://github.com/OpenSID/OpenSID/issues/4978) Perbaiki tidak dapat menghapus ataupun mengubah format surat desa tambahan.
+7. [#4986](https://github.com/OpenSID/OpenSID/issues/4986) Periksa dan perbaiki kasus username ganda pada tabel user.
+8. [#4999](https://github.com/OpenSID/OpenSID/issues/4999) Perbaiki tidak ada notifikasi yang muncul saat menonaktifkan/mengaktifkan modul.
+9. [#5007](https://github.com/OpenSID/OpenSID/issues/5007) Perbaiki error 500 ketika berkas widget tidak ditemukan.
+10. [#5005](https://github.com/OpenSID/OpenSID/issues/5005) Perbaiki error illegal mix of collations pada saat impor data vaksin.
+11. [#5009](https://github.com/OpenSID/OpenSID/issues/5009) Perbaiki validasi tambah dan ubah data pada modul Pemetaan > Pengaturan Peta > Area.
+12. [#5018](https://github.com/OpenSID/OpenSID/issues/5018) Perbaiki semua tabel dengan collation yang bukan utf8_general_ci.
+13. [#5008](https://github.com/OpenSID/OpenSID/issues/5008) Perbaiki pop up rincian data wilayan (statistik, pengurus, dll) tidak tampil kosong pada tambah/ubah data peta.
+14. [#5021](https://github.com/OpenSID/OpenSID/issues/5021) Perbaiki ekspor data suplemen tidak mengambil semua data yang ada.
+15. [#5015](https://github.com/OpenSID/OpenSID/issues/5015) Perbaiki nama hari di surat keterangan kematian yang tidak sesuai.
+16. [#5020](https://github.com/OpenSID/OpenSID/issues/5020) Periksa dan perbaiki kasus no_kk ganda pada tabel tweb_keluarga.
+17. [#5029](https://github.com/OpenSID/OpenSID/issues/5029) Perbaiki nama pada tempat tanda tangan kepala desa pada form lampiran surat keterangan pindah penduduk bukan nama kepala desa yang dipilih.
+18. Perbaiki error jika url yg diakses adalah error code 404.
+19. [#4836](https://github.com/OpenSID/OpenSID/issues/4836) Perbaiki status perkawinan "KAWIN TERCATAT SEMUA".
+20. [#5036](https://github.com/OpenSID/OpenSID/issues/5036) Perbaiki notifikasi kosongkan lokasi peta tidak berfungsi.
+21. [#5030](https://github.com/OpenSID/OpenSID/issues/5030) Periksa dan perbaiki tabel referensi persil dan inventaris kosong.
+22. [#5037](https://github.com/OpenSID/OpenSID/issues/5037) Perbaiki data lengenda pada peta agar tidak menutupi tombol ubah.
+23. [#5044](https://github.com/OpenSID/OpenSID/issues/5044) Perbaiki ukuran tampilan struktur organisasi pemerintah desa.
+24. [#5053](https://github.com/OpenSID/OpenSID/issues/5053) Perbaiki judul grafik keuangan pada peta tidak sesuai dengan yang ditampilkan.
+25. [#5049](https://github.com/OpenSID/OpenSID/issues/5049) Perbaiki akses modul vaksinasi yang lambat.
+26. [#5054](https://github.com/OpenSID/OpenSID/issues/5054) Perbaiki cetak peta pada web tidak memunculkan nama desa dan arah mata angin.
+27. [#5055](https://github.com/OpenSID/OpenSID/issues/5055) Perbaiki pencarian nama non-warga di arsip layanan surat.
+28. [#5065](https://github.com/OpenSID/OpenSID/issues/5065) Perbaiki hapus surat desa agar tidak menghapus keseluruhan surat desa yang ada.
+29. [#5022](https://github.com/OpenSID/OpenSID/issues/5022) Perbaiki jenis peraturan desa setelah diubah selalu berubah jadi angka 1 pada Bumindes-> Buku Peraturan Desa.
+30. [#5066](https://github.com/OpenSID/OpenSID/issues/5066) Perbaiki validasi pembuatan surat baru.
+31. [#5084](https://github.com/OpenSID/OpenSID/issues/5084) Perbaiki error console pada daftar arsip / permohonan surat layanan mandiri.
+32. [#5083](https://github.com/OpenSID/OpenSID/issues/5083) Perbaiki error console saat masuk layanan mandiri.
+33. [#5086](https://github.com/OpenSID/OpenSID/issues/5086) Perbaiki mode pemeliharaan untuk pilihan web non-aktif sama sekali.
+34. [#5039](https://github.com/OpenSID/OpenSID/issues/5039) Perbaiki collation ketika restore database.
+35. [#5071](https://github.com/OpenSID/OpenSID/issues/5071) Perbaiki penamaan kategori umur di bawah 1 tahun menjadi 0 s/d 1 tahun.
+36. [#5099](https://github.com/OpenSID/OpenSID/issues/5099) Perbaiki surat desa tidak tampil saat cetak surat setelah mengubah nama surat.
+37. [#5100](https://github.com/OpenSID/OpenSID/issues/5100) Perbaiki data anggota kelompok pada web tidak tampil.
+
+
+#### Perubahan Teknis
+
+1. [#5017](https://github.com/OpenSID/OpenSID/issues/5017) Nonaktifkan menu Buku Administrasi Desa > Buku Keuangan.
+2. Tambahkan docblock property pada MY_Controller.php dan MY_Model.php.
+3. Hapus $this->json_output() dan ganti dengan helper json() mengurangi duplikasi.
+4. Gunakan view blade untuk halaman periksa database.
+5. Gunakan helper currentVersion() untuk pengecekan.
+6. Penambahan informasi forum OpenDesa pada home.
