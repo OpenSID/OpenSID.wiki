@@ -36,7 +36,7 @@ Fitur _Impor BIP_ dapat mengimpor data penduduk dalam format:
 Untuk menampilkan laman _Impor BIP_ di modul Penduduk, klik tombol _Impor / Ekspor > Impor BIP_, seperti gambar di bawah ini.
 <img src="https://user-images.githubusercontent.com/14155050/161415858-dfa57954-ddf3-44ef-97ab-08f739e15c58.png" width="80%">
 
-<img src="https://user-images.githubusercontent.com/14155050/161415859-81299af0-928f-42a0-acbf-5de993f72ae3.png" width="80%">
+<img src="https://user-images.githubusercontent.com/14155050/162720038-31d6486e-fe77-4c53-acee-fe7f0239001a.png" width="80%">
 
 ## Syarat Data
 
@@ -50,12 +50,11 @@ Laman itu menampilkan petunjuk pengisian data penduduk pada file BIP yang akan d
 
 Setelah berkas selesai disiapkan, klik tombol _Choose File_ untuk memilih berkas BIP yang akan diimpor.
 
-<img src="https://user-images.githubusercontent.com/14155050/161415860-f07d741a-34db-4f13-900f-03b09ab8be3c.png" width="80%">
+<img src="https://user-images.githubusercontent.com/14155050/162720470-ca505b0d-4838-43d8-8e80-c037ce61089e.png" width="80%">
 
-Setelah memilih berkas BIP yang akan diimpor, hapus data penduduk contoh yang ada dalam database SID sebelum mengimpor yang baru, centang _checkbox_ yang ditunjukkan pada gambar di bawah. Maka akan muncul tampilan seperti gambar di bawah ini:
+Setelah memilih berkas BIP yang akan diimpor. Maka akan muncul tampilan seperti gambar di bawah ini:
 
-<img src="https://user-images.githubusercontent.com/14155050/161415861-1878cc51-db33-4437-90b7-4ea5008ec254.png" width="80%">
-
+<img src="https://user-images.githubusercontent.com/14155050/162720692-195ed2bd-f25f-4ec5-9ef6-5abb4a224bb1.png" width="80%">
 
 Klik tombol _Impor_ untuk mengimpor berkas pilihan anda. Lamanya proses impor ini tergantung jumlah data yang diimpor, kemampuan perangkat komputer serta kecepatan jaringan internet (apabila instalasi SID ada di server hosting).
 
