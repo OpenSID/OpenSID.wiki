@@ -92,6 +92,13 @@ Untuk mencari Kumpulan KK
 - Pilih Kumpulan KK
 - setelah menu cari kumpulan KK tampil, masukkan KK yang dicari maksimal 20 KK dengan pemisah koma (,)
 
+## Ubah Alamat Keluarga
+Perbuahan nama alamat/lokasi keluarga dapat dilakukan pada menu berikut:
+
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/249563/163321594-bdc5cb9f-cc75-44a7-9a32-7575c5538292.png">
+
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/249563/163321760-72f0ffd2-2bbc-4d3d-b3a5-12c7f3d37f20.png">
+
 ## Rincian Anggota Keluarga
 untuk melihat data anggota keluarga
 ![rincian kk](https://user-images.githubusercontent.com/35319600/52052545-5fd43200-2589-11e9-8713-b06ffaa50cbd.png)
