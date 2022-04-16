@@ -93,7 +93,7 @@ Untuk mencari Kumpulan KK
 - setelah menu cari kumpulan KK tampil, masukkan KK yang dicari maksimal 20 KK dengan pemisah koma (,)
 
 ## Ubah Alamat Keluarga
-Perbuahan nama alamat/lokasi keluarga dapat dilakukan pada menu berikut:
+Perubahan nama alamat/lokasi penduduk dilakukan pada keluarga dan Perubahan ini berpengaruh pada setiap anggota keluarga. Berikut adalah langkah-langkah untuk mengubah alamat keluarga:
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/249563/163321594-bdc5cb9f-cc75-44a7-9a32-7575c5538292.png">
 
