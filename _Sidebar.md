@@ -147,10 +147,9 @@
 * [[Peta]]
 * [[Pengaturan Peta]]
 
-**SMS**
-* [[SMS]]
+**Hubung Warga**
+* [[Kirim Pesan]]
 * [[Daftar Kontak]]
-* [[Pengaturan SMS]]
 
 **Pengaturan**
 * [[Modul]]
