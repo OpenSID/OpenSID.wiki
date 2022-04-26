@@ -1,12 +1,10 @@
-Buat file `.env` sebagai berikut:
+Tambahkan pengaturan pada file `.htaccess` sebagai berikut:
 ```php
-<?php
-
-  define('ENVIRONMENT', 'development');
-  define('DEV_TOOLS_BAR', true);
-
-?>
+<IfModule mod_env.c>
+    SetEnv CI_ENV production
+</IfModule>
 ```
+Referensi https://stackoverflow.com/questions/36051146/codeigniter3-why-would-serverci-env-ever-be-set-in-the-first-place
 
 Sesuaikan isi file desa/config/config.php, tambahkan baris berikut:
 ```php
