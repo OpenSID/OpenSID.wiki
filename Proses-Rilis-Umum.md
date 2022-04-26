@@ -33,7 +33,7 @@ Setelah digabung harus melakukan `conflict resolution`, karena biasanya akan ada
 
 Proses di atas bermaksud menghindari pengulangan conflict resolution penggabungan commit-commit sebelumnya, karena sudah dilakukan pada rilis Umum sebelumnya.
 
-Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demo.opensid.or.id supaya pengguna bisa juga ikut melakukan testing.
+Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demosid.opendesa.id/ supaya pengguna bisa juga ikut melakukan testing.
 
 ### Yang perlu diperhatikan
 1. Modul yang diperbaharui di premium dan umum berjalan, jika terjadi konflik selalu mengambil data terbaru/berjalan.
@@ -61,7 +61,7 @@ Sistem penomoran versi OpenSID menggunakan [Calendar Versioning](https://calver.
 
 _Dua hari sebelum rilis:_
 
-1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan. Dua hari sebelum rilis, bekukan semua perubahan script, dan umumkan di https://www.facebook.com/groups/OpenSID/ mengajak seluruh komunitas untuk ikut melakukan testing. Hanya lakukan perbaikan apabila ada kesalahan fatal akibat perubahan sejak rilis sebelumnya. <br><br> Sebelum membuat posting, yakinkan https://demo.opensid.my.id sudah memuat versi pra-rilis terbaru siap untuk digunakan untuk testing.
+1. Lakukan testing untuk memastikan semua perubahan bekerja sesuai yang diinginkan. Dua hari sebelum rilis, bekukan semua perubahan script, dan umumkan di https://www.facebook.com/groups/OpenSID/ mengajak seluruh komunitas untuk ikut melakukan testing. Hanya lakukan perbaikan apabila ada kesalahan fatal akibat perubahan sejak rilis sebelumnya. <br><br> Sebelum membuat posting, yakinkan https://demosid.opendesa.id/ sudah memuat versi pra-rilis terbaru siap untuk digunakan untuk testing.
 
 
 _Pada hari rilis:_
@@ -83,7 +83,7 @@ _Pada hari rilis:_
 1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
 1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. 
 1. Publish rilis. Langkah ini hanya dilakukan setelah ada konfirmasi dari pengawas rilis bahwa langkah 8 telah selesai. Yaitu pull request persiapan rilis telah digabung ke branch `master` pada tanggal 1.
-1. Update situs demo https://demo.opensid.or.id, https://berputar.opensid.or.id dan https://demo.opendk.or.id dengan rilis baru. Petunjuk mengupdate website demo ini ada di [[Memasang Demo di VPS]].
+1. Update situs demo https://demosid.opendesa.id, https://berputar.opendesa.id dan https://demodk.opendesa.id dengan rilis baru. Petunjuk mengupdate website demo ini ada di [[Memasang Demo di VPS]].
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
 1. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru. Akan lebih mudah melengkapi panduan sambil jalan, setelah setiap pull request digabung ke `master`.
 1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
