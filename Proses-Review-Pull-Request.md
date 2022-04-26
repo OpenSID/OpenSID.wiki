@@ -29,7 +29,7 @@ Tim Rilis OpenSID bertanggung jawab menjaga supaya script OpenSID mengikuti stan
 11. Mutakhirkan catatan rilis
 9. Commit perubahan yang dibuat oleh pe-review
 10. Gabungkan PR ke branch `master`
-12. Muat ke situs demo.opensid.or.id
+12. Muat ke situs https://demosid.opendesa.id/
 
 ### Setiap PR perlu terkait suatu issue
 Setiap perubahan OpenSID yang berasal dari publik perlu terkait suatu kebutuhan yang jelas. Kebutuhan tersebut terrekam di issue di https://github.com/OpenSID/OpenSID/issues. Kalau ada PR yang tidak terkait issue, pengirim diminta untuk membuat issue dulu sebelum review dapat dilanjutkan.
@@ -150,5 +150,5 @@ Tema natra dikelola di repo terpisah di https://github.com/OpenSID/tema-natra da
 git subtree push --prefix themes/natra https://github.com/OpenSID/tema-natra.git master
 ```
 
-### Muat ke situs demo.opensid.or.id
-Kita perlu selalu usahakan supaya situs demo di demo.opensid.or.id berisi pra-rilis terkini. Tujuannya supaya pengguna bisa ikut ujicoba, dan juga supaya pengguna yang berminat menggunakan perbaikan/tambahan baru dapat memeriksa dulu sebelum memutuskan apakah mereka akan update ke versi terkini.
+### Muat ke situs https://demosid.opendesa.id/
+Kita perlu selalu usahakan supaya situs demo di https://demosid.opendesa.id/ berisi pra-rilis terkini. Tujuannya supaya pengguna bisa ikut ujicoba, dan juga supaya pengguna yang berminat menggunakan perbaikan/tambahan baru dapat memeriksa dulu sebelum memutuskan apakah mereka akan update ke versi terkini.
