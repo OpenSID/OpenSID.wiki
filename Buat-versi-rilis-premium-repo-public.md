@@ -1,34 +1,25 @@
 ### Langkah-langkah sebagai berikut : 
-1. Buat remote dari repo public berputar dengan asumsi sudah melakukan clone pd repo private premium.
+1. Clone repo beruptar (https://github.com/OpenSID/Berputar)
 ```
-git remote add [nama_remote] https://github.com/OpenSID/berputar.git
-git fetch [nama_remote]`
-```
-
-2. Ambil tag yang akan dibuat public (tag yg digunakan ada versi rilis yg sudah diobfocuscate). 
-```
-git checkout [nama_tag]
+git clone https://github.com/OpenSID/Berputar.git
 ```
 
-3. Buat branch baru dari tag tsb.
-```
-git checkout -b [nama_branch]
-```
+2. Sediakan rilis (premium) tag versi premium yang akan di rilis (yang sudah diobfuscate)
 
-4. Reset history commit.
-```
-git reset --soft eda027d8cc849b0758271ffc9f4dee650fcddcd1
-```
+3. Buka folder project repo berputar, hapus semua file kecuali folder `.git` dan `.github`.
+![berputar](https://user-images.githubusercontent.com/57283157/165404699-d78837de-6fcc-4520-b53d-e985998d8ed6.png)
 
-5. Commit semua peraubahan yang ada. 
+3. Buka folder project repo premium, dan copy semua file kecuali folder `.git` dan `.github` ke folder project repo berputar.
+![premium](https://user-images.githubusercontent.com/57283157/165404889-63dce6ae-578d-4578-973c-06e5472cf9f1.png)
+
+4. Misalnya membuat rilis v22.05-premium. Jalankan perintah git berikut :
 ```
 git add .
-git commit -m "Rilis v[nn].[nn]-premium"
+git commit -m "Rilis v[versi]-premium"
+git tag v[versi]-premium
+git push [remote] master
+git push [remote] -uf tag v[versi]-premium
 ```
-
-7. Push ke repo public.
-```
-git push -uf [nama_remote] [nama_branch]
-```
-
-8. Tahap selanjutnya, bisa dibuatkan tag sebagai rilis resmi.
+5. Buat rilis di https://github.com/OpenSID/Berputar/releases/new menggunakan tag yang sudah dibuat td atau jika belum membuat tag, bisa dibuat saat melakukan rilis menggunakan branch dengan update rilis terbaru.
+6. Tambahkan catatan rilis.
+7. Publish rilis.
