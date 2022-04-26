@@ -64,9 +64,9 @@ OpenSID sengaja dirancang terbuka untuk dikembangkan bersama-sama oleh komunitas
 
 ### Demo
 
-Demo aplikasi OpenSID dapat dilihat di https://demo.opensid.or.id (untuk rilis umum) atau https://berputar.opensid.or.id (untuk rilis premium). Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
+Demo aplikasi OpenSID dapat dilihat di https://demosid.opendesa.id (untuk rilis umum) atau https://berputar.opendesa.id (untuk rilis premium). Demo itu sesuai dengan status rilis terakhir yang tersedia di https://github.com/OpenSID/OpenSID/releases.
 
-Modul administrasi OpenSID dapat diaskses pada https://demo.opensid.or.id/siteman (untuk rilis umum) atau https://berputar.opensid.or.id/siteman (untuk rilis premium). Masukkan Username = admin dan Password = sid304.
+Modul administrasi OpenSID dapat diaskses pada https://demosid.opendesa.id/siteman (untuk rilis umum) atau https://berputar.opendesa.id/siteman (untuk rilis premium). Masukkan Username = admin dan Password = sid304.
 
 ### Forum
 
