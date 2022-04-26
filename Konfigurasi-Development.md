@@ -1,7 +1,7 @@
 Tambahkan pengaturan pada file `.htaccess` sebagai berikut:
 ```php
 <IfModule mod_env.c>
-    SetEnv CI_ENV production
+    SetEnv CI_ENV development
 </IfModule>
 ```
 Referensi https://stackoverflow.com/questions/36051146/codeigniter3-why-would-serverci-env-ever-be-set-in-the-first-place
