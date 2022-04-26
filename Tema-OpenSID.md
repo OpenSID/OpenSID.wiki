@@ -10,7 +10,7 @@ INFO :
 - Versi: Bawaan sistem 👍 
 - Update : 👍 
   Selalu update sesuai dengan versi aplikasi OpenSID.
-- Demo : https://demo.opensid.or.id/
+- Demo : https://demosid.opendesa.id/
 - Source : https://github.com/OpenSID/OpenSID
 
 ***
@@ -24,7 +24,7 @@ INFO :
 - Versi : Bawaan Sistem 👍 
 - Update : 👍 
   Selalu update sesuai dengan versi aplikasi OpenSID.
-- Demo : https://demo.opensid.or.id/
+- Demo : https://demosid.opendesa.id/
 - Source : https://github.com/OpenSID/OpenSID atau https://github.com/OpenSID/tema-natra
 
 ***
