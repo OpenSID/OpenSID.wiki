@@ -15,8 +15,6 @@ Panduan _wiki_ ini bersifat dinamis, bisa diubah dan dilengkapi kapan saja oleh 
 
 Panduan dan tutorial OpenSID lainnya dapat juga ditemukan di Internet, walaupun belum tentu selengkap panduan ini atau berisi informasi terkini. Tutorial berbentuk video tersedia di http://opendesa.id dan juga dapat ditemukan di [YouTube](https://www.youtube.com/channel/UCvZuSYtrWYuE8otM4SsdT0Q).
 
-Contoh panduan OpenSID dalam bentuk PDF yang bisa diunduh dan dibaca offline: http://bit.ly/panduan-opensid-pdf.
-
 ### Install dan Update
 
 * [Panduan install OpenSID](Panduan-Install-OpenSID)
