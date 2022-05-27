@@ -7,6 +7,7 @@
 ### Install dan Update
 * [[Persiapan Install OpenSID]]
 * [[Install OpenSID]]
+* [[Install OpenSID Baru]]
 * [[Update OpenSID]]
 * [[Pengaturan .htaccess]]
 * [[Memasang Jaringan Lokal]]
