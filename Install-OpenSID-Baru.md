@@ -1,5 +1,4 @@
 ## Langkah install mempergunakan unduhan script
-[Cek Video Tutorialnya disini](https://www.youtube.com/watch?v=C1pizsiMofk&list=PLrjg2CGJwZnA8tf9T60hSqh7ypB0xB9OT&index=6)
 Panduan berikut ini memberi langkah menginstall OpenSID dengan mengunduh script OpenSID dari repository di Github. Langkah-langkah di bawah dapat dipakai untuk menginstall OpenSID pada sistem operasi Windows, Linux ataupun Apple Mac.
 
 ### 1. Siapkan Server
@@ -34,6 +33,9 @@ Buka halaman http://localhost/index.php/siteman untuk akses pertama kali, dengan
 ```
 
 Sebelum melanjutkan, anda akan di arahkan untuk mengganti username dan password standar untuk keamanan.
+
+# Video Tutorial
+Untuk lebih jelasnya, bisa simak video berikut : https://www.youtube.com/watch?v=R2-vCJisOPY
 
 Catatan: 
 * Proses intalasi dengan cara ini hanya berlaku di OpenSID Premium dengan versi v22.06-premium atau OpenSID Umum dengan versi v23.01. 
