@@ -48,7 +48,7 @@ Kalau kepala keluarga meninggal, cara pengelolaan yg konsiten dengan ketentuan D
 
 ![image](https://user-images.githubusercontent.com/249563/156877829-6b6141de-9c5f-43fa-bfd1-0f71ab5fce71.png)
 
-Perhatikan bahwa ketentuan Dukcapil mengatakan bahwa Nomor KK melekat pada Kepala Keluarga dan tidak bisa digunakan lagi jika Kepala Keluarga meninggal. Yaitu akan melanggar ketentuan jika kepala keluarga pada Nomor KK tersebut diganti misalnya dengan istri.
+Perhatikan bahwa ketentuan Dukcapil mengatakan bahwa Nomor KK melekat pada Kepala Keluarga dan tidak bisa digunakan lagi jika Kepala Keluarga meninggal. Yaitu akan melanggar ketentuan jika kepala keluarga pada Nomor KK tersebut diganti misalnya dengan istri. Untuk dasar hukumnya, bisa lihat artikel https://disdukcapil.palangkaraya.go.id/penerbitan-kartu-keluarga-baru-karena-penggantian-kepala-keluarga/. 
 
 ## Cetak KK
 Fungsi Cetak KK seluruh database Penduduk desa
