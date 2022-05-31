@@ -12,20 +12,27 @@ Release OpenSID Umum dapat diunduh dari laman release di https://github.com/Open
 
 Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID](Unduh-script-OpenSID).
 
-### 3. Buat Database SID
+### 3. Buat Database Kosong
 
-Buat database Mysql mempergunakan perangkat phpmyadmin yang tersedia di server XAMPP anda.
+Buat database kosong MySql mempergunakan perangkat phpmyadmin yang tersedia di server anda.
 
 Catat nama database, nama user and password yang anda pergunakan.
 Untuk membuat database Mysql lihat langkah [Membuat Database SID](https://github.com/OpenSID/OpenSID/wiki/Membuat-Database).
 
-### 6. Konfigurasi database
-Buka file **desa/config/database.php**, dan ubah file ini dengan memasukkan nama database, nama user database dan password yang anda gunakan diserver.
+### 4. Membuat Folder Desa
+Pada tahap ini, folder desa akan dibuat otomatis hanya dengan mengakses halaman website / domain utama. Setelah folder desa dibuat, akan tampil halaman berikut :
+![error 1](https://user-images.githubusercontent.com/57283157/171181514-b24df28e-6ef9-4bbb-8393-1e872f589a96.png)
 
-### 7. Migrasi DataAwal
-Setelah proses 1 - 6 selesai, lakukan refresh halaman website anda atau kunjungi http://localhost/index.php/. Proses migrasi penambahan data awal akan dilakukan secara otomatis, tunggu hingga selesai.
+### 5. Konfigurasi database
+Buka file **desa/config/database.php**, dan ubah file ini dengan memasukkan nama database, nama user database dan password yang anda gunakan diserver (Point 3).
+![setting db](https://user-images.githubusercontent.com/57283157/171182170-0e867d35-88b7-4380-95a8-8a8993603f7b.png)
 
-### 8. Ganti Password Standar
+
+### 6. Migrasi DataAwal
+Setelah proses 1 - 5 selesai, lakukan refresh halaman website anda. Proses migrasi penambahan data awal akan dilakukan secara otomatis, tunggu hingga selesai. Setelah semua proses seeder selesai, akan di arahkan ke halaman berikut : 
+![tampil 1](https://user-images.githubusercontent.com/57283157/171181987-6e7c3139-d098-4b7a-b991-92ea7f9754cf.png)
+
+### 7. Ganti Password Standar
 Buka halaman http://localhost/index.php/siteman untuk akses pertama kali, dengan menggunakan username dan password login standar berikut:
 ```
     Username: admin
@@ -39,3 +46,4 @@ Untuk lebih jelasnya, bisa simak video berikut : https://www.youtube.com/watch?v
 
 Catatan: 
 * Proses intalasi dengan cara ini hanya berlaku di OpenSID Premium dengan versi v22.06-premium atau OpenSID Umum dengan versi v23.01. 
+* Pastikan database yang digunakan adalah database kosong.
