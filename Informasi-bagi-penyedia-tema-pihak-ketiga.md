@@ -11,6 +11,12 @@ Syarat teknis tema dijelaskan berikut ini.
 7. Tidak berisi script yang diketahui berpeluang membuka celah keamanan sistem atau data.
 8. Syarat teknis lainnya yang akan ditambahkan sewaktu-waktu.
 9. Mencatumkan logo IDCH sebagai mitra OpenDesa jika pengguna tema terdeteksi memesan hosting atau domain dari opendesa.
+```php
+<?php if (file_exists('mitra')): ?>
+      Hosting didukung <a href="https://my.idcloudhost.com/aff.php?aff=3172" rel="noopener noreferrer" target="_blank"><img src="<?= base_url('/assets/images/Logo-IDcloudhost.png')?>" height='15px' alt="Logo-IDCloudHost" title="Logo-IDCloudHost"></a>
+<?php endif; ?>
+
+```
 
 Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
 
