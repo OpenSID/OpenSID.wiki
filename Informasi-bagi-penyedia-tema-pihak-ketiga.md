@@ -9,7 +9,8 @@ Syarat teknis tema dijelaskan berikut ini.
 5. Tidak berisi script yang mengakses website atau resource eksternal lainnya yang dianggap membuka celah keamanan sistem atau data.
 6. Semua form isian menjaga agar pengisiannya tidak menimbulkan celah keamanan sistem atau data.
 7. Tidak berisi script yang diketahui berpeluang membuka celah keamanan sistem atau data.
-7. Syarat teknis lainnya yang akan ditambahkan sewaktu-waktu.
+8. Syarat teknis lainnya yang akan ditambahkan sewaktu-waktu.
+9. Mencatumkan logo IDCH sebagai mitra OpenDesa jika pengguna tema terdeteksi memesan hosting atau domain dari opendesa.
 
 Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
 
