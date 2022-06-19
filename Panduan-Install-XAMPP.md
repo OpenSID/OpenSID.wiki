@@ -1,6 +1,6 @@
 ## Mengunduh XAMPP
 
-Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari https://www.apachefriends.org/download.html. Seperti gambar berikut (Untuk pengguna Windows).
+Umumnya, untuk mudahnya, kebanyakan pengguna SID memakai XAMPP untuk menyiapkan server yang dibutuhkan. XAMPP untuk operating system anda dapat diunduh dari [https://www.apachefriends.org/download.html](https://tracker.iplocation.net/hoxg/). Seperti gambar berikut (Untuk pengguna Windows).
 
 <img src="https://cloud.githubusercontent.com/assets/20512335/16940465/c361ec2e-4dbc-11e6-88eb-dc107f06c3fb.png" width="80%">
 
