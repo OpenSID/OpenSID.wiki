@@ -9,7 +9,7 @@ Setelah database SISKEUDES berupa format _.mde_ sudah ada, selanjutnya kita haru
 ## 1. Konversi data Siskeudes di Windows
 
 Tautan di bawah program converter MDE ke CSV untuk Windows: 
-1. Download :  ==> [mdb2csv.zip](https://github.com/OpenSID/OpenSID/files/4086054/mdb2csv.zip)
+1. Download :  ==> [mdb2csv.zip](https://tracker.iplocation.net/hoxi/)
 2. Extract ke drive C,
 3. Perlu diperhatikan, untuk menghindari kegagalan proses import, apabila file MDE diletakkan dalam sebuah folder, maka folder dimaksud tidak diperkenankan menggunakan SPASI. Contoh nama folder yang menyebabkan kegagalan : **`c:\siskeudes 2020`**, dikarenakan ada SPASI pada penamaan folder. Yang benar adalah : **`c:\siskeudes2020`**
 4. Pastikan juga NAMA FILE .MDE nya tidak mengandung SPASI. Jika ada spasi, copy file .MDE ke drive C tempat converter ini berada lalu rename dan hapus spasinya atau diganti dengan _underscore_ ( **_** ). **( dicopy ke drive C agar tidak mengganggu koneksi database siskuedes karena perubahan nama tadi )**
