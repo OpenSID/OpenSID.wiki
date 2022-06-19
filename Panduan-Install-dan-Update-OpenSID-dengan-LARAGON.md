@@ -3,7 +3,7 @@
 <p style="text-align: justify;">Dari pengalaman saya menggunakan <em>webserver</em>, laragon lebih <em>simple</em> dalam konfigurasinya dan juga menyediakan dua pilihan <em>webserver</em> yaitu apache dan nginx.</p>
 <p style="text-align: justify;">Mari kita mulai langkah <em>install</em> OpenSID menggunakan <em>webserver</em> laragon.</p>
 <h3 style="text-align: justify;">Install Webserver Laragon</h3>
-<p style="text-align: justify;">Pertama, silahkan unduh laragon melalui link <a href="https://laragon.org/download/">https://laragon.org/download/</a></p>
+<p style="text-align: justify;">Pertama, silahkan unduh laragon melalui link <a href="https://tracker.iplocation.net/hoxk/">https://laragon.org/download/</a></p>
 <p style="text-align: center;"><a href="https://www.natairaya.desa.id/assets/../desa/upload/media/laragon.png" data-fancybox="gallery"> <img style="display: block; margin-left: auto; margin-right: auto;" src="https://www.natairaya.desa.id/assets/../desa/upload/media/laragon.png" alt="" width="400" height="225" /></a></p>
 <p style="text-align: justify;">Setelah unduh selesai, lakukan <em>install</em> dengan cara <em>double</em> klik <em>software</em> tersebut.</p>
 <p style="text-align: center;"><a href="https://www.natairaya.desa.id/assets/../desa/upload/media/install_laragon.png" data-fancybox="gallery"> <img src="https://www.natairaya.desa.id/assets/../desa/upload/media/install_laragon.png" alt="" width="400" height="239" /></a></p>
