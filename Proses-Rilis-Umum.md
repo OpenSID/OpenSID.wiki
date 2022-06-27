@@ -37,19 +37,17 @@ Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu p
 
 ### Yang perlu diperhatikan
 1. Modul yang diperbaharui di premium dan umum berjalan, jika terjadi konflik selalu mengambil data terbaru/berjalan.
-2. Bagian yang sering terjadi konflik : 
-   - identitas_desa/form (gunakan rilis yang akan digabung dengan perubahan pada config server layanan dan tokennya)
-   - pelanggan (ambil yg berjalan)
-   - pendaftaran (ambil yg berjalan)
+2. Bagian yang harus disesuaikan : 
+   - Pelanggan
+   - Pendaftaran Kerjasama
    - header / notifikasi pelanggan (hapus dan sisakan 1 sj jika terjadi duplikasi)
-   - contoh dataawal (ambil yg berjalan)
-   - migrasi. untuk migrasi hanya menambah dan menyesuaikan migrasi fitur premium yg akan digabungkan. untuk migrasi yg sebelum2nya ambil migrasi yg sudah diperbaiki di versi sebelumnya. (ambil yg berjalan)
-   - catatan_rilis (gunakan rilis yang akan digabung dengan perubahan nama versi aplikasi)
-   - notif_model (ambil yg berjalan)
-   - expor_model (krn ada penambhan export dari controller job, perlu dicek perubahan yang dilakukan)
-   - readme (ambil yg berjalan)
-   - template issue dan pr (ambil yg berjalan)
-3. Untuk conflik krn penambahan spasi dan penulisan, ambil perubahan dari rilis yang akan digabung.
+   - contoh dataawal (gunakan yang umum versi sebelumnya).
+   - Tambahkan migrasi untuk memanggil migrasi rev selanjutnya.
+   - catatan_rilis berisi catatan rilis versi premium + rev nya.
+   - expor_model (krn ada penambhan export dari controller job, perlu dicek perubahan yang dilakukan).
+   - readme (gunakan yang umum).
+   - template issue dan pr (gunakan yang umum).
+3. Untuk conflik krn penambahan spasi dan penulisan, ambil perubahan dari rilis yang akan digabung / premium.
 4. Selain itu, conflik yang lain perlu dicek secara seksama.
 5. Lakukan testing ulang setelah penggabungan tsb, cek 1 per 1 fitur yg digabungkan tsb.
 
