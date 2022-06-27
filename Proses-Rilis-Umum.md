@@ -40,6 +40,9 @@ Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu p
 2. Bagian yang harus disesuaikan : 
    - Pelanggan
    - Pendaftaran Kerjasama
+   - MY_Controller.php, gunakan versi yang akan digabungkan dengan perubahan : 
+     * Sesuaikan fuction pengumuman dengan versi premium branch rilis-dev.
+     * Hapus class premium dan sesuaikan extend ke Admin_controller.
    - header / notifikasi pelanggan (hapus dan sisakan 1 sj jika terjadi duplikasi)
    - contoh dataawal (gunakan yang umum versi sebelumnya).
    - Tambahkan migrasi untuk memanggil migrasi rev selanjutnya.
@@ -47,6 +50,8 @@ Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu p
    - expor_model (krn ada penambhan export dari controller job, perlu dicek perubahan yang dilakukan).
    - readme (gunakan yang umum).
    - template issue dan pr (gunakan yang umum).
+   - Hapus file .github/workflows/phpcs.yml.
+   - index.php, jika ada perubahan gunakan versi yang ada di umum + perubahan dari premium.
 3. Untuk conflik krn penambahan spasi dan penulisan, ambil perubahan dari rilis yang akan digabung / premium.
 4. Selain itu, conflik yang lain perlu dicek secara seksama.
 5. Lakukan testing ulang setelah penggabungan tsb, cek 1 per 1 fitur yg digabungkan tsb.
