@@ -29,7 +29,6 @@ Lakukan menggunakan branch `rilis-dev`.
 `21.06' => array('migrate' => migrasi_2106_ke_2107, 'nextVersion' => NULL)`
 1. Buat file migrasi baru, misalnya : 
 `migrasi_2106_ke_2107.php` dan `migrasi_premium_2107.php` dan sesuaikan isi migrasinya.
-1. Hapus dan install ulang folder `desa` menggunakan `desa-contoh`. Ini untuk menjamin contoh data awal nanti tidak berisi data tidak terduga. 
 1. Lengkapi contoh data awal menggunakan langkah berikut:
     1. Restore database ke contoh data awal untuk [versi lama].
     1. Jalankan _Database > Migrasi DB_.
