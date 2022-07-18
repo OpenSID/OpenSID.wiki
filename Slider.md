@@ -1,5 +1,5 @@
 Setiap modul dijelaskan di halaman tersendiri.
 
-Halaman ini untuk menjelaskan penggunaan modul Slider.
+Halaman ini untuk menjelaskan penggunaan modul Slide.
 
-Apabila modul ini rumit dan terdiri dari banyak bagian, buatkan halaman baru untuk setiap bagian dan sisipkan tautan ke halaman tsb di halaman utama ini.
+Slider adalah fitur untuk menampilkan gambar baik itu dari galery ataupun dari artikel yang memiliki gambar 
