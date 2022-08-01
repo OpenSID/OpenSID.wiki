@@ -434,6 +434,7 @@ Terima kasih pada balongbesuk yang terus berkontribusi.
 #### [22.02-premium]
 
 Di rilis ini, versi 22.08-premium menyediakan pengaturan masa berlaku surat agar bisa dipilih untuk dihilangkan atau ditampilkan pada form surat. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
+
 Terima kasih pada Irvan1609 yang terus berkontribusi.
 
 #### Penambahan Fitur
