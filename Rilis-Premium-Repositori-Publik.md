@@ -23,3 +23,7 @@ git push [remote] -uf tag v[versi]-premium
 5. Buat rilis di https://github.com/OpenSID/Berputar/releases/new menggunakan tag yang sudah dibuat td atau jika belum membuat tag, bisa dibuat saat melakukan rilis menggunakan branch dengan update rilis terbaru.
 6. Tambahkan catatan rilis.
 7. Publish rilis.
+8. Update situs demo https://berputar.opensid.or.id dengan rilis baru. Petunjuk mengupdate website demo ini ada di [[Memasang Demo di VPS]].
+9. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
+10. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru
+11. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
