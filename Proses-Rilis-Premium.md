@@ -45,8 +45,7 @@ Lakukan menggunakan branch `rilis-dev`.
 Pull request yang dikirim pelaksana rilis perlu diperiksa oleh pengawas rilis sebelum digabung ke rilis. Proses review ini mencakup:
 1. Memeriksa setiap file yg diubah.
 2. Memasang dan menjalankan. Periksa migrasi berjalan semestinya dan versi yang ditampilkan benar.
-3. Restore database menggunakan contoh data awal dan pastikan normal.
-4. Impor contoh data awal menggunakan phpmyadmin and pastikan normal.
+3. Melakukan instal baru menggunakan seeder.
 
 Setelah lolos pemeriksaan, gabung pull request tersebut ke branch `rilis-dev` dan push ke repo.
 
