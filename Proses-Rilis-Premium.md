@@ -17,7 +17,8 @@ _Lima hari sebelum rilis:_
 _Pada hari rilis:_
 
 Lakukan menggunakan branch `rilis-dev`.
-1. Gabungkan branch bug-fix ke rilis-dev.
+1. Checkout ke `bug-fix`. Lakukan update tema dan package dengan menjalankan `composer update --no-dev` jika ada perubahan.
+1. Gabungkan branch `bug-fix` ke `rilis-dev`.
 1. Lakukan update tema dan package dengan menjalankan `composer update --no-dev`.
 1. Ubah nomor versi (VERSION) sesuai format di atas pada file `opensid_helper.php`. Juga ubah VERSI_DATABASE menggunakan format YYYYMMDD<nomor-urut-dua-digit>. Nomor urut harap dimulai dari 71. Sebagai contoh untuk rilis pada tanggal 1 November 2020, ubah menjadi 2021070171. Versi database digunakan untuk memungkinkan migrasi otomatis. 
 1. Lengkapi catatan rilis di file `catatan_rilis.md`.
@@ -29,15 +30,7 @@ Lakukan menggunakan branch `rilis-dev`.
 `21.06' => array('migrate' => migrasi_2106_ke_2107, 'nextVersion' => NULL)`
 1. Buat file migrasi baru, misalnya : 
 `migrasi_2106_ke_2107.php` dan `migrasi_premium_2107.php` dan sesuaikan isi migrasinya.
-1. Lengkapi contoh data awal menggunakan langkah berikut:
-    1. Restore database ke contoh data awal untuk [versi lama].
-    1. Jalankan _Database > Migrasi DB_.
-    1. Tambahkan contoh data untuk fitur baru yg ditambahkan di rilis ini https://github.com/OpenSID/OpenSID/wiki/Proses-Rilis-Premium/_edit#lengkapi-contoh-data-awal.
-    1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi baru]. 
-    1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
-    1. Hapus file contoh data awal untuk [versi lama].
-1. Kecuali folder `desa/config` salin semua subfolder `desa` ke `desa-contoh` untuk menggantikan semua subfolder lainnya. Dengan langkah ini, semua file unggahan terkait data contoh awal akan ikut masuk ke `git` dan akan tersedia bagi pengguna.
-1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade dengan me-restore contoh data awal dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
+1. Lakukan testing install baru. Lakukan testing upgrade dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
 1. Kirim semua perubahan sebagai `pull request` supaya bisa digabungkan ke branch `rilis-dev` oleh pengawas rilis.
 1. Siapkan draft rilis di https://github.com/OpenSID/premium/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
 1. `Tunggu pemberitahuan dari pengawas rilis bahwa pull request persiapan rilis telah digabung`. Proses review oleh pengawas rilis ada di bawah (https://github.com/OpenSID/OpenSID/wiki/Proses-Rilis-Premium#review-sebelum-rilis).
@@ -46,18 +39,6 @@ Lakukan menggunakan branch `rilis-dev`.
 1. Umumkan rilis di Forum Pengguna dan Pegiat OpenSID di https://www.facebook.com/groups/OpenSID/
 1. Lengkapi panduan untuk disesuaikan dengan perubahan di rilis baru. Akan lebih mudah melengkapi panduan sambil jalan, setelah setiap pull request digabung ke `master`.
 1. Buat posting di https://www.facebook.com/groups/OpenSID/, mengajak pegiat membuat installer Windows untuk rilis baru.
-
-## Lengkapi Contoh Data Awal
-
-Contoh data awal perlu dilengkapi untuk membantu menjelaskan perbaikan atau fitur baru yang ditambahkan di rilis.
-
-Cara untuk melengkapi data contoh awal (tidak perlu menyunting berkas .sql secara langsung):
-
-1. Restore data contoh awal menggunakan menu _Database > Backup/Restore_
-2. Kalau ada perubahan yg dilakukan melalui migrasi, jalankan _Database > Migrasi DB_
-3. Ubah/tambah data yang diperlukan melalui fitur aplikasi biasa
-4. Buat data contoh awal yang baru dengan melakukan backup melalui menu _Database > Backup/Restore_
-5. Ubah nama berkas data contoh menggunakan tanggal waktu melakukan backup.
 
 ### Review sebelum rilis
 
@@ -90,11 +71,10 @@ git push [remote] -uf v[versi]-premium
 * push tag yg diperlukan saja, jangan gunakan peritah `git push --tag`
 
 ## Sesudah Rilis
-Buat branch `bug-fix` dari branch `rilis-dev`, untuk pengembangan rilis selanjutnya.
+Gabungkan branch `rilis-dev` ke `bug-fix`, untuk pengembangan rilis selanjutnya.
 ```
-git checkout rilis-dev
-git branch -D bug-fix
-git checkout -b bug-fix
+git checkout bug-fix
+git merge rilis-dev
 ```
 Sesudah proses rilis selesai, hapus branch `beta` dan `rilis-bug-fix` (krn belum digunakan) yang ada diopensid premium sehingga hanya ada branch `rilis`, `rilis-dev`, `bug-fix` dan branch tertentu.
 
