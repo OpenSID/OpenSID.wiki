@@ -17,6 +17,9 @@ Tidak semua template surat bawaan OpenSID disediakan QRCode sehingga harus ditam
 ![sisipan](https://user-images.githubusercontent.com/57283157/139646988-cc4ed327-e0aa-482d-9501-91c435043560.png)
 4. Simpan dan upload ulang teplate .rtf tsb.
 
+Catatan : 
+`assets/files/sisipan/qrcode_tpl.png` hanya digunakan sebagai qrcode sementara yang nantinya akan direplace dengan qrcode yang asli.
+
 ### Menambahkan QRCode pada surat yg akan dicetak
 Proses ini dilakukan hanya sekali untuk setiap surat yg akan disisipkan QRCode. Adapun langkahnya sbb:
 
