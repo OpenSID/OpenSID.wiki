@@ -40,7 +40,7 @@ Bergabung pada forum teknis OpenSID di https://opensid.slack.com. Anda dapat ber
 
 Siapkan tempat anda akan lakukan perubahan OpenSID:
 
-* Buat _fork_ dari repo https://github.com/OpenSID/OpenSID (atau repo privat https://github.com/OpenSID/premium jika telah menandatangani Pernyataan Menjata Hak Intelektual OpenDesa di https://bit.ly/3IOnAJL)
+* Buat _fork_ dari repo https://github.com/OpenSID/OpenSID (atau repo privat https://github.com/OpenSID/premium jika telah menandatangani Pernyataan Menjaga Hak Intelektual OpenDesa di https://bit.ly/3IOnAJL)
 * _Clone fork_ anda di instalasi OpenSID lokal anda
 * Siapkan editor yang akan anda gunakan untuk mengubah source code
 * Siapkan _debugger_ untuk melacak terjadinya error
