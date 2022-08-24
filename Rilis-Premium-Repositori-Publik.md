@@ -9,7 +9,7 @@ git clone https://github.com/OpenSID/Berputar.git
 3. Buka folder project repo berputar, hapus semua file kecuali folder `.git` dan `.github`.
 ![berputar](https://user-images.githubusercontent.com/57283157/165404699-d78837de-6fcc-4520-b53d-e985998d8ed6.png)
 
-3. Buka folder project repo premium, dan copy semua file kecuali folder `.git` dan `.github` ke folder project repo berputar.
+3. Buka folder project repo premium, dan copy semua file kecuali folder `.git` dan `.github` (selain .github/workflows/deploy.yml) ke folder project repo berputar.
 ![premium](https://user-images.githubusercontent.com/57283157/165404889-63dce6ae-578d-4578-973c-06e5472cf9f1.png)
 
 4. Misalnya membuat rilis v22.05-premium. Jalankan perintah git berikut :
