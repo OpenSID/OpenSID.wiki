@@ -13,17 +13,24 @@ Untuk menampilkan Evaluasi SDGs Desa di Web ikuti langkah berikut :
 
 ![sdgs-1](https://user-images.githubusercontent.com/249563/118609247-e74b1b00-b7fd-11eb-89d2-b840ca87d02e.jpg)
 
-2. Klik Admin Web > Klik Menu > Klik Menu Statis > KlIk Sub Menu
+2. Masukan kode desa dari portal https://sig.bps.go.id/bridging-kode
+Setelah itu masukan kode desa di menu Info Desa > Status Desa setelah itu klik icon Gear di pojok kanan atas
+<img width="1440" alt="Screen Shot 2022-09-05 at 14 12 57" src="https://user-images.githubusercontent.com/36557759/188389300-f868f355-d0df-4edd-a918-47bedd8c90d3.png">
+dan akan muncul popup untuk menginput Kode Desa Bps paste kode tersebut dan klik tombol Simpan
+<img width="735" alt="Screen Shot 2022-09-05 at 14 14 12" src="https://user-images.githubusercontent.com/36557759/188389375-3c0b13bd-77de-41f6-93b9-1ce510b6351a.png">
+
+
+3. Klik Admin Web > Klik Menu > Klik Menu Statis > KlIk Sub Menu
 
 Perhatian: SDGs Desa bisa juga ditambahkan sebagai menu utama, tidak harus di sub menu. 
 
 ![sdgs-2](https://user-images.githubusercontent.com/249563/118609265-ec0fcf00-b7fd-11eb-940d-fc261f3110ae.jpg)
 
-3. Klik Tambah Sub Menu
+4. Klik Tambah Sub Menu
 
 ![sdgs-3](https://user-images.githubusercontent.com/249563/118609273-ed40fc00-b7fd-11eb-83ca-bcc7b508f315.jpg)
 
-4. Isi **Nama Sub Menu** dengan SDGs Desa > **Jenis Link** pilih Halaman Statis Lainnya > **Link** Pilih SDGs Desa > Klik Simpan
+5. Isi **Nama Sub Menu** dengan SDGs Desa > **Jenis Link** pilih Halaman Statis Lainnya > **Link** Pilih SDGs Desa > Klik Simpan
 
 ![sdgs-4](https://user-images.githubusercontent.com/249563/118609274-edd99280-b7fd-11eb-88b1-c094816fc21f.jpg)
 
