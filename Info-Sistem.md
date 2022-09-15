@@ -1,4 +1,4 @@
-Info Sistem adalah modul untuk menampilkan informasi teknis mengenai log error, kebutuhan sistem dan info sistem yang digunakan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
+Info Sistem berfungsi menyampaikan informasi teknis mengenai log error, kebutuhan sistem dan info sistem yang digunakan. Informasi hanya dibutuhkan untuk membantu melacak sebab jika ada suatu masalah.
 
 ### Log Error
 <p>
