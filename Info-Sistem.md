@@ -9,7 +9,7 @@ Fitur ini berfungsi untuk melihat error OpenSID, setiap error akan tersimpan di 
 ### Kebutuhan Sistem
 <p>Fitur ini memberikan informasi webserver yang dibutuhkan seperti: versi PHP, versi Database dan Ekstensi yang dibutuhan aplikasi OpenSID agar dapat digunakan dengan normal.</p>
 <img width="720" alt="Screen Shot 2022-09-15 at 14 40 03" src="https://user-images.githubusercontent.com/36557759/190344838-e88578cd-dc2d-431f-8d4e-2e1f115451f2.png">
-<p>OpenSID akan memberi tanda merah jika versi PHP, versi database dan extensi tidak sesuai yang dibutuhkan. Jika hal tersebut terjadi maka perlu ditanyakan ke penyedia hosting agar disesuaikan dengan kebutuhan OpenSID.</p>
+<p>OpenSID akan memberi tanda merah jika versi PHP, versi database dan extensi tidak sesuai yang dibutuhkan. Jika hal tersebut terjadi maka perlu disesuaikan di cPanel menu php selector atau bertanya ke penyedia hosting agar disesuaikan dengan kebutuhan OpenSID.</p>
 
 ### Info Sistem
 <p>Fitur ini memberikan informasi versi PHP webserver</p>
