@@ -11,7 +11,7 @@ Ikuti aturan seperti dijelaskan di daftar tautan berikut. Di mana ada perbedaan 
 
 ### Indentasi
 
-Indentasi gunakan _tab_ (bukan spasi) dengan _tab-width_ = 2.
+Indentasi gunakan spasi 4 mengikuti config phpcsfixer yang digunakan.
 
 Pada script editor, selalu gunakan setting untuk menghapus spasi setelah akhir _statement_ (_trailing spaces_), pada waktu menyimpan berkas.
 
