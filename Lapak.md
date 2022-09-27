@@ -292,3 +292,20 @@ data yang sudah di input melalui halaman admin akan tampil pada halaman depan we
 Lalu akan muncul tampilan lokasi produk pada peta seperti ini 
 
 ![Screen Shot 2021-08-17 at 10 48 46](https://user-images.githubusercontent.com/5483330/129660720-66d38fb1-51f8-4b7e-899d-5d4e7baae4cc.png)
+
+## 5. MENAMPILKAN MENU LAPAK DI WEB
+
+<img width="1440" alt="Screen Shot 2022-09-26 at 15 59 24" src="https://user-images.githubusercontent.com/36557759/192236583-19564226-f4e9-49eb-8bdc-87f476c8e376.png">
+
+1. Klik Admin Web
+2. Klik Menu
+3. Klik tombol Tambah Menu, setelah itu akan muncul pop up seperti gambar dibawah
+
+<img width="627" alt="Screen Shot 2022-09-27 at 10 12 05" src="https://user-images.githubusercontent.com/36557759/192423445-26254845-b0b7-4b67-8851-a809d1fb5631.png">
+
+Pada kolom input Nama untuk memberi judul laman web, Jenis Link pilih Halaman Statis Lainnya setelah itu akan muncul pilihan seperti gambar dibawah
+
+<img width="621" alt="Screen Shot 2022-09-27 at 10 12 56" src="https://user-images.githubusercontent.com/36557759/192423769-39bfe0f4-d79a-4bab-94a0-b3689ab099fc.png">
+
+Setelah itu pada kolom input Link pilih Lapak Desa, lalu klik tombol Simpan
+
