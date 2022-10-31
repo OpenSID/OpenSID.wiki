@@ -16,6 +16,8 @@ _Lima hari sebelum rilis:_
 
 _Pada hari rilis:_
 
+Lakukan di Pagi hari 08.00 WIB
+
 Lakukan menggunakan branch `rilis-dev`.
 1. Checkout ke `bug-fix`. Lakukan update tema dan package dengan menjalankan `composer update --no-dev` jika ada perubahan.
 1. Gabungkan branch `bug-fix` ke `rilis-dev`.
@@ -48,6 +50,9 @@ Pull request yang dikirim pelaksana rilis perlu diperiksa oleh pengawas rilis se
 Setelah lolos pemeriksaan, gabung pull request tersebut ke branch `rilis-dev` dan push ke repo.
 
 Kemudian beritahu pelaksana rilis, supaya proses rilis di atas dapat dilanjutkan.
+
+
+Lakukan di Sore hari 17.00 WIB
 
 ## Rilis
 Obfuscate branch `rilis-dev` ke branch `rilis`, menyiapkan branch yg rilis.
