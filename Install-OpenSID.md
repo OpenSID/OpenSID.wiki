@@ -4,7 +4,7 @@ Untuk rilis-rilis tertentu (lihat di catatan setiap rilis di https://github.com/
 
 Langkah yang perlu diikuti tergantung installer yang digunakan. Untuk versi 22.11, petunjuk untuk installer dapat dilihat di  [OpenSID-Installer](https://drive.google.com/file/d/1vXwjLFLTk_3aghfcUYKV3VkmoxO5_PUf/view) adalah sebagai berikut:
 
-1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [OpenSID-22.11.exe 64 bit] https://drive.google.com/file/d/1CxBptUlmY2ulv7VuSWpKUWTzKI1qxm9K/view?usp=sharing
+1. Unduh berkas installer untuk Windows 64 Bit melalui tautan [OpenSID-22.11.exe 64 bit] (https://drive.google.com/file/d/1CxBptUlmY2ulv7VuSWpKUWTzKI1qxm9K/view?usp=sharing)
 2. Jalankan installer <em>[Install_OpenSID-22.11.exe_64_bit.exe]</em>
 
 atau bisa menggunakan script installer berikut [setup_opensid_22.11.zip](https://github.com/OpenSID/OpenSID/archive/v22.04.zip)
