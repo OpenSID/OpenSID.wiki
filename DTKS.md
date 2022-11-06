@@ -2,6 +2,29 @@ Modul **DTKS** merupakan modul komplementer yang dibuat berdasarkan formulir **R
 
 Daftar panduan yang ada dalam modul ini yaitu : 
 
-* [Mengelola status rumah tangga yang terdaftar DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#mengelola-status-rumah-tangga-yang-terdaftar-dtks)
+* [Menambahkan status rumah tangga menjadi terdaftar DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-status-rumah-tangga-menjadi-terdaftar-dtks)
+* [Menghapus status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-status-terdaftar-dtks-pada-rumah-tangga)
+* [Menambahkan data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-data-dtks)
 
-# Mengelola status rumah tangga yang terdaftar DTKS
+## Menambahkan status rumah tangga menjadi terdaftar DTKS
+1. Pergi ke halaman rumah tangga pada menu **Kependudukan / Rumah Tangga**
+
+![image](https://user-images.githubusercontent.com/28647065/200171291-1a2727b1-b660-4021-970f-b73f0dd58fc9.png)
+
+2. Jika rumah tangga **sudah ada**, silahkan pilih **tombol ubah data** pada data yang ingin di ubah statusnya menjadi terdaftar DTKS, kemudian silahkan **centang checkbox terdaftar dtks**, kemudian simpan
+
+![image](https://user-images.githubusercontent.com/28647065/200171461-73ecaa5f-2d3d-46e1-aeec-4e73f683ed1f.png)
+
+3. Jika rumah tangga **belum ada**, silahkan pilih **tombol tambah rumah tangga**, kemudian silahkan **centang checkbox terdaftar dtks**, kemudian simpan
+
+![image](https://user-images.githubusercontent.com/28647065/200171690-0df12825-5875-4af3-bbd6-6f6094a8605e.png)
+
+
+4. Data Rumah tangga yang terdaftar DTKS memiliki **tombol DTKS**
+
+![image](https://user-images.githubusercontent.com/28647065/200171608-20e62116-d22d-4461-a73c-107f06d3ca31.png)
+ 
+
+## Menghapus status terdaftar DTKS pada rumah tangga
+
+## Menambahkan data DTKS
