@@ -46,7 +46,11 @@ Pada program bantuan anggota Versi REGSOSEK2022.K (**Bagian IV. F. PROGRAM PERLI
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
 
 ## Menambahkan data DTKS
- 
+Hampir sama dengan langkas panduan sebelumnya menambahkan data DTKS dapat dilakukan dengan 2 cara, cara pertama yaitu pada menu **Kependudukan/Rumah Tangga**, pilih salah satu **tombol DTKS** pada data rumah tangga yang telah terdaftar DTKS kemudian pilih **tombol ubah/buat DTKS baru**, cara kedua yaitu pada menu **Satu Data/DTKS**, pilih **Tombol Data Baru** kemudian pilih kepala rumah tangga yang akan ditambahkan data DTKS-nya selanjutnya pilih **tombol simpan**.
+***
+**Catatan** : Penambahan data DTKS pada keluarga yang terdaftar DTKS **hanya dapat dilakukan satu kali saja** dan akan membuka data yang sudah ada jika langkah penambahan data DTKS dilakukan lagi.
+***
+
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
 
 ## Menghapus status terdaftar DTKS pada rumah tangga
