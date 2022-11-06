@@ -36,7 +36,12 @@ Versi REGSOSEK2022.K memiliki beberapa informasi data yang akan secara otomatis 
 
 ![image](https://user-images.githubusercontent.com/28647065/200172362-a7ad7385-fa37-4f44-8389-b76ff1452584.png)
 ![image](https://user-images.githubusercontent.com/28647065/200172370-c73a4682-2930-468c-9a97-fb6140ece738.png)
+
+Pada program bantuan keluarga Versi REGSOSEK2022.K (**Bagian V. KEIKUTSERTAAN PROGRAM, KEPEMILIKAN ASET DAN LAYANAN**) memiliki pertanyaan tentang **kepesertaan dalam satu tahun terakhir** yang bisa dipilih antara Ya atau Tidak, serta pertanyaan tentang **periode terakhir mendapatkan program** tersebut. Jika desa memiliki data tentang program keluarga tersebut pada OpenSID, program keluarga tersebut bisa dipilih supaya modul DTKS mengisi otomatis kedua pertanyaan tersebut pada masing-masing program yang tertera berdasarkan data keluarga yang mendapat masing-masing program tersebut ataupun periode terakhir mendapatkan masing0masing program tersebut.
+
 ![image](https://user-images.githubusercontent.com/28647065/200172392-061b1537-e399-4fa4-a9d3-4ed7cc655b2a.png)
+
+Pada program bantuan anggota Versi REGSOSEK2022.K (**Bagian IV. F. PROGRAM PERLINDUNGAN SOSIAL**) memiliki pertanyaan tentang **keikutsertaan program maupun kepemilikan jaminan dalam satu tahun terakhir**, Jika desa memiliki data tentang program penduduk tersebut pada OpenSID, program penduduk tersebut bisa dipilih supaya modul DTKS mengisi otomatis masing-masing keikutsertaan program maupun kepemilikan jaminan yang tertera berdasarakan data penduduk yang mendapatkan masing-masing program atau memiliki jaminan.
 
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
 
