@@ -7,6 +7,7 @@ Modul **DTKS** merupakan modul komplementer yang saat ini dibuat berdasarkan for
 * [Menambahkan data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-data-dtks)
 * [Menghapus data DTKS dan status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-data-dtks-dan-status-terdaftar-dtks-pada-rumah-tangga)
 * [Pengisian data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#pengisian-data-dtks)
+* [Cetak Prelist](https://github.com/OpenSID/OpenSID/wiki/DTKS#cetak-prelist)
 
 ## Menambahkan status rumah tangga menjadi terdaftar DTKS
 1. Pergi ke halaman rumah tangga pada menu **Kependudukan/Rumah Tangga**
@@ -83,10 +84,24 @@ Untuk bagian 4, masing-masing anggota keluarga memiliki data nya sendiri, **tomb
 **Catatan** : Semua pilihan dan isian yang bisa diisi atau diubah **hanyalah opsional** (bisa dikosongkan/tidak harus diisi)
 ***
 
-Data Lampiran Foto berkaitan secara multidimensi dengan data DTKS dan rumah tangga terkait. Penghapusan foto pada data DTKS tidak menghapus foto pada rumah tangga terkait (fitur pengelolaan foto rumah tangga belum ada, potensi untuk diajukan sebagai fitur).
+Data Lampiran Foto berkaitan secara multidimensi dengan data DTKS dan rumah tangga terkait. Penghapusan foto pada data DTKS tidak menghapus foto pada rumah tangga terkait (**fitur pengelolaan foto rumah tangga belum ada, potensi untuk diajukan sebagai fitur**).
 
 ![image](https://user-images.githubusercontent.com/28647065/200180709-9701c5bf-3f91-4af5-a82c-15017f8034d3.png)
 ![image](https://user-images.githubusercontent.com/28647065/200180938-cd4461c6-9df1-4887-90fe-061ef70809c3.png)
 ![image](https://user-images.githubusercontent.com/28647065/200180954-03bc8d50-1033-4d61-a95f-c02e325aa880.png)
+
+[kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
+
+## Cetak Prelist
+Tombol cetak prelist dapat dipilih jika ada data yang telah dicentang. 
+Jika memilih tombol cetak prelist sedangkan data yang dicentang hanya satu maka akan tampil proses pembuatan file pdf kemudian preview file akan ditampilkan di browser.
+Jika memilih tombol cetak prelist sedangkan data yang dicentang lebih dari satu maka akan muncul proses pembuatan file pdf kemudian file akan diunduh dalam bentuk zip.
+
+![image](https://user-images.githubusercontent.com/28647065/200181416-1dc4d9fc-51f4-44c1-b97d-7dc3515952e0.png)
+![image](https://user-images.githubusercontent.com/28647065/200181461-218b344c-7a72-4391-8c20-b6304627543e.png)
+
+***
+**Catatan** : Sesuai dengan data yang dicentang, Proses pembuatan file pdf dilakukan satu per satu secara berkala dan akan otomatis ter-unduh atau ter-preview setelah siap.
+***
 
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
