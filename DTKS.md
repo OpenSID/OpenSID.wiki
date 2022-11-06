@@ -5,10 +5,10 @@ Modul **DTKS** merupakan modul komplementer yang saat ini dibuat berdasarkan for
 * [Menambahkan status rumah tangga menjadi terdaftar DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-status-rumah-tangga-menjadi-terdaftar-dtks)
 * [Mengatur sinkronisasi DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#mengatur-sinkronisasi-dtks)
 * [Menambahkan data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-data-dtks)
-* [Menghapus status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-status-terdaftar-dtks-pada-rumah-tangga)
+* [Menghapus data DTKS dan status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-data-dtks-dan-status-terdaftar-dtks-pada-rumah-tangga)
 
 ## Menambahkan status rumah tangga menjadi terdaftar DTKS
-1. Pergi ke halaman rumah tangga pada menu **Kependudukan / Rumah Tangga**
+1. Pergi ke halaman rumah tangga pada menu **Kependudukan/Rumah Tangga**
 
 ![image](https://user-images.githubusercontent.com/28647065/200171291-1a2727b1-b660-4021-970f-b73f0dd58fc9.png)
 
@@ -53,6 +53,13 @@ Hampir sama dengan langkas panduan sebelumnya menambahkan data DTKS dapat dilaku
 
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
 
-## Menghapus status terdaftar DTKS pada rumah tangga
-Jika ingin 
+## Menghapus data DTKS dan status terdaftar DTKS pada rumah tangga
+Penghapusan data DTKS dapat dilakukan pada menu **Satu Data/DTKS**, kemudian pilih **tombol hapus data** pada data yang ingin dihapus.
+
+Penghapusan status terdaftar DTKS pada rumah tangga hanya bisa dilakukan pada menu **Kependudukan/Rumah Tangga** kemudian pilih **tombol ubah data** pada data yang ingin di ubah statusnya menjadi tidak terdaftar DTKS , kemudian silahkan **hapus centang checkbox terdaftar dtks**, kemudian simpan
+
+***
+**Catatan** : Penghapusan status terdaftar DTKS pada rumah tangga **tidak otomatis** menghapus data DTKS rumah tangga terkait
+***
+
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
