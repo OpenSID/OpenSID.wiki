@@ -8,6 +8,8 @@ Modul **DTKS** merupakan modul komplementer yang saat ini dibuat berdasarkan for
 * [Menghapus data DTKS dan status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-data-dtks-dan-status-terdaftar-dtks-pada-rumah-tangga)
 * [Pengisian data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#pengisian-data-dtks)
 * [Cetak Prelist](https://github.com/OpenSID/OpenSID/wiki/DTKS#cetak-prelist)
+* [Ekspor semua data](https://github.com/OpenSID/OpenSID/wiki/DTKS#ekspor-semua-data)
+* [Impor data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#impor-data-dtks)
 
 ## Menambahkan status rumah tangga menjadi terdaftar DTKS
 1. Pergi ke halaman rumah tangga pada menu **Kependudukan/Rumah Tangga**
@@ -105,3 +107,13 @@ Jika memilih tombol cetak prelist sedangkan data yang dicentang lebih dari satu 
 ***
 
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
+
+## Ekspor semua data
+Ekspor dapat dilakukan dengan memilih **tombol ekspor ke excel**
+
+## Impor data DTKS
+``pengembangan fitur ini sedang dihentikan sementara``
+Unduh template untuk diimpor, pada file template yang telah terunduh terdapat semua data keluarga yang terdaftar DTKS beserta anggotanya dan data DTKS terkait jika ada yang sudah terisi. Kemudian silahkan **hanya sesuaikan data DTKS** yang perlu di ubah pada file template tersebut. Setelah disesuaikan silahkan unggah file template ubahan tersebut.
+***
+**Catatan** : Proses impor data DTKS hanya merubah data terkait DTKS dan tidak dapat merubah data dasar yang ada di modul lain. contoh: nama, nik, jenis kelamin, dll.
+***
