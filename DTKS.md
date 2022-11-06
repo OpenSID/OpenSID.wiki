@@ -6,6 +6,7 @@ Modul **DTKS** merupakan modul komplementer yang saat ini dibuat berdasarkan for
 * [Mengatur sinkronisasi DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#mengatur-sinkronisasi-dtks)
 * [Menambahkan data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-data-dtks)
 * [Menghapus data DTKS dan status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-data-dtks-dan-status-terdaftar-dtks-pada-rumah-tangga)
+* [Pengisian data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#pengisian-data-dtks)
 
 ## Menambahkan status rumah tangga menjadi terdaftar DTKS
 1. Pergi ke halaman rumah tangga pada menu **Kependudukan/Rumah Tangga**
@@ -61,5 +62,31 @@ Penghapusan status terdaftar DTKS pada rumah tangga hanya bisa dilakukan pada me
 ***
 **Catatan** : Penghapusan status terdaftar DTKS pada rumah tangga **tidak otomatis** menghapus data DTKS rumah tangga terkait
 ***
+
+[kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
+
+## Pengisian data DTKS
+Mengakses data DTKS pada rumah tangga tertentu dapat dilakukan seperti cara [Menambahkan data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-data-dtks) atau pada menu **Satu Data/DTKS** silahkan pilih data yang akan diisi dan diubah.
+
+![image](https://user-images.githubusercontent.com/28647065/200179573-2bc0d425-ed90-4e68-8db4-9753a7a8e5d9.png)
+
+Untuk bagian 3 dan 5, ada beberapa pertanyaan yang akan ditampilkan jika pertanyaan terkait sebelumnya diisi pilihan tertentu
+
+![Untitled](https://user-images.githubusercontent.com/28647065/200180322-70cc60b0-df85-4a1e-834d-ad60c47d1794.png)
+
+Untuk bagian 4, masing-masing anggota keluarga memiliki data nya sendiri, **tombol berwarna kuning** menandakan bahwa pengisian data anggota tersebut belum lengkap pada bagian tersebut, sedangkan **tombol tanpa warna dasar (mengikuti warna background)** menandakan bahwa data anggota tersebut sudah terisi lengkap.
+
+![image](https://user-images.githubusercontent.com/28647065/200179922-9de9ff6f-8d43-4d10-ac6c-bb59ec06867d.png)
+![image](https://user-images.githubusercontent.com/28647065/200180014-039f1385-6818-4525-8e72-1ce262660e0f.png)
+
+***
+**Catatan** : Semua pilihan dan isian yang bisa diisi atau diubah **hanyalah opsional** (bisa dikosongkan/tidak harus diisi)
+***
+
+Data Lampiran Foto berkaitan secara multidimensi dengan data DTKS dan rumah tangga terkait. Penghapusan foto pada data DTKS tidak menghapus foto pada rumah tangga terkait (fitur pengelolaan foto rumah tangga belum ada, potensi untuk diajukan sebagai fitur).
+
+![image](https://user-images.githubusercontent.com/28647065/200180709-9701c5bf-3f91-4af5-a82c-15017f8034d3.png)
+![image](https://user-images.githubusercontent.com/28647065/200180938-cd4461c6-9df1-4887-90fe-061ef70809c3.png)
+![image](https://user-images.githubusercontent.com/28647065/200180954-03bc8d50-1033-4d61-a95f-c02e325aa880.png)
 
 [kembali ke daftar panduan DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#daftar-panduan-yang-ada-dalam-modul-ini-yaitu-)
