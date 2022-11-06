@@ -1,4 +1,4 @@
-Modul **DTKS** merupakan modul komplementer yang dibuat berdasarkan formulir **REGSOSEK2022.K**.
+Modul **DTKS** merupakan modul komplementer yang saat ini dibuat berdasarkan formulir **REGSOSEK2022.K** dan dapat dikembangkan mengikuti perubahan formulir-formulir terbaru nantinya.
 
 ### Daftar panduan yang ada dalam modul ini yaitu : 
 
