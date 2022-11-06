@@ -2,6 +2,6 @@ Modul **DTKS** merupakan modul komplementer yang dibuat berdasarkan formulir **R
 
 Daftar panduan yang ada dalam modul ini yaitu : 
 
-* [Mengelola status rumah tangga yang terdaftar DTKS](https://github.com/OpenSID/OpenSID/wiki/_new#mengelola-status-rumah-tangga-yang-terdaftar-dtks)
+* [Mengelola status rumah tangga yang terdaftar DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#mengelola-status-rumah-tangga-yang-terdaftar-dtks)
 
 # Mengelola status rumah tangga yang terdaftar DTKS
