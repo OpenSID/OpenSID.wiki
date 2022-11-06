@@ -3,8 +3,9 @@ Modul **DTKS** merupakan modul komplementer yang dibuat berdasarkan formulir **R
 Daftar panduan yang ada dalam modul ini yaitu : 
 
 * [Menambahkan status rumah tangga menjadi terdaftar DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-status-rumah-tangga-menjadi-terdaftar-dtks)
-* [Menghapus status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-status-terdaftar-dtks-pada-rumah-tangga)
+* [Mengatur sinkronisasi DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#mengatur-sinkronisasi-dtks)
 * [Menambahkan data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#menambahkan-data-dtks)
+* [Menghapus status terdaftar DTKS pada rumah tangga](https://github.com/OpenSID/OpenSID/wiki/DTKS#menghapus-status-terdaftar-dtks-pada-rumah-tangga)
 
 ## Menambahkan status rumah tangga menjadi terdaftar DTKS
 1. Pergi ke halaman rumah tangga pada menu **Kependudukan / Rumah Tangga**
@@ -23,8 +24,21 @@ Daftar panduan yang ada dalam modul ini yaitu :
 4. Data Rumah tangga yang terdaftar DTKS memiliki **tombol DTKS**
 
 ![image](https://user-images.githubusercontent.com/28647065/200171608-20e62116-d22d-4461-a73c-107f06d3ca31.png)
+
+## Mengatur sinkronisasi DTKS
+Ada 2 cara untuk memunculkan informasi dan pengaturan sinkronisasi, cara pertama yaitu pada menu **Kependudukan/Rumah Tangga**, pilih salah satu **tombol DTKS** pada data rumah tangga yang telah terdaftar DTKS, cara kedua yaitu pada menu **Satu Data/DTKS**, pilih **Tombol Data Baru**
+
+![image](https://user-images.githubusercontent.com/28647065/200172287-cb29ff23-bd10-4573-95bc-0eaaf0ccd2be.png)
+
+Versi REGSOSEK2022.K memiliki beberapa informasi data yang akan secara otomatis terisi **dapat dilihat pada tab singkronisasi data**, dan pengaturan tertentu untuk program bantuan yang didapatkan keluarga maupun anggota **dapat dilihat pada tab Pengaturan Program Bantuan Keluarga dan tab Pengaturan Program Perlindungan Sosial Anggota**, 
+
+![image](https://user-images.githubusercontent.com/28647065/200172362-a7ad7385-fa37-4f44-8389-b76ff1452584.png)
+![image](https://user-images.githubusercontent.com/28647065/200172370-c73a4682-2930-468c-9a97-fb6140ece738.png)
+![image](https://user-images.githubusercontent.com/28647065/200172392-061b1537-e399-4fa4-a9d3-4ed7cc655b2a.png)
+
+
+## Menambahkan data DTKS
  
 
 ## Menghapus status terdaftar DTKS pada rumah tangga
-
-## Menambahkan data DTKS
+Jika ingin 
