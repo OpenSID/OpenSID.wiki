@@ -10,6 +10,8 @@ Modul **DTKS** merupakan modul komplementer yang saat ini dibuat berdasarkan for
 * [Cetak Prelist](https://github.com/OpenSID/OpenSID/wiki/DTKS#cetak-prelist)
 * [Ekspor semua data](https://github.com/OpenSID/OpenSID/wiki/DTKS#ekspor-semua-data)
 * [Impor data DTKS](https://github.com/OpenSID/OpenSID/wiki/DTKS#impor-data-dtks)
+* [1.3. Konsep Keluarga dan Penduduk_Regsosek2022.pptx](https://github.com/OpenSID/OpenSID/files/9971335/1.3.Konsep.Keluarga.dan.Penduduk_Regsosek2022.pptx)
+
 
 ## Menambahkan status rumah tangga menjadi terdaftar DTKS
 1. Pergi ke halaman rumah tangga pada menu **Kependudukan/Rumah Tangga**
@@ -38,7 +40,7 @@ Ada 2 cara untuk memunculkan informasi dan pengaturan sinkronisasi, cara pertama
 
 Versi REGSOSEK2022.K memiliki beberapa informasi data yang akan secara otomatis terisi **dapat dilihat pada tab singkronisasi data**, dan pengaturan tertentu untuk program bantuan yang didapatkan keluarga maupun anggota **dapat dilihat pada tab Pengaturan Program Bantuan Keluarga dan tab Pengaturan Program Perlindungan Sosial Anggota**, 
 
-![image](https://user-images.githubusercontent.com/28647065/200172362-a7ad7385-fa37-4f44-8389-b76ff1452584.png)
+![image](https://user-images.githubusercontent.com/28647065/200836051-9fe79587-8751-46b1-ae08-5c3894c2d753.png)
 ![image](https://user-images.githubusercontent.com/28647065/200172370-c73a4682-2930-468c-9a97-fb6140ece738.png)
 
 Pada program bantuan keluarga Versi REGSOSEK2022.K (**Bagian V. KEIKUTSERTAAN PROGRAM, KEPEMILIKAN ASET DAN LAYANAN**) memiliki pertanyaan tentang **kepesertaan dalam satu tahun terakhir** yang bisa dipilih antara Ya atau Tidak, serta pertanyaan tentang **periode terakhir mendapatkan program** tersebut. Jika desa memiliki data tentang program keluarga tersebut pada OpenSID, program keluarga tersebut bisa dipilih supaya modul DTKS mengisi otomatis kedua pertanyaan tersebut pada masing-masing program yang tertera berdasarkan data keluarga yang mendapat masing-masing program tersebut ataupun periode terakhir mendapatkan masing0masing program tersebut.
