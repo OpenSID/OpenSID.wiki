@@ -5,7 +5,7 @@ Perilisan OpenSID versi resmi dilakukan pada tanggal 1 setiap bulan. Tetapi perb
 Semua pengembangan perlu dihentikan lima hari sebelum rilis, untuk memberi waktu khusus untuk testing dan persiapan rilis. Dalam lima hari tersebut, perubahan masih mungkin dilakukan, untuk memperbaiki masalah yang ditemukan saat testing.
 
 Alur Rilis : 
-![image](https://user-images.githubusercontent.com/59082428/205548488-dd25a45c-737b-4059-972a-526bc493bbd3.png)
+![image](https://user-images.githubusercontent.com/59082428/205548606-7982ebd7-27cc-483c-8c73-f8cc89bdbde7.png)
 
 Langkah-langkah membuat rilis:
 
