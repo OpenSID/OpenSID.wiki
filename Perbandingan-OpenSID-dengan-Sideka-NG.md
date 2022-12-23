@@ -16,7 +16,7 @@ Sebaliknya OpenSID dimaksudkan sebagai Rumah Data Desa, di mana semua data keper
 
 Modul utama kedua Sideka-NG dalah Modul Layanan. Fitur di Modul Layanan terbatas, di mana fitur utamanya adalah untuk mendukung layanan surat keterangan. 
 
-Sebaliknya fitur OpenSID sangat kaya, termasuk pemetaan, Layanan Mandiri, Anjungan, daftar calon pemilih, lapak desa, dstnya yang tidak ada di Modul Layanan Sideka-NG, dan yang terus berkembang sesuai permintaan/kebutuhan pengguna.
+Sebaliknya fitur OpenSID sangat kaya, termasuk pemetaan, Layanan Mandiri, Anjungan, daftar calon pemilih, lapak desa, kehadiran perangkat, dstnya yang tidak ada di Modul Layanan Sideka-NG, dan yang terus berkembang sesuai permintaan/kebutuhan pengguna.
 
 Dukungan penggunaan Sideka-NG terutama melalui pelatihan dan bantuan lapisan pemerintahan supra-desa sesuai anggaran yang tersedia dari Kemkominfo dan/atau lembaga pemerintahan supra-desa terkait. Sedangkan dukungan penggunaan OpenSID tersedia setiap saat 24x7x365 melalui komunitas yang besar aktif yang saling membantu secara sukarela.
 
