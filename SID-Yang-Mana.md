@@ -32,16 +32,16 @@ Beberapa hal untuk dipertimbangkan:
 
 Dukungan teknis adalah kriteria penting, karena keberlangsungan penggunaan SID sangat bergantung pada kepercayaan pengguna atas operasional SID yang konsisten di mana masalah teknis terkendali dan seminim mungkin.
 
-## Kegiatan Pengembangan
+### Kegiatan Pengembangan
 
 * Seberapa sering dirilis versi baru
 * Sejauh mana permintaan atau usul pengguna diterapkan. Apakah ada sistem untuk merekam dan membahas usulan dan permintaan pengguna secara bebas dan terbuka
 * Apakah daftar kerja pengembangan aplikasi dipublikasi dan transparan bagi komunitas pengguna
 
-## Kemudahan Penyesuaian Aplikasi
+### Kemudahan Penyesuaian Aplikasi
     Siapa yang dapat meneruskan penulisan halaman ini?
 
-## Banyaknya Pengguna
+### Banyaknya Pengguna
     Siapa yang dapat meneruskan penulisan halaman ini?
 
 ## Peran Komunitas Pengguna dan Pegiat
@@ -72,3 +72,8 @@ Contoh skala penilaian:
 
 
     Siapa yang dapat meneruskan penulisan halaman ini?
+
+## Beberapa Perbandingan
+
+1. [[Perbandingan OpenSID dengan Sideka-NG]]
+
