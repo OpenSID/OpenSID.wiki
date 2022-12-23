@@ -18,6 +18,8 @@ Modul utama kedua Sideka-NG dalah Modul Layanan. Fitur di Modul Layanan terbatas
 
 Sebaliknya fitur OpenSID sangat kaya, termasuk pemetaan, Layanan Mandiri, Anjungan, daftar calon pemilih, lapak desa, dstnya yang tidak ada di Modul Layanan Sideka-NG, dan yang terus berkembang sesuai permintaan/kebutuhan pengguna.
 
+Dukungan penggunaan Sideka-NG terutama melalui pelatihan dan bantuan lapisan pemerintahan supra-desa sesuai anggaran yang tersedia dari Kemkominfo dan/atau lembaga pemerintahan supra-desa terkait. Sedangkan dukungan penggunaan OpenSID tersedia setiap saat 24x7x365 melalui komunitas yang besar aktif yang saling membantu secara sukarela.
+
 Keberlanjutan Sideka-NG sepenuhnya bergantung pada kebijakan dan anggaran Kemkominfo, dan bisa saja dihentikan karena perubahan kebijakan atau anggaran Kemkominfo. Sebaliknya, selagi OpenSID masih bermanfaat bagi desa dan didukung oleh komunitas desa, maka OpenSID akan terus dikembangkan tanpa henti. 
 
 
