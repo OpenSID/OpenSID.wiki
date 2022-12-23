@@ -1,6 +1,6 @@
 Secara umum, pada berbagai aspek, pendekatan Sideka-NG sangat berbeda dengan OpenSID, bahkan banyak yang bertolak belakang.
 
-Sideka-NG dikembangkan oleh instansi pusat, Kemkominfo, dengan berbagai tujuan strategis nasional. Sedangkan OpenSID dikembangkan oleh komunitas desa, dengan tujuan yang lebih sederhana, yaitu untuk mendukung secara menyeluruh dan lengkap kebutuhan tata kelola data/informasi di desa.
+Sideka-NG dikembangkan oleh instansi pusat, Kemkominfo, dengan berbagai tujuan strategis nasional. Sedangkan OpenSID dikembangkan oleh komunitas desa, dengan tujuan yang lebih sederhana dan praktis, yaitu untuk mendukung secara menyeluruh dan lengkap kebutuhan tata kelola data/informasi di desa.
 
 Sideka-NG disebarkan dari atas, melalui semua jajaran lapisan pemerintahan supra-desa, dengan dukungan anggaran dari Kemkominfo. Sedangkan OpenSID disebarkan oleh pegiat, pengguna dan komunitas desa secara mandiri tanpa anggaran terpusat, semata-mata karena manfaat yang dirasakan. 
 
