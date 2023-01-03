@@ -10,7 +10,6 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ## Rilis Selanjutnya
 
-
 ### Rilis Umum v23.02 = 22.07-premium
 #### [22.07-premium]
 
@@ -116,6 +115,7 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 1. [#5260](https://github.com/OpenSID/OpenSID/issues/5260) Menghilangkan fitur kosongkan database.
 2. Update .gitignore.
 
+***
 
 ### Rilis Umum v23.04 = 22.09-premium
 #### [22.09-premium]
@@ -199,6 +199,7 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 7. Memperbarui .gitignore.
 8. Deploy Website Berputar.
 
+***
 
 ### Rilis Umum v23.05 = 22.10-premium
 #### [22.10-premium]
@@ -319,6 +320,7 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 4. Ganti package box/spout menjadi openspout/openspout.
 5. Sesuaikan asset pada halaman admin.
 
+***
 
 ### Rilis Umum v23.06 = 22.11-premium
 #### [22.11-premium]
@@ -380,6 +382,7 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 4. Penambahan BaseEnum.
 5. Pindahkan pengaturan font surat ke pengaturan aplikasi.
 
+***
 
 ### Rilis Umum v23.07 = 22.12-premium
 #### [22.12-premium]
