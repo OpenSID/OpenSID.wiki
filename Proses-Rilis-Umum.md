@@ -73,14 +73,6 @@ _Pada hari rilis:_
 1. Ubah nama file `catatan_rilis_[versi lama]_pasca.txt` menjadi `catatan_rilis_[versi baru].txt`. Lengkapi catatan rilis di file tersebut.
 1. Di array `$versionMigrate` di file `donjo-app/models/Database_model.php` ubah baris migrasi terakhir mengarahkan ke [versi baru] . Misalnya ubah dari baris<br>`'19.04' => array('migrate' =>'migrasi_1904_ke_1905, 'nextVersion' => NULL)` menjadi <br>`'19.04' => array('migrate' =>'migrasi_1904_ke_1905, 'nextVersion' =>'19.05'),`<br>Tambahkan baris migrasi untuk [versi baru], seperti contoh berikut: <br> `'19.05' => array('migrate' => NULL, 'nextVersion' => NULL)` 
 1. Hapus dan install ulang folder `desa` menggunakan `desa-contoh`. Ini untuk menjamin contoh data awal nanti tidak berisi data tidak terduga. 
-1. Lengkapi contoh data awal menggunakan langkah berikut:
-    1. Restore database ke contoh data awal untuk [versi lama].
-    1. Jalankan _Database > Migrasi DB_.
-    1. Tambahkan contoh data untuk fitur baru yg ditambahkan di rilis ini.
-    1. Jalankan _Database > Backup_ untuk menghasilkan contoh data awal untuk [versi baru]. 
-    1. Yakinkan restore database menggunakan contoh data awal baru berjalan sukses.
-    1. Hapus file contoh data awal untuk [versi lama].
-1. Kecuali folder `desa/config` salin semua subfolder `desa` ke `desa-contoh` untuk menggantikan semua subfolder lainnya. Dengan langkah ini, semua file unggahan terkait data contoh awal akan ikut masuk ke `git` dan akan tersedia bagi pengguna.
 1. Lakukan testing install baru menggunakan contoh data awal. Lakukan testing upgrade dengan me-restore contoh data awal dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
 1. Kirim semua perubahan sebagai `pull request` supaya bisa digabungkan ke branch `master` oleh pengawas rilis.
 1. Siapkan draft rilis di https://github.com/OpenSID/OpenSID/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
