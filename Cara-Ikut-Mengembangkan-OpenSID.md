@@ -27,7 +27,7 @@ Dengan cara itu, pengembangan yg diperlukan dapat dilakukan sesuai kebutuhan dan
 
 Sekaligus pengembangan melalui kontributor relawan tetap terbuka dan dihimbau. 
 
-Namun, karena versi Premium dikelola di repo Github yang private, untuk memperoleh mengakses, kontributor relawan perlu bersedia menandatangani Pernyataan Menjata Hak Intelektual OpenDesa (https://bit.ly/3IOnAJL).
+Namun, karena versi Premium dikelola di repo Github yang private, untuk memperoleh mengakses, kontributor relawan perlu bersedia menandatangani Pernyataan Menjaga Hak Intelektual OpenDesa (https://bit.ly/3IOnAJL).
 
 Di lain pihak, aplikasi OpenDK (https://github.com/OpenSID/OpenDK) masih open source murni seperti yg biasa. Tidak ada versi premium.
 
