@@ -1,3 +1,7 @@
+Secara keseluruhan (OpenKAB) : https://dbdiagram.io/d/63d1e6c9296d97641d7c2e4e
+
+
+**Permodul**
 Kehadiran : https://dbdiagram.io/d/6257755b2514c97903299120
 <br>
 Grup Akses / Modul : https://dbdiagram.io/d/62c2ed1769be0b672c96d0d4
