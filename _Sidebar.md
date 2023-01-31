@@ -205,7 +205,7 @@
 * [[Kehadiran Beranda]]
 
 **Halaman Anjungan**
-    * [[Mengaktifkan Display Anjungan]]
+* [[Mengaktifkan Display Anjungan]]
 
 ## Lainnya
 **Dll**
