@@ -204,8 +204,12 @@
 * [[Kehadiran Masuk]]
 * [[Kehadiran Beranda]]
 
+**Halaman Anjungan**
+    * [[Mengaktifkan Display Anjungan]]
+
 ## Lainnya
 **Dll**
 * [Tema OpenSID](Tema-OpenSID)
 * [Perbandingan Rilis Umum dan Rilis Premium](Rilis-Umum-Yang-Akan-Datang)
 * [Lainnya](Lainya)
+
