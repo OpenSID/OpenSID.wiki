@@ -22,6 +22,4 @@ Langkah-langkah mengaktifkan Display Anjungan
 
 ![gambar](https://user-images.githubusercontent.com/48144047/215819327-5817b74f-5da9-44c4-9eb7-cf35c24f9a87.png)
 
-Tutorial dalam bentuk video, dapat dilihat pada link berikut : 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8AiiYQiVQ5g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+Tutorial dalam bentuk video, dapat dilihat pada link berikut : https://youtu.be/8AiiYQiVQ5g
