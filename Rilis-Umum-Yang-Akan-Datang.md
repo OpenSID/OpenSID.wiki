@@ -387,6 +387,118 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 ### Rilis Umum v23.07 = 22.12-premium
 #### [22.12-premium]
 
+Di rilis ini, versi 22.12-premium ditambahkan fitur untuk modul DTKS dan penambahan fitur kode isian anggota keluarga sesuai ID kepala keluarga. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
+
+Terima kasih pada @ruririzal yang terus berkontribusi.
+
+#### Penambahan Fitur
+
+1. [#5484](https://github.com/OpenSID/OpenSID/issues/5484) Penambahan fitur modul DTKS.
+2. [#5823](https://github.com/OpenSID/OpenSID/issues/5823) Penambahan fitur pengaturan sebutan aparatur desa.
+3. [#5524](https://github.com/OpenSID/OpenSID/issues/5524) Penambahan fitur kode isian anggota keluarga sesuai ID kepala keluarga.
+4. [#5761](https://github.com/OpenSID/OpenSID/issues/5761) Penambahan surat TinyMCE - keterangan kurang mampu.
+5. [#5760](https://github.com/OpenSID/OpenSID/issues/5760) Penambahan surat TinyMCE - keterangan beda identitas.
+6. [#5939](https://github.com/OpenSID/OpenSID/issues/5939) Penambahan fitur pencarian menu.
+
+#### Perbaikan BUG
+
+1. [#5919](https://github.com/OpenSID/OpenSID/issues/5919) Perbaikan token kosong padahal cache sudah dan token sudah di input.
+2. [#5915](https://github.com/OpenSID/OpenSID/issues/5915) Perbaikan modal pada laporan log bulanan.
+3. [#5908](https://github.com/OpenSID/OpenSID/issues/5908) Perbaikan migrasi berulang.
+4. [#5925](https://github.com/OpenSID/OpenSID/issues/5925) Perbaikan define LOKASI_CACHE RFM.
+5. [#5905](https://github.com/OpenSID/OpenSID/issues/5905) Hapus pilihan desa pengguna opensid pada peta.
+6. [#5913](https://github.com/OpenSID/OpenSID/issues/5913) Perbaikan sasaran program bantuan tidak muncul di rincian program.
+7. [#5911](https://github.com/OpenSID/OpenSID/issues/5911) Perbaikan modul TTE tidak bisa melakukan TTD digital.
+8. [#5937](https://github.com/OpenSID/OpenSID/issues/5937) Perbaikan migrasi hapus kk_sex pd tabel log_keluarga tidak jalan.
+9. [#5906](https://github.com/OpenSID/OpenSID/issues/5906) Perbaikan edit pada artikel/halaman statis/simpan tidak ada perubahan.
+10. [#5929](https://github.com/OpenSID/OpenSID/issues/5929) Penyesuaian 2 digit di belakang koma untuk APBDes yang tampilan di halaman website.
+11. [#5933](https://github.com/OpenSID/OpenSID/issues/5933) Perbaikan produk hukum yg sudah dikunci namun masih bisa terlihat dibagian halaman produk hukum.
+12. [#189](https://github.com/OpenSID/wiki-layanan-opendesa/issues/189) Penyesuaian keterangan premium pada info tanggal berlangganan di halaman status langganan.
+13. [#5942](https://github.com/OpenSID/OpenSID/issues/5942) Perbaikan satuan waktu pembangunan.
+14. [#5952](https://github.com/OpenSID/OpenSID/issues/5952) Perbaikan pemberitahuan penambahan user sudah ada dihalaman pengguna.
+15. [#201](https://github.com/OpenSID/wiki-layanan-opendesa/issues/201) Perbaikan info pemesanan hilang pada rincian pemesanan lainnya.
+16. [#5934](https://github.com/OpenSID/OpenSID/issues/5934) Hilangkan info history autocomplete pada beberapa form.
+17. [#188](https://github.com/OpenSID/wiki-layanan-opendesa/issues/188) Penyesuaian info perpanjangan ditampilkan di home opensid seperti info ada update baru.
+18. [#5950](https://github.com/OpenSID/OpenSID/issues/5950) Perbaikan ubah tanggal hari libur kehadiran.
+19. [#5947](https://github.com/OpenSID/OpenSID/issues/5947) Perbaikan mode web non-aktif sama sekali.
+20. [#5955](https://github.com/OpenSID/OpenSID/issues/5955) Perbaikan kode isian orang tua pada surat TinyMCE.
+21. [#5927](https://github.com/OpenSID/OpenSID/issues/5927) Perbaikan hapus required pada form api OpenDK.
+22. [#5961](https://github.com/OpenSID/OpenSID/issues/5961) Perbaikan tampilan anjungan yang berantakan.
+23. [#5970](https://github.com/OpenSID/OpenSID/issues/5970) Perbaikan periksa jabatan ketika tidak tersedia jabatan sekdes atau kades.
+24. [#5958](https://github.com/OpenSID/OpenSID/issues/5958) Perbaikan batasin tambah data pengaduan.
+25. [#5963](https://github.com/OpenSID/OpenSID/issues/5963) Perbaikan form master analisis pengisian bobot wajib terisi.
+26. [#5931](https://github.com/OpenSID/OpenSID/issues/5931) Perbaikan datatable pada pencarian data kehadiran.
+27. [#5959](https://github.com/OpenSID/OpenSID/issues/5959) Perbaikan pengecekan kondisi user kades dengan pengaturan nomor surat.
+28. [#5930](https://github.com/OpenSID/OpenSID/issues/5930) Perbaikan kehadiran perangkat pada layanan mandiri.
+29. [#5979](https://github.com/OpenSID/OpenSID/issues/5979) Perbaikan footer surat TinyMCE.
+30. [#5964](https://github.com/OpenSID/OpenSID/issues/5964) Perbaikan jumlah surat di dashboard dengan yang ada di arsip surat.
+31. [#208](https://github.com/OpenSID/wiki-layanan-opendesa/issues/208) Perbaikan cetak nota ketika status sudah verifikasi.
+32. [#5996](https://github.com/OpenSID/OpenSID/issues/5996) Perbaikan update pengaturan TTE.
+33. [#1616](https://github.com/OpenSID/premium/issues/1616) Perbaikan cek kepala desa baru ketika aktifkan kembali kepala desa lama.
+34. [#1615](https://github.com/OpenSID/premium/issues/1615) Perbaikan urutan utama untuk perangkat desa kades & sekdes.
+35. [#5992](https://github.com/OpenSID/OpenSID/issues/5992) Perbaikan ganti penggunaan JSON_VALUE pada layanan mandiri.
+36. [#5991](https://github.com/OpenSID/OpenSID/issues/5991) Perbaikan pada fungsi konsep pada surat TinyMCE.
+37. [#5982](https://github.com/OpenSID/OpenSID/issues/5982) Perbaikan pencarian pada fitur stunting yang tidak berfungsi.
+38. [#5981](https://github.com/OpenSID/OpenSID/issues/5981) Perbaikan penanda tangan yang tidak tampil di lampiran surat.
+39. [#5932](https://github.com/OpenSID/OpenSID/issues/5932) Perbaikan jumlah program bantuan yang tidak sama dengan isi bantuan.
+40. [#5990](https://github.com/OpenSID/OpenSID/issues/5990) Perbaikan review konsep surat TinyMCE.
+41. [#6000](https://github.com/OpenSID/OpenSID/issues/6000) Perbaikan ubah nama buku peraturan desa menjadi buku peraturan di desa beserta output cetaknya.
+42. [#5966](https://github.com/OpenSID/OpenSID/issues/5966) Perbaikan data rumah tangga yang hilang.
+43. [#6008](https://github.com/OpenSID/OpenSID/issues/6008) Perbaikan kesalahan penulisan tempat tanggal lahir.
+44. [#5983](https://github.com/OpenSID/OpenSID/issues/5983) Perbaikan input data ibu hamil form tanggal tidak harus required.
+45. [#6019](https://github.com/OpenSID/OpenSID/issues/6019) Perbaikan tambah anggota rumah tangga & kepala rumah tangga.
+46. [#6023](https://github.com/OpenSID/OpenSID/issues/6023) Perbaikan browse data import pada menu kependudukan.
+47. [#1612](https://github.com/OpenSID/premium/issues/1612) Perbaikan penyebutan nama desa pada menu pengaturan modul & modul grup pengguna.
+48. [#5988](https://github.com/OpenSID/OpenSID/issues/5988) Perbaikan tombol hapus pada surat perorangan.
+49. [#6018](https://github.com/OpenSID/OpenSID/issues/6018) Perbaikan fitur kembalikan status log penduduk yang tidak berfungsi.
+50. [#6017](https://github.com/OpenSID/OpenSID/issues/6017) Perbaikan buat cookies ID pengunjung pada menu anjungan dan kehadiran.
+51. [#6027](https://github.com/OpenSID/OpenSID/issues/6027) Perbaikan text dan coding yang tidak di gunakan.
+52. [#6028](https://github.com/OpenSID/OpenSID/issues/6028) Perbaikan bukti pembayaran yang tidak tampil.
+53. [#6004](https://github.com/OpenSID/OpenSID/issues/6004) Perbaikan pendaftaran kerja yang sama tidak ada respon.
+54. [#6001](https://github.com/OpenSID/OpenSID/issues/6001) Penyesuaian kata - kata SK menjadi Keputusan di buku administrasi desa.
+55. [#1609](https://github.com/OpenSID/premium/issues/1609) Perbaikan paginasi yang tidak terpilih.
+56. [#6030](https://github.com/OpenSID/OpenSID/issues/6030) Perbaikan pilih file hanya jenis .sql pada restore database.
+57. [#5912](https://github.com/OpenSID/OpenSID/issues/5912) Perbaikan area hitam  pada gambar yang diupload.
+58. [#6036](https://github.com/OpenSID/OpenSID/issues/6036) Perbaikan gagal impor bantuan.
+59. [#6033](https://github.com/OpenSID/OpenSID/issues/6033) Perbaikan arsip pada akun sekdes & kades.
+60. [#6041](https://github.com/OpenSID/OpenSID/issues/6041) Perbaikan judul program bantuan yang terlalu panjang agar tidak tumpang tindih.
+61. [#5874](https://github.com/OpenSID/OpenSID/issues/5874) Penyesuaian tombol kembalikan data pada aksi ubah status dasar penduduk.
+62. [#6040](https://github.com/OpenSID/OpenSID/issues/6040) Perbaikan pamong nama yang menggunakan gelar di layanan mandiri.
+63. [#6045](https://github.com/OpenSID/OpenSID/issues/6045) Perbaikan tulisan wwww menjadi www.
+64. [#6039](https://github.com/OpenSID/OpenSID/issues/6039) Perbaikan informasi publik peraturan desa.
+65. [#6047](https://github.com/OpenSID/OpenSID/issues/6047) Perbaikan popup pada icon gear yang tidak dapat muncul sat di klik.
+66. [#5984](https://github.com/OpenSID/OpenSID/issues/5984) Perbaikan input ganda data anak pada menu stunting kia & perbaikan pada pencarian data kia.
+67. [#6044](https://github.com/OpenSID/OpenSID/issues/6044) Perbaikan backup sql dengan collaction nya ke "utf8mb4_unicode_ci" sehingga data backup tidak lengkap.
+
+#### Perubahan Teknis
+
+1. Hapus coding tidak digunakan.
+2. BaseModel dan Observer.
+3. Penyesuaian Pengaturan aplikasi.
+4. Penambahan BaseEnum.
+5. Pindahkan pengaturan font surat ke pengaturan aplikasi.
+6. Run vendor/bin/php-cs-fixer fix --allow-risky=yes.
+7. Refaktor pengiriman TrackSID menggunakan Guzzle.
+8. Penambahan config nama aplikasi dan lemabaga.
+9. Web Demo.
+10. Validasi input get pada halaman publik.
+11. Penyesuaian Token pada halaman versi demo.
+
+### Rilis Umum v23.08 = 23.01-premium
+#### [23.01-premium]
+
+Di rilis ini, versi 23.01-premium ditambahkan fitur buku tamu dan melengkapi lampiran F-2.01, F-1.06 pada surat. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
+
+Terima kasih pada @Irvan1609 yang terus berkontribusi.
+
+#### Penambahan Fitur
+
+1. [#5994](https://github.com/OpenSID/OpenSID/issues/5994) Penambahan pengaturan jenis surat yang dapat dikirim ke opendk pada pengaturan surat.
+2. [#6125](https://github.com/OpenSID/OpenSID/issues/6125) Sediakan informasi tag qrcode ketika pengaturan TTE camat diaktifkan.
+3. [#5340](https://github.com/OpenSID/OpenSID/issues/5340) Penambahan buku tamu.
+4. [#5259](https://github.com/OpenSID/OpenSID/issues/5259) Tambahkan lampiran F-2.01 pada format suket kelahiran.
+5. [#4515](https://github.com/OpenSID/OpenSID/issues/4515) Tambahkan lampiran F-1.06 pada format surat keterangan beda identitas.
+
 #### Perbaikan BUG
 
 1. [#1698](https://github.com/OpenSID/premium/issues/1698) Perbaikan validasi form unggah gambar pada modul pengaturan.
@@ -414,25 +526,39 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 23. [#1756](https://github.com/OpenSID/premium/issues/1756) Perbaikan perbarui dan hapus data area tidak menghapus file unggahan.
 24. [#6103](https://github.com/OpenSID/OpenSID/issues/6103) Perbaikan tema esensi artikel home posisi tidak pada tempatnya.
 25. [#1816](https://github.com/OpenSID/premium/issues/1816) Perbaikan perbarui dan hapus data garis tidak menghapus file unggahan.
-26. [#1834](https://github.com/OpenSID/premium/issues/1834) Perbaikan mengilangkan file yang telah di hapus dari folder desa untuk inputan lokasi.
+26. [#1834](https://github.com/OpenSID/premium/issues/1834) Perbaikan mengilangkan file yang telah di hapus dari folder desa untuk input lokasi.
 27. [#1849](https://github.com/OpenSID/premium/issues/1849) Perbaikan gagal migrasi pada rev04.
 28. [#1850](https://github.com/OpenSID/premium/issues/1850) Perbaikan jalankan migrasi Loading terus karena gagal komunikasi dengan api layanan.
+29. [#6133](https://github.com/OpenSID/OpenSID/issues/6133) Penyesuaian tampilan redaksi keputusan kades menjadi keputusan kepala desa pada tampilan web produk hukum.
+30. [#6134](https://github.com/OpenSID/OpenSID/issues/6134) Penyesuaian asal tanah kas desa di buku tanah kas desa.
+31. [#6135](https://github.com/OpenSID/OpenSID/issues/6135) Perbaikan hapus judul buku tanah desa pada saat cetak.
+32. [#6148](https://github.com/OpenSID/OpenSID/issues/6148) Perbaikan data pendidikan pada konfirmasi penduduk cetak surat tinymce.
+33. [#6137](https://github.com/OpenSID/OpenSID/issues/6137) Perbaikan photo profi hilang di bagan aparatur desa.
+34. [#6136](https://github.com/OpenSID/OpenSID/issues/6136) Penyesuaian informasi gagal hapus karena kondisi tertentu pada hapus dusun/rw/rt.
+35. [#6152](https://github.com/OpenSID/OpenSID/issues/6152) Perbaikan muncul pesan error kode isian tidak temukan pada log.
+36. [#6153](https://github.com/OpenSID/OpenSID/issues/6153) Perbaikan kode isian dan sederhanakan.
+37. [#6143](https://github.com/OpenSID/OpenSID/issues/6143) Perbaikan add more pada kode isian surat tinymce berada di tengah.
+38. [#6156](https://github.com/OpenSID/OpenSID/issues/6156) Penyesuaian inspect element pada pengaturan aplikasi.
+39. [#6158](https://github.com/OpenSID/OpenSID/issues/6158) Penyesuaian favicon halaman kehadiran tidak sesuai.
+40. [#5951](https://github.com/OpenSID/OpenSID/issues/5951) Perbaikan pada rekam kehadiran merubah status keluar di jam kerja.
+41. [#6142](https://github.com/OpenSID/OpenSID/issues/6142) Perbaikan undefined data penduduk berstatus meninggal.
+42. [#6157](https://github.com/OpenSID/OpenSID/issues/6157) Perbaikan arsip surat jabatan penandatanganan berubah sesuai jabatan saat ini.
 
 #### Perubahan Teknis
 
 1. Menambahkan accept file pada inputan file sesuai kebutuhan.
 2. Hapus file yang tidak di gunakan.
 3. RFM url_upload false.
-4. [#1731](https://github.com/OpenSID/premium/issues/1731) Menambahkan timestamp unggah file di form pengaturan garis.
-5. [#1732](https://github.com/OpenSID/premium/issues/1732) Menambahkan timestamp unggah file di form pengaturan area.
-6. [#1754](https://github.com/OpenSID/premium/issues/1754) Menambahkan timestamp pada upload photo di menu lapak.
-7. [#6108](https://github.com/OpenSID/OpenSID/issues/6108) Tampilkan keterangan singkat fungsi tombol perbaiki.
-8. [#1737](https://github.com/OpenSID/premium/issues/1737) Penyesuaian proses restore folder desa .zip terkait keamaan.
-9. [#1741](https://github.com/OpenSID/premium/issues/1741) Penyesuaian proses import pada menu suplemen.
-10. [#1757](https://github.com/OpenSID/premium/issues/1757) Defined file folder app dan tambahkan index.php
-11. [#1761](https://github.com/OpenSID/premium/issues/1761) Jangan sertakan file dan folder pada rilis.
-12. [#1763](https://github.com/OpenSID/premium/issues/1763) Penyesuaian htaccess untuk batasi akses file.
-13. [#1779](https://github.com/OpenSID/premium/issues/1779) Audit Keamanan - Modul Identitas Desa.
+4. [#1731](https://github.com/OpenSID/premium/issues/1731) Audit Keamanan - timestamp unggah file di form pengaturan garis.
+5. [#1732](https://github.com/OpenSID/premium/issues/1732) Audit Keamanan - timestamp unggah file di form pengaturan area.
+6. [#1754](https://github.com/OpenSID/premium/issues/1754) Audit Keamanan - timestamp pada upload photo di menu lapak.
+7. [#6108](https://github.com/OpenSID/OpenSID/issues/6108) Audit Keamanan - tampilkan keterangan singkat fungsi tombol perbaiki.
+8. [#1737](https://github.com/OpenSID/premium/issues/1737) Audit Keamanan - proses restore folder desa .zip terkait keamaan.
+9. [#1741](https://github.com/OpenSID/premium/issues/1741) Audit Keamanan - proses impor pada menu suplemen.
+10. [#1757](https://github.com/OpenSID/premium/issues/1757) Audit Keamanan - defined file folder app dan tambahkan index.php
+11. [#1761](https://github.com/OpenSID/premium/issues/1761) Audit Keamanan - jangan sertakan file dan folder pada rilis.
+12. [#1763](https://github.com/OpenSID/premium/issues/1763) Audit Keamanan - htaccess untuk batasi akses file.
+13. [#1779](https://github.com/OpenSID/premium/issues/1779) Audit Keamanan - modul Identitas Desa.
 14. [#1786](https://github.com/OpenSID/premium/issues/1786) Audit Keamaan - merubah url untuk melihat atau mengunduh pada gambar pengaduan.
 15. [#1781](https://github.com/OpenSID/premium/issues/1781) Audit Keamanan - modul pengurus.
 16. [#1782](https://github.com/OpenSID/premium/issues/1783) Audit Keamanan - form tambah penduduk.
@@ -445,3 +571,101 @@ Terima kasih pada Irvan1609 yang terus berkontribusi.
 23. [#1771](https://github.com/OpenSID/premium/issues/1771) Audit keamanan - form pembangunan.
 24. [#1765](https://github.com/OpenSID/premium/issues/1765) Audit keamanan - form galeri.
 25. [#1808](https://github.com/OpenSID/premium/issues/1808) Audit keamanan - form artikel.
+26. [#1811](https://github.com/OpenSID/premium/issues/1811) Audit keamanan - to_base64 gambar barcode pada peta.
+27. [#1774](https://github.com/OpenSID/premium/issues/1774) Audit keamanan - keamanan form pengaduan.
+28. [#1766](https://github.com/OpenSID/premium/issues/1766) Audit keamanan - form manajemen pengguna.
+29. [#1791](https://github.com/OpenSID/premium/issues/1791) Audit keamanan - to_base64 semua gambar form login & reset password.
+30. [#1768](https://github.com/OpenSID/premium/issues/1768) Audit keamanan - to_base64 pada modul pengaturan simbol lokasi.
+31. [#1767](https://github.com/OpenSID/premium/issues/1767) Audit keamanan - to_base64 pada modul pengaturan peta > Area.
+32. [#1793](https://github.com/OpenSID/premium/issues/1793) Audit keamanan - to_base64 pada stempel dan logo layanan.
+33. [#1803](https://github.com/OpenSID/premium/issues/1803) Audit keamanan - form bantuan.
+
+#### Bug yang tidak masuk rilis
+
+1. [#6130](https://github.com/OpenSID/OpenSID/issues/6130) Fitur yang tidak tampil pada arsip layanan surat untuk akses tertentu.
+2. [#6139](https://github.com/OpenSID/OpenSID/issues/6139) Salinan template surat rtf error saat cetak setelah melakukan update.
+3. [#6141](https://github.com/OpenSID/OpenSID/issues/6141) Gagal upload foto profil jika kosongkan DB openSID umum.
+4. [#6159](https://github.com/OpenSID/OpenSID/issues/6159) Pada tampilan mobile beberapa menu tidak dapat di klik karena tertindih dengan class yang lain.
+
+### Rilis Umum v23.09 = 23.02-premium
+#### [23.02-premium]
+
+Di rilis ini, versi 23.02-premium Menambahkan lampiran F-2.01 pada format suket kematian. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
+
+Terima kasih pada @ruririzal yang terus berkontribusi.
+
+#### Penambahan Fitur
+
+1. [#6151](https://github.com/OpenSID/OpenSID/issues/6151) Menambahkan lampiran F-2.01 pada format suket kematian.
+2. [#6200](https://github.com/OpenSID/OpenSID/issues/6200) Menambahkan fitur lihat password pada pengguna & profil.
+3. [#6188](https://github.com/OpenSID/OpenSID/issues/6188) Menambahkan tombol tambah penduduk alternatif setiap tambah penduduk baru.
+4. [#6197](https://github.com/OpenSID/OpenSID/issues/6197) Menambahkan select otomatis input status perkawinan ketika pilih status hubungan istri / suami.
+5. [#6085](https://github.com/OpenSID/OpenSID/issues/6085) Mengubah QRcode tte menjadi link bawaan dari OpenSID.
+6. [#6089](https://github.com/OpenSID/OpenSID/issues/6089) Menambahkan filter tanggal untuk rekapan buku tamu.
+7. [#6006](https://github.com/OpenSID/OpenSID/issues/6006) Menambahkan format link media sosial youtube. (Misalnya: @KomunitasOpenSID-OpenDesa)
+8. [#37](https://github.com/OpenSID/wiki-mobile/issues/37) Menambahkan nomor ponsel pada identitas desa untuk keperluan aplikasi android.
+
+#### Perbaikan BUG
+
+1. [#6164](https://github.com/OpenSID/OpenSID/issues/6164) Perbaikan modul buku-tamu untuk menutup akses ke url langsung tanpa berlangganan lisensi dan belum terdaftar di anjungan.
+2. [#6166](https://github.com/OpenSID/OpenSID/issues/6166) Perbaikan hari tidak sesuai tanggal pada data tamu.
+3. [#6165](https://github.com/OpenSID/OpenSID/issues/6165) Perbaikan tidak bisa mengubah logo dan latar belakang identitas desa.
+4. [#6130](https://github.com/OpenSID/OpenSID/issues/6130) Perbaikan fitur cetak,bersihkan pada arsip layanan surat.
+5. [#6176](https://github.com/OpenSID/OpenSID/issues/6176) Perbaikan surat keterangan untuk nikah (N-1) salah penandatangan mengetahui camat.
+6. [#6167](https://github.com/OpenSID/OpenSID/issues/6167) Perbaikan buku tamu jika pertanyaan di perbarui maka pertanyaan yang tersimpan ikut berubah.
+7. [#6173](https://github.com/OpenSID/OpenSID/issues/6173) Perbaikan jam simpan data pada fitur buku tamu.
+8. [#6171](https://github.com/OpenSID/OpenSID/issues/6171) Perbaikan lampiran f-2.01 data orang tua di surat keterangan lahir tidak muncul.
+9. [#6163](https://github.com/OpenSID/OpenSID/issues/6163) Perbaikan menu anjungan otomatis aktif setelah status langganan di perbarui.
+10. [#6187](https://github.com/OpenSID/OpenSID/issues/6187) Penyesuaian url api SDGs yang terbaru.
+11. [#6174](https://github.com/OpenSID/OpenSID/issues/6174) Perbaikan required surat masuk jika tidak memilih disposisi.
+12. [#6186](https://github.com/OpenSID/OpenSID/issues/6186) Perbaikan ubah latar belakang website & login tidak berfungsi, masih muncul gambar bawaan.
+13. [#5909](https://github.com/OpenSID/OpenSID/issues/5909) Perbaikan notif untuk kondisi token langganan sudah berakhir.
+14. [#6170](https://github.com/OpenSID/OpenSID/issues/6170) Penyesuaian lazy loading pada halaman dengan banyak gambar.
+15. [#6202](https://github.com/OpenSID/OpenSID/issues/6202) Penyesuaian notif sedang menyimpan pada saat klik tombol simpan.
+16. [#6203](https://github.com/OpenSID/OpenSID/issues/6203) Perbaikan required pada form login admin siteman yang tidak berfungsi.
+17. [#6201](https://github.com/OpenSID/OpenSID/issues/6201) Perbaikan urutan inputan terbaru pada data penduduk.
+18. [#6190](https://github.com/OpenSID/OpenSID/issues/6190) Perbaikan ukuran font surat tinymce contoh data awal.
+19. [#6235](https://github.com/OpenSID/OpenSID/issues/6235) Perbaikan error migrasi kepuasan.
+20. [#6198](https://github.com/OpenSID/OpenSID/issues/6198) Perbaikan qr surat nama penandatangan kades surat ikut di perbarui.
+21. [#6242](https://github.com/OpenSID/OpenSID/issues/6242) Perbaikan base64 ke base_url khusus latar belakang.
+22. [#6234](https://github.com/OpenSID/OpenSID/issues/6234) Perbaikan ejaan OpenDK.
+23. [#6204](https://github.com/OpenSID/OpenSID/issues/6204) Perbaikan tampilan perangkat desa dengan nama sama.
+24. [#6179](https://github.com/OpenSID/OpenSID/issues/6179) Perbaikan icon image kosong pada lampiran buku agenda surat masuk.
+25. [#6009](https://github.com/OpenSID/OpenSID/issues/6009) Perbaikan disable headjs cetak buku tanah kas desa.
+26. [#6233](https://github.com/OpenSID/OpenSID/issues/6233) Perbaikan nama pamong sesuai gelar.
+27. [#6195](https://github.com/OpenSID/OpenSID/issues/6195) Perbaikan error dengan id sama pada saat impor bantuan.
+28. [#6206](https://github.com/OpenSID/OpenSID/issues/6206) Perbaikan alamat tujuan surat keterangan pindah penduduk.
+29. [#6274](https://github.com/OpenSID/OpenSID/issues/6274) Perbaikan bekas pencarian tetap muncul di halaman berbeda.
+30. [#6127](https://github.com/OpenSID/OpenSID/issues/6127) Perbaikan kata bertemu menjadi berkunjung pada halaman buku tamu.
+31. [#6246](https://github.com/OpenSID/OpenSID/issues/6246) Perbaikan tampilan buku tamu agar responsive pada ukuran tertentu.
+32. [#6247](https://github.com/OpenSID/OpenSID/issues/6247) Perbaikan batasin setiap inputan agar tidak dapat input script.
+33. [#6240](https://github.com/OpenSID/OpenSID/issues/6240) Perbaikan latar belakang layanan mandiri tidak berubah.
+34. [#6277](https://github.com/OpenSID/OpenSID/issues/6277) Perbaikan tampilkan info pemesanan yang aktif saja.
+35. [#6278](https://github.com/OpenSID/OpenSID/issues/6278) Perbaikan disable edit link web, kontak pada form pendaftaran kerjasama.
+36. [#6279](https://github.com/OpenSID/OpenSID/issues/6279) Penyesuaian informasi cara cek email konfirmasi pada pendaftaran kerja sama.
+37. [#6159](https://github.com/OpenSID/OpenSID/issues/6159) Perbaikan tampilan mobile beberapa menu tidak dapat di klik karena tertimpah dengan class yang lain (tema natra).
+38. [#6180](https://github.com/OpenSID/OpenSID/issues/6180) Perbaikan font bookman old style.
+39. [#6193](https://github.com/OpenSID/OpenSID/issues/6193) Perbaikan block user jika sudah lebih dari 3 kali salah password.
+40. [#6238](https://github.com/OpenSID/OpenSID/issues/6238) Perbaikan redirect hapus arsip surat sesuai halamannya.
+41. [#130](https://github.com/OpenSID/tema-natra/issues/130) Perbaikan lazy load pada tema natra.
+42. [#6289](https://github.com/OpenSID/OpenSID/issues/6289) Perbaikan pada simpan pengaturan program bantuan dimenu DTKS.
+43. [#6192](https://github.com/OpenSID/OpenSID/issues/6192) Perbaikan duplikat nomor urut surat tinymce dan rtf.
+44. [#6284](https://github.com/OpenSID/OpenSID/issues/6284) Perbaikan surat TinyMCE di arsip layanan kolom keterangan yang tidak terisi.
+45. [#6323](https://github.com/OpenSID/OpenSID/issues/6323) Penyesuaian tombol pertinjau dan konsep agar tidak tampil setelah cetak surat.
+46. [#6328](https://github.com/OpenSID/OpenSID/issues/6328) Perbaikan tidak dapat menambahkan log_penduduk dikarenakan pada referensi ref_pindah tidak sama type datanya.
+47. [#6281](https://github.com/OpenSID/OpenSID/issues/6281) Perbaikan migrasi dari versi lama (mis: 1903) ke versi paling baru.
+48. [#6168](https://github.com/OpenSID/OpenSID/issues/6168) Menambah fasilitas untuk resize gambar yang sudah ada.
+49. [#6337](https://github.com/OpenSID/OpenSID/issues/6337) Penyesuaian cara perbarui IDM saat server MT.
+50. [#6338](https://github.com/OpenSID/OpenSID/issues/6338) Perbaikan install awal dengan seeder.
+
+#### Perubahan Teknis
+
+1. [#1880](https://github.com/OpenSID/premium/issues/1880) Perbarui header tahun 2022 menjadi 2023.
+2. [#1889](https://github.com/OpenSID/premium/issues/1889) Gunakan create() untuk menganti insert().
+3. [#1805](https://github.com/OpenSID/premium/issues/1805) Audit keamanan form perpanjangan layanan.
+4. [#6205](https://github.com/OpenSID/OpenSID/issues/6205) Ubah link gambar domain luar ke gambar dari direktori sistem.
+5. [#6075](https://github.com/OpenSID/OpenSID/issues/6075) Menambah Autocomplete="off" di Passphrase TTE.
+6. [#6243](https://github.com/OpenSID/OpenSID/issues/6243) Improve lazy load foto penduduk.
+7. [#6249](https://github.com/OpenSID/OpenSID/issues/6249) Ganti helper setting dan gunakan models.
+8. [#6245](https://github.com/OpenSID/OpenSID/issues/6245) Hapus tag yang tidak di gunakan.
+9. [#1810](https://github.com/OpenSID/premium/issues/1810) Audit keamanan form widget sinergi program.
