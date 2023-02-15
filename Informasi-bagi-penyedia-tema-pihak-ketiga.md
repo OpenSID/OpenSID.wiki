@@ -18,6 +18,7 @@ Syarat teknis tema dijelaskan berikut ini.
 
 ```
 10. Bisa jalan di OpenSID umum maupun premium.
+11. Pengecekan lisensi menggunakan kode desa.
 
 Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
 
