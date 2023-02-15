@@ -17,6 +17,7 @@ Syarat teknis tema dijelaskan berikut ini.
 <?php endif; ?>
 
 ```
+10. Bisa jalan di OpenSID umum maupun premium.
 
 Pihak ketiga yang ingin temanya terdaftar dengan OpenDesa, dipersilakan untuk menghubungi OpenDesa (https://opendesa.id). 
 
