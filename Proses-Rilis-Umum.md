@@ -44,7 +44,6 @@ Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu p
      * Sesuaikan fuction pengumuman dengan versi premium branch rilis-dev.
      * Hapus class premium dan sesuaikan extend ke Admin_controller.
    - header / notifikasi pelanggan (hapus dan sisakan 1 sj jika terjadi duplikasi)
-   - contoh dataawal (gunakan yang umum versi sebelumnya).
    - Tambahkan migrasi untuk memanggil migrasi rev selanjutnya.
    - catatan_rilis berisi catatan rilis versi premium + rev nya.
    - expor_model (krn ada penambhan export dari controller job, perlu dicek perubahan yang dilakukan).
