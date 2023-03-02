@@ -23,6 +23,8 @@ Dari pengalaman beberapa desa yang telah menerapkan Simpeldesa (umumnya karena p
 1. Simpeldesa untuk mendukung e-bisnis, terutama Bumdes
 2. OpenSID untuk kebutuhan pengelolaan informasi/administrasi lainnya
 
+### Lihat juga
 
+1. [Perbandingan OpenSID dengan SIDEKA-NG](https://github.com/OpenSID/OpenSID/wiki/Perbandingan-OpenSID-dengan-Sideka-NG)
 
 
