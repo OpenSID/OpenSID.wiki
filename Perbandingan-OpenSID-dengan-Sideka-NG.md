@@ -22,5 +22,8 @@ Dukungan penggunaan Sideka-NG terutama melalui pelatihan dan bantuan lapisan pem
 
 Keberlanjutan Sideka-NG sepenuhnya bergantung pada kebijakan dan anggaran Kemkominfo, dan bisa saja dihentikan karena perubahan kebijakan atau anggaran Kemkominfo. Sebaliknya, selagi OpenSID masih bermanfaat bagi desa dan didukung oleh komunitas desa, maka OpenSID akan terus dikembangkan tanpa henti. 
 
+### Lihat juga
+
+1. [Perbandingan OpenSID dengan Simpeldesa](https://github.com/OpenSID/OpenSID/wiki/Perbandingan-OpenSID-dengan-Simpeldesa)
 
 
