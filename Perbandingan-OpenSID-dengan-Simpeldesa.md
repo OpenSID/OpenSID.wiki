@@ -12,17 +12,17 @@ Pengembangan fitur Simpeldesa sepenuhnya bergantung pada strategi, prioritas, ja
 
 Simpeldesa terdiri dari banyak modul dengan cakupan fitur yang sangat luas. Sebagai contoh, Simpeldesa menyediakan fitur untuk mengelola donasi, donor darah, konsultasi dokter, jual beli antar petani, lowongan kerja, dstnya. Terlihat fokus dan kekuatan Simpeldesa ada pada fitur terkait e-bisnis, seperti ojek online, pembayaran pulsa/listrik/dll, grosir desa dan fitur2 pendukung Bumdes lainnya. Sebaliknya, di bidang administrasi dan layanan, fitur yang tersedia lebih terbatas, antara lain berita desa, info desa, infografis APBDes, saran/masukan warga, layanan surat dan survei desa.
 
-Sebaliknya OpenSID fokus pada penyediaan fitur yang dibutuhkan secara praktis sehari-hari sesuai tupoksi masing-masing perangkat desa. 
-
-dimaksudkan sebagai Rumah Data Desa, di mana semua data keperluan desa langsung dikelola di OpenSID, dan berpotensi untuk dikirim ke aplikasi luar, seperti Prodeskel. Dengan demikian, cakupan data di OpenSID terus berkembang sesuai permintaan/kebutuhan desa, dan jauh lebih kaya dari data yang tersedia di Modul Web Sideka-NG.
-
-Modul utama kedua Sideka-NG dalah Modul Layanan. Fitur di Modul Layanan terbatas, di mana fitur utamanya adalah untuk mendukung layanan surat keterangan. 
-
-Sebaliknya fitur OpenSID sangat kaya, termasuk pemetaan, Layanan Mandiri, Anjungan, daftar calon pemilih, lapak desa, kehadiran perangkat, dstnya yang tidak ada di Modul Layanan Sideka-NG, dan yang terus berkembang sesuai permintaan/kebutuhan pengguna.
+Sebaliknya OpenSID fokus pada penyediaan fitur yang dibutuhkan secara praktis sehari-hari sesuai tupoksi masing-masing perangkat desa. Karena itu, OpenSID sangat kaya dengan fitur yang memang sesungguhnya bermanfaat dan digunakan oleh perangkat desa, sesuai tingkat kesiapan desa termasuk yang baru mulai sekalipun. Selain juga menerapkan fitur administrasi/layanan yang ada di Simpeldesa, fitur OpenSID lain termasuk pemetaan, Layanan Mandiri, Anjungan, daftar calon pemilih, kehadiran perangkat, inventaris, arsip desa, dstnya yang tidak ada di Simpeldesa. Fitur administrasi/layanan di OpenSID terus dikembangkan sesuai permintaan/kebutuhan pengguna.
 
 Dukungan penggunaan Simpeldesa sepenuhnya melalui pelatihan dan dampingan dari Telkom Indonesia, yang sifatnya berbayar. Pada tanggal 2 Maret 2023, menurut website Simpeldesa, biaya tersebut adalah Rp15jt untuk enam bulan pertama. Sedangkan dukungan penggunaan OpenSID tersedia setiap saat 24x7x365 melalui komunitas yang besar aktif yang saling membantu secara sukarela.
 
-Keberlanjutan Simpeldesa sepenuhnya bergantung pada kebijakan dan anggaran Telkom Indonesia, dan bisa saja dihentikan karena perubahan kebijakan atau anggaran Telkom Indonesia. Sebaliknya, selagi OpenSID masih bermanfaat bagi desa dan didukung oleh komunitas desa, maka OpenSID akan terus dikembangkan tanpa henti. 
+Keberlanjutan Simpeldesa sepenuhnya bergantung pada kebijakan dan anggaran Telkom Indonesia, dan bisa saja dihentikan karena perubahan kebijakan atau anggaran Telkom Indonesia. Sebaliknya, selagi OpenSID masih bermanfaat bagi desa dan didukung oleh komunitas desa, maka OpenSID akan terus dikembangkan tanpa henti.
+
+Dari pengalaman beberapa desa yang telah menerapkan Simpeldesa (umumnya karena pertimbangan proyek atau politis), mereka akhirnya menerapkan kedua-duanya:
+
+1. Simpeldesa untuk mendukung e-bisnis, terutama Bumdes
+2. OpenSID untuk kebutuhan pengelolaan informasi/administrasi lainnya
+
 
 
 
