@@ -46,7 +46,7 @@ Panduan dan tutorial OpenSID lainnya dapat juga ditemukan di Internet, walaupun 
 * [Panduan pindah dari SID CRI ke OpenSID](Panduan-Pindah-Dari-SID-CRI-ke-OpenSID)
 * [Penggunaan untuk Kelurahan](Penggunaan-Untuk-Kelurahan)
 * [[Sejarah SID]]
-* [Cara menambahkan template surat baru](https://github.com/OpenSID/OpenSID/files/10877945/tutorial.docx)
+* [Panduan menambahkan template surat baru](https://github.com/OpenSID/OpenSID/files/10877945/tutorial.docx)
 
 
 ### Membantu Mengembangkan OpenSID
