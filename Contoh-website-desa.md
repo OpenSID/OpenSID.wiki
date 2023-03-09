@@ -1,6 +1,4 @@
-### SID 3.04 unduhan 30 Mei 2016
-
-Sejak v0.4, OpenSID dikembangkan berlandasan versi SID 3.04 yang kami peroleh dari https://www.facebook.com/groups/OpenSID .
+OpenSID dikembangkan berlandasan versi SID 3.04 yang dikembangkan oleh Lembaga Perkumpulan Desa Digital Terbuka (OpenDesa) bersama komunitas pengguna dan pegiat opensid di https://www.facebook.com/groups/OpenSID.
 
 Berikut ini beberapa website desa yang mempergunakan opensid  :
 
