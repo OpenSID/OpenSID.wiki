@@ -23,7 +23,8 @@ Langkah-langkah menggunakan Status Desa, sbb:
 
 5. Selanjutnya klik tombol pengaturan   ![tombol pengaturan](https://user-images.githubusercontent.com/45189822/235354443-144a5234-e848-436b-bcef-810b8d551d46.jpg) pada toolbar bagian atas sebelah kanan.
 6. Setelah muncul form pengaturan status SDGs   ![form pengaturan status sdgs](https://user-images.githubusercontent.com/45189822/235355115-e7a20926-33f2-448a-a636-890a7c511f14.jpg) silakan masukan kode wilayah desa BPS lalu klik simpan
-7. Cara mencari kode wilayah desa BPS dengan cara klik link yang ada di bagian bawah kolom isian. [https://sig.bps.go.id/bridging-kode](https://sig.bps.go.id/bridging-kode). Silakan lihat Video Tutorialnya.  
+7. Cara mencari kode wilayah desa BPS dengan cara klik link yang ada di bagian bawah kolom isian. [https://sig.bps.go.id/bridging-kode](https://sig.bps.go.id/bridging-kode). 
+Silakan lihat Video Tutorialnya.  
 
 
 _Catatan : agar status idm tampil dengan benar, maka kode wilayah desa harus di input terlebih dahulu dan pastikan kode tsb benar. Untuk mengubah kode desa bisa masuk ke modul [[Identitas Desa]]
