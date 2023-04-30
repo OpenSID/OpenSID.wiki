@@ -15,4 +15,7 @@ Langkah-langkah menggunakan Status Desa, sbb:
 
 ![status idm 1](https://user-images.githubusercontent.com/57283157/106240732-614b9a00-6237-11eb-978a-e1957ffc6b89.png)
 
-_Catatan : agar status idm tampil dengan benar, maka kode wilayah desa harus di input terlebih dahulu dan pastikan kode tsb benar. Untuk mengubah kode desa bisa masuk ke modul [[Identitas Desa]]._
+_Catatan : agar status idm tampil dengan benar, maka kode wilayah desa harus di input terlebih dahulu dan pastikan kode tsb benar. Untuk mengubah kode desa bisa masuk ke modul [[Identitas Desa]]
+
+## Video Tutorial 👍
+1. Cara setting Status Desa : https://www.youtube.com/watch?v=lmJmP0bbrp0
