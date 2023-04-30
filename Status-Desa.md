@@ -31,4 +31,4 @@ Silakan lihat Video Tutorialnya.
 _Catatan : agar status idm tampil dengan benar, maka kode wilayah desa harus di input terlebih dahulu dan pastikan kode tsb benar. Untuk mengubah kode desa bisa masuk ke modul [[Identitas Desa]]
 
 ## Video Tutorial 👍
-1. Cara setting Status Desa : https://www.youtube.com/watch?v=lmJmP0bbrp0
+1. Cara setting Status Desa : https://youtu.be/Z98JgQOZZKo
