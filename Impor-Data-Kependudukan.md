@@ -80,7 +80,7 @@ Bila data yang diimpor akan ditambahkan, maka ketentuan berikut berlaku:
 Apabila anda mengalami masalah pada waktu _Impor Data Kependudukan_, coba lihat lihat laman [Error Impor Data Kependudukan](Error-Impor-Data-Kependudukan). Laman itu menjelaskan error yang sering dialami dan cara menanganinya.
 
 ### Video Tutorial:
-1. Video Tutorial Import Data Kependudukan : https://youtu.be/SAvDG-zQ26E
+1. Video Tutorial Import Data Kependudukan : https://www.youtube.com/watch?v=qQlJH4oht5M
 
 
 
