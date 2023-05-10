@@ -6,11 +6,11 @@ Jadi kalau ingin memanfaatkan fitur baru lebih dulu, sebaiknya berlangganan Prem
 
 Tapi kalau ingin ikut membantu mengembangkan OpenSID, sebagai desa yg komit pada pemanfaatan SID, maka perlu berlangganan Premium. Dengan berlangganan Premium, desa anda akan membantu menjamin OpenSID terus dikembangkan. Informasi berlangganan Fitur Premium ada di https://opendesa.id/mengonlinekan-opensid/.
 
-Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yang akan digabung ke Rilis Umum yang akan datang. Perhatikan penomoran versi menggunakan format `dua-digit-tahun.dua-digit-bulan`. Jadi v21.07 adalah versi yg dirilis pada tanggal 1 Juli 2021.
+Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yang akan digabung ke Rilis Umum yang akan datang. Perhatikan penomoran versi menggunakan format `dua-digit-tahun-dua-digit-bulan.0.0`. Jadi v2305.0.0 adalah versi yg dirilis pada tanggal 1 Mei 2023.
 
 ## Rilis Selanjutnya
 
-### Rilis Umum v23.06 = 22.11-premium
+### Rilis Umum v2306.0.0 = 22.11-premium
 #### [22.11-premium]
 
 #### Penambahan Fitur
@@ -114,7 +114,7 @@ Sebagai informasi bagi pengguna, berikut ini didaftarkan fitur Rilis Premium yan
 
 ***
 
-### Rilis Umum v23.07 = 22.12-premium
+### Rilis Umum v2307.0.0 = 22.12-premium
 #### [22.12-premium]
 
 Di rilis ini, versi 22.12-premium ditambahkan fitur untuk modul DTKS dan penambahan fitur kode isian anggota keluarga sesuai ID kepala keluarga. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
@@ -214,7 +214,7 @@ Terima kasih pada @ruririzal yang terus berkontribusi.
 10. Validasi input get pada halaman publik.
 11. Penyesuaian Token pada halaman versi demo.
 
-### Rilis Umum v23.08 = 23.01-premium
+### Rilis Umum v2308.0.0 = 23.01-premium
 #### [23.01-premium]
 
 Di rilis ini, versi 23.01-premium ditambahkan fitur buku tamu dan melengkapi lampiran F-2.01, F-1.06 pada surat. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
@@ -317,7 +317,7 @@ Terima kasih pada @Irvan1609 yang terus berkontribusi.
 3. [#6141](https://github.com/OpenSID/OpenSID/issues/6141) Gagal upload foto profil jika kosongkan DB openSID umum.
 4. [#6159](https://github.com/OpenSID/OpenSID/issues/6159) Pada tampilan mobile beberapa menu tidak dapat di klik karena tertindih dengan class yang lain.
 
-### Rilis Umum v23.09 = 23.02-premium
+### Rilis Umum v2309.0.0 = 23.02-premium
 #### [23.02-premium]
 
 Di rilis ini, versi 23.02-premium Menambahkan lampiran F-2.01 pada format suket kematian. Rilis ini juga berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
@@ -400,7 +400,7 @@ Terima kasih pada @ruririzal yang terus berkontribusi.
 8. [#6245](https://github.com/OpenSID/OpenSID/issues/6245) Hapus tag yang tidak di gunakan.
 9. [#1810](https://github.com/OpenSID/premium/issues/1810) Audit keamanan form widget sinergi program.
 
-### Rilis Umum v23.10 = 23.03-premium
+### Rilis Umum v2310.0.0 = 23.03-premium
 #### [23.03-premium]
 
 Di rilis ini, versi 23.03-premium berisi penambahan fitur dan perbaikan lain yang diminta Komunitas SID.
@@ -442,7 +442,7 @@ Terima kasih pada @yonathanrizky yang terus berkontribusi.
 5. [#6421](https://github.com/OpenSID/OpenSID/issues/6421) Penambahan keterangan pada informasi cetak faktur.
 6. [#5854](https://github.com/OpenSID/OpenSID/issues/5854) Ubah slug modul tanpa menggunakan id.
 
-### Rilis Umum v23.11 = v23.04-premium
+### Rilis Umum v2311.0.0 = v23.04-premium
 #### [23.04-premium]
 
 Di rilis ini, versi 23.04-premium berisi penambahan fitur Menambahkan pengaturan form isian non warga pada surat TinyMCE dan perbaikan lain yang diminta Komunitas SID.
@@ -488,8 +488,8 @@ Di rilis ini, versi 23.04-premium berisi penambahan fitur Menambahkan pengaturan
 4. [#2153](https://github.com/OpenSID/premium/issues/2153) Perbaikan dtks-model withOnly.
 5. [#2191](https://github.com/OpenSID/premium/issues/2191) Menghapus data eksternal (sdgs lama) yang tidak digunakan lagi.
 
-### Rilis Umum v23.12 = v23.05-premium
-#### [23.05-premium]
+### Rilis Umum v2312.0.0 = v2305.0.0-premium
+#### [2305.0.0-premium]
 #### Penambahan Fitur
 
 1. [#2203](https://github.com/OpenSID/premium/issues/2203) Penambahan select2 pamong infinite scroll.
