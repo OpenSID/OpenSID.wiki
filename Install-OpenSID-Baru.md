@@ -38,11 +38,15 @@ Buka halaman http://localhost/index.php/siteman untuk akses pertama kali, dengan
     Username: admin
     Password: sid304
 ```
+Setelah klik Masuk/Login maka sistem akan meminta anda untuk membuat password baru dengan format _(kombinasi huruf besar, huruf kecil, karakter, angka)_
+**Contoh : Adm1nistr@tor**
 
 Sebelum melanjutkan, anda akan di arahkan untuk mengganti username dan password standar untuk keamanan.
 
 # Video Tutorial
-Untuk lebih jelasnya, bisa simak video berikut : https://www.youtube.com/watch?v=R2-vCJisOPY
+Untuk lebih jelasnya, bisa simak video berikut : 
+1. https://www.youtube.com/watch?v=R2-vCJisOPY
+2. https://www.youtube.com/watch?v=vF5kssyo1zk
 
 Catatan: 
 * Proses intalasi dengan cara ini hanya berlaku di OpenSID Premium dengan versi v22.06-premium atau OpenSID Umum dengan versi v23.01. 
