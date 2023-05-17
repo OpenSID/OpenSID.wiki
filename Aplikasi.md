@@ -8,7 +8,7 @@ Pengaturan Aplikasi merupakan halaman yang digunakan untuk melakukan pengaturan 
 1. Latar Website
 ![Latar Website](https://github.com/OpenSID/OpenSID/assets/45189822/fe8fc87b-badc-4665-a336-27fec34af711)
 
-Adalah form untuk mengganti gambar latar pada tampilan  website dengan cara sbb:
+> Adalah form untuk mengganti gambar latar pada tampilan  website dengan cara sbb:
 * Klik tombol search/cari (untuk mencari lokasi gambar pada komputer anda, yang akan diterapkan)
 * Selanjtnya klik Simpan
 
