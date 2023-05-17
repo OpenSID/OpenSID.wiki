@@ -4,8 +4,14 @@
 
 Pengaturan Aplikasi merupakan halaman yang digunakan untuk melakukan pengaturan standar yang ada di aplikasi OpenSID.
 
-Adapun pengaturan tsb, sbb :
+*Adapun pengaturan tsb, sbb :
 1. Latar Website
+![Latar Website](https://github.com/OpenSID/OpenSID/assets/45189822/fe8fc87b-badc-4665-a336-27fec34af711)
+
+Adalah form untuk mengganti gambar latar pada tampilan  website dengan cara sbb:
+* Klik tombol search/cari (untuk mencari lokasi gambar pada komputer anda, yang akan diterapkan)
+* Selanjtnya klik Simpan
+
 2. Latar Login
 3. Admin Title
 4. Format Nomor Surat
@@ -14,3 +20,6 @@ Adapun pengaturan tsb, sbb :
 7. Offline Mode
 8. Panjang Nomor Surat
 9. dll
+
+### **Video Tutorial 👍**
+1. Cara mengganti dan menambahkan tema pada OpenSID : 
