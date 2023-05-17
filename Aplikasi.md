@@ -16,6 +16,7 @@ Pengaturan Aplikasi merupakan halaman yang digunakan untuk melakukan pengaturan 
 4. Format Nomor Surat
 
 5. Mapbox Key
+
 ![Mapbox_key](https://github.com/OpenSID/OpenSID/assets/45189822/2210cccc-1349-443a-800c-66a339f8219c)
 
 * Isikan mapbox API key untuk dapat menampilkan citra peta satelite. dibawah ini adalah contoh kode Mapbox API Key standard:
