@@ -21,4 +21,4 @@ Pengaturan Aplikasi merupakan halaman yang digunakan untuk melakukan pengaturan 
 9. dll
 
 ### **Video Tutorial 👍**
-1. Cara mengganti dan menambahkan tema pada OpenSID : 
+1. Cara mengganti dan menambahkan tema pada OpenSID : https://www.youtube.com/watch?v=IEdflDay9J4 [https://www.youtube.com/watch?v=IEdflDay9J4]
