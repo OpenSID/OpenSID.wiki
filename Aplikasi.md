@@ -14,7 +14,13 @@ Pengaturan Aplikasi merupakan halaman yang digunakan untuk melakukan pengaturan 
 2. Latar Login
 3. Admin Title
 4. Format Nomor Surat
-5. Google Key
+
+5. Mapbox Key
+![Mapbox_key](https://github.com/OpenSID/OpenSID/assets/45189822/2210cccc-1349-443a-800c-66a339f8219c)
+
+* Isikan mapbox API key untuk dapat menampilkan citra peta satelite. dibawah ini adalah contoh kode Mapbox API Key standard:
+* pk.eyJ1IjoicGFyc28iLCJhIjoiY2tkMmtpaDh2MGx0NzJxbzM5aHN4cGE4cCJ9.k4g9Gcl1bo94soXL7BgLyw
+
 6. Login Title
 7. Offline Mode
 8. Panjang Nomor Surat
