@@ -93,3 +93,11 @@ contoh setup virtualhost pada Apache 👍
 Supaya lolos uji keamanan ketika melakukan permintaan data dari client ke API OpenSID, maka domain/ subdomain API OpenSID wajib menggunakan SSL agar bisa diakses menggunakan protokol https.<br>
 alternatif SSL yang gratis yang bisa digunakan adalah Let's Encryp.<br>
 Referensi : https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-18-04
+
+***
+
+**Video Tutorial Penginstallan OpenSID-API Terbaru versi 2305.0.0**
+https://www.youtube.com/watch?v=0rkAy9uLbV4
+**Link Panduan**
+1. https://panduan.opendesa.id/id/opensid-api/instalasi
+2. https://forum.opendesa.id/d/194-artikel-tidak-muncul/14
