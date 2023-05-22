@@ -1,4 +1,8 @@
-OpenSID API adalah sebuah sistem tambahan yang menghubungkan OpenSID agar bisa menggunakan layanan mobile dan aplikasi PBB. Sebelum bisa menggunakan app Android Layanan Mandiri OpenSID, OpenSID API perlu dipasang terlebih dahulu. 
+
+![opensid- aravel terbaru](https://github.com/OpenSID/OpenSID/assets/45189822/f0633e71-efdd-413c-898a-6cba7bca5818)
+
+
+OpenSID API adalah sebuah sistem tambahan dari OpenSID Premium yang menghubungkan OpenSID agar bisa menggunakan layanan mobile dan aplikasi PBB. Sebelum bisa menggunakan app Android Layanan Mandiri OpenSID, OpenSID API perlu dipasang terlebih dahulu. 
 
 OpenSID API di install secara terpisah dari OpenSID, tetapi tetap harus bisa melakukan koneksi ke database OpenSID sebagai sumber informasi yang akan digunakan.
 
@@ -98,6 +102,9 @@ Referensi : https://www.digitalocean.com/community/tutorials/how-to-secure-apach
 
 **Video Tutorial Penginstallan OpenSID-API Terbaru versi 2305.0.0**
 https://www.youtube.com/watch?v=0rkAy9uLbV4
+
+***
+
 **Link Panduan**
 1. https://panduan.opendesa.id/id/opensid-api/instalasi
 2. https://forum.opendesa.id/d/194-artikel-tidak-muncul/14
