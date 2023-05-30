@@ -9,3 +9,6 @@ Identitas Desa (OpenKAB) : https://dbdiagram.io/d/63d1ebe0296d97641d7c2ef7
 <br>Keluarga (OpenKAB) : https://dbdiagram.io/d/63d1f880296d97641d7c30ed
 <br><br><br>Kehadiran : https://dbdiagram.io/d/6257755b2514c97903299120
 <br>Grup Akses / Modul : https://dbdiagram.io/d/62c2ed1769be0b672c96d0d4
+
+**Catatan:**
+`Setiap membuat tabel baru harus menggunakan timestamps default, kecuali memang ada ketentuan khusus.`
