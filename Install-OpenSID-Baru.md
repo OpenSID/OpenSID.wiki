@@ -51,3 +51,17 @@ Untuk lebih jelasnya, bisa simak video berikut :
 Catatan: 
 * Proses intalasi dengan cara ini hanya berlaku di OpenSID Premium dengan versi v22.06-premium atau OpenSID Umum dengan versi v23.01. 
 * Pastikan database yang digunakan adalah database kosong.
+
+***
+## Langkah install mempergunakan unduhan installer
+![Cara Praktis Instal OpenSID Offline Terbaru](https://github.com/OpenSID/OpenSID/assets/45189822/3705a605-6c7c-4057-9f62-9df96b6e0765)
+
+
+Panduan berikut ini adalah langkah menginstall OpenSID dengan mengunduh installer. Installer tersebut merupakan gabungan dari laragon-wamp versi 4.0 php 4.7 dan mariaDB 10.5 dengan OpenSID umum versi 2306.0.0 
+Langkah-langkah di bawah ini hanya dipakai untuk menginstall OpenSID pada sistem operasi Windows.
+
+### 1. Siapkan Installer
+Unduh OpenSID v-2306.0.0.exe di https://drive.google.com/file/d/1yxj90vWPNOV56Rdr8n50hRVYu7XJY6l9/view?usp=sharing
+
+
+### 2. Lihat video tutorialnya di https://www.youtube.com/watch?v=pPiTSddK744&t=25s
