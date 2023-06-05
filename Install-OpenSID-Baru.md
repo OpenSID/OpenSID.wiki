@@ -62,4 +62,5 @@ Langkah-langkah di bawah ini hanya dipakai untuk menginstall OpenSID pada sistem
 ### 1. Siapkan Installer
 Unduh OpenSID v-2306.0.0.exe di https://drive.google.com/file/d/1yxj90vWPNOV56Rdr8n50hRVYu7XJY6l9/view?usp=sharing
 
-### 2. Lihat video tutorialnya di https://www.youtube.com/watch?v=pPiTSddK744&t=25s
+### 2. Video tutorial
+ Cara instalasinya dapat dilihat pada https://www.youtube.com/watch?v=pPiTSddK744&t=25s
