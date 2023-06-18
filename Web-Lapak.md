@@ -21,5 +21,7 @@ Pada halaman web lapak tersedia infomasi produk, sbb:
 ![Lokasi](https://user-images.githubusercontent.com/57283157/139571649-deb70e2c-c360-45d2-a179-ebdf9f34f676.png)
 ![Pencarian](https://user-images.githubusercontent.com/57283157/139572140-d926c0fa-be49-4131-bcb8-d8161c29a402.png)
 
-### Video Tutorial
+***
+
+## Video Tutorial 
 Video Tutorial cara isi menu Lapak dan menampilkannya pada website desa : https://www.youtube.com/watch?v=LH5d5KRThRc
