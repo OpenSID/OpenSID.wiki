@@ -14,3 +14,6 @@ Modul Lembaga Desa merupakan modul yang digunakan untuk mendata lembaga-lembaga 
 * ### Ubah Lembaga
 * ### Hapus Lembaga
 * ### Rincian
+
+## Video Tutorial
+Video tutorial cara isi menu Lembaga dan menampilkannya pada website desa : https://www.youtube.com/watch?v=LH5d5KRThRc
