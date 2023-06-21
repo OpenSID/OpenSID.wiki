@@ -29,5 +29,23 @@ Form Isian Modal ditampilkan sebagai form _modal_ di atas halaman modul. Contoh 
 Unsur Form Isian Modal dijelaskan berikut ini:
 
 * kolom isian data adalah tempat mengisi atau mengubah data.
-* tombol _Simpan_, di bagian bawah kanan, yang akan menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
-* tombol _Tutup_, di bagian bawah di sebelah kiri tombol _Simpan_, yang akan menutup form isian tanpa menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
+* tombol _Simpan_, di bagian bawah kanan dengan warna biru, yang akan menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
+* tombol _Tutup_, di bagian bawah di sebelah kiri tombol _Simpan_ dengan warna biru, yang akan menutup form isian tanpa menyimpan perubahan data. Sesudah diklik, form isian akan ditutup, sehingga halaman data semula (yang ada di bawah form isian) akan terlihat kembali.
+* tombol _Batal_, di bagian bawah di sebelah kiri dengan warna merah, yang akan mengembalikan data pada isian semula.
+* tombol _x_, di bagian atas di sebelah atas dengan warna abu-abu, yang akan menutup form isian tanpa menyimpan perubahan data. Sesudah diklik, form isian akan ditutup dan dibersihkan dari input yang ada sebelumnya.
+
+*catatan : **tombol batal hanya digunakan jika pada modal terdapat input data**
+
+Contoh : 
+- Modal menggunakan tombol batal. (benar)
+<img width="305" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/91118c6f-1cda-4769-86a1-1dc32f859fd3">
+
+- Modal menggunakan tombol tutup. (benar)
+<img width="317" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/81ff0d6f-9499-4376-ad9e-050b86ee085a">
+
+- Modal yang seharusnya menggunakan tombol batal namun yang digunakan adalah tombol tutup. (salah)
+<img width="305" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/ed0d2258-4eb1-4431-8e8f-5e4a69160e00">
+
+Jika hanya untuk menampilkan informasi semetara atau untuk melakukan konfirmasi, bisa menggunakan sweetallert.
+Contoh : 
+<img width="167" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/acfa1d41-21ed-4816-b6c1-8aaffee50470">
