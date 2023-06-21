@@ -44,7 +44,7 @@ Contoh :
 <img width="317" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/81ff0d6f-9499-4376-ad9e-050b86ee085a">
 
 - Modal yang seharusnya menggunakan tombol batal namun yang digunakan adalah tombol tutup. (salah)
-<img width="305" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/ed0d2258-4eb1-4431-8e8f-5e4a69160e00">
+<img width="307" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/57748e46-a766-464e-b232-8852b526b9d1">
 
 Jika hanya untuk menampilkan informasi semetara atau untuk melakukan konfirmasi, bisa menggunakan sweetallert.
 Contoh : 
