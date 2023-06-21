@@ -24,7 +24,7 @@ Unsur Form Isian Biasa dijelaskan berikut ini:
 
 Form Isian Modal ditampilkan sebagai form _modal_ di atas halaman modul. Contoh form isian ini terlihat di gambar berikut. Gambar itu juga menunjukkan unsur yang umum ditemukan di form isian.
 
-![form-isian-ajax](https://user-images.githubusercontent.com/249563/45581804-3cba2600-b8f9-11e8-9a22-87b07d97be69.jpg)
+<img width="683" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/13f38f2d-ed1a-4a50-a354-12f0ce8145d6">
 
 Unsur Form Isian Modal dijelaskan berikut ini:
 
