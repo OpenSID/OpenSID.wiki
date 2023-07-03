@@ -25,3 +25,7 @@ Buka modul Info Desa > Identitas Desa, sesuaikan dengan data desa yang terdaftar
 Buka phpmyadmin atau lainnya, dan pastikan sudah menggunakan ```ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION```
 
 ![sql_mode](https://user-images.githubusercontent.com/57283157/146628834-f78c2efb-11e1-45f8-a864-b2a62e7b26a6.png)
+
+### Menambahkan font untuk TinyMCE menggunakan library Html2Pdf
+pakai font https://id.allfont.net/download/bookman-old-style/#download
+convert ke tcpdf font menggunakan https://www.edoardovignati.it/how-to-install-custom-fonts-in-html2pdf/
