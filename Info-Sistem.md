@@ -15,4 +15,11 @@ Fitur ini berfungsi untuk melihat error OpenSID, setiap error akan tersimpan di 
 <p>Fitur ini memberikan informasi versi PHP webserver</p>
 <img width="720" alt="Screen Shot 2022-09-15 at 14 53 29" src="https://user-images.githubusercontent.com/36557759/190347847-0f1da8fc-0c5f-45e7-afe5-9322ba466bb5.png">
 
+### Video Tutorial
+<p>Solusi mengatasi Ekstensi & Fungsi PHP Pada OpenSID yang tidak support</p>
+![Solusi mengatasi Ekstensi   Fungsi PHP Pada OpenSID yang tidak support](https://github.com/OpenSID/OpenSID/assets/45189822/2783bd4a-2302-4384-8340-0b311d117e2d)
+
+https://www.youtube.com/watch?v=Reo-oA2ZQi0&t=335s
+
+
 
