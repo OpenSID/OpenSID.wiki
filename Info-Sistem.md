@@ -17,7 +17,8 @@ Fitur ini berfungsi untuk melihat error OpenSID, setiap error akan tersimpan di 
 
 ### Video Tutorial
 <p>Solusi mengatasi Ekstensi & Fungsi PHP Pada OpenSID yang tidak support</p>
-![Solusi mengatasi Ekstensi   Fungsi PHP Pada OpenSID yang tidak support](https://github.com/OpenSID/OpenSID/assets/45189822/2783bd4a-2302-4384-8340-0b311d117e2d)
+![kebutuhan sistem opensid](https://github.com/OpenSID/OpenSID/assets/45189822/74d7dc1b-02c6-48ee-b3be-c85c9a07f526)
+
 
 https://www.youtube.com/watch?v=Reo-oA2ZQi0&t=335s
 
