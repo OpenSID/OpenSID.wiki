@@ -33,6 +33,10 @@ Setelah digabung harus melakukan `conflict resolution`, karena biasanya akan ada
 
 Proses di atas bermaksud menghindari pengulangan conflict resolution penggabungan commit-commit sebelumnya, karena sudah dilakukan pada rilis Umum sebelumnya.
 
+<img width="518" alt="image" src="https://github.com/OpenSID/OpenSID/assets/57283157/29886e61-5f96-47df-bd18-73965f4c5a3b">
+
+Gunaka obfuscate untuk file-file tersebut sebelum dicommit, agar history perubahan development tidak ikut. Gunakan obfuscate berikut : https://gist.github.com/andifahruddinakas/825e01efcdb3e50a4e713b3d0e327941
+
 Tetapi proses ini tetap rentan dan perlu dilakukan secara hati-hati. Untuk itu perlu disisihkan waktu yang cukup panjang untuk melakukan testing secara seksama. Karena itu proses penggabungan perlu dimulai selambatnya dua minggu sebelum tanggal 1. Hasil gabungan juga perlu disediakan di website https://demosid.opendesa.id/ supaya pengguna bisa juga ikut melakukan testing.
 
 ### Yang perlu diperhatikan
