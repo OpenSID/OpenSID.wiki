@@ -162,4 +162,10 @@ untuk melihat informasi ini, silakan centang Peta Wilayah Desa, lalu arahkan kur
 
 <img src="https://user-images.githubusercontent.com/5483330/129665077-8f72d7c4-aed2-4be4-a975-3a61f5285f4c.png" width="80%">
 
+### Mapbox Satelite
+![Mapbox Satelite](https://github.com/OpenSID/OpenSID/assets/45189822/5a65c095-76c1-4cba-92f8-45b845948de4)
+
+Agar Peta dapat menampilkan citra satelite, silakan lihat video tutorial cara pemasangan Map Box API-key dibawah ini:
+https://www.youtube.com/watch?v=qHRbC3WAhdg&lc=UgwbuP-kQSupGc6C-z14AaABAg
+
 
