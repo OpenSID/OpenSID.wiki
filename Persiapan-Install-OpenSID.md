@@ -24,6 +24,7 @@ Selain versi PHP yg digunakan, perlu juga dilakukan penyesuaian PHP Extension se
 - [x] mysqlnd	
 - [x] tidy	
 - [x] zip
+- [x] xml
 
 ![php-extension-cpanel](https://user-images.githubusercontent.com/57283157/98257461-49ef6e80-1fb2-11eb-8535-100248bfd225.JPG)
 
