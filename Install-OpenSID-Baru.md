@@ -8,7 +8,7 @@ https://github.com/OpenSID/OpenSID/wiki/Persiapan-Install-OpenSID
 
 Release OpenSID Umum dapat diunduh dari laman release di https://github.com/opensid/opensid/releases.
 
-Release OpenSID Umum dapat diunduh dari laman release di https://github.com/OpenSID/rilis-premium/releases.
+Release OpenSID Premium dapat diunduh dari laman release di https://github.com/OpenSID/rilis-premium/releases.
 
 Untuk mengunduh dan memasang OpenSID ikuti [Panduan Unduh script OpenSID](Unduh-script-OpenSID).
 
