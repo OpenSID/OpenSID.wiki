@@ -25,5 +25,11 @@ Keberlanjutan Sideka-NG sepenuhnya bergantung pada kebijakan dan anggaran Kemkom
 ### Lihat juga
 
 1. [Perbandingan OpenSID dengan Simpeldesa](https://github.com/OpenSID/OpenSID/wiki/Perbandingan-OpenSID-dengan-Simpeldesa)
+2. [3-User-Manual-Layanan-Desa-2021-Admin-Desa.pdf](https://github.com/OpenSID/OpenSID/files/15102377/3-User-Manual-Layanan-Desa-2021-Admin-Desa.pdf)
+3. [User-Manual-Website-Desa-2021-Admin-Desa.pdf](https://github.com/OpenSID/OpenSID/files/15102379/User-Manual-Website-Desa-2021-Admin-Desa.pdf)
+4. [Sosialiasasi & Bimtek SIDEKA-NG](https://www.youtube.com/watch?v=V7HtMsdebgU&t=20537s)
+5. [Bimtek Percepatan Transformasi Digital Desa melalui SIDEKA-NG](https://www.youtube.com/watch?v=1kISBp8YFac)
+
+
 
 
