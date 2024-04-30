@@ -26,14 +26,8 @@ Lakukan menggunakan branch `rilis-dev`.
 1. Lakukan update tema dan package dengan menjalankan `composer update --no-dev`.
 1. Ubah nomor versi (VERSION) sesuai format di atas pada file `opensid_helper.php`. Juga ubah VERSI_DATABASE menggunakan format YYYYMMDD<nomor-urut-dua-digit>. Nomor urut harap dimulai dari 71. Sebagai contoh untuk rilis pada tanggal 1 November 2020, ubah menjadi 2021070171. Versi database digunakan untuk memungkinkan migrasi otomatis. 
 1. Lengkapi catatan rilis di file `catatan_rilis.md`.
-1. Di array `$versionMigrate` di file `donjo-app/models/Database_model.php` ubah baris migrasi terakhir mengarahkan ke [versi baru] . Misalnya ubah dari baris<br>
-`'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' => NULL)`
-<br>menjadi <br>
-`'21.05' => array('migrate' =>'migrasi_2105_ke_2106, 'nextVersion' =>'21.06'),`
-<br>Tambahkan baris migrasi untuk [versi baru], seperti contoh berikut: <br>
-`21.06' => array('migrate' => migrasi_2106_ke_2107, 'nextVersion' => NULL)`
-1. Buat file migrasi baru, misalnya : 
-`migrasi_2106_ke_2107.php` dan `migrasi_premium_2107.php` dan sesuaikan isi migrasinya.
+1. Buat file migrasi baru di folder migrations, misalnya : 
+`Migrasi_2024050171.php` dan `Migrasi_dev.php` dan sesuaikan isi migrasinya. Dimana isi migrasi baru adalah gabungan dari migrasi rilis bug-fix dan rilis-dev/fitur. Sedangkan Migrasi_dev.php dikembalikan ke template semula.
 1. Lakukan testing install baru. Lakukan testing upgrade dari rilis sebelumnya dan kemudian menggunakan menu _Database > Migrasi DB_
 1. Kirim semua perubahan sebagai `pull request` supaya bisa digabungkan ke branch `rilis-dev` oleh pengawas rilis.
 1. Siapkan draft rilis di https://github.com/OpenSID/premium/releases, isi kolom tag dengan versi sesuai format di atas. Simpan sebagai draft. `Jangan dipublish`. Nanti dipublish terpisah pada langkah berikut setelah pull request telah digabung oleh pengawas rilis.
