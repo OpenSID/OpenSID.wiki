@@ -11,8 +11,8 @@
 ![](https://user-images.githubusercontent.com/10391199/69488678-5365f080-0e9f-11ea-9172-b7fb5d999b0d.png)
 
 2. Copy Token ke OpenSID
-Pengaturan -> Aplikasi -> Kolom 'Mapbox Key'
+Pemetaan -> Peta -> klik icon Gear Pojok Kanan Atas -> Kolom 'Mapbox Key'
 
-![panduan-1](https://user-images.githubusercontent.com/249563/137727119-abd52d52-7097-442d-8166-b1a41d60ca95.jpg)
+![image](https://github.com/OpenSID/OpenSID/assets/46939846/173c7e3d-358c-4af9-a844-ef080c36c569)
 
 3. Simpan
