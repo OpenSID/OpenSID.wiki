@@ -1,1 +1,1 @@
-Link Panduan : https://panduan.opendesa.id/e/id/opensid/halaman-administrasi/info-desa/identitas-desa
+Link Panduan : https://panduan.opendesa.id/id/opensid/halaman-administrasi/info-desa/identitas-desa
