@@ -1,1 +1,1 @@
-Link Panduan https://panduan.opendesa.id/id/opensid/halaman-administrasi/kependudukan/penduduk
+Link Panduan https://panduan.opendesa.id/opensid/halaman-administrasi/kependudukan/penduduk#tambah-penduduk
