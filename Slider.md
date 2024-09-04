@@ -1,5 +1,1 @@
-Setiap modul dijelaskan di halaman tersendiri.
-
-Halaman ini untuk menjelaskan penggunaan modul Slide.
-
-Slider adalah fitur untuk menampilkan gambar baik itu dari galery ataupun dari artikel yang memiliki gambar 
+Link Panduan https://panduan.opendesa.id/id/opensid/halaman-administrasi/admin-web/slider
