@@ -1,1 +1,1 @@
-Link Panduan https://panduan.opendesa.id/id/opensid/halaman-administrasi/aplikasi
+Link Panduan https://panduan.opendesa.id/id/opensid/halaman-administrasi/pengaturan/aplikasi
