@@ -28,7 +28,7 @@ Tim Rilis OpenSID bertanggung jawab menjaga supaya script OpenSID mengikuti stan
 8. Sekalian lakukan perbaikan lain kalau sempat
 11. Mutakhirkan catatan rilis
 9. Commit perubahan yang dibuat oleh pe-review
-10. Gabungkan PR ke branch `master`
+10. Gabungkan PR ke branch `dev`
 12. Muat ke situs https://demosid.opendesa.id/
 
 ### Setiap PR perlu terkait suatu issue
@@ -143,8 +143,8 @@ Yang melakukan review umumnya perlu juga melakukan perubahan, termasuk untuk:
 
 Perubahan yang dilakukan oleh pe-review perlu dicommit ke branch yang sedang direview.
 
-### Gabungkan PR ke branch `master`
-Sesudah semua perubahan telah dicommit, branch yang sedang direview perlu digabung ke `master`. Setelah digabung, branch `master` perlu dipush ke Github. Setelah dipush ke Github, hasil PR tersebut langsung tersedia untuk diunduh oleh siapa saja.
+### Gabungkan PR ke branch `dev`
+Sesudah semua perubahan telah dicommit, branch yang sedang direview perlu digabung ke `dev`. Setelah digabung, branch `dev` perlu dipush ke Github. Setelah dipush ke Github, hasil PR tersebut langsung tersedia untuk diunduh oleh siapa saja.
 
 ### Push perubahan tema `natra`
 Tema natra dikelola di repo terpisah di https://github.com/OpenSID/tema-natra dan ditambahkan ke OpenSID menggunakan git subtree di folder `themes/natra`. Perubahan yang dilakukan pada tema natra secara langsung di repo OpenSID akan tersimpan di repo OpenSID. Tetapi juga perlu dipush ke repo natra supaya mengupdate script yang ada di situ. Caranya dengan menjalankan command terminal berikut di folder utama (root):
