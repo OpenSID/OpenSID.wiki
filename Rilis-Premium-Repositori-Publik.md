@@ -6,7 +6,7 @@ git clone https://github.com/OpenSID/Berputar.git
 
 2. Sediakan rilis (premium) tag versi premium yang akan di rilis (yang sudah diobfuscate)
 
-3. Buka folder project repo berputar, hapus semua file kecuali folder `.git` dan `.github`.
+3. Buka folder project repo berputar, hapus semua file kecuali folder `.git`,`.github` dan `.ignore`.
 ![berputar](https://user-images.githubusercontent.com/57283157/165404699-d78837de-6fcc-4520-b53d-e985998d8ed6.png)
 
 3. Buka folder project repo premium, dan copy semua file kecuali folder `.git` dan `.github` serta copy juga file `.github/workflows/deploy.yml` untuk proses deploy ke server berputar bisa jalan, ke folder project repo berputar.
