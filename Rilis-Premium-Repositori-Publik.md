@@ -15,6 +15,7 @@ git clone https://github.com/OpenSID/Berputar.git
 4. Misalnya membuat rilis v22.05-premium. Jalankan perintah git berikut :
 ```
 composer install --no-dev
+php make_obfuscate.php
 git add .
 git commit -m "Rilis v[versi]-premium"
 git tag v[versi]-premium
