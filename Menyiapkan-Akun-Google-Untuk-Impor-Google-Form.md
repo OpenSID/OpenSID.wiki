@@ -75,16 +75,16 @@ Lanjut mengatur OAuth Client
 16. Pilih tipe deployment API Executable. Kemudian akan tampil modal berikut.
 17. Isikan Description dan pilih hak akses dengan ‘Anyone with Google Account’. kemudian ketik Deploy.
 
-#### Pasang script ID di Pengaturan > Aplikasi
+#### Pasang script ID di Analisis
 
 18. Langkah selanjutnya adalah mengubah script ID yang ada pada menu pengaturan aplikasi OpenSID. Untuk mendapatkan script ID dari API yang baru di deploy, tekan Deploy -> Manage Deployment.
 19. Pada bagian Deployment ID, tekan Copy.
 20. Buka Analisis > klik tombol gear di kanan atas, kemudian tempelkan script ID pada variabel Api Gform id Script, lalu tekan simpan.
 
-#### Pasang Credentials di Pengaturan > Aplikasi
+#### Pasang Credentials di Analisis
 
 21. Selanjutnya kembali pada halaman GCP Project Anda. Tekan API & Services -> Credentials. Kemudian unduh OAuth 2.0 yang tadi sudah disesuaikan redirect url-nya.
-22. Buka file dengan ektensi .json hasil download tersebut dengan text editor, copy seluruh isinya, kemudian paste di menu pengaturan aplikasi pada variable Api Gform Credential, setelah di copy klik simpan.
+22. Buka file dengan ektensi .json hasil download tersebut dengan text editor, copy seluruh isinya, kemudian paste di menu Analisis pada variable Api Gform Credential, setelah di copy klik simpan.
 
 Untuk menjalankan Script impor google form, diperlukan akses ke aplikasi OpenSID yg berisi script terkait. Di pengaturan Credentials, URL aplikasi OpenSID yg akan digunakan (`redirect URL`) juga perlu tersimpan di setting Credentials. Di contoh berikut terlihat `redirect URL` yg digunakan adalah ["https://beta3.opensid.or.id/index.php/first/get_form_info","https://berputar.opensid.or.id/index.php/first/get_form_info"]. Untuk menjaga website tersebut tidak tersedia, tambahkan URL website OpenSID desa yg terpasang online.
 
