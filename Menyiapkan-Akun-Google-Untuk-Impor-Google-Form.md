@@ -79,7 +79,7 @@ Lanjut mengatur OAuth Client
 
 18. Langkah selanjutnya adalah mengubah script ID yang ada pada menu pengaturan aplikasi OpenSID. Untuk mendapatkan script ID dari API yang baru di deploy, tekan Deploy -> Manage Deployment.
 19. Pada bagian Deployment ID, tekan Copy.
-20. Buka pengaturan aplikasi OpenSID Anda, kemudian tempelkan script ID pada variabel Api Gform id Script, lalu tekan simpan.
+20. Buka Analisis > klik tombol gear di kanan atas, kemudian tempelkan script ID pada variabel Api Gform id Script, lalu tekan simpan.
 
 #### Pasang Credentials di Pengaturan > Aplikasi
 
