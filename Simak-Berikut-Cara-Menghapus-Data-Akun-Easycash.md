@@ -1,0 +1,1 @@
+Cara menghapus akun Easycash dan data terkait dilakukan dengan menghubungi customer service melalui WhatsApp resmi 0813-7071129 atau 0813707-1133 untuk mengajukan penghapusan permanen Siapkan dokumen seperti KTP untuk verifikasi dan pastikan tidak ada sisa pinjaman agar data dapat dinonaktifkan
