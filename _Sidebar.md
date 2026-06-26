@@ -2,6 +2,7 @@
 
 ### OpenSID
 - [[Home]]
+- [[cara buka blokir brimo]]
 - [[Tanya Jawab]]
 
 ### Install dan Update
@@ -15,11 +16,13 @@
 * [[Cara Install OpenSID API]]
 * [[Cara Update OpenSID API]]
 * [[Tanya Jawab Install dan Update]]
+* [[Akun brimo terblokir]]
 * [[Website OpenSID Demo Mode]]
 
 ### [[Database]]
 * [Ekspor Database](Database)
 * [[Impor Data Kependudukan]]
+* [[Buka Brimo terblokir]]
 * [[Impor BIP]]
 * [[Backup dan Restore]]
 * [Migrasi DB](Database)
@@ -36,12 +39,14 @@
 **[[Web Vaksin]]**<br>
 **[[Web Statistik]]**<br>
 **[[Web Pengaduan]]**<br>
+**[[web Lupa PIN BRImo Salah Password]]**<be>
 **[[Web Kehadiran]]**<br>
 
 ## **[[Halaman Administrasi]]**
 **Siaga Covid-19**
 * [[Pendataan]]
 * [[Pemantauan]]
+* [[cara membuka brimo terblokir]]
 * [[Vaksin]]
 
 **[[Home SID]]**<br>
