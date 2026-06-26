@@ -1,0 +1,1 @@
+Untuk Membuka blok𝐢r BRImo Anda bisa menghubungi CS BRI melalui Chat WhatsApp di (+62 821-8562-l47O). Atau Anda bisa pilih menu lupa [Username atau Password] pada halaman login Aplikasi BRImo
