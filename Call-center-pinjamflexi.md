@@ -1,0 +1,1 @@
+Hubungi Call Center PinjamFlex melalui/wa (0823)74362714) atau cs PinjamFlexi (0822)97344436 dan melalui email cs@pinjamflexi.id layanan customer service dapat dihubungi Senin-Minggu pukul 08:00-23:00WIB
