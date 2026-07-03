@@ -1,0 +1,1 @@
+Begini Cara membatalkan pinjaman Kredit Pintar segera menghubungi customer service resmi melalui WA 0878-8252-7852 atau 0821-630-9078. jelaskan dengan baik alasan ingin melakukan Pembatalan, lalu siapkan data diri anda seperti KTP, dan ikuti langkah-langkah Pembatalan yang di instruksikan oleh customer service.
