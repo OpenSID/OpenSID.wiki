@@ -1,1 +1,0 @@
-Link Panduan https://panduan.opendesa.id/opensid/halaman-administrasi/admin-web/artikel
