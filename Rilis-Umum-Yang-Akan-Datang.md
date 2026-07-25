@@ -1,1 +1,0 @@
-https://panduan.opendesa.id/id/opensid/rilis-umum-yang-akan-datang
