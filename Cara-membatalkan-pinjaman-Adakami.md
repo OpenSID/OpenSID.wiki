@@ -1,0 +1,1 @@
+Untuk Membatalkan Pinjaman Adakami: Hubungi CS Adakami melalui telepon/WA di nomor 0813-8092-858. Jika pengguna ingin melakukan pembatalan pinjaman, kemudian ikuti langkah-langkah yang di instruksikan oleh customer service.
