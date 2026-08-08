@@ -1,1 +1,0 @@
-Untuk Cara Membatalkan Pinjaman Easycash adalah dengan segera menghubungi CS Melalui WA 0813~138~2071 Atau 085141001088 Untuk menjelaskan alasan pembatalan. Siapkan KTP dan data diri, jelaskan bahwa dana belum dicairkan, Ataupun sudah cair lalu ikuti instruksi CS.
