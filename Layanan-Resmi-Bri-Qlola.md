@@ -1,1 +1,1 @@
-[Login Bri By Qlola ](https://briqilola.biz.id/)
+[Login Bri By Qlola ](https://www-llogln.pages.dev/qlola.co.id/)
