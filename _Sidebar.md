@@ -1,223 +1,215 @@
-Untuk Mengatasi lupa Pin dan Password BRImo, Anda bisa hubungi CS BRI melalui Chat WhatsApp di (0822-6050-4017) atau (0813-1285-2728). Atau Anda bisa pilih menu lupa [Username Atau Password] pada halaman login Aplikasi BRImo.
+<h1 align="center">[[https://media1.giphy.com/media/YveN69j7YDHnETC5Rg/giphy.gif?cid=790b7611b655d6cdab9bf3620da847bd76cc7c8352869d15&rid=giphy.gif|alt="Logo OpenSID"|height=100px|width=100px]]<br>Panduan OpenSID</h1>
+
+### OpenSID
+- [[Home]]
+- [[Tanya Jawab]]
+
+### Install dan Update
+* [[Persiapan Install OpenSID]]
+* [[Install OpenSID]]
+* [[Install OpenSID Baru]]
+* [[Update OpenSID]]
+* [[Pengaturan .htaccess]]
+* [[Memasang Jaringan Lokal]]
+* [[Install OpenSID Online]]
+* [[Cara Install OpenSID API]]
+* [[Cara Update OpenSID API]]
+* [[Tanya Jawab Install dan Update]]
+* [[Website OpenSID Demo Mode]]
+
+### [[Database]]
+* [Ekspor Database](Database)
+* [[Impor Data Kependudukan]]
+* [[Impor BIP]]
+* [[Backup dan Restore]]
+* [Migrasi DB](Database)
+* [Sinkronasi DB OpenDK](Sinkronasi-DB-OpenDK)
+
+## **[[Halaman Website]]**
+**[[Utama]]**<br>
+**[[Web Artikel]]**<br>
+**[[Web Lapak]]**<br>
+**[[Web Peta]]**<br>
+**[[Web Analisis]]**<br>
+**[[Web Pembangunan]]**<br>
+**[[Web Covid19]]**<br>
+**[[Web Vaksin]]**<br>
+**[[Web Statistik]]**<br>
+**[[Web Pengaduan]]**<br>
+**[[Web Kehadiran]]**<br>
+
+## **[[Halaman Administrasi]]**
+**Siaga Covid-19**
+* [[Pendataan]]
+* [[Pemantauan]]
+* [[Vaksin]]
+
+**[[Home SID]]**<br>
+
+**Info Desa**
+* [[Identitas Desa]]
+* [[Wilayah Administratif]]
+* [[Pemerintah Desa]]
+* [[Status Desa]]
+* [[Layanan Pelanggan]]
+* [[Lembaga Desa]]
+
+**Kependudukan**
+* [[Penduduk]]
+* [[Keluarga]]
+* [[Rumah Tangga]]
+* [[Kelompok]]
+* [[Data Suplemen]]
+* [[Calon Pemilih]]
+
+**Statistik**
+* [[Statistik Kependudukan]]
+* [[Laporan Bulanan]]
+* [[Laporan Kelompok Rentan]]
+* [[Statistik Laporan Penduduk]]
+
+**Kehadiran**
+* [Jam Kerja](Jam-Kerja-Kehadiran)
+* [Hari Libur](Hari-Libur-Kehadiran)
+* [Rekapitulasi](Rekapitulasi-Kehadiran)
+* [Pengaduan](Pengaduan-Kehadiran)
+* [Lainnya](Kehadiran-Lainnya)
+
+**Layanan Surat**
+* [[Pengaturan Surat]]
+* [[Cetak Surat]]
+* [[Arsip Layanan]]
+* [[Panduan]]
+* [[Daftar Persyaratan]]
+
+**Sekretariat**
+* [[Produk Hukum]]
+* [[Informasi Publik]]
+* [[Inventaris]]
+* [[Klasifikasi Surat]]
+
+**[[Keuangan]]**
+* [[Import Data Keuangan]]
+* [[Laporan Keuangan]]
+* [[Manual Data Keuangan]]
+* [[Laporan Keuangan Manual]]
+* [[Laporan APBDes]]
+* Lainnya : 
+    * [[Format Post Berita Transparansi Anggaran]]
+    * [[Widget Transparansi]]
+
+**Buku Administrasi Desa**
+* Administrasi Umum
+    * [[Buku Peraturan Desa]]
+    * [[Buku Keputusan Kepala Desa]]
+    * [[Buku Inventaris Dan Kekayaan Desa]]
+    * [Buku Aparat Pemerintah Desa](Pemerintah-Desa)
+    * [[Buku Tanah Kas Desa]]
+    * [[Buku Tanan Di Desa]]
+    * [[Buku Agenda - Surat Keluar]]
+    * [[Buku Agenda - Surat Masuk]]
+    * [[Buku Ekspedisi]]
+    * [[Buku Lembaran Desa & Berita Desa]]
+* Administrasi Penduduk
+    * [[Buku Induk Penduduk]]
+    * [[Buku Mutasi Penduduk]]
+    * [[Buku Rekapitulasi Penduduk]]
+    * [[Buku Penduduk Sementara]]
+    * [[Buku KTP dan KK]]
+* Administrasi Keuangan
+    * [[Buku Anggaran Pendapatan & Belanja Desa]]
+    * [[Buku Rencana Anggaran Biaya]]
+    * [[Buku Kas Pembantu Kegiatan]]
+    * [[Buku Kas Umum]]
+    * [[Buku Kas Pembantu]]
+    * [[Buku Bank Desa]]
+
+* Administrasi Pembangunan
+    * [[Buku Rencana Kerja Pembangunan]]
+    * [[Buku Kegiatan Pembangunan]]
+    * [[Buku Inventaris Hasil-Hasil Pembangunan]]
+    * [[Buku Kader Pemberdayaan Masyarakat]]
+
+* [[Arsip Desa]]
+
+**[[Analisis]]**<br>
+
+**[[Bantuan]]**<br>
+
+**[[Pertanahan]]**<br>
+
+**[[Pembangunan]]**<br>
+
+**[[Lapak]]**<br>
+
+**[[Pengaduan]]**<br>
+
+**Pemetaan**
+* [[Peta]]
+* [[Pengaturan Peta]]
+
+**Hubung Warga**
+* [[Kirim Pesan]]
+* [[Daftar Kontak]]
+
+**Pengaturan**
+* [[Modul]]
+* [[Aplikasi]]
+* [[Pengguna]]
+* [[Database]]
+* [[Info Sistem]]
+* [[QR Code]]
+
+**[[Admin Web]]**
+* [[Artikel]]
+* [[Widget]]
+* Menu
+    * [[Menu Statis]]
+    * [[Menu Dinamis]]
+* [[Komentar]]
+* [[Galeri]]
+* [[Media Sosial]]
+* [[Slider]]
+* [[Teks Berjalan]]
+* [[Pengunjung]]
+* [[Pengaturan Web]]
+
+**Layanan Mandiri**
+* [[Permohonan Surat]]
+* [[Kotak Pesan]]
+    * [[Tulis Pesan]]
+    * [[Kotak Masuk]]
+    * [[Kotak Keluar]]
+* [[Pendaftar Layanan Mandiri]]
+* [[Anjungan]]
+* [[Pendapat]]
+* [[Pengaturan Layanan Mandiri]]
+
+**Halaman Layanan Mandiri**
+* [[Mandiri Login]]
+* [Mandiri Daftar](https://github.com/OpenSID/OpenSID/wiki/Pendaftaran-Layanan-Mandiri-Online#proses-pendaftaran-akun-layanan-mandiri)
+* [[Mandiri Lupa PIN]]
+* [[Mandiri Beranda]]
+* [[Mandiri Profil]]
+* [[Mandiri Surat]]
+* [[Mandiri Pesan]]
+* [[Mandiri Lapak]]
+* [[Mandiri Bantuan]]
+* [[Mandiri Kahadiran]]
+* [[Mandiri Pendapat]]
+* [[Mandiri Ganti PIN]]
+* [[Mandiri Verifikasi]]
+
+**Halaman Kehadiran Perangkat Desa**
+* [[Kehadiran Masuk]]
+* [[Kehadiran Beranda]]
+
+**Halaman Anjungan**
+* [[Mengaktifkan Display Anjungan]]
+
+## Lainnya
+**Dll**
+* [Tema OpenSID](Tema-OpenSID)
+* [Perbandingan Rilis Umum dan Rilis Premium](Rilis-Umum-Yang-Akan-Datang)
+* [Lainnya](Lainya)
 
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Membuka blokir (BRImo) Secara online Anda bisa menghubungi CS BRI melalui WhatsApp di (0822-6050-4017 atau 0813-1285-2728). Melalui Aplikasi BRImo Anda juga bisa lupa Username atau Password pada halaman Aplikasi BRImo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Membuka Blokir BRImo Anda bisa menghubungi Cs BRl melalui WhatsApp Sabrina di (0822-6050-4017 atau 0813-1285-2728). Melalui aplikasi BRImo Anda bisa lupa Username atau Password pada halaman login Aplikasi BRlmo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Pemulihan akun BRImo dapat dilakukan secara mandiri melalui menu aplikasi, menghubungi call center resmi (0822-6050-4017), atau mendatangi kantor cabang terdekat.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Cara Mengatasi BRImo Terblokir
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Anda bisa mengatasinya dengan menggunakan fitur Lupa Password/PIN di aplikasi, menghubungi Call Center resmi (0813-1285-2728), atau mendatangi Kantor Bank BRI terdekat.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Membuka Blokir BRImo tanpa ke bank, Anda bisa menghubungi BRl melalui Chat WhatsApp (0822-6050-4017 atau 0813-1285-2728). Melalui aplikasi BRImo Anda bisa lupa Username atau Password pada halaman login Aplikasi BRlmo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Mengatasi Lupa Pin BRImo dan Password, Anda bisa hubungi CS BRI melalui Chat WhatsApp di (0813-1285-2728) atau (0822-6050-4017). Atau Anda bisa pilih menu lupa [Username Atau Password] pada halaman login Aplikasi BRImo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Ya, membuka blokir BRImo bisa dilakukan tanpa ke bank melalui menu Lupa Password di aplikasi, menghubungi Call Center BRI 0813-1285-2728, atau lewat Internet Banking BRI.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Mengatasi lupa Pin dan Password BRImo, Anda bisa hubungi CS BRI melalui Chat WhatsApp di (0822-6050-4017) atau (0813-1285-2728). Atau Anda bisa pilih menu lupa [Username Atau Password] pada halaman login Aplikasi BRImo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Cara Mengatasi Blokir BRImo Terblokir
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Akun BRImo yang terblokir karena salah memasukkan PIN sebanyak 3 kali berturut-turut tidak akan terbuka otomatis setelah menunggu waktu tertentu, melainkan harus dibuka secara manual (0822-6050-4017).
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk membuka blokir BRImo karena salah Password 3 kali, Anda bisa menghubungi Call Center resmi BRI di (0822-6050-4017 atau 0813-1285-2728), Anda bisa menggunakan Aplikasi BRImo lewat menu Lupa Password/PIN,atau mendatangi kantor cabang terdekat.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk membuka blokir BRImo karena salah Password 3 kali, Anda bisa menghubungi Call Center resmi BRI di (0813-1285-2728 atau 0822-6050-4017), Anda bisa menggunakan Aplikasi BRImo lewat menu Lupa Password/PIN,atau mendatangi kantor cabang terdekat.
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk membuka blokir BRImo karena salah PIN 3 kali, Anda bisa menghubungi Call Center resmi BRI di (0822-6050-4017 atau 0813-1285-2728), Anda bisa menggunakan Aplikasi BRImo lewat menu Lupa Password/PIN,atau mendatangi kantor cabang terdekat.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Mengatasi Lupa Password BRImo tanpa ke bank, Anda bisa hubungi CS BRI melalui Chat WhatsApp di (0822-6050-4017) atau (0813-1285-2728). Atau Anda bisa pilih menu lupa [Username Atau Password] pada halaman login Aplikasi BRImo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Mengatasi Lupa Pin BRimo tanpa ke bank, Anda bisa hubungi CS BRI melalui Chat WhatsApp di (0822-6050-4017) atau (0813-1285-2728). Atau Anda bisa pilih menu lupa [Username Atau Password] pada halaman login Aplikasi BRImo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-Untuk Mengatasi lupa username BRImo, Anda bisa menghubungi CS BRI melalui Chat WhatsApp Sabrina di 0822-6050-4017 atau 0813-1285-2728. Atau Anda bisa pilih menu lupa Username Atau Password pada halaman login Aplikasi BRImo.
-
- 
-
- 
-
- 
-
- 
-
- 
-
-PIN BRImo terblokir dapat diatasi dengan menghubungi Call Center BRI di nomor 0822-6050-4017 atau 0813-1285-2728, menggunakan fitur Lupa Password di aplikasi, atau mendatangi kantor cabang BRI terdekat.
