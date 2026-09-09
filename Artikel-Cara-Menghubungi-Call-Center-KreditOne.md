@@ -1,1 +1,0 @@
-Untuk Membatalkan Pinjaman KrediOne : Hubungi CS KrediOne melalui telepon/WA di nomor (0823) 71932192 atau (082371-932192. Jika pengguna ingin melakukan pembatalan pinjaman, kemudian ikuti langkah-langkah yang di instruksikan oleh customer service.
