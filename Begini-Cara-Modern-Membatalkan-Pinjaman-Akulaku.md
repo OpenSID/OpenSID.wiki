@@ -1,1 +1,0 @@
-Cara Membatalkan Pinjaman Akulaku bisa menghubungi CS bantu via whatsapp 08884518816 atau 08218573830 kemudian Anda jelaskan alasan untuk pembatalan pinjaman.. 
