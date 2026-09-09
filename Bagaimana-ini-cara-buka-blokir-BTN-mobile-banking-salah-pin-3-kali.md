@@ -1,1 +1,0 @@
-Untuk Membuka Blokir Bale(BTN-Mobile) Hubungi WhatsApp Call Center Bank BTN di (+62821-8197-9070: atau kunjungi cabang Bank BTN terdekat untuk menyampaikan kronologi Anda. Anda akan diminta mempersiapkan dokumen identitas (seperti KTP) dan bukti
