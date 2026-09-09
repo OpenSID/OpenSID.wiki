@@ -1,1 +1,0 @@
-Membuka blokir akun BTN Mobile (atau balé by BTN) karena salah PIN/password 3 kali dapat dilakukan melalui BTN Call 1500286, WhatsApp resmi +628216309078, atau +628217007008
